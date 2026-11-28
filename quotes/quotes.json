@@ -1,6 +1,17 @@
 {
  "quotes": [
   {
+   "slug": "naomi",
+   "url": "https://quotes.travelagentjake.co.uk/naomi",
+   "customer": "Naomi Dobbs",
+   "enquiryId": "mx0mta61hom9",
+   "quoteRequestId": "mx0or4yxgmlv",
+   "title": "Bali family holiday, Emirates from Gatwick Fri 26 Mar 2027 plus 2 nights B&B in a two bedroom suite in Seminyak (The Haven, Montigo Resorts, Double-Six Luxury), 4 people, Qatar and Singapore Airlines flight alternatives",
+   "created": "2026-11-28",
+   "departs": "2027-03-26",
+   "fromPrice": 7561.44
+  },
+  {
    "slug": "vickyprague",
    "url": "https://quotes.travelagentjake.co.uk/vickyprague",
    "customer": "Vicky",
