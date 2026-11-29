@@ -2370,6 +2370,12 @@ DESTINATION_POSTS = [
         "title": "Cape Verde: Sal & Boa Vista",
         "excerpt": "Sal or Boa Vista, how to get there, weather by month, the hotels I can price up for you from an adults only escape to a family resort with a waterpark, real Shark Bay and Viana Desert excursions, and what it actually costs.",
         "image": "https://images.unsplash.com/photo-1678285305865-283831bdb544?auto=format&fit=crop&w=1200&q=80",
+    },    {
+        "slug": "bali.html",
+        "meta": "Bali, Indonesia",
+        "title": "Bali, Indonesia",
+        "excerpt": "Ubud, Seminyak, Uluwatu or Nusa Dua, how to get there, weather by month, the hotels I can price up for you from a jungle retreat to a clifftop pool villa, three ways to combine it and what it actually costs.",
+        "image": "https://images.unsplash.com/photo-1555400038-63f5ba517a47?auto=format&fit=crop&w=1200&q=80",
     },
 ]
 
@@ -28072,6 +28078,295 @@ print("cape-verde-sal-boa-vista.html written")
 
 
 
+bali_guide_body = f"""
+<section class="theme-dark" style="padding-bottom:36px;">
+  <div class="wrap">
+    <div class="eyebrow"><a href="destinations.html" style="color:inherit;">&larr; Destinations</a></div>
+    <h1>BALI, INDONESIA</h1>
+    <p class="lead" style="margin-top:18px; margin-bottom:0;">Bali is the long haul trip I get asked about more than almost anywhere else: rice terraces and temples in the hills around Ubud, sunset beach clubs in Seminyak, clifftop villas in Uluwatu and calm, family friendly beaches in Nusa Dua. It is a long way to go, so getting the areas, the timing and the hotels right really matters. Here is exactly how I put together a trip to Bali, the hotels I can price up for you, and what it actually costs.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>What Jake says about Bali</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1555400038-63f5ba517a47?auto=format&amp;fit=crop&w=1200&q=80" alt="Lush green rice terraces with palm trees at Tegallalang, near Ubud in Bali" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p>Bali is one island, but it feels like several different holidays depending on where you stay. Ubud, up in the green hills, is all rice terraces, temples, yoga and jungle views. Seminyak, on the south west coast, is where you go for long sandy sunsets, beach clubs, boutique shopping and some of the best restaurants on the island. Uluwatu, on the clifftops of the Bukit peninsula at the southern tip, is dramatic, surfy and home to some spectacular villa hotels. Nusa Dua, on the south east coast, is the calm, manicured resort area with gentle beaches and big hotels, which makes it a favourite for families.</p>
+    <p style="margin-top:14px;">I compare prices across the flights, hotels and transfers I have access to across the suppliers I work with, to find the best fit for your dates and budget, whether that is a honeymoon in a private pool villa, a family trip split between Ubud and the beach, or a longer island hop out to the Gilis.</p>
+    {jake_tip("The single biggest mistake I see with Bali is trying to stay in one place and day trip everywhere else. The traffic in the south of the island is heavy, and an hour on the map can easily become two hours in a car. Splitting your stay between two areas, usually a few nights in Ubud and the rest by the beach, means far less time in traffic and far more time actually enjoying it.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Trip length &amp; who it suits</h2>
+    <p style="margin-top:14px;">With a journey of around 16 to 18 hours each way and a time difference of seven or eight hours, I would not recommend fewer than ten nights in Bali. Twelve to fourteen nights is the sweet spot for most of my clients, and it gives you enough time to split the trip between two areas without feeling rushed. Honeymooners and anyone adding the Gili Islands or Lombok often go for sixteen nights or more.</p>
+    <p style="margin-top:14px;">It suits couples and honeymooners brilliantly, with private pool villas at prices that would be hard to match in the Indian Ocean, and it suits families who are happy with a long flight, especially in Nusa Dua and Seminyak. It also suits anyone who wants culture and scenery alongside the beach, as temples, rice terraces, volcanoes and waterfalls are all within reach. It is less suited to anyone wanting a classic all inclusive with a perfect white sand beach on the doorstep, or anyone who hates long journeys, as there are no direct flights from the UK.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Getting there</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1604999333679-b86d54738315?auto=format&amp;fit=crop&w=1200&q=80" alt="A traditional Balinese temple beside the water under a blue sky" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p>There are no direct flights from the UK to Bali, so every trip involves one stop. Bali's Ngurah Rai International Airport, code DPS, sits in the south of the island near Kuta. The most popular routes I book are Emirates via Dubai, Qatar Airways via Doha and Singapore Airlines via Singapore, with total journey times of roughly 16 to 18 hours depending on your departure airport and how long the connection is. Emirates and Qatar Airways also fly from a number of UK regional airports, which can save a trip down to London.</p>
+    <p style="margin-top:14px;">From the airport, transfers to Seminyak usually take around 20 minutes to an hour depending on traffic, Nusa Dua and Uluwatu are typically 30 to 45 minutes, and Ubud is usually around an hour to an hour and a half. I always book a private transfer for arrival, as after that journey the last thing you want is to be negotiating a taxi.</p>
+    {jake_tip("A stopover can make the journey far easier, especially with children. Two or three nights in Dubai, Doha or Singapore on the way out breaks the trip in half and helps with the jet lag, and I can build it into the same booking so the flights and hotels all link up.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    {ad_slot()}
+    <h2>Weather by month</h2>
+    <p style="margin-top:14px;">Bali is hot all year, with daytime highs around 29 to 31&deg;C in every month and a warm sea throughout. What changes is the rain. The dry season runs roughly from April to October, and the wet season from November to March, when January is usually the wettest month.</p>
+    <div class="weather-table-wrap">
+      <table class="weather-table">
+        <thead>
+          <tr><th>Month</th><th>Avg high</th><th>Avg low</th><th>Sea temp</th><th>Rainfall</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>January</td><td>30&deg;C</td><td>24&deg;C</td><td>29&deg;C</td><td>328mm</td></tr>
+          <tr><td>February</td><td>30&deg;C</td><td>24&deg;C</td><td>29&deg;C</td><td>261mm</td></tr>
+          <tr><td>March</td><td>31&deg;C</td><td>24&deg;C</td><td>29&deg;C</td><td>225mm</td></tr>
+          <tr><td>April</td><td>31&deg;C</td><td>24&deg;C</td><td>28&deg;C</td><td>117mm</td></tr>
+          <tr><td>May</td><td>30&deg;C</td><td>23&deg;C</td><td>28&deg;C</td><td>107mm</td></tr>
+          <tr><td>June</td><td>30&deg;C</td><td>23&deg;C</td><td>27&deg;C</td><td>90mm</td></tr>
+          <tr><td>July</td><td>29&deg;C</td><td>22&deg;C</td><td>26&deg;C</td><td>119mm</td></tr>
+          <tr><td>August</td><td>29&deg;C</td><td>22&deg;C</td><td>26&deg;C</td><td>53mm</td></tr>
+          <tr><td>September</td><td>30&deg;C</td><td>23&deg;C</td><td>26&deg;C</td><td>116mm</td></tr>
+          <tr><td>October</td><td>31&deg;C</td><td>23&deg;C</td><td>27&deg;C</td><td>173mm</td></tr>
+          <tr><td>November</td><td>31&deg;C</td><td>24&deg;C</td><td>28&deg;C</td><td>187mm</td></tr>
+          <tr><td>December</td><td>31&deg;C</td><td>24&deg;C</td><td>29&deg;C</td><td>258mm</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">Long term monthly averages for Denpasar in the south of Bali, compiled from published climate data. Ubud and the highlands are a few degrees cooler and wetter. Actual conditions vary year to year, and different sources give slightly different figures.</p>
+    {jake_tip("Do not write off the wet season. Rain in Bali usually comes as a heavy downpour for an hour or two, often in the afternoon or evening, rather than grey days from start to finish, and hotel prices outside Christmas and New Year can be noticeably better. The exception is if you are planning lots of trekking or boat trips, where the drier months are much more reliable.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Best time to visit</h2>
+    <p style="margin-top:14px;">For the best weather, May, June and September are hard to beat: dry, sunny and warm, without the peak prices of July and August, when the school holidays push up demand from the UK and Europe. July and August are the driest and most popular months, so they are worth booking early. October is a good shoulder month as the rain starts to build. November to March is the wet season, with higher humidity and regular downpours, but it is also greener, quieter and better value, apart from Christmas, New Year and Easter. Bali's Day of Silence, Nyepi, falls in March, usually expected around 8 March in 2027, when the whole island shuts down for 24 hours, the airport closes and guests must stay inside their hotel, so I always check the date before booking a March trip.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Where to stay</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1571984405176-5958bd9ac31d?auto=format&amp;fit=crop&w=1200&q=80" alt="Coconut palms around a swimming pool facing the ocean at sunset in Bali" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p>Six real, bookable picks across Ubud, Seminyak, Nusa Dua and Uluwatu, from a riverside jungle retreat to a clifftop pool villa.</p>
+    <div class="grid-2-eq equal-cards" style="margin-top:22px;">
+      <div class="jake-card">
+        <div class="accom-category">Best jungle retreat, Ubud</div>
+        <img src="https://images.unsplash.com/photo-1638356436029-0f9d3d69d561?auto=format&amp;fit=crop&w=1200&q=80" alt="A villa surrounded by dense tropical jungle in Ubud" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">Maya Ubud Resort &amp; Spa</h3>
+        <p>Set in the Petanu River valley on the edge of Ubud, with infinity pools including an adults only riverside pool shaped like a rice terrace, a spa right beside the river, and the River Cafe on the riverbank. Villas with their own plunge pools are available for anyone wanting extra privacy. My pick for couples wanting the full jungle experience while staying close to Ubud. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best for walking into town, Ubud</div>
+        <img src="https://images.unsplash.com/photo-1633820313053-fa030b13ef94?auto=format&amp;fit=crop&w=1200&q=80" alt="A lush green rice field surrounded by palm trees in Bali" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">Alaya Resort Ubud</h3>
+        <p>A stylish resort on Jalan Hanoman, a short walk from the Sacred Monkey Forest and the cafes and shops of central Ubud, overlooking its own rice field. Expect a pool facing the paddies, a spa and a gym. My pick for clients who want to walk out of the hotel and straight into Ubud, at a price that leaves more in the budget for the beach part of the trip. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best beachfront, Seminyak</div>
+        <img src="https://images.unsplash.com/photo-1592411777021-f840022c6292?auto=format&amp;fit=crop&w=1200&q=80" alt="The sun setting over the sea on Bali's south west coast" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">Double-Six Luxury Hotel</h3>
+        <p>Right on Double Six Beach, with a huge lagoon style pool stretching towards the sand and one of the biggest rooftop bars in Bali, looking out over the Indian Ocean at sunset. Suites are generously sized, starting at around 60 square metres. My pick for couples and friends who want to be on the beach with Seminyak's restaurants and beach clubs close by. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best for families, Seminyak</div>
+        <img src="https://images.unsplash.com/photo-1675657144410-0f601cf4edbd?auto=format&amp;fit=crop&w=1200&q=80" alt="Sun loungers lined up beside a swimming pool in Bali" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">Montigo Resorts Seminyak</h3>
+        <p>A family favourite a short walk from Seminyak Beach, with three outdoor pools plus a separate children's pool, a free kids club and a spa. The apartment style rooms give families more space than a standard hotel room. My pick for families who want Seminyak's buzz without giving up proper facilities for the children. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best luxury beach resort, Nusa Dua</div>
+        <img src="https://images.unsplash.com/photo-1609391061565-622f94e736e9?auto=format&amp;fit=crop&w=1200&q=80" alt="An aerial view of a calm private beach in Nusa Dua, Bali" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">The Mulia</h3>
+        <p>A grand beachfront resort set along around a kilometre of private beach on Nusa Dua Bay, with several pools, a long list of restaurants and bars, a large spa with hydrotherapy pools, and a kids club. Nusa Dua's beaches are some of the calmest on the island, which is a big plus with younger children. My pick for a polished, do everything beach stay. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best clifftop pool villas, Uluwatu</div>
+        <img src="https://images.unsplash.com/photo-1728048756938-de1ccee0ab15?auto=format&amp;fit=crop&w=1200&q=80" alt="An aerial view of a villa with a private swimming pool" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">Alila Villas Uluwatu</h3>
+        <p>A collection of contemporary villas on a limestone clifftop above the Indian Ocean, each with its own private pool, plus a cliff edge infinity pool and the Sunset Cabana bar, which is perched right over the edge of the cliff. It is around 30 to 40 minutes from the airport. My pick for honeymoons and special occasions. I can price this one up for you.</p>
+      </div>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">Facilities and board basis as published at the time of writing and based on previous seasons. I always check current pricing, board basis and availability before booking.</p>
+  </div>
+</section>
+
+{SUPPLIER_SECTION}
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Getting around</h2>
+    <p style="margin-top:14px;">Bali has very little public transport that is useful for visitors, so most people get around by car. The easiest option is a private driver, booked by the day, who will take you to temples, rice terraces and waterfalls at your own pace, and it is very good value compared with the UK. For shorter hops, the ride hailing apps Grab and Gojek are widely used in the south of the island and around Ubud, though some areas restrict app pick ups, so you may be pointed towards a local taxi instead. Traffic in the south, especially around Seminyak, Canggu and Kuta, can be very slow at busy times, so allow plenty of time. I do not recommend hiring a scooter unless you are an experienced rider with the right licence, as accidents are common and many travel insurance policies will not cover you otherwise.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Multi centre: combining Bali with somewhere else</h2>
+    <p style="margin-top:14px;">Bali is a natural multi centre destination, and almost every trip I book here is split across at least two places. Here are three ways I would put it together.</p>
+    <div class="grid-2-eq equal-cards" style="margin-top:22px;">
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1513415756790-2ac1db1297d0?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="An aerial view of green rice terraces in Bali" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">Ubud &amp; Seminyak</h3>
+        <p>Around 12 to 14 nights: 4 nights in Ubud for the rice terraces, temples and jungle, followed by 8 to 10 nights in Seminyak for the beach, the sunsets and the restaurants. This is the classic first time Bali trip and the one I book most often, with a drive of around an hour between the two.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1598751240191-fbe4a9a30e02?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Rocky clifftops above a blue sea at Uluwatu, Bali" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">Ubud &amp; Uluwatu or Nusa Dua</h3>
+        <p>Around 12 to 14 nights: a few nights in Ubud, then down to the southern tip of the island, either a clifftop pool villa in Uluwatu for honeymooners or a big beach resort in Nusa Dua for families. A good choice for anyone who wants a quieter, more resort based beach stay than Seminyak.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1650620598113-11edd267cbe7?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Traditional boats pulled up on a beach in the Gili Islands" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">Bali &amp; the Gili Islands</h3>
+        <p>Around 14 to 16 nights: Ubud and a Bali beach stay, then a fast boat across to the Gili Islands off Lombok, which are car free, laid back and known for snorkelling with turtles. The crossing from Padang Bai on Bali's east coast takes around an hour and a half, though sea conditions and timetables can change, so I always leave a buffer before the flight home.</p>
+      </div>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">These are built as separate hotel bookings combined into one trip rather than a single packaged product, message Jake and he'll put the whole itinerary and transfers together for you.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Things to do</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1698937609220-24e06a0bcf47?auto=format&amp;fit=crop&w=1200&q=80" alt="The sun rising above the clouds seen from the top of Mount Batur" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p>A few of the bookable tours and excursions worth having on your radar, from a sunrise trek up Mount Batur to the rice terraces around Ubud, the Kecak fire dance at Uluwatu and a day out to Nusa Penida.</p>
+    <div style="margin-top:22px;">
+      <div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-GB" data-gyg-widget="activities" data-gyg-number-of-items="4" data-gyg-partner-id="EFDILG1" data-gyg-tour-ids="82764,97437,373400,247822"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/bali-l347/">GetYourGuide</a></span></div>
+      <div class="btn-row" style="margin-top:18px;">
+        <a class="btn btn-secondary" href="https://www.getyourguide.com/bali-l347/?partner_id=EFDILG1&amp;utm_medium=online_publisher" target="_blank" rel="sponsored noopener">See more things to do in Bali &rarr;</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Places to visit</h2>
+    <div class="grid-2-eq equal-cards" style="margin-top:22px;">
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1582551145495-ae6ba5c11013?auto=format&amp;fit=crop&w=1200&q=80" alt="Uluwatu Temple on a clifftop above the Indian Ocean" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">Uluwatu Temple</h3>
+        <p>A sea temple perched on a clifftop around 70 metres above the waves at the southern tip of the island, and one of the best places in Bali to watch the sunset. Most visitors stay on for the Kecak fire dance, performed at sunset in an open air amphitheatre. The temple is home to a lot of cheeky monkeys, so keep sunglasses, phones and hats well secured.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1553902000-e036b7d05af5?auto=format&amp;fit=crop&w=1200&q=80" alt="Tanah Lot temple on a rock formation in the sea" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">Tanah Lot</h3>
+        <p>Bali's most photographed temple, sitting on a rocky outcrop just off the west coast, north of Canggu. At low tide you can walk across to the base of the rock, while at high tide it is cut off by the sea. It gets very busy at sunset, so I usually suggest arriving in the late afternoon to have a wander before the crowds build.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1711609110590-5ad5c4599e56?auto=format&amp;fit=crop&w=1200&q=80" alt="Pura Ulun Danu Bratan temple on a lake in Bali at golden hour" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">Ulun Danu Beratan &amp; the highlands</h3>
+        <p>A beautiful water temple on the shore of Lake Beratan in the cool central highlands near Bedugul, often appearing to float on the lake. It pairs well with a day exploring the north and centre of the island, including the Jatiluwih rice terraces and the waterfalls around Munduk, and it makes a refreshing change from the heat of the coast.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1515932600702-e7937d80ed22?auto=format&amp;fit=crop&w=1200&q=80" alt="An aerial view of Kelingking Beach and its headland on Nusa Penida" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">Nusa Penida</h3>
+        <p>A rugged island off Bali's south east coast, reached by fast boat from Sanur, and home to Kelingking Beach and its famous headland, along with Broken Beach and Angel's Billabong. The roads are rough and the viewpoints are steep, so it makes for a long, tiring day, but the scenery is some of the most dramatic in Indonesia. Snorkelling trips here also have a chance of seeing manta rays, though it is never guaranteed.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Cost of living: what things actually cost</h2>
+    <p style="margin-top:14px;">Bali's currency is the Indonesian Rupiah (IDR), and day to day spending is one of the big attractions of a trip here. Eating out, massages, drivers and drinks are all good value compared with the UK, although imported wine and spirits and the trendiest beach clubs can be surprisingly pricey. Prices below are shown in pounds, converted at a rate of around 24,100 rupiah to the pound, correct at the time of writing.</p>
+    <div class="weather-table-wrap">
+      <table class="weather-table">
+        <thead>
+          <tr><th>Item</th><th>Typical price</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Meal for one at an inexpensive restaurant</td><td>&pound;2.07 (about Rp50,000)</td></tr>
+          <tr><td>Cappuccino</td><td>&pound;1.66 (about Rp40,000)</td></tr>
+          <tr><td>Local draught beer, a pint</td><td>&pound;1.66 (about Rp40,000)</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">Source: crowd sourced averages via Numbeo for Bali, checked at time of writing. Local warungs can be cheaper still, while hotel restaurants, beach clubs and the busiest parts of Seminyak and Uluwatu run noticeably higher. Rupiah to pound conversion is approximate and will move around.</p>
+    {jake_tip("With so many zeros on the notes, it is very easy to hand over Rp100,000 when you meant Rp10,000. I tell clients to knock four zeros off and divide by about 2.4 to get a rough price in pounds, and to use bank ATMs inside banks or shopping centres rather than standalone machines on the street.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Quick practical info</h2>
+    <p style="margin-top:14px;">The essentials, at a glance.</p>
+    <div class="weather-table-wrap" style="margin-top:22px;">
+      <table class="weather-table">
+        <tbody>
+          <tr><td>Currency</td><td>Indonesian Rupiah (IDR). Cards are widely accepted in hotels and larger restaurants, but cash is still king in warungs, markets and for drivers</td></tr>
+          <tr><td>Plug type</td><td>Type C/F, the two pin European style plug, at 230V. A standard UK to European adapter is all you need</td></tr>
+          <tr><td>Language</td><td>Bahasa Indonesia is the official language and Balinese is widely spoken, with English common in hotels, restaurants and tourist areas</td></tr>
+          <tr><td>Flight time from the UK</td><td>No direct flights. Around 16 to 18 hours in total with one stop, usually in Dubai, Doha or Singapore</td></tr>
+          <tr><td>Time difference</td><td>Bali is 8 hours ahead of the UK in winter and 7 hours ahead during British Summer Time</td></tr>
+          <tr><td>Entry requirements</td><td>UK passport holders need a visa, either an e-Visa on Arrival bought online before travelling or a Visa on Arrival at the airport, currently 500,000 rupiah, roughly &pound;21, for a stay of up to 30 days. Your passport should have at least six months' validity. Everyone must also complete the All Indonesia arrival card online within 72 hours before arriving, and pay Bali's tourist levy of 150,000 rupiah, roughly &pound;6, per person through the official Love Bali website or on arrival. I always check the current requirements with clients before they travel</td></tr>
+          <tr><td>Health</td><td>Stick to bottled water and be careful with ice and salads in smaller places, as stomach upsets are common. Keep your distance from monkeys at temples and the Monkey Forest, and check TravelHealthPro for current vaccine advice, including rabies, well before you go. Make sure you have proper travel insurance</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">Requirements change from time to time, I always check the current rules with clients before they travel.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <p style="font-size:12px; opacity:0.6;">Photos: Niklas Weiss, Guillaume Marques, Ern Gan, Marvin Meyer, Stefan Meier, SHAHEN, Nerissa J, Dennis van Dalen, Antonio Araujo, Jason Cooper, Jared Schwitzke, Andrea Huls Pareja, Mario von Rotz, SR, Nick Fewings, Katarzyna Zygnerska and Wira Setiawan via Unsplash.</p>
+  </div>
+</section>
+
+<section class="theme-dark">
+  <div class="wrap" style="text-align:center;">
+    {ad_slot()}
+    <h2>Fancy Bali for yourself?</h2>
+    <p class="lead" style="max-width:56ch; margin:16px auto 28px;">I can build a trip around a few nights in Ubud and a beach stay in Seminyak, a clifftop villa in Uluwatu, a family resort in Nusa Dua, or an island hop out to the Gilis, around what you are after.</p>
+    <div class="btn-row" style="justify-content:center;">
+      <a class="btn btn-primary" href="book.html">How to Book with Jake</a>
+      <a class="btn btn-secondary" href="destinations.html">More destination guides</a>
+    </div>
+  </div>
+</section>
+
+::NEWSLETTER::
+"""
+bali_guide_body = bali_guide_body.replace("::NEWSLETTER::", newsletter_section())
+
+BALI_GUIDE_SCHEMA = article_and_faq_schema(
+    "Bali, Indonesia",
+    "Jake's honest guide to Bali: Ubud, Seminyak, Uluwatu or Nusa Dua, how to get there, weather by month, the hotels he can price up for you from a jungle retreat to a clifftop pool villa, three ways to combine it, real excursions and what it actually costs.",
+    "bali.html",
+    "https://images.unsplash.com/photo-1555400038-63f5ba517a47?auto=format&fit=crop&w=1200&q=80",
+    faqs=[
+        ("Can you book a trip to Bali for me?", "Yes. I compare prices across the flights, hotels and transfers I have access to across the suppliers I work with, to find the best fit for your dates and budget, whether that is a honeymoon in a private pool villa, a family trip split between Ubud and the beach, or an island hop out to the Gili Islands."),
+        ("Do I need a visa for Bali?", "Yes. UK passport holders need either an e-Visa on Arrival bought online before travelling or a Visa on Arrival at the airport, currently 500,000 rupiah, roughly 21 pounds, for up to 30 days. You also need to complete the All Indonesia arrival card online before arriving and pay Bali's tourist levy of 150,000 rupiah, roughly 6 pounds, per person. I always check the current requirements with clients before they travel."),
+        ("How long is the flight to Bali from the UK?", "There are no direct flights. Most journeys take around 16 to 18 hours in total with one stop, usually with Emirates via Dubai, Qatar Airways via Doha or Singapore Airlines via Singapore. Bali is 8 hours ahead of the UK in winter and 7 hours ahead in British Summer Time."),
+        ("Where should I stay in Bali?", "Ubud suits anyone wanting rice terraces, temples and jungle scenery, Seminyak suits couples and families wanting beaches, sunsets and restaurants, Uluwatu suits honeymooners after clifftop villas, and Nusa Dua suits families wanting calm beaches and big resorts. Most of my clients split their stay between Ubud and one of the beach areas."),
+        ("When is the best time to visit Bali?", "The dry season, roughly April to October, has the most reliable weather, with May, June and September the best balance of sunshine and price. July and August are the busiest months. November to March is the wet season, with regular downpours but greener scenery and better value outside Christmas, New Year and Easter."),
+        ("How many nights do I need in Bali?", "I recommend at least ten nights because of the long journey, and twelve to fourteen nights is ideal for most people. That gives you time to split your stay between Ubud and the beach, or add the Gili Islands, without feeling rushed."),
+    ]
+)
+with open(os.path.join(SITE, "bali.html"), "w", encoding="utf-8") as f:
+    f.write(page(
+        "Bali, Indonesia | Travel Agent Jake",
+        "Jake's honest guide to Bali: Ubud, Seminyak, Uluwatu or Nusa Dua, how to get there, weather by month, the hotels he can price up for you from a jungle retreat to a clifftop pool villa, three ways to combine it, real excursions and what it actually costs.",
+        "destinations.html",
+        bali_guide_body,
+        extra_schema=BALI_GUIDE_SCHEMA,
+        canonical_path="bali.html"
+    ))
+print("bali.html written")
+
+
+
 
 apd_body = f"""
 <section class="theme-dark" style="padding-bottom:36px;">
@@ -28736,6 +29031,7 @@ SITEMAP_PAGES = [
     ("kos.html", "0.6"),
     ("dominican-republic-punta-cana.html", "0.6"),
     ("cape-verde-sal-boa-vista.html", "0.6"),
+    ("bali.html", "0.6"),
     ("travel-tips.html", "0.7"),
     ("breeze-vs-airalo-esim.html", "0.6"),
     ("christmas-markets-budapest-vienna-prague.html", "0.6"),
