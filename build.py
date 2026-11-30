@@ -2377,6 +2377,13 @@ DESTINATION_POSTS = [
         "excerpt": "Ubud, Seminyak, Uluwatu or Nusa Dua, how to get there, weather by month, the hotels I can price up for you from a jungle retreat to a clifftop pool villa, three ways to combine it and what it actually costs.",
         "image": "https://images.unsplash.com/photo-1555400038-63f5ba517a47?auto=format&fit=crop&w=1200&q=80",
     },
+    {
+        "slug": "antigua.html",
+        "meta": "Antigua, Caribbean",
+        "title": "Antigua",
+        "excerpt": "Which coast to stay on, direct flights from the UK, weather by month, the hotels I can price up for you from an adults only hideaway with plunge pools to a family all inclusive, real stingray and island tours, and what it actually costs.",
+        "image": "https://images.unsplash.com/photo-1746208440749-b25fcc19e025?auto=format&fit=crop&w=1200&q=80",
+    },
 ]
 
 def destination_card(post):
@@ -28367,6 +28374,270 @@ print("bali.html written")
 
 
 
+antigua_guide_body = f"""
+<section class="theme-dark" style="padding-bottom:36px;">
+  <div class="wrap">
+    <div class="eyebrow"><a href="destinations.html" style="color:inherit;">&larr; Destinations</a></div>
+    <h1>ANTIGUA</h1>
+    <p class="lead" style="margin-top:18px; margin-bottom:0;">Antigua is one of the easiest Caribbean islands to get to from the UK, with direct flights of around eight and a half to nine hours, and it is famous for its beaches, its sailing and its sunsets. It is just as good for a romantic adults only escape as it is for a family all inclusive. Here is exactly how I put together a holiday to Antigua, the hotels I can price up for you, and what it actually costs.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>What Jake says about Antigua</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1746208440749-b25fcc19e025?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="An aerial view of a white sand beach and turquoise water in Antigua" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p>Antigua is a fairly small, low lying island, so you are never far from the sea, and the beaches are the main reason people come. The west coast, around Dickenson Bay, Jolly Harbour and the bays south of St John's, has calm Caribbean water and the best sunsets. The south, around English Harbour and Falmouth Harbour, is the island's sailing heartland, with Nelson's Dockyard, Shirley Heights and a more characterful feel. The east coast faces the Atlantic and is breezier, with Half Moon Bay and Devil's Bridge, and Long Bay on the north east coast is sheltered by a reef, which makes it lovely for families.</p>
+    <p style="margin-top:14px;">I compare prices across the flights, hotels and transfers I have access to across the suppliers I work with, to find the best fit for your dates and budget, whether that is a honeymoon in a hillside cottage with its own plunge pool, an adults only all inclusive on the beach, or a family resort with a kids club.</p>
+    {jake_tip("Antigua's hotels are spread right around the island, and the right one makes a huge difference. If you want calm water and sunsets, I point people to the west coast. If you want restaurants and bars you can stroll to in the evening, English Harbour is the place. Most of the best resorts are all inclusive, which really helps the budget, because eating out and drinks on the island are not cheap.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Trip length &amp; who it suits</h2>
+    <p style="margin-top:14px;">With a direct flight and a time difference of four or five hours, Antigua works well for seven nights, but ten to fourteen nights is the sweet spot for most of my clients, as it gives you time to properly unwind and still fit in a boat trip or two. Honeymooners often go for ten or fourteen nights.</p>
+    <p style="margin-top:14px;">It suits couples and honeymooners brilliantly, with some of the best adults only resorts in the Caribbean, and it suits families who want an easy direct flight and a resort with a kids club. It is also a superb choice for anyone who loves sailing, boat trips and snorkelling. It is less suited to anyone wanting lots of nightlife or big sightseeing days, as Antigua is relaxed and beach focused, and anyone wanting rainforest and mountains will find St Lucia more dramatic.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Getting there</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1583860168269-5d0b9e9131b2?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Green palm trees on a beach under a blue sky" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p>Antigua's V.C. Bird International Airport, code ANU, sits in the north east of the island, a short drive from St John's. British Airways flies direct from London Gatwick, and Virgin Atlantic flies from London Heathrow, with a flight time of around eight and a half to nine hours. Some services call at another Caribbean island on the way out or back, so I always check the routing when I quote. There are no direct flights from UK regional airports, so most people either connect in London or travel down for the flight.</p>
+    <p style="margin-top:14px;">Because the island is small, transfers are short. Dickenson Bay and the north west coast are usually around 15 to 20 minutes from the airport, Long Bay around 25 to 30 minutes, and English Harbour and the south coast resorts typically 35 to 45 minutes. I always include a private or resort transfer so you are not queuing for a taxi after a long day.</p>
+    {jake_tip("The flight home is usually overnight, landing in the UK the next morning, so I always ask the hotel about a late check out or a day room. Having somewhere to shower and change before an evening flight makes the last day so much better, and it is often cheaper than people expect.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    {ad_slot()}
+    <h2>Weather by month</h2>
+    <p style="margin-top:14px;">Antigua is warm all year, with daytime highs around 28 to 31&deg;C and a warm sea throughout. It is one of the drier islands in the Caribbean, and the trade winds keep it pleasantly breezy. The driest months are usually February and March, and the wettest are September to November, during hurricane season.</p>
+    <div class="weather-table-wrap">
+      <table class="weather-table">
+        <thead>
+          <tr><th>Month</th><th>Avg high</th><th>Avg low</th><th>Sea temp</th><th>Rainfall</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>January</td><td>28&deg;C</td><td>22&deg;C</td><td>26&deg;C</td><td>57mm</td></tr>
+          <tr><td>February</td><td>28&deg;C</td><td>22&deg;C</td><td>26&deg;C</td><td>45mm</td></tr>
+          <tr><td>March</td><td>29&deg;C</td><td>23&deg;C</td><td>26&deg;C</td><td>46mm</td></tr>
+          <tr><td>April</td><td>29&deg;C</td><td>23&deg;C</td><td>27&deg;C</td><td>72mm</td></tr>
+          <tr><td>May</td><td>30&deg;C</td><td>24&deg;C</td><td>27&deg;C</td><td>90mm</td></tr>
+          <tr><td>June</td><td>31&deg;C</td><td>25&deg;C</td><td>28&deg;C</td><td>62mm</td></tr>
+          <tr><td>July</td><td>31&deg;C</td><td>25&deg;C</td><td>28&deg;C</td><td>90mm</td></tr>
+          <tr><td>August</td><td>31&deg;C</td><td>25&deg;C</td><td>28&deg;C</td><td>110mm</td></tr>
+          <tr><td>September</td><td>31&deg;C</td><td>25&deg;C</td><td>29&deg;C</td><td>140mm</td></tr>
+          <tr><td>October</td><td>30&deg;C</td><td>24&deg;C</td><td>29&deg;C</td><td>135mm</td></tr>
+          <tr><td>November</td><td>29&deg;C</td><td>24&deg;C</td><td>28&deg;C</td><td>125mm</td></tr>
+          <tr><td>December</td><td>29&deg;C</td><td>23&deg;C</td><td>27&deg;C</td><td>85mm</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">Approximate long term monthly averages for St John's, compiled and rounded from published climate data. Actual conditions vary year to year, and different sources give slightly different figures.</p>
+    {jake_tip("Rain in Antigua usually comes as a short, heavy shower that clears quickly, not a washed out day. The real thing to plan around is hurricane season, which runs from June to November and peaks from August to October. Prices are lower then, but I always recommend good travel insurance, and some hotels close for a few weeks in September or October for maintenance, so I check before booking.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Best time to visit</h2>
+    <p style="margin-top:14px;">For the best weather, mid December to April is hard to beat: dry, sunny, breezy and warm, which is exactly why it is the most popular and most expensive time to go, especially over Christmas, New Year, February half term and Easter. May and June are a great shoulder season, still sunny and dry for the most part, with noticeably better prices and quieter beaches. July and August are hotter and a little wetter, and Antigua's Carnival takes over the island from late July into early August, which is brilliant fun if you want to join in. September to November is the quietest and best value period, but it is the heart of hurricane season. Sailing fans should look at late April and early May, when Antigua Sailing Week brings yachts and parties to English Harbour, though hotel prices in the south go up for it.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Where to stay</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1746211993763-0aea54f94d5e?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Beach cabanas and palm trees beside a turquoise sea in Antigua" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p>Six real, bookable picks from around the island, from an adults only hideaway with plunge pools to a family all inclusive with a kids club.</p>
+    <div class="grid-2-eq equal-cards" style="margin-top:22px;">
+      <div class="jake-card">
+        <div class="accom-category">Best for honeymoons, west coast</div>
+        <img src="https://images.unsplash.com/photo-1790276319448-628568d49421?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="A white umbrella and lounge chairs overlooking a calm turquoise sea" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">Hermitage Bay</h3>
+        <p>A small, all inclusive hideaway of just a few dozen individual cottages tucked into a quiet bay on the west coast, set either on the beach or up on the hillside, where the hillside suites have their own private plunge pools and big sea views. Rates cover meals, afternoon tea and most drinks, and it has a spa. It is adults only for most of the year. My pick for honeymoons and anyone wanting total peace and quiet. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best adults only all inclusive, Five Islands</div>
+        <img src="https://images.unsplash.com/photo-1746211993845-feef72b99735?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Beach beds in the shade of palm trees beside the sea" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">Galley Bay Resort &amp; Spa</h3>
+        <p>An adults only, all inclusive resort set along around three quarters of a mile of white sand on the west coast, backed by tropical gardens and a bird sanctuary lagoon. Expect a choice of restaurants including a beachside option, a spa, a gym and non motorised water sports. My pick for couples who want a relaxed, beach focused all inclusive with a real sense of space. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best for couples, Dickenson Bay</div>
+        <img src="https://images.unsplash.com/photo-1746211992480-9fd7d6d19f9a?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="A yellow beach umbrella on white sand beside a turquoise sea" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">Sandals Antigua</h3>
+        <p>Formerly known as Sandals Grande Antigua, this couples only all inclusive sits on Dickenson Bay, one of the island's best known beaches, on the north west coast. It has a long list of restaurants and bars, so you can eat somewhere different every night, plus pools, a spa and water sports. Dickenson Bay is only around 15 to 20 minutes from the airport. My pick for couples who want lots of choice and plenty going on. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best luxury for families and couples, south coast</div>
+        <img src="https://images.unsplash.com/photo-1527354490195-9abc2e0b93cb?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="A calm bay surrounded by green hills and houses in Antigua" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">Carlisle Bay</h3>
+        <p>A stylish, contemporary resort of around 80 suites on a sheltered bay on the south coast, backed by rainforest covered hills. Families love it for the free kids club for younger children and the larger beach suites, while couples can book the adults only Bay Suites. There are tennis courts, a spa and several places to eat. My pick for anyone wanting a design led luxury stay that works for all ages. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best for families, Long Bay</div>
+        <img src="https://images.unsplash.com/photo-1753114089234-3d57fdf57a7a?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Turquoise ocean meeting the coastline under a bright blue sky" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">The Verandah Resort &amp; Spa</h3>
+        <p>A family friendly all inclusive spread over 30 beachfront acres on the protected north east coast, close to Devil's Bridge National Park. There is a kids club for ages 2 to 12 with its own splash pool, several pools including an adults only one, mini golf and non motorised water sports. My pick for families who want plenty to keep the children busy and calm, reef protected water. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best classic luxury all inclusive, south west</div>
+        <img src="https://images.unsplash.com/photo-1771373447088-a0d8d75703b0?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Boats anchored in a bay with lush green hills in Antigua" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">Curtain Bluff</h3>
+        <p>A much loved all inclusive of around 70 suites on its own small peninsula in the south west, with two beaches: one calm and sheltered for swimming and water sports, the other facing the open sea. Snorkelling trips to the reef are included, there is a spa, and a kids club for younger children. A huge number of guests come back year after year. My pick for a polished, traditional luxury stay. I can price this one up for you.</p>
+      </div>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">Facilities and board basis as published at the time of writing and based on previous seasons. Age policies and kids club ages can change by season. I always check current pricing, board basis and availability before booking.</p>
+  </div>
+</section>
+
+{SUPPLIER_SECTION}
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Getting around</h2>
+    <p style="margin-top:14px;">Most visitors get around Antigua by taxi. Fares are set by the government rather than metered, so always agree the price before you set off, and note that fares are often quoted in US dollars. Local buses run from St John's to most villages and are very cheap, but they are informal and less regular on Sundays. Hiring a car is a good option if you want to explore beaches on your own, but you drive on the left, roads can be narrow with plenty of potholes, and you will need a temporary local driving permit, which the car hire company can usually arrange for you. For most of my clients, a couple of taxi trips or a guided island tour is all they need.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Things to do</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1715349731027-308324de7155?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Two stingrays swimming in clear shallow water" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p>A few of the bookable tours and excursions worth having on your radar, from swimming with stingrays in the shallows off the east coast to a historic tour of Nelson's Dockyard and Shirley Heights, and a full island tour taking in Devil's Bridge.</p>
+    <div style="margin-top:22px;">
+      <div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-GB" data-gyg-widget="activities" data-gyg-number-of-items="4" data-gyg-partner-id="EFDILG1" data-gyg-tour-ids="605875,1191097,881849,756730"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/antigua-and-barbuda-l169059/">GetYourGuide</a></span></div>
+      <div class="btn-row" style="margin-top:18px;">
+        <a class="btn btn-secondary" href="https://www.getyourguide.com/antigua-and-barbuda-l169059/?partner_id=EFDILG1&amp;utm_medium=online_publisher" target="_blank" rel="sponsored noopener">See more things to do in Antigua &rarr;</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Places to visit</h2>
+    <div class="grid-2-eq equal-cards" style="margin-top:22px;">
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1771373119629-8f73d660cb7d?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Sailing yachts anchored in a sheltered harbour surrounded by green hills" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">Nelson's Dockyard &amp; English Harbour</h3>
+        <p>A beautifully restored Georgian naval dockyard in English Harbour, and part of Antigua's UNESCO World Heritage Site. It is still a working marina, so you can wander among the old stone buildings, the museum and the superyachts, then stop for lunch or a drink at one of the waterside restaurants. There is an entry fee for the national park.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1580163489852-7304adad7770?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="A green headland above a bright blue sea in Antigua" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">Shirley Heights</h3>
+        <p>A restored military lookout high above English Harbour with the most famous view on the island. On Sunday afternoons and evenings it hosts a long running sunset party with a steel band, a barbecue and live music after dark, and there is a smaller party on Thursdays too. It gets very busy, so I suggest arriving early to get a spot by the wall for sunset.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1652379371682-f326789dad7b?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Waves crashing against the rocks at Devil's Bridge on Antigua's Atlantic coast" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">Devil's Bridge &amp; Half Moon Bay</h3>
+        <p>Devil's Bridge is a natural limestone arch on the wild Atlantic coast, carved out by the waves, with blowholes that spray up when the sea is rough. Keep well back from the edge, as the rocks are slippery. It pairs nicely with Half Moon Bay, a long crescent of pale sand in the east that is often called the island's prettiest beach, though the sea can be choppy there.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1590083948604-c8bea3ea6cac?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Colourful wooden buildings beside the water in St John's, Antigua" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">St John's</h3>
+        <p>Antigua's capital is a small, colourful harbour town, with the shops and cafes of Heritage Quay and Redcliffe Quay, the cathedral on the hill, a lively public market, and the Museum of Antigua and Barbuda. It gets much busier when cruise ships are in, so it is worth checking the ship schedule and going on a quieter day.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Cost of living: what things actually cost</h2>
+    <p style="margin-top:14px;">Antigua's currency is the Eastern Caribbean dollar (XCD), which is fixed to the US dollar, and US dollars are widely accepted too. Day to day spending is not cheap, as so much is imported, and resort and beach bar prices are noticeably higher than in local spots. That is a big reason why most of my clients choose all inclusive here. Prices below are shown in pounds, converted at a rate of around 3.6 Eastern Caribbean dollars to the pound, correct at the time of writing.</p>
+    <div class="weather-table-wrap">
+      <table class="weather-table">
+        <thead>
+          <tr><th>Item</th><th>Typical price</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Meal for one at an inexpensive restaurant</td><td>&pound;8.33 (about EC$30)</td></tr>
+          <tr><td>Cappuccino</td><td>&pound;3.24 (about EC$11.67)</td></tr>
+          <tr><td>Local draught beer, half a litre</td><td>&pound;2.22 (about EC$8)</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">Source: crowd sourced averages via Numbeo for Antigua and Barbuda, checked at time of writing. St John's, English Harbour and hotel restaurants run noticeably higher. Pound conversion is approximate and will move around.</p>
+    {jake_tip("Always check which currency a price is in. Menus, taxis and tours often quote in US dollars, while shops and local spots use Eastern Caribbean dollars, and there is a big difference between the two. Many restaurants and hotels also add tax and a service charge to the bill, so look before you tip on top.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Quick practical info</h2>
+    <p style="margin-top:14px;">The essentials, at a glance.</p>
+    <div class="weather-table-wrap" style="margin-top:22px;">
+      <table class="weather-table">
+        <tbody>
+          <tr><td>Currency</td><td>Eastern Caribbean dollar (XCD), fixed to the US dollar. US dollars are widely accepted, and cards are accepted in hotels, larger restaurants and shops</td></tr>
+          <tr><td>Plug type</td><td>Type A/B, the American style flat pin plug. You will need a UK to US style adapter, and check your chargers say 100 to 240V</td></tr>
+          <tr><td>Language</td><td>English</td></tr>
+          <tr><td>Flight time from the UK</td><td>Around eight and a half to nine hours direct from London Gatwick or Heathrow</td></tr>
+          <tr><td>Time difference</td><td>Antigua is 4 hours behind the UK in winter and 5 hours behind during British Summer Time</td></tr>
+          <tr><td>Entry requirements</td><td>UK passport holders do not need a visa for a holiday. The UK government advises that your passport should be valid for at least six months after the date you arrive. I always check the current requirements with clients before they travel</td></tr>
+          <tr><td>Health</td><td>Use a strong sun cream, as the breeze hides how strong the sun is, and use insect repellent, as mosquito borne illnesses such as dengue are present in the Caribbean. Check TravelHealthPro for current advice well before you go, and make sure you have proper travel insurance</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">Requirements change from time to time, I always check the current rules with clients before they travel.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <p style="font-size:12px; opacity:0.6;">Photos: Royce Fonseca, Kelcie Papp, Rosemary Media, Mark Jordan, TJ OHare, Shinzan Murray, Ricky Beron, Phil Hauser, Martin Hayes and Simone Mascellari via Unsplash.</p>
+  </div>
+</section>
+
+<section class="theme-dark">
+  <div class="wrap" style="text-align:center;">
+    {ad_slot()}
+    <h2>Fancy Antigua for yourself?</h2>
+    <p class="lead" style="max-width:56ch; margin:16px auto 28px;">I can build a holiday around a hillside cottage with a plunge pool, an adults only all inclusive on the west coast, or a family resort on a calm, reef protected bay, around what you are after.</p>
+    <div class="btn-row" style="justify-content:center;">
+      <a class="btn btn-primary" href="book.html">How to Book with Jake</a>
+      <a class="btn btn-secondary" href="destinations.html">More destination guides</a>
+    </div>
+  </div>
+</section>
+
+::NEWSLETTER::
+"""
+antigua_guide_body = antigua_guide_body.replace("::NEWSLETTER::", newsletter_section())
+
+ANTIGUA_GUIDE_SCHEMA = article_and_faq_schema(
+    "Antigua",
+    "Jake's honest guide to Antigua: which coast to stay on, direct flights from the UK, weather by month, the hotels he can price up for you from an adults only hideaway to a family all inclusive, real excursions and what it actually costs.",
+    "antigua.html",
+    "https://images.unsplash.com/photo-1746208440749-b25fcc19e025?auto=format&fit=crop&w=1200&q=80",
+    faqs=[
+        ("Can you book a holiday to Antigua for me?", "Yes. I compare prices across the flights, hotels and transfers I have access to across the suppliers I work with, to find the best fit for your dates and budget, whether that is a honeymoon in a hillside cottage, an adults only all inclusive or a family resort with a kids club."),
+        ("How long is the flight to Antigua from the UK?", "Around eight and a half to nine hours direct, with British Airways from London Gatwick and Virgin Atlantic from London Heathrow. Some services call at another Caribbean island on the way. Antigua is 4 hours behind the UK in winter and 5 hours behind in British Summer Time."),
+        ("Do I need a visa for Antigua?", "No. UK passport holders do not need a visa for a holiday in Antigua. The UK government advises that your passport should be valid for at least six months after the date you arrive. I always check the current requirements with clients before they travel."),
+        ("When is the best time to visit Antigua?", "Mid December to April has the most reliable weather, with dry, sunny and breezy days, but it is also the busiest and most expensive time. May and June are great value shoulder months. Hurricane season runs from June to November, peaking from August to October."),
+        ("Where is the best place to stay in Antigua?", "The west coast, around Dickenson Bay, Five Islands and Jolly Harbour, has calm water and the best sunsets. English Harbour in the south suits anyone wanting restaurants, sailing and history close by. Long Bay on the north east coast is sheltered by a reef, which makes it lovely for families."),
+        ("What currency is used in Antigua?", "The Eastern Caribbean dollar, which is fixed to the US dollar. US dollars are widely accepted, and many taxis, tours and restaurants quote prices in US dollars, so always check which currency a price is in."),
+    ]
+)
+with open(os.path.join(SITE, "antigua.html"), "w", encoding="utf-8") as f:
+    f.write(page(
+        "Antigua | Travel Agent Jake",
+        "Jake's honest guide to Antigua: which coast to stay on, direct flights from the UK, weather by month, the hotels he can price up for you from an adults only hideaway to a family all inclusive, real excursions and what it actually costs.",
+        "destinations.html",
+        antigua_guide_body,
+        extra_schema=ANTIGUA_GUIDE_SCHEMA,
+        canonical_path="antigua.html"
+    ))
+print("antigua.html written")
+
+
+
 
 apd_body = f"""
 <section class="theme-dark" style="padding-bottom:36px;">
@@ -29032,6 +29303,7 @@ SITEMAP_PAGES = [
     ("dominican-republic-punta-cana.html", "0.6"),
     ("cape-verde-sal-boa-vista.html", "0.6"),
     ("bali.html", "0.6"),
+    ("antigua.html", "0.6"),
     ("travel-tips.html", "0.7"),
     ("breeze-vs-airalo-esim.html", "0.6"),
     ("christmas-markets-budapest-vienna-prague.html", "0.6"),
