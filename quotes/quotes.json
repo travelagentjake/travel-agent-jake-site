@@ -1538,6 +1538,17 @@
    "updated": "2026-11-28",
    "departs": "2027-07-30",
    "fromPrice": 3671.48
+  },
+  {
+   "slug": "kat-sandals-jamaica",
+   "url": "https://quotes.travelagentjake.co.uk/kat-sandals-jamaica",
+   "customer": "Kat",
+   "enquiryId": "mx3ki2j41gjc",
+   "quoteRequestId": "mx3ki2lyppck",
+   "title": "Sandals Jamaica, 2 adults 11 nights Luxury Included, Virgin Premium from Heathrow, Thu 9 Sep 2027: Sandals Montego Bay Luxury GLX, Montego Bay Honeymoon Oceanview OLX, Sandals Caribbean Cay Poolside Walkout WPL (Sandals)",
+   "created": "2026-11-30",
+   "departs": "2027-09-09",
+   "fromPrice": 7517.83
   }
  ]
 }
