@@ -13684,6 +13684,14 @@ TIPS_POSTS = [
         "image": "https://images.unsplash.com/photo-1777269749032-d8d458ae594d?auto=format&fit=crop&w=800&h=500&q=80",
         "image_alt": "Empty hospital corridor with benches and doors",
     },
+    {
+        "slug": "winter-tyres-snow-chains-rules-driving-alps.html",
+        "meta": "Driving abroad",
+        "title": "Driving to the Alps this winter? The winter tyre and snow chain rules country by country",
+        "excerpt": "France, Austria, Italy, Switzerland and Germany all have different winter driving rules, and the tyres on a UK car or a cheap hire car often don't meet them. Here's what each country asks for this ski season, what M+S and the snowflake symbol actually mean, and what to ask the hire desk.",
+        "image": "https://images.unsplash.com/photo-1768923665411-9ac469c63238?auto=format&fit=crop&w=800&h=500&q=80",
+        "image_alt": "Car driving on a snowy mountain road under a clear sky",
+    },
 ]
 
 
@@ -29229,6 +29237,161 @@ with open(os.path.join(SITE, "ghic-ehic-health-card-renew-what-it-covers.html"),
 print("ghic-ehic-health-card-renew-what-it-covers.html written")
 
 
+wintyre_body = f"""
+<section class="theme-dark" style="padding-bottom:36px;">
+  <div class="wrap">
+    <div class="eyebrow"><a href="travel-tips.html" style="color:inherit;">&larr; Travel tips</a></div>
+    <h1>DRIVING TO THE ALPS THIS WINTER? THE WINTER TYRE AND SNOW CHAIN RULES COUNTRY BY COUNTRY</h1>
+    <p class="lead" style="margin-top:18px; margin-bottom:0;">Ski season has started, and plenty of you will be picking up a hire car at Geneva, Lyon, Grenoble, Turin or Innsbruck, or driving all the way from home with the roof box loaded. What catches British drivers out is that France, Austria, Italy, Switzerland and Germany all have different winter rules, and the tyres on a UK car or a cheap hire car often don't meet them. Here's exactly what each country asks for this winter, what the markings on your tyres actually mean, and what to ask the hire desk before you drive off.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>The short version</h2>
+    <img src="https://images.unsplash.com/photo-1768923665411-9ac469c63238?auto=format&fit=crop&w=1600&h=700&q=80" alt="Car driving on a snowy mountain road under a clear sky" loading="lazy" style="border-radius:6px; margin-top:18px; margin-bottom:18px; width:100%; aspect-ratio:16/7; object-fit:cover;">
+    <div class="jake-card">
+      <p style="margin:0;"><b>There's no single European rule.</b> France requires winter equipment in its mountain areas from 1 November to 31 March. Austria requires winter tyres from 1 November to 15 April whenever there's snow, slush or ice on the road. Germany requires proper winter tyres whenever conditions are wintry, with no fixed dates. Italy sets its own rules region by region, and Switzerland has no general tyre law but will fine you if you hold up traffic because your car isn't equipped.</p>
+      <p style="margin-top:14px; margin-bottom:0;">The one rule that applies everywhere: if you see the round blue sign showing a tyre wearing chains, chains have to go on, whatever tyres you've got.</p>
+    </div>
+    {jake_tip("Before you even look at the rules, check the side of your tyres for a small mountain with a snowflake inside it. If that symbol is there on all four, you're covered for winter tyre rules in every country on this page. If it isn't, read on.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>M+S or the snowflake symbol: why it matters now</h2>
+    <img src="https://images.unsplash.com/photo-1764524325286-982e81b7a044?auto=format&fit=crop&w=1600&h=700&q=80" alt="Car tyre on a snowy cobbled road" loading="lazy" style="border-radius:6px; margin-top:18px; margin-bottom:18px; width:100%; aspect-ratio:16/7; object-fit:cover;">
+    <p style="margin-top:14px;">There are two markings you'll see on tyres. <b>M+S</b> stands for mud and snow, and it's a marking the manufacturer applies itself, with no proper winter test behind it. The <b>three peak mountain snowflake</b>, often written as 3PMSF or called the Alpine symbol, means the tyre has passed an official snow performance test.</p>
+    <p style="margin-top:14px;">That difference used to be a technicality. It isn't any more. Germany stopped accepting M+S only tyres in winter conditions from 1 October 2024, and France stopped counting them for its mountain law from 1 November 2024. Both now want the snowflake symbol. Austria is the exception, and still accepts M+S marked winter tyres as long as they have enough tread.</p>
+    <p style="margin-top:14px;">The AA also points out that some tyres sold in the UK carry an M+S marking but are really summer tyres, so the marking on its own tells you very little. Most UK cars run on summer tyres all year round, which don't meet any of the rules below.</p>
+    {jake_tip("All season tyres can count as winter tyres, but only if they carry the snowflake symbol. If you're buying new tyres for a drive to the Alps, that's the marking to look for, and it saves you swapping them back in spring.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    {ad_slot()}
+    <h2>The rules country by country</h2>
+    <img src="https://images.unsplash.com/photo-1613358024823-357ede526cc3?auto=format&fit=crop&w=1600&h=700&q=80" alt="Wooden chalet in a snowy Austrian ski area under a blue sky" loading="lazy" style="border-radius:6px; margin-top:18px; margin-bottom:18px; width:100%; aspect-ratio:16/7; object-fit:cover;">
+    <div class="weather-table-wrap" style="margin-top:22px;">
+      <table class="weather-table">
+        <tbody>
+          <tr><td>France</td><td>1 November 2026 to 31 March 2027 in mountain areas covered by the Loi Montagne. You need either four tyres with the snowflake symbol, or snow chains or snow socks in the car. Sécurité routière publishes a map of the communes covered</td></tr>
+          <tr><td>Austria</td><td>1 November to 15 April, whenever there's snow, slush or ice on the road. Winter tyres (M+S or snowflake) on all four wheels with at least 4mm of tread. Chains on the driven wheels are only an alternative when the road is almost completely covered in snow or ice</td></tr>
+          <tr><td>Germany</td><td>No fixed dates. In wintry conditions you need tyres with the snowflake symbol. Fines start at &euro;60 plus a penalty point, and the driver as well as the owner can be fined</td></tr>
+          <tr><td>Italy</td><td>Set locally. Where signs require it, generally 15 November to 15 April, you need winter tyres fitted or chains on board. The Aosta Valley starts earlier, on 15 October, and the Brenner motorway runs 15 November to 15 April</td></tr>
+          <tr><td>Switzerland</td><td>No general winter tyre law, but you can be fined if you hold up traffic because your car isn't equipped for snow. Chains are compulsory wherever the chains sign is shown</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">Source: France's Loi Montagne rules, Austrian and German road traffic rules, the European Consumer Centre Germany, Autostrada del Brennero and AA and RAC driving abroad guidance, checked at time of writing. Local rules can change at short notice, so check the official site for the region you're driving in.</p>
+    <p style="margin-top:14px;">France is the one that confuses people most. The rule only covers mountain communes chosen by each local prefect, across 34 departments in the Alps, Pyrenees, Massif Central, Jura, Vosges and Corsica, and prefects can exclude some roads. A fine has been written into the law, but French reporting says the decree that would let police issue it still hasn't been published, so whether you'd actually be fined this winter is unclear. That doesn't make it optional. If the road ahead is signed for chains and you haven't got any, you're not going any further.</p>
+    {jake_tip("Austria is the strictest on paper because the rule kicks in the moment it snows, even on a road that was clear when you set off. If you're driving to Austria, don't gamble on the forecast. Sort proper winter tyres before you go.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    {ad_slot()}
+    <h2>Hiring a car at the airport: what to ask</h2>
+    <img src="https://images.unsplash.com/photo-1766918102491-c678600a34a1?auto=format&fit=crop&w=1600&h=700&q=80" alt="Estate car parked in a snowy mountain landscape" loading="lazy" style="border-radius:6px; margin-top:18px; margin-bottom:18px; width:100%; aspect-ratio:16/7; object-fit:cover;">
+    <p style="margin-top:14px;">Don't assume a hire car picked up in a ski area comes ready for the mountains. Winter tyres are sometimes standard, sometimes an extra charge and sometimes not offered at all, and snow chains are usually an add on.</p>
+    <p style="margin-top:14px;">Geneva is the classic example, because the airport has a Swiss side and a French side. Cars on the Swiss side normally come with winter tyres as standard in winter, along with the vignette you need for Swiss motorways. Cars on the French side are often cheaper to hire but may not include winter tyres or the Swiss vignette, and you'll usually have to return the car to the same side you collected it from. Once you add the extras, the saving can disappear.</p>
+    <div class="jake-card" style="margin-top:22px;">
+      <p style="margin:0;"><b>Five questions for the hire company, before you pay:</b></p>
+      <p style="margin-top:10px; margin-bottom:0;">1. Does the car come with tyres marked with the snowflake symbol on all four wheels? 2. If not, can I add them, and what does it cost? 3. Are snow chains in the car, or can I add them? 4. Am I allowed to fit chains to this car? 5. Is the vignette or toll sticker included for the countries I'm driving through?</p>
+    </div>
+    <p style="margin-top:14px;">Get the answers in writing on your booking, and check the tyres yourself at the desk before you leave. If you're also wondering whether you need an International Driving Permit to pick the car up, I've covered that in a separate guide on <a href="international-driving-permit-idp-car-hire-explained.html">International Driving Permits for hire cars</a>.</p>
+    {jake_tip("Book winter tyres when you book the car, not at the desk. In the busiest ski weeks the cars with winter tyres go first, and you don't want to be the family arguing at the counter at Geneva on a Saturday afternoon.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Snow chains: practise before you need them</h2>
+    <img src="https://images.unsplash.com/photo-1750056815797-4f3e0fe6f611?auto=format&fit=crop&w=1600&h=700&q=80" alt="Car tyres fitted with snow chains on a snowy road" loading="lazy" style="border-radius:6px; margin-top:18px; margin-bottom:18px; width:100%; aspect-ratio:16/7; object-fit:cover;">
+    <p style="margin-top:14px;">Chains go on the driven wheels, which is the front on most hatchbacks and the back on many larger cars, so check your handbook. Make sure they're the right size for your tyres, which is printed on the tyre wall. Snow socks are lighter and much easier to fit, and France accepts them as an alternative to chains under its mountain law.</p>
+    <p style="margin-top:14px;">The worst place to fit chains for the first time is a dark, freezing lay by on a mountain road with a queue behind you. Have a go on your drive at home or in the hotel car park first, and keep gloves, a head torch and a mat or bin bag to kneel on in the boot.</p>
+    {jake_tip("Fitting chains in the snow takes a lot longer than the videos make it look. Practise once at home, time yourself, and you'll be a lot calmer when the sign tells you it's time.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Before you set off</h2>
+    <img src="https://images.unsplash.com/photo-1768190440851-78d4c80309e7?auto=format&fit=crop&w=1600&h=700&q=80" alt="Aerial view of a snowy mountain village with winding roads" loading="lazy" style="border-radius:6px; margin-top:18px; margin-bottom:18px; width:100%; aspect-ratio:16/7; object-fit:cover;">
+    <p style="margin-top:14px;">Check the route, not just the resort. Driving from Calais to the Austrian Alps can take you through France, Germany and Austria in a single day, each with its own rule, so plan for the strictest one on your way. Check your travel insurance covers winter sports too, and have a read of my guide on <a href="ski-travel-insurance-what-to-check-before-you-go.html">what to check on ski travel insurance</a>. If you're still choosing where to go, my guide to <a href="best-snow-sure-ski-resorts-december-january-february-march.html">the most snow sure ski resorts by month</a> is a good place to start.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Quick answers</h2>
+    <div class="jake-card" style="margin-top:18px;">
+      <h3 style="font-size:16px;">Are winter tyres compulsory in France?</h3>
+      <p>Only in the mountain areas covered by the Loi Montagne, from 1 November to 31 March. There you need four tyres with the snowflake symbol, or snow chains or snow socks in the car. M+S only tyres no longer count.</p>
+    </div>
+    <div class="jake-card" style="margin-top:14px;">
+      <h3 style="font-size:16px;">Do I need winter tyres in Austria?</h3>
+      <p>Yes, from 1 November to 15 April whenever there's snow, slush or ice on the road. You need winter tyres on all four wheels with at least 4mm of tread.</p>
+    </div>
+    <div class="jake-card" style="margin-top:14px;">
+      <h3 style="font-size:16px;">What's the difference between M+S and the snowflake symbol?</h3>
+      <p>M+S is a marking manufacturers add themselves. The three peak mountain snowflake means the tyre passed an official snow test. Germany and France now only accept the snowflake symbol.</p>
+    </div>
+    <div class="jake-card" style="margin-top:14px;">
+      <h3 style="font-size:16px;">Do hire cars in ski resorts come with winter tyres?</h3>
+      <p>Not always. At Geneva, Swiss side hire cars normally have winter tyres as standard in winter, but French side cars often don't. Always ask the hire company and get it in writing.</p>
+    </div>
+    <div class="jake-card" style="margin-top:14px;">
+      <h3 style="font-size:16px;">Are winter tyres compulsory in Switzerland?</h3>
+      <p>No, but you can be fined if your car isn't equipped for snow and you hold up traffic. Chains are compulsory wherever the chains sign is shown.</p>
+    </div>
+  </div>
+</section>
+
+<section class="theme-dark">
+  <div class="wrap" style="text-align:center;">
+    <h2>Planning a ski holiday this winter?</h2>
+    <p class="lead" style="max-width:56ch; margin:16px auto 28px;">Message me where you'd like to ski and I'll help you sort the whole trip, from flights and transfers or car hire to the right hotel or chalet near the lifts.</p>
+    <div class="btn-row" style="justify-content:center;">
+      <a class="btn btn-primary" href="book.html">How to Book with Jake</a>
+      <a class="btn btn-secondary" href="travel-tips.html">More travel tips</a>
+    </div>
+  </div>
+</section>
+
+::NEWSLETTER::
+"""
+wintyre_body = wintyre_body.replace("::NEWSLETTER::", newsletter_section())
+
+WINTYRE_SCHEMA = article_and_faq_schema(
+    "Driving to the Alps This Winter? The Winter Tyre and Snow Chain Rules Country by Country",
+    "France, Austria, Italy, Switzerland and Germany all have different winter driving rules. Here's what each one asks for this ski season, what M+S and the snowflake symbol mean, and what to ask before you hire a car.",
+    "winter-tyres-snow-chains-rules-driving-alps.html",
+    "https://images.unsplash.com/photo-1768923665411-9ac469c63238?auto=format&fit=crop&w=800&h=500&q=80",
+    faqs=[
+        ("Are winter tyres compulsory in France?", "Only in the mountain areas covered by the Loi Montagne, from 1 November to 31 March. There you need four tyres with the snowflake symbol, or snow chains or snow socks in the car. M+S only tyres no longer count."),
+        ("Do I need winter tyres in Austria?", "Yes, from 1 November to 15 April whenever there's snow, slush or ice on the road. You need winter tyres on all four wheels with at least 4mm of tread."),
+        ("What's the difference between M+S and the snowflake symbol?", "M+S is a marking manufacturers add themselves. The three peak mountain snowflake means the tyre passed an official snow test. Germany and France now only accept the snowflake symbol."),
+        ("Do hire cars in ski resorts come with winter tyres?", "Not always. At Geneva, Swiss side hire cars normally have winter tyres as standard in winter, but French side cars often don't. Always ask the hire company and get it in writing."),
+        ("Are winter tyres compulsory in Switzerland?", "No, but you can be fined if your car isn't equipped for snow and you hold up traffic. Chains are compulsory wherever the chains sign is shown."),
+    ]
+)
+
+with open(os.path.join(SITE, "winter-tyres-snow-chains-rules-driving-alps.html"), "w", encoding="utf-8") as f:
+    f.write(page(
+        "Winter Tyre and Snow Chain Rules for Driving in the Alps | Travel Agent Jake",
+        "France, Austria, Italy, Switzerland and Germany all have different winter driving rules. Here's what each one asks for this ski season, what M+S and the snowflake symbol mean, and what to ask before you hire a car.",
+        "travel-tips.html",
+        wintyre_body,
+        extra_schema=WINTYRE_SCHEMA,
+        canonical_path="winter-tyres-snow-chains-rules-driving-alps.html"
+    ))
+print("winter-tyres-snow-chains-rules-driving-alps.html written")
+
+
 # ---------------- sitemap.xml ----------------
 SITEMAP_PAGES = [
     ("", "1.0"),
@@ -29346,6 +29509,7 @@ SITEMAP_PAGES = [
     ("vapes-power-banks-christmas-gifts-flight-packing-rules.html", "0.7"),
     ("international-driving-permit-idp-car-hire-explained.html", "0.7"),
     ("ghic-ehic-health-card-renew-what-it-covers.html", "0.7"),
+    ("winter-tyres-snow-chains-rules-driving-alps.html", "0.7"),
     ("privacy-policy.html", "0.3"),
     ("booking-conditions.html", "0.3"),
     ("club-voyages-privacy-notice.html", "0.3"),
