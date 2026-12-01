@@ -1561,6 +1561,17 @@
    "departs": "2027-09-09",
    "fromPrice": 3416.72,
    "updated": "2026-11-30"
+  },
+  {
+   "slug": "gavinprice",
+   "url": "https://quotes.travelagentjake.co.uk/gavinprice",
+   "customer": "Gavin Price",
+   "enquiryId": "mx55oqa63vug",
+   "quoteRequestId": "req_mx55qkev",
+   "title": "Lanzarote villa with car hire, 3 adults 7 nights, Jet2Villas from Bristol, Sun 10 Jan 2027: Villa Elizabeth Rubicon, Ereza Villas La Granja, Villa Dragos",
+   "created": "2026-12-01",
+   "departs": "2027-01-10",
+   "fromPrice": 1698
   }
  ]
 }
