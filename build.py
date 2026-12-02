@@ -13706,6 +13706,14 @@ TIPS_POSTS = [
         "image": "https://images.unsplash.com/photo-1768923665411-9ac469c63238?auto=format&fit=crop&w=800&h=500&q=80",
         "image_alt": "Car driving on a snowy mountain road under a clear sky",
     },
+    {
+        "slug": "china-visa-free-uk-extended-2028.html",
+        "meta": "Visas",
+        "title": "China visa free for Brits extended to 2028: what UK travellers need to know",
+        "excerpt": "China has confirmed British citizens can keep visiting for up to 30 days without a visa until the end of 2028. Here's who qualifies, what it covers, the passport rules and the arrival card and registration steps that still catch people out.",
+        "image": "https://images.unsplash.com/photo-1508804185872-d7badad00f7d?auto=format&fit=crop&w=800&h=500&q=80",
+        "image_alt": "The Great Wall of China winding along a mountain ridge",
+    },
 ]
 
 
@@ -29987,6 +29995,159 @@ with open(os.path.join(SITE, "winter-tyres-snow-chains-rules-driving-alps.html")
 print("winter-tyres-snow-chains-rules-driving-alps.html written")
 
 
+# ---------------- TIP: China visa free for UK travellers extended to 2028 ----------------
+chinavisa_body = f"""
+<section class="theme-dark" style="padding-bottom:36px;">
+  <div class="wrap">
+    <div class="eyebrow"><a href="travel-tips.html" style="color:inherit;">&larr; Travel tips</a></div>
+    <h1>CHINA VISA FREE FOR BRITS EXTENDED TO 2028: WHAT UK TRAVELLERS NEED TO KNOW</h1>
+    <p class="lead" style="margin-top:18px; margin-bottom:0;">If you've been eyeing up China for 2027, this is the news you were waiting for. British citizens have been able to visit China without a visa for up to 30 days since February, but the scheme was only due to run until 31 December 2026. On 1 December, China announced it's being extended to the end of 2028. Here's what that means, who qualifies, and the bits of paperwork that still catch people out.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>The short version</h2>
+    <img src="https://images.unsplash.com/photo-1508804185872-d7badad00f7d?auto=format&fit=crop&w=1600&h=700&q=80" alt="The Great Wall of China winding along a mountain ridge" loading="lazy" style="border-radius:6px; margin-top:18px; margin-bottom:18px; width:100%; aspect-ratio:16/7; object-fit:cover;">
+    <div class="jake-card">
+      <p style="margin:0;"><b>You can still visit China for up to 30 days without a visa, and now until 31 December 2028.</b> China's foreign ministry confirmed on 1 December 2026 that its visa free policy for France and 48 other countries, including the UK, has been extended by two years. Nothing else about the scheme has been announced as changing.</p>
+      <p style="margin-top:14px; margin-bottom:0;">It covers holidays, business trips, visiting family or friends, exchange visits and transit. If you're going to work, study or report as a journalist, or you want to stay longer than 30 days, you still need a visa before you go.</p>
+    </div>
+    {jake_tip("The foreign ministry said the detailed notices will come from China's consular department and its embassies, so check the Chinese Embassy in London's website for the official wording before you book. At the time of writing, the UK government's China travel advice still shows the old 31 December 2026 date.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>What changed, and when</h2>
+    <img src="https://images.unsplash.com/photo-1547981609-4b6bfe67ca0b?auto=format&fit=crop&w=1600&h=700&q=80" alt="Visitors in a courtyard at the Forbidden City in Beijing" loading="lazy" style="border-radius:6px; margin-top:18px; margin-bottom:18px; width:100%; aspect-ratio:16/7; object-fit:cover;">
+    <p style="margin-top:14px;">China started waiving visas for a handful of European countries in December 2023, and the list has grown steadily since. The UK was added in February 2026, which meant British citizens could fly in for a short trip without the visa application, the fingerprint appointment and the fee that used to come with it. The catch was the end date: 31 December 2026, with no word on what would happen next.</p>
+    <p style="margin-top:14px;">That's now settled. At the regular foreign ministry press conference on 1 December 2026, spokesperson Mao Ning said China had decided to extend the policy for 49 countries until 31 December 2028. Chinese state media and the Global Times have confirmed the UK is on that list.</p>
+    <p style="margin-top:14px;">For anyone who'd put off booking a 2027 trip because of the uncertainty, you can now plan with confidence, as long as your trip fits inside the rules below.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    {ad_slot()}
+    <h2>Who qualifies, and the rules at a glance</h2>
+    <img src="https://images.unsplash.com/photo-1563463149242-bd378d9ab05c?auto=format&fit=crop&w=1600&h=700&q=80" alt="Passport control sign in an airport terminal" loading="lazy" style="border-radius:6px; margin-top:18px; margin-bottom:18px; width:100%; aspect-ratio:16/7; object-fit:cover;">
+    <div class="weather-table-wrap" style="margin-top:22px;">
+      <table class="weather-table">
+        <tbody>
+          <tr><td>Who</td><td>Holders of a standard British passport where the nationality is shown as British citizen. Crown Dependency passports showing British citizen also qualify</td></tr>
+          <tr><td>How long</td><td>Up to 30 days per visit</td></tr>
+          <tr><td>Valid until</td><td>31 December 2028, extended from 31 December 2026</td></tr>
+          <tr><td>What for</td><td>Tourism, business, visiting family or friends, exchange visits and transit</td></tr>
+          <tr><td>Not covered</td><td>Paid work, study, journalism or any stay longer than 30 days. You need a visa before you travel</td></tr>
+          <tr><td>Passport</td><td>At least 6 months left from the date you arrive, and 2 blank pages</td></tr>
+          <tr><td>On arrival</td><td>Fingerprints and a photo may be taken at immigration, and you'll need to complete an arrival card</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">Source: China's Ministry of Foreign Affairs press conference of 1 December 2026, the Chinese Embassy in the UK and FCDO China travel advice, checked at time of writing. Entry rules can change, so check the official sites before you travel.</p>
+    <p style="margin-top:14px;">If your passport says something other than British citizen, for example British National (Overseas) or British Overseas Territories Citizen, don't assume you're covered. The FCDO advice only confirms the scheme for British citizen passports, so check with the Chinese Embassy before booking.</p>
+    {jake_tip("The 6 month passport rule is one of the most common things that trips people up on long haul holidays. Count 6 months from the day you land in China, not the day you leave the UK, and if it's close, renew before you book rather than after.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    {ad_slot()}
+    <h2>The arrival card and where you're staying</h2>
+    <img src="https://images.unsplash.com/photo-1627484986972-e544190b8abb?auto=format&fit=crop&w=1600&h=700&q=80" alt="Shanghai skyline lit up at night beside the Huangpu River" loading="lazy" style="border-radius:6px; margin-top:18px; margin-bottom:18px; width:100%; aspect-ratio:16/7; object-fit:cover;">
+    <p style="margin-top:14px;">No visa doesn't mean no paperwork. Two things are worth knowing before you land.</p>
+    <p style="margin-top:14px;"><b>The arrival card.</b> Since 20 November 2025, China has let foreign visitors fill in their arrival card online before they travel, through the National Immigration Administration website or app, or its WeChat and Alipay mini programs. If you don't do it in advance, you can still complete it at the airport by scanning a QR code, using the machines in the arrivals hall or filling in a paper card.</p>
+    <p style="margin-top:14px;"><b>Registering where you stay.</b> Chinese law says foreign visitors must register their address with the local police within 24 hours of arriving. If you're in a hotel, you don't need to do anything, because the hotel registers you when it takes your passport details at check in. If you're staying with friends or family, or anywhere that isn't a hotel, it's down to you or your host. You can do it at the local police station, and the immigration authority now offers online registration through its NIA 12367 app.</p>
+    {jake_tip("Fill the arrival card in online the night before your flight. After a long haul flight into Beijing or Shanghai, the last thing you want is to be hunting for a pen or a signal in the immigration queue.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Stopping over instead? The 240 hour transit option</h2>
+    <img src="https://images.unsplash.com/photo-1773318901379-aac92fdf5611?auto=format&fit=crop&w=1600&h=700&q=80" alt="Karst mountains and a river beside a village at sunrise in southern China" loading="lazy" style="border-radius:6px; margin-top:18px; margin-bottom:18px; width:100%; aspect-ratio:16/7; object-fit:cover;">
+    <p style="margin-top:14px;">There's a second, separate scheme that's useful if China is a stop on a longer trip. UK nationals can transit visa free for up to 240 hours, which is 10 days, if they're travelling on to a third country or region with a confirmed onward ticket. You have to arrive and leave through designated ports and stay within the permitted areas.</p>
+    <p style="margin-top:14px;">For most UK holidaymakers the 30 day scheme is simpler, because it doesn't tie you to particular airports or regions. The transit option is more of a back up, handy if you're building a stopover into a trip to somewhere like Japan, Australia or Southeast Asia.</p>
+    <p style="margin-top:14px;">Hong Kong and Macau have their own separate entry rules, so check those on their own if they're part of your plans.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Before you book</h2>
+    <img src="https://images.unsplash.com/photo-1608037521277-154cd1b89191?auto=format&fit=crop&w=1600&h=700&q=80" alt="The Great Wall of China crossing green mountain ridges" loading="lazy" style="border-radius:6px; margin-top:18px; margin-bottom:18px; width:100%; aspect-ratio:16/7; object-fit:cover;">
+    <p style="margin-top:14px;">Check your passport dates and nationality line, keep your trip to 30 days or fewer, and make sure your travel insurance covers China. If you're still deciding whether it's for you, my <a href="china.html">China destination guide</a> covers when to go, where to start and what to expect on the ground. Using your phone abroad is a big part of getting around in China, so have a read of my <a href="breeze-vs-airalo-esim.html">eSIM comparison</a> before you go too.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Quick answers</h2>
+    <div class="jake-card" style="margin-top:18px;">
+      <h3 style="font-size:16px;">Do British citizens need a visa for China in 2027?</h3>
+      <p>Not for trips of up to 30 days for tourism, business, visiting family or friends, exchange visits or transit. China has extended its visa free policy for the UK until 31 December 2028.</p>
+    </div>
+    <div class="jake-card" style="margin-top:14px;">
+      <h3 style="font-size:16px;">How long can I stay in China without a visa?</h3>
+      <p>Up to 30 days per visit. For anything longer, or for work, study or journalism, you need a visa before you travel.</p>
+    </div>
+    <div class="jake-card" style="margin-top:14px;">
+      <h3 style="font-size:16px;">How much validity does my passport need for China?</h3>
+      <p>At least 6 months from the date you arrive, with 2 blank pages, according to the FCDO.</p>
+    </div>
+    <div class="jake-card" style="margin-top:14px;">
+      <h3 style="font-size:16px;">Do I still need to fill in an arrival card?</h3>
+      <p>Yes. You can complete it online before you travel through the National Immigration Administration website, app, or WeChat and Alipay mini programs, or at the airport when you land.</p>
+    </div>
+    <div class="jake-card" style="margin-top:14px;">
+      <h3 style="font-size:16px;">Do I need to register with the police in China?</h3>
+      <p>Foreign visitors must register their address within 24 hours. Hotels do this for you. If you're staying with friends or in a private home, you or your host need to do it at the local police station or online.</p>
+    </div>
+  </div>
+</section>
+
+<section class="theme-dark">
+  <div class="wrap" style="text-align:center;">
+    <h2>Thinking about China in 2027?</h2>
+    <p class="lead" style="max-width:56ch; margin:16px auto 28px;">Message me with when you'd like to go and what you'd love to see, and I'll help you put the whole trip together, from flights and hotels to tours and transfers.</p>
+    <div class="btn-row" style="justify-content:center;">
+      <a class="btn btn-primary" href="book.html">How to Book with Jake</a>
+      <a class="btn btn-secondary" href="travel-tips.html">More travel tips</a>
+    </div>
+  </div>
+</section>
+
+::NEWSLETTER::
+"""
+chinavisa_body = chinavisa_body.replace("::NEWSLETTER::", newsletter_section())
+
+CHINAVISA_SCHEMA = article_and_faq_schema(
+    "China Visa Free for Brits Extended to 2028: What UK Travellers Need to Know",
+    "China has extended 30 day visa free entry for British citizens until 31 December 2028. Here's who qualifies, what it covers, the passport rules, the arrival card and registering where you stay.",
+    "china-visa-free-uk-extended-2028.html",
+    "https://images.unsplash.com/photo-1508804185872-d7badad00f7d?auto=format&fit=crop&w=800&h=500&q=80",
+    faqs=[
+        ("Do British citizens need a visa for China in 2027?", "Not for trips of up to 30 days for tourism, business, visiting family or friends, exchange visits or transit. China has extended its visa free policy for the UK until 31 December 2028."),
+        ("How long can I stay in China without a visa?", "Up to 30 days per visit. For anything longer, or for work, study or journalism, you need a visa before you travel."),
+        ("How much validity does my passport need for China?", "At least 6 months from the date you arrive, with 2 blank pages, according to the FCDO."),
+        ("Do I still need to fill in an arrival card?", "Yes. You can complete it online before you travel through the National Immigration Administration website, app, or WeChat and Alipay mini programs, or at the airport when you land."),
+        ("Do I need to register with the police in China?", "Foreign visitors must register their address within 24 hours. Hotels do this for you. If you're staying with friends or in a private home, you or your host need to do it at the local police station or online."),
+    ]
+)
+
+with open(os.path.join(SITE, "china-visa-free-uk-extended-2028.html"), "w", encoding="utf-8") as f:
+    f.write(page(
+        "China Visa Free for UK Citizens Extended to 2028 | Travel Agent Jake",
+        "China has extended 30 day visa free entry for British citizens until 31 December 2028. Here's who qualifies, what it covers, the passport rules, the arrival card and registering where you stay.",
+        "travel-tips.html",
+        chinavisa_body,
+        extra_schema=CHINAVISA_SCHEMA,
+        canonical_path="china-visa-free-uk-extended-2028.html"
+    ))
+print("china-visa-free-uk-extended-2028.html written")
+
+
 # ---------------- sitemap.xml ----------------
 SITEMAP_PAGES = [
     ("", "1.0"),
@@ -30107,6 +30268,7 @@ SITEMAP_PAGES = [
     ("international-driving-permit-idp-car-hire-explained.html", "0.7"),
     ("ghic-ehic-health-card-renew-what-it-covers.html", "0.7"),
     ("winter-tyres-snow-chains-rules-driving-alps.html", "0.7"),
+    ("china-visa-free-uk-extended-2028.html", "0.7"),
     ("privacy-policy.html", "0.3"),
     ("booking-conditions.html", "0.3"),
     ("club-voyages-privacy-notice.html", "0.3"),
