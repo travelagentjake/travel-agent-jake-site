@@ -1583,6 +1583,17 @@
    "created": "2026-12-02",
    "departs": "2028-07-19",
    "fromPrice": 3447
+  },
+  {
+   "slug": "carolkusadasi",
+   "url": "https://quotes.travelagentjake.co.uk/carolkusadasi",
+   "customer": "Carol Evans",
+   "enquiryId": "ccb7t9k46ydy",
+   "quoteRequestId": "req_mx6h6yku",
+   "title": "Kusadasi rebook, Omer Prime Holiday Resort, 10 nights All Inclusive Plus for 2 adults, Jet2holidays from Manchester, Sat 25 Sep 2027",
+   "created": "2026-12-02",
+   "departs": "2027-09-25",
+   "fromPrice": 2340
   }
  ]
 }
