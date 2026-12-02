@@ -1590,10 +1590,11 @@
    "customer": "Carol Evans",
    "enquiryId": "ccb7t9k46ydy",
    "quoteRequestId": "req_mx6h6yku",
-   "title": "Kusadasi rebook, Omer Prime Holiday Resort, 10 nights All Inclusive Plus for 2 adults, Jet2holidays from Manchester, Sat 25 Sep 2027",
+   "title": "Kusadasi rebook, Omer Prime Holiday Resort, 10 nights All Inclusive Plus for 2 adults, Jet2holidays from Manchester, Sat 25 Sep 2027, private transfers, £100 Jet2 code",
    "created": "2026-12-02",
    "departs": "2027-09-25",
-   "fromPrice": 2340
+   "fromPrice": 2455.87,
+   "updated": "2026-12-02"
   }
  ]
 }
