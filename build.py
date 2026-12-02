@@ -2391,6 +2391,13 @@ DESTINATION_POSTS = [
         "excerpt": "Hanoi, Ha Long Bay, Hoi An, Saigon and Phu Quoc: direct flights from the UK, weather by month in all three regions, the hotels I can price up for you, three ways to combine it and what it actually costs.",
         "image": "https://images.unsplash.com/photo-1764645859246-8c6db98330a7?auto=format&fit=crop&w=1200&q=80",
     },
+    {
+        "slug": "marrakech.html",
+        "meta": "Marrakech, Morocco",
+        "title": "Marrakech, Morocco",
+        "excerpt": "Riads in the medina, direct flights from the UK, weather by month, the hotels I can price up for you from a palace hotel to a family all inclusive, three ways to combine it with the coast or the Atlas Mountains, and what it actually costs.",
+        "image": "https://images.unsplash.com/photo-1597212618440-806262de4f6b?auto=format&fit=crop&w=1200&q=80",
+    },
 ]
 
 def destination_card(post):
@@ -28943,6 +28950,297 @@ print("vietnam.html written")
 
 
 
+marrakech_guide_body = f"""
+<section class="theme-dark" style="padding-bottom:36px;">
+  <div class="wrap">
+    <div class="eyebrow"><a href="destinations.html" style="color:inherit;">&larr; Destinations</a></div>
+    <h1>MARRAKECH</h1>
+    <p class="lead" style="margin-top:18px; margin-bottom:0;">Marrakech is one of the easiest ways to feel properly far from home without a long flight. In under four hours from the UK you swap grey skies for the snake charmers and food stalls of Jemaa el-Fnaa, the maze of souks, peaceful riads with courtyard pools and the snow capped Atlas Mountains on the horizon. It is brilliant for a long weekend, a winter sun break or the first stop on a longer Moroccan trip. Here is exactly how I put together a holiday to Marrakech, the hotels I can price up for you, and what it actually costs.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>What Jake says about Marrakech</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1597212618440-806262de4f6b?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="The Koutoubia Mosque minaret rising above Marrakech with the snow capped Atlas Mountains behind" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p>The heart of Marrakech is the medina, the old walled city, which is a UNESCO World Heritage Site. Inside the walls you will find the main square of Jemaa el-Fnaa, the souks, the palaces and most of the traditional riads, which are old townhouses built around a central courtyard and now run as small boutique hotels. Outside the walls, the Hivernage area has bigger resort style hotels with large pools and gardens, and the Palmeraie and the Agdal area to the south have spacious resorts that suit families who want space and all inclusive.</p>
+    <p style="margin-top:14px;">I compare prices across the flights, hotels and transfers I have access to across the suppliers I work with, to find the best fit for your dates and budget, whether that is a riad in the medina for a city break, a family friendly all inclusive with water slides, a night or two in the Atlas Mountains, or Marrakech combined with the beach in Essaouira or Agadir.</p>
+    {jake_tip("Choose your base carefully, as it changes the whole feel of the trip. A riad in the medina puts you in the middle of the action and is magical for couples, but cars cannot reach most of them, so a porter wheels your cases through the alleys. Families and anyone who wants a big pool and space to relax usually do better in Hivernage or the Agdal area, with a short taxi into the medina when you want it.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Trip length &amp; who it suits</h2>
+    <p style="margin-top:14px;">Three or four nights is perfect for a first look at the city: a day in the medina and souks, a day for the gardens and palaces, and a day trip out to the Atlas Mountains or the Agafay Desert. Five to seven nights works well if you want a slower pace with plenty of pool time, and a week or more is ideal for a twin centre with the coast or the mountains.</p>
+    <p style="margin-top:14px;">It suits couples, friends on a long weekend, food lovers, anyone wanting winter sun with a bit of culture, and families with children who enjoy something different. It is less suited to anyone wanting a pure beach holiday, as Marrakech is inland, or to travellers who find busy, noisy streets and persistent sellers stressful, although a calm hotel outside the medina helps a lot.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Getting there</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1587974928442-77dc3e0dba72?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="People and market stalls in Jemaa el-Fnaa square in Marrakech" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p>There are plenty of direct flights from the UK to Marrakech Menara Airport (RAK), with a flight time of around three and a half to four hours. British Airways flies from London, easyJet flies from airports including London Luton, Ryanair flies from airports including London Stansted, and Jet2 and TUI Airways also fly direct from a number of UK airports. Routes and frequencies change by season, especially from regional airports, so I check the schedule from your nearest airport when I quote.</p>
+    <p style="margin-top:14px;">The airport is only a short drive from the city, and most transfers to the medina or Hivernage take around 15 to 25 minutes depending on traffic. If you are staying in a riad, your driver will usually drop you at the nearest point a car can reach and a porter will walk you the rest of the way. Transfers to the Palmeraie take a little longer, and to the Atlas Mountains around an hour.</p>
+    {jake_tip("Make sure the border officer stamps your passport when you arrive. The UK government warns that travellers have had problems leaving Morocco when their passport has no entry stamp. It only takes a second to check before you walk away from the desk.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    {ad_slot()}
+    <h2>Weather by month</h2>
+    <p style="margin-top:14px;">Marrakech has a hot, dry climate. Summers are very hot, often well into the high 30s, while winters bring bright, sunny days in the high teens or around 20&deg;C but cold nights. Most of the year's rain falls between November and April, and even then it usually comes in short spells rather than days of grey.</p>
+    <div class="weather-table-wrap">
+      <table class="weather-table">
+        <thead>
+          <tr><th>Month</th><th>Average high</th><th>Rainfall</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>January</td><td>18&deg;C</td><td>32mm</td></tr>
+          <tr><td>February</td><td>20&deg;C</td><td>35mm</td></tr>
+          <tr><td>March</td><td>23&deg;C</td><td>35mm</td></tr>
+          <tr><td>April</td><td>25&deg;C</td><td>30mm</td></tr>
+          <tr><td>May</td><td>29&deg;C</td><td>15mm</td></tr>
+          <tr><td>June</td><td>33&deg;C</td><td>5mm</td></tr>
+          <tr><td>July</td><td>37&deg;C</td><td>1mm</td></tr>
+          <tr><td>August</td><td>37&deg;C</td><td>2mm</td></tr>
+          <tr><td>September</td><td>32&deg;C</td><td>7mm</td></tr>
+          <tr><td>October</td><td>28&deg;C</td><td>20mm</td></tr>
+          <tr><td>November</td><td>22&deg;C</td><td>38mm</td></tr>
+          <tr><td>December</td><td>19&deg;C</td><td>35mm</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">Approximate long term monthly averages for Marrakech, compiled and rounded from published climate data including the Met Office. Actual conditions vary year to year, and different sources give slightly different figures.</p>
+    {jake_tip("Winter evenings in Marrakech catch a lot of people out. It can be lovely and warm at lunchtime, then drop to around 5 to 7&deg;C at night, and older riads can feel chilly. Pack a warm layer for the evenings, and if you want to swim from December to February, check the hotel has a heated pool, which I always do before I book.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Best time to visit</h2>
+    <p style="margin-top:14px;">For most people the sweet spot is March to May and late September to November, when days are warm and sunny without the fierce summer heat, and evenings are comfortable for eating outside. December to February is great value winter sun with bright days, as long as you are happy with cool nights, although Christmas, New Year and February half term are busy and prices rise. June to August is very hot, so it suits those who mainly want to relax by a pool, and I would plan any sightseeing for early morning or evening. Ramadan moves around 11 days earlier each year, and in 2027 it falls across February and March. Marrakech stays open for visitors, but some restaurants change their hours, alcohol is harder to find outside hotels, and the evenings after sunset have a lovely atmosphere. I always check the dates before booking.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Where to stay</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1758621664490-d144666a1488?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="A courtyard with ornate arches around a pool in Marrakech" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p>Six real, bookable picks, from a legendary palace hotel and an intimate riad in the medina to a family all inclusive, a mountain retreat and a seafront hotel in Essaouira for a twin centre.</p>
+    <div class="grid-2-eq equal-cards" style="margin-top:22px;">
+      <div class="jake-card">
+        <div class="accom-category">Best for a once in a lifetime stay, the medina</div>
+        <img src="https://images.unsplash.com/photo-1705765278530-f0c3f363304e?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="A tiled swimming pool beside palm trees in Marrakech" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">La Mamounia</h3>
+        <p>Marrakech's most famous hotel, just inside the medina walls and within walking distance of Jemaa el-Fnaa. It has just over 200 rooms and suites plus a handful of private riads, set around beautiful gardens of olive and citrus trees, with a large outdoor pool, an indoor pool in the spa and several restaurants and bars. My pick for a special occasion, or simply for afternoon tea in the gardens if you are staying elsewhere. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best riad for couples, the medina</div>
+        <img src="https://images.unsplash.com/photo-1531230689007-0b32d7a7c33e?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="An ornate open doorway reflected in water inside a Moroccan building" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">Riad Kniza</h3>
+        <p>A beautifully restored riad tucked away in the medina, with only around 11 rooms and suites arranged around open air courtyards, so it feels more like staying in a private home than a hotel. There is a courtyard pool, a small spa with a traditional hammam, and a rooftop for breakfast in the sun. Guest review scores are consistently excellent. My pick for couples who want the real riad experience with polished service. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best for families wanting luxury, Hivernage</div>
+        <img src="https://images.unsplash.com/photo-1565020244281-fe53df7df170?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="A swimming pool surrounded by palm trees and gardens" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">Four Seasons Resort Marrakech</h3>
+        <p>A resort set in large gardens beside the Menara Gardens in Hivernage, with a family pool and a separate quiet pool. The Kids For All Seasons club is in its own little kasbah in the middle of the resort, with a theatre, a mini kitchen, play areas and its own shallow pool. The medina is a short taxi ride away rather than a walk. My pick for families who want space and a big pool with the city close by. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best value all inclusive for families, Agdal</div>
+        <img src="https://images.unsplash.com/photo-1489749798305-4fea3ae63d43?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Palm trees and buildings in a Moroccan oasis" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">Kenzi Club Agdal Medina</h3>
+        <p>A large all inclusive resort in the Agdal area, around a 15 minute taxi ride from the centre of Marrakech. It has several outdoor pools including water slides and a children's pool, a kids club, a spa and plenty of entertainment, which makes it one of the easiest family holidays in Marrakech when you want everything taken care of. My pick for families on a budget who still want a few trips into the medina. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best mountain escape, the Atlas Mountains</div>
+        <img src="https://images.unsplash.com/photo-1597662786834-8eea85ad4841?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="A Berber village beneath snow covered peaks in the High Atlas Mountains" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">Kasbah Tamadot</h3>
+        <p>A gorgeous hideaway in the foothills of the Atlas Mountains near Asni, around an hour's drive from Marrakech. Every room is individually decorated, some suites have their own pool, and there are also luxury tented rooms. The outdoor infinity pool, with views across the valley to the mountains, is one of the most photographed in Morocco, and there is an indoor pool too. My pick for two or three nights of fresh air and walking after the buzz of the city. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best seafront twin centre, Essaouira</div>
+        <img src="https://images.unsplash.com/photo-1624804823268-7d5454caa8c8?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="A palm tree beside a hotel swimming pool in Morocco" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">Le M&eacute;dina Essaouira Thalassa Sea &amp; Spa, MGallery</h3>
+        <p>A relaxed hotel on the seafront in Essaouira, a short walk along the promenade from the old medina and the port. It is built around a large central pool and garden, many rooms look over the pool or the Atlantic, and the thalassotherapy spa uses seawater treatments. My pick for the coastal half of a Marrakech and Essaouira twin centre. I can price this one up for you.</p>
+      </div>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">Facilities and room details as published at the time of writing and based on previous seasons. Kids club ages, heated pools and facilities can change by season. I always check current pricing, board basis and availability before booking.</p>
+  </div>
+</section>
+
+{SUPPLIER_SECTION}
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Getting around</h2>
+    <p style="margin-top:14px;">The medina is best explored on foot, although the alleys are narrow and you will share them with scooters and handcarts, so keep your wits about you. For anything further, the small beige petit taxis are cheap and plentiful: ask for the meter or agree the price before you get in. For day trips into the mountains, the desert or the coast, I arrange a private driver or a small group tour, which is far less hassle than driving yourself. Hiring a car only really makes sense if you are planning a longer road trip beyond Marrakech, as parking near the medina is tricky.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Multi centre: three ways to put Marrakech together</h2>
+    <p style="margin-top:14px;">Marrakech works brilliantly on its own, but it also pairs really well with somewhere slower. Here are three ways I would put it together.</p>
+    <div class="grid-2-eq equal-cards" style="margin-top:22px;">
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1624802746702-60ca95bdb605?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="The old sea walls of Essaouira beside the Atlantic Ocean" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">City &amp; coast: Marrakech &amp; Essaouira</h3>
+        <p>Around 7 nights: 3 or 4 nights in a riad in Marrakech, then a drive of around three hours west to the laid back walled port town of Essaouira for 3 or 4 nights by the sea. Essaouira is breezier and cooler than Marrakech, which makes it a lovely contrast in summer, and the seafood at the harbour is superb.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1534003085889-5e1870403fdc?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Traditional houses among green trees in a Moroccan mountain valley" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">City &amp; mountains: Marrakech &amp; the Atlas</h3>
+        <p>Around 5 to 7 nights: 3 or 4 nights in Marrakech, then around an hour's drive to the Atlas Mountains for 2 or 3 nights at a kasbah hotel such as Kasbah Tamadot. Days are spent walking between Berber villages, visiting markets and simply enjoying the views. It is a great shape for a honeymoon or a special birthday.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1613057157282-cc3cbe630b26?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Camels and a surfer on a beach on Morocco's Atlantic coast" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">Culture &amp; beach: Marrakech &amp; Agadir</h3>
+        <p>Around 10 nights: 3 nights in Marrakech for the souks and sights, then around three hours by road to <a href="agadir.html">Agadir</a> for a week on its long sandy beach. Agadir has plenty of direct flights from the UK, so you can often fly into one city and home from the other. A good choice for families who want culture and a proper beach holiday in one trip.</p>
+      </div>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">These are built as separate flights, hotel bookings and transfers combined into one trip rather than a single packaged product, message Jake and he'll put the whole itinerary and transfers together for you.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Things to do</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1750008415039-65c10dcbb4a5?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Hot air balloons floating above the Agafay Desert near Marrakech at sunrise" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p>A few of the bookable tours and excursions worth having on your radar, from a day trip to the Ourika Valley in the Atlas Mountains to a sunset camel ride and dinner in the Agafay Desert, a sunrise hot air balloon flight and a full day out to Essaouira on the coast.</p>
+    <div style="margin-top:22px;">
+      <div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-GB" data-gyg-widget="activities" data-gyg-number-of-items="4" data-gyg-partner-id="EFDILG1" data-gyg-tour-ids="62922,554366,601980,56046"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/marrakesh-l208/">GetYourGuide</a></span></div>
+      <div class="btn-row" style="margin-top:18px;">
+        <a class="btn btn-secondary" href="https://www.getyourguide.com/marrakesh-l208/?partner_id=EFDILG1&amp;utm_medium=online_publisher" target="_blank" rel="sponsored noopener">See more things to do in Marrakech &rarr;</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Places to visit</h2>
+    <div class="grid-2-eq equal-cards" style="margin-top:22px;">
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1773501934878-104c1e234ba0?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="The blue and pink buildings of Jardin Majorelle reflected in a lily pond" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">Jardin Majorelle</h3>
+        <p>A beautiful botanical garden of cacti, palms and bamboo created by the French painter Jacques Majorelle and later owned by Yves Saint Laurent, famous for its vivid cobalt blue villa. The Yves Saint Laurent museum is right next door. It is one of the busiest sights in the city, so I suggest booking tickets ahead and going first thing in the morning.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1580814488128-5880a40726be?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Carved and painted courtyard of the Bahia Palace in Marrakech" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">Bahia Palace &amp; the Saadian Tombs</h3>
+        <p>The 19th century Bahia Palace is a series of courtyards and rooms covered in intricate tiles, carved cedar and painted ceilings, and it is a short walk from the Saadian Tombs, the ornate burial place of a 16th century dynasty. Add the Ben Youssef Madrasa, an old Islamic college with a stunning courtyard, and you have a perfect morning with a guide.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1713607763620-dbfe9c10b3ff?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Colourful bags of spices on sale in the souk in Marrakech" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">Jemaa el-Fnaa &amp; the souks</h3>
+        <p>The main square changes through the day, from juice stalls and henna artists in the morning to smoking food stalls, musicians and storytellers after dark. Behind it, the souks spread out in a maze of lanes selling spices, lanterns, leather, rugs and ceramics. Haggling is expected, so start well below the first price and keep it good humoured.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1743890914342-8d18f331055a?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="A line of people riding camels through the desert near Marrakech" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">The Agafay Desert</h3>
+        <p>A rocky, lunar looking desert around 40 minutes from Marrakech, with views of the Atlas Mountains on a clear day. It is the easiest way to get a taste of the desert without the long drive to the Sahara, and popular for sunset camel rides, quad biking and dinner at a desert camp. It is stony rather than sand dunes, so set your expectations accordingly.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Cost of living: what things actually cost</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1643019237176-8ae0859f1123?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="A Moroccan tagine served with bread" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p>Marrakech is good value once you are there, especially if you eat where the locals do. The currency is the Moroccan dirham (MAD). Food from the stalls and simple cafes costs very little, while hotel restaurants, rooftop bars and anywhere serving alcohol are much closer to UK prices. Prices below are shown in pounds, converted at a rate of around 12.5 dirhams to the pound, correct at the time of writing.</p>
+    <div class="weather-table-wrap">
+      <table class="weather-table">
+        <thead>
+          <tr><th>Item</th><th>Typical price</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Meal for one at an inexpensive restaurant</td><td>&pound;3.00 (about 37.50 dirhams)</td></tr>
+          <tr><td>Cappuccino</td><td>&pound;1.69 (about 21 dirhams)</td></tr>
+          <tr><td>Local draught beer, one pint</td><td>&pound;4.82 (about 60 dirhams)</td></tr>
+          <tr><td>Large bottle of water</td><td>&pound;0.46 (about 5.70 dirhams)</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">Source: crowd sourced averages via Numbeo for Marrakech, checked at time of writing. Hotels, the area around Jemaa el-Fnaa and smarter restaurants run higher. Pound conversion is approximate and will move around.</p>
+    {jake_tip("The dirham is a closed currency, so you cannot buy it in the UK. The easiest option is to take out cash from a bank ATM when you arrive, or exchange pounds at the airport or in town. Keep some small notes and coins for tips, taxis and the souks, and try to spend or change your dirhams before you fly home.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Quick practical info</h2>
+    <p style="margin-top:14px;">The essentials, at a glance.</p>
+    <div class="weather-table-wrap" style="margin-top:22px;">
+      <table class="weather-table">
+        <tbody>
+          <tr><td>Currency</td><td>Moroccan dirham (MAD). It cannot be bought in the UK, so withdraw cash or exchange money on arrival. Cards are accepted in hotels and larger restaurants and shops, but cash is needed for the souks, taxis and small cafes</td></tr>
+          <tr><td>Plug type</td><td>Type C and Type E (round two pin), at 220V. You will need a travel adapter, as UK plugs do not fit</td></tr>
+          <tr><td>Language</td><td>Arabic and Berber (Tamazight) are the official languages, and French is widely spoken. English is spoken in most hotels and tourist areas</td></tr>
+          <tr><td>Flight time from the UK</td><td>Around three and a half to four hours direct</td></tr>
+          <tr><td>Time difference</td><td>Morocco is usually 1 hour ahead of the UK in winter and on the same time as the UK during British Summer Time. Clocks go back an hour during Ramadan, so check the time if you are travelling then</td></tr>
+          <tr><td>Entry requirements</td><td>UK passport holders can visit Morocco without a visa for up to 90 days. Make sure your passport is stamped on arrival, and check your passport validity before you travel, as advice varies, so I recommend at least six months to be safe. I always check the current requirements with clients before they travel</td></tr>
+          <tr><td>Health</td><td>Check TravelHealthPro before you go for advice on recommended vaccinations, drink bottled water, take care with food from stalls in the first few days, and make sure you have proper travel insurance</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">Requirements change from time to time, I always check the current rules with clients before they travel.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <p style="font-size:12px; opacity:0.6;">Photos: Paul Macallan, Calin Stan, Riccardo Monteleone, Miltiadis Fragkidis, Macia Serrano, Serge Taeymans, Sergey Pesterev, rigel, Louis Hansel, Peter Schulz, S&eacute;bastien Lavalaye, Val Vesa, Abdelhamid Azoui, Andy Kennedy, aiden and HamZa Nouasria via Unsplash.</p>
+  </div>
+</section>
+
+<section class="theme-dark">
+  <div class="wrap" style="text-align:center;">
+    {ad_slot()}
+    <h2>Fancy Marrakech for yourself?</h2>
+    <p class="lead" style="max-width:56ch; margin:16px auto 28px;">I can build a trip around a riad in the medina, a night or two in the Atlas Mountains or a few days by the sea, with the flights, hotels and transfers all linked up around what you are after.</p>
+    <div class="btn-row" style="justify-content:center;">
+      <a class="btn btn-primary" href="book.html">How to Book with Jake</a>
+      <a class="btn btn-secondary" href="destinations.html">More destination guides</a>
+    </div>
+  </div>
+</section>
+
+::NEWSLETTER::
+"""
+marrakech_guide_body = marrakech_guide_body.replace("::NEWSLETTER::", newsletter_section())
+
+MARRAKECH_GUIDE_SCHEMA = article_and_faq_schema(
+    "Marrakech, Morocco",
+    "Jake's honest guide to Marrakech: direct flights from the UK, weather by month, where to stay from a riad in the medina to a family all inclusive, three ways to combine it with the coast or the mountains, real excursions and what it actually costs.",
+    "marrakech.html",
+    "https://images.unsplash.com/photo-1597212618440-806262de4f6b?auto=format&fit=crop&w=1200&q=80",
+    faqs=[
+        ("Can you book a holiday to Marrakech for me?", "Yes. I compare prices across the flights, hotels and transfers I have access to across the suppliers I work with, to find the best fit for your dates and budget, whether that is a riad city break, a family all inclusive, or a twin centre with Essaouira, Agadir or the Atlas Mountains."),
+        ("How long is the flight to Marrakech from the UK?", "Direct flights from the UK to Marrakech take around three and a half to four hours. Morocco is usually 1 hour ahead of the UK in winter and on the same time during British Summer Time."),
+        ("Do I need a visa for Morocco?", "UK passport holders can visit Morocco without a visa for up to 90 days. Make sure your passport is stamped on arrival and check your passport validity before you travel. I always check the current requirements with clients before they travel."),
+        ("When is the best time to visit Marrakech?", "March to May and late September to November are the best months, with warm sunny days and comfortable evenings. December to February is good value winter sun but nights are cold, and June to August is very hot."),
+        ("How many nights do I need in Marrakech?", "Three or four nights is ideal for a first visit to see the medina, the gardens and palaces and take a day trip to the mountains or desert. A week or more works well for a twin centre with the coast or the Atlas Mountains."),
+        ("What currency is used in Marrakech?", "The Moroccan dirham. It is a closed currency so you cannot buy it in the UK. Withdraw cash from a bank ATM or exchange pounds on arrival, and carry cash for the souks, taxis and small cafes."),
+    ]
+)
+with open(os.path.join(SITE, "marrakech.html"), "w", encoding="utf-8") as f:
+    f.write(page(
+        "Marrakech, Morocco | Travel Agent Jake",
+        "Jake's honest guide to Marrakech: direct flights from the UK, weather by month, where to stay from a riad in the medina to a family all inclusive, three ways to combine it with the coast or the mountains, real excursions and what it actually costs.",
+        "destinations.html",
+        marrakech_guide_body,
+        extra_schema=MARRAKECH_GUIDE_SCHEMA,
+        canonical_path="marrakech.html"
+    ))
+print("marrakech.html written")
+
+
+
 
 apd_body = f"""
 <section class="theme-dark" style="padding-bottom:36px;">
@@ -29765,6 +30063,7 @@ SITEMAP_PAGES = [
     ("bali.html", "0.6"),
     ("antigua.html", "0.6"),
     ("vietnam.html", "0.6"),
+    ("marrakech.html", "0.6"),
     ("travel-tips.html", "0.7"),
     ("breeze-vs-airalo-esim.html", "0.6"),
     ("christmas-markets-budapest-vienna-prague.html", "0.6"),
