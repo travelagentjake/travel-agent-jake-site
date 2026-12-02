@@ -1572,6 +1572,17 @@
    "created": "2026-12-01",
    "departs": "2027-01-10",
    "fromPrice": 1698
+  },
+  {
+   "slug": "sarahtenerife",
+   "url": "https://quotes.travelagentjake.co.uk/sarahtenerife",
+   "customer": "Sarah",
+   "enquiryId": "lgy72k3i0su1",
+   "quoteRequestId": "req_mx610t8n",
+   "title": "Tenerife family holiday, Landmar Costa Los Gigantes Family Resort, 7 nights All Inclusive Plus for 2 adults and 2 children (10, 6), Jet2holidays from Bristol, Wed 19 Jul 2028: Family Village suite and Suite with Ocean View",
+   "created": "2026-12-02",
+   "departs": "2028-07-19",
+   "fromPrice": 3447
   }
  ]
 }
