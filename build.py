@@ -2398,6 +2398,13 @@ DESTINATION_POSTS = [
         "excerpt": "Riads in the medina, direct flights from the UK, weather by month, the hotels I can price up for you from a palace hotel to a family all inclusive, three ways to combine it with the coast or the Atlas Mountains, and what it actually costs.",
         "image": "https://images.unsplash.com/photo-1597212618440-806262de4f6b?auto=format&fit=crop&w=1200&q=80",
     },
+    {
+        "slug": "iceland.html",
+        "meta": "Reykjavik, Iceland",
+        "title": "Iceland",
+        "excerpt": "Reykjavik, the Golden Circle, the South Coast and the northern lights: direct flights from the UK, weather by month, the hotels I can price up for you, three ways to combine it and what it actually costs.",
+        "image": "https://images.unsplash.com/photo-1488415032361-b7e238421f1b?auto=format&fit=crop&w=1200&q=80",
+    },
 ]
 
 def destination_card(post):
@@ -29249,6 +29256,299 @@ print("marrakech.html written")
 
 
 
+iceland_guide_body = f"""
+<section class="theme-dark" style="padding-bottom:36px;">
+  <div class="wrap">
+    <div class="eyebrow"><a href="destinations.html" style="color:inherit;">&larr; Destinations</a></div>
+    <h1>ICELAND</h1>
+    <p class="lead" style="margin-top:18px; margin-bottom:0;">Iceland is the nearest thing to another planet you can reach in around three hours from the UK. Waterfalls you can walk behind, black sand beaches, geysers, glaciers, steaming lagoons and, from September to April, the chance of the northern lights dancing overhead. Reykjavik makes an easy, compact base for a city break with big day trips, and a few nights in the countryside turns it into a proper adventure. Here is exactly how I put together a holiday to Iceland, the hotels I can price up for you, and what it actually costs.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>What Jake says about Iceland</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1488415032361-b7e238421f1b?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="The northern lights glowing green over a snow covered mountain in Iceland" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p>Most trips start in Reykjavik, the world's most northerly capital, which is small enough to walk around and packed with good restaurants, cosy bars, geothermal swimming pools and colourful old houses. From there, the famous Golden Circle of Thingvellir National Park, the Geysir geothermal area and Gullfoss waterfall is an easy day out, and the South Coast, with its waterfalls and black sand beaches, is a long but brilliant day trip or, better still, the place to spend a couple of nights in the countryside.</p>
+    <p style="margin-top:14px;">I compare prices across the flights, hotels and transfers I have access to across the suppliers I work with, to find the best fit for your dates and budget, whether that is a three night city break with a northern lights tour, a stay at a remote hotel with dark skies on the doorstep, a night at the Blue Lagoon, or Reykjavik combined with the South Coast or the north.</p>
+    {jake_tip("Don't plan a whole trip around seeing the northern lights. They depend on clear skies and solar activity, and nobody can guarantee them, however much you pay. I always suggest at least three or four nights between September and March to give yourself a few chances, and booking your aurora tour for early in the stay, as most tours offer a free rebooking if the lights don't show.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Trip length &amp; who it suits</h2>
+    <p style="margin-top:14px;">Three or four nights in Reykjavik is perfect for a first taste: a day in the city, a Golden Circle day trip, a South Coast day trip or a whale watching trip, a soak in a lagoon and an evening or two out hunting for the northern lights. Five to seven nights lets you add two or three nights in the countryside, which I would always recommend, and seven to ten nights is ideal for a proper twin centre with the north or the glacier lagoon at J&ouml;kuls&aacute;rl&oacute;n.</p>
+    <p style="margin-top:14px;">It suits couples, friends, photographers, anyone who loves the outdoors, bucket list birthdays and honeymoons, and families with older children who are happy in the cold and in a coach for a few hours. It is less suited to anyone after a cheap break, as Iceland is one of the most expensive countries in Europe, or anyone wanting guaranteed weather, as conditions change quickly and winter storms can close roads and cancel tours at short notice.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Getting there</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1565520599628-f1cff16e1c9e?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="The glass facade of the Harpa concert hall on the Reykjavik waterfront" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p>There are plenty of direct flights from the UK to Keflavik International Airport (KEF), with a flight time of around three hours. Icelandair and British Airways fly from London Heathrow, easyJet flies from a wide range of UK airports including London Gatwick, London Luton, Manchester, Bristol and Edinburgh, and Jet2 flies direct from a number of regional airports, mainly in the winter season. easyJet has also added Newcastle and Liverpool for winter 2026/27. Routes and frequencies change by season, so I check the schedule from your nearest airport when I quote.</p>
+    <p style="margin-top:14px;">Keflavik is on the Reykjanes Peninsula, around 50km from Reykjavik, and the drive into the city takes around 45 minutes to an hour. There is a regular airport bus, or I can arrange a private transfer straight to your hotel. The Blue Lagoon is only around 20 minutes from the airport, so lots of clients stop there on the way in or on the way home, with luggage storage available on site.</p>
+    {jake_tip("If you are flying home on an afternoon flight, the Blue Lagoon on your last day is a brilliant way to finish the trip, rather than hanging around your hotel after check out. Book the lagoon in advance, as time slots sell out, and leave yourself plenty of time to get to the airport.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    {ad_slot()}
+    <h2>Weather by month</h2>
+    <p style="margin-top:14px;">Thanks to the Gulf Stream, Reykjavik is milder in winter than most people expect, often hovering just above freezing, although wind chill makes it feel much colder. Summers are cool and fresh rather than warm. It can rain or snow in any month, and the weather changes quickly, so layers and a proper waterproof are essential all year.</p>
+    <div class="weather-table-wrap">
+      <table class="weather-table">
+        <thead>
+          <tr><th>Month</th><th>Average high</th><th>Rainfall</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>January</td><td>3&deg;C</td><td>89mm</td></tr>
+          <tr><td>February</td><td>3&deg;C</td><td>89mm</td></tr>
+          <tr><td>March</td><td>4&deg;C</td><td>82mm</td></tr>
+          <tr><td>April</td><td>6&deg;C</td><td>59mm</td></tr>
+          <tr><td>May</td><td>10&deg;C</td><td>48mm</td></tr>
+          <tr><td>June</td><td>13&deg;C</td><td>43mm</td></tr>
+          <tr><td>July</td><td>15&deg;C</td><td>52mm</td></tr>
+          <tr><td>August</td><td>14&deg;C</td><td>63mm</td></tr>
+          <tr><td>September</td><td>11&deg;C</td><td>77mm</td></tr>
+          <tr><td>October</td><td>7&deg;C</td><td>93mm</td></tr>
+          <tr><td>November</td><td>4&deg;C</td><td>86mm</td></tr>
+          <tr><td>December</td><td>3&deg;C</td><td>95mm</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">Approximate long term monthly averages for Reykjavik, compiled and rounded from published climate data including the Icelandic Met Office 1991 to 2020 averages. Actual conditions vary year to year, different sources give slightly different figures, and the countryside and the north are usually colder than the capital.</p>
+    {jake_tip("Daylight matters as much as temperature in Iceland. Around Christmas you only get four or five hours of daylight in Reykjavik, which is great for the northern lights but means day trips are short. In June it barely gets dark at all. If you want long days for sightseeing and a decent chance of the lights, September, October, March and early April are the sweet spot.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Best time to visit</h2>
+    <p style="margin-top:14px;">It really depends what you want to see. For the northern lights, come between September and March, when the nights are long and dark enough, and aim for a few nights away from city lights if you can. December and January give you snowy landscapes, ice caves on guided glacier tours and a magical, cosy feel, and Reykjavik's New Year's Eve fireworks are famous, although days are very short and storms can disrupt plans. June to August brings the midnight sun, the warmest weather, puffins on the cliffs and all the roads open, but it is also the busiest and most expensive time. September and March to April are my favourite shoulder months, with a good balance of daylight, northern lights chances and slightly lower prices outside the school holidays.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Where to stay</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1713947660845-bf5a7d40471a?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Aerial view over Reykjavik's rooftops towards the mountains" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p>Six real, bookable picks, from a historic hotel and a boutique stay in the heart of Reykjavik to a great value city base, two countryside hotels made for the northern lights and a hotel with its own private lagoon next to the Blue Lagoon.</p>
+    <div class="grid-2-eq equal-cards" style="margin-top:22px;">
+      <div class="jake-card">
+        <div class="accom-category">Best for character, central Reykjavik</div>
+        <img src="https://images.unsplash.com/photo-1582887581012-265e8bcfc442?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Buildings in central Reykjavik lit up at night" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">Hotel Borg by Keahotels</h3>
+        <p>Iceland's first luxury hotel, opened in 1930 on Austurv&ouml;llur square, right beside the parliament building and a short stroll from the harbour and the main shopping streets. It was restored to its Art Deco look, with just under 100 rooms and suites, heated marble bathroom floors and the Borg Spa, which has a sauna and hot tub. My pick for couples who want somewhere with a bit of history, bang in the middle of everything. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best boutique stay, central Reykjavik</div>
+        <img src="https://images.unsplash.com/photo-1608468716860-5566b7671ea3?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Colourful rooftops of houses in Reykjavik" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">Canopy by Hilton Reykjavik City Centre</h3>
+        <p>A stylish hotel of around 110 rooms spread across six connected buildings on Smi&eth;just&iacute;gur, about a minute's walk from Laugavegur, the main shopping and restaurant street. Rooms are bright and modern with comfortable beds, some have sea views, and the restaurant focuses on Icelandic produce. My pick for a lively city break where you can walk everywhere. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best value city base, Reykjavik</div>
+        <img src="https://images.unsplash.com/photo-1586510193417-c9f8df48792f?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="The concrete tower of Hallgrimskirkja church against a blue sky" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">Fosshotel Reykjavik</h3>
+        <p>Iceland's largest hotel, with 320 rooms over 16 floors on &THORN;&oacute;runnart&uacute;n, a little outside the old centre and around a 20 minute walk from Laugavegur. Higher floors have great views over the bay and Mount Esja, and it is a handy pick up point for day tours. My pick for families and anyone who wants a reliable, good value base and plans to spend most days out on tours. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best for the northern lights, South Iceland</div>
+        <img src="https://images.unsplash.com/photo-1529963183134-61a90db47eaf?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="The northern lights over a dark Icelandic landscape" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">Hotel Rang&aacute;</h3>
+        <p>A cosy, log cabin style luxury hotel near Hella in South Iceland, around an hour and a half from Reykjavik and perfectly placed for the South Coast waterfalls and beaches. It has around 50 rooms, outdoor hot tubs, its own observatory with telescopes, and a northern lights wake up call, so staff will call your room if the aurora appears overnight. My pick for a special occasion and the best chance of seeing the lights from a hot tub. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best design hotel, near Thingvellir</div>
+        <img src="https://images.unsplash.com/photo-1498825350378-fc468c285f96?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="The northern lights over hills in Thingvellir National Park" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">ION Adventure Hotel</h3>
+        <p>A striking modern hotel standing on stilts beside the lava fields at Nesjavellir, close to Thingvellir National Park and under an hour from Reykjavik. The glass walled Northern Lights Bar looks straight out over the landscape, there is a long outdoor hot tub fed by local hot springs, and the hotel offers northern lights wake up calls. My pick for couples who want somewhere remote and stylish on the Golden Circle. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best lagoon stay, the Blue Lagoon</div>
+        <img src="https://images.unsplash.com/photo-1592961091248-a2b407825a3e?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Steam rising from the milky blue water of the Blue Lagoon at sunset" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">Silica Hotel at Blue Lagoon</h3>
+        <p>A peaceful hotel of just 35 rooms set in the lava fields around a ten minute walk from the main Blue Lagoon, with its own private Silica Lagoon fed by the same geothermal water, which guests can use as much as they like. Each room has a veranda looking out over the volcanic landscape, and premium entry to the Blue Lagoon itself is included each night. My pick for the first or last night of a trip, as it is only around 20 minutes from the airport. I can price this one up for you.</p>
+      </div>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">Facilities and room details as published at the time of writing and based on previous seasons. Lagoon age limits, inclusions and facilities can change by season. I always check current pricing, board basis and availability before booking.</p>
+  </div>
+</section>
+
+{SUPPLIER_SECTION}
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Getting around</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1676987479987-555d2401d1dc?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="A snow covered road with warning signs in Iceland" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p>Central Reykjavik is compact and easy to explore on foot. For everything beyond the city, most clients use guided day tours with hotel pick up, which is by far the easiest and safest option in winter. Hiring a car gives you real freedom from late spring to early autumn, and the Golden Circle and South Coast are on good, paved roads, but Icelanders drive on the right, the weather changes quickly, and the mountain roads in the interior are closed for much of the year. Winter driving needs real confidence on ice, snow and in strong winds, so I usually suggest tours or private drivers between November and March. For longer distances, there are short domestic flights from Reykjavik's city airport to Akureyri in the north.</p>
+    {jake_tip("If you do hire a car, check the official road conditions and weather warnings every morning before you set off, and never stop on the road to take photos, it causes a lot of accidents. Strong winds can rip a car door off its hinges, so park facing into the wind and hold the door firmly when you open it.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Multi centre: three ways to put Iceland together</h2>
+    <p style="margin-top:14px;">Reykjavik works brilliantly on its own, but Iceland really comes alive when you spend a few nights out in the countryside. Here are three ways I would put it together.</p>
+    <div class="grid-2-eq equal-cards" style="margin-top:22px;">
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1638292596909-5174a9f6ec11?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Skogafoss waterfall pouring over a cliff in South Iceland" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">City &amp; South Coast: Reykjavik &amp; Hella</h3>
+        <p>Around 5 to 7 nights: 3 or 4 nights in Reykjavik with a Golden Circle day trip, then around an hour and a half's drive to a countryside hotel such as Hotel Rang&aacute; for 2 or 3 nights. From there, Seljalandsfoss, Sk&oacute;gafoss and the black sand beach at Reynisfjara are all within easy reach, and the dark skies give you a much better chance of the northern lights.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1723134088761-7eb91cf021bc?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="The town of Akureyri seen across the fjord at golden hour" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">South &amp; North: Reykjavik &amp; Akureyri</h3>
+        <p>Around 7 nights: 3 or 4 nights in Reykjavik, then a short domestic flight of under an hour to Akureyri, Iceland's second town, for 3 nights. From Akureyri you can visit the volcanic landscapes of Lake M&yacute;vatn, the M&yacute;vatn Nature Baths and the waterfall of Go&eth;afoss, and go whale watching from Husavik in the warmer months. Far fewer visitors make it this far north, which is half the appeal.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1760311174612-4cc057f93e2c?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Kirkjufell mountain rising beside a waterfall at sunset on the Snaefellsnes Peninsula" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">Lagoon, city &amp; peninsula: Blue Lagoon, Reykjavik &amp; Sn&aelig;fellsnes</h3>
+        <p>Around 6 nights: 1 night at the Silica Hotel when you land, 3 nights in Reykjavik, then around two and a half hours north to the Sn&aelig;fellsnes Peninsula for 2 nights. Often called Iceland in miniature, it has the famous Kirkjufell mountain, fishing villages, lava fields and the Sn&aelig;fellsj&ouml;kull glacier, without the crowds of the South Coast.</p>
+      </div>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">These are built as separate flights, hotel bookings and transfers combined into one trip rather than a single packaged product, message Jake and he'll put the whole itinerary and transfers together for you.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Things to do</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1686176940161-e9e8dc57c5d7?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="A humpback whale diving off the coast of Iceland" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p>A few of the bookable tours and excursions worth having on your radar, from a Golden Circle day trip with an evening northern lights hunt to a full day along the South Coast's waterfalls and black sand beach, a Blue Lagoon visit with transfers from Reykjavik and a whale watching cruise from the Old Harbour.</p>
+    <div style="margin-top:22px;">
+      <div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-GB" data-gyg-widget="activities" data-gyg-number-of-items="4" data-gyg-partner-id="EFDILG1" data-gyg-tour-ids="72106,58019,309603,425264"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/reykjavik-l30/">GetYourGuide</a></span></div>
+      <div class="btn-row" style="margin-top:18px;">
+        <a class="btn btn-secondary" href="https://www.getyourguide.com/reykjavik-l30/?partner_id=EFDILG1&amp;utm_medium=online_publisher" target="_blank" rel="sponsored noopener">See more things to do in Reykjavik &rarr;</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Places to visit</h2>
+    <div class="grid-2-eq equal-cards" style="margin-top:22px;">
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1705956659280-bb5e61e5a0c7?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="A rainbow over Gullfoss waterfall on the Golden Circle" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">The Golden Circle</h3>
+        <p>Iceland's classic day trip links three big sights within a couple of hours of Reykjavik: Thingvellir National Park, the Geysir geothermal area, where the Strokkur geyser erupts every few minutes, and the huge two tiered Gullfoss waterfall. Many tours add a stop at the Ker&eth; crater or a greenhouse lunch. It is easy to do in a day all year round.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1533491243587-20560e1d373d?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Mountains reflected in the clear water of the Silfra fissure at Thingvellir" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">Thingvellir National Park</h3>
+        <p>A UNESCO World Heritage Site where you can walk through the rift valley between the North American and Eurasian tectonic plates, and the site of Iceland's ancient parliament, founded in 930. The more adventurous can snorkel or dive in the Silfra fissure, where the glacial water is so clear you can see for over 100 metres.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1723328367210-7a52ac7e2dce?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Basalt sea stacks off the black sand beach at Reynisfjara" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">The South Coast &amp; Reynisfjara</h3>
+        <p>A drive along the South Coast takes in Seljalandsfoss, which you can walk behind in the warmer months, the thundering Sk&oacute;gafoss and the black sand beach at Reynisfjara near V&iacute;k, with its basalt columns and sea stacks. Take the warning signs at Reynisfjara seriously, as sudden sneaker waves are extremely dangerous, and never turn your back on the sea.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1724539748527-fdabd358bd97?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Icebergs floating in the Jokulsarlon glacier lagoon below snowy mountains" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">J&ouml;kuls&aacute;rl&oacute;n glacier lagoon</h3>
+        <p>A lagoon full of icebergs that have broken off the Brei&eth;amerkurj&ouml;kull glacier, slowly drifting out to sea past seals, with chunks of ice washed up on the black sand of Diamond Beach across the road. It is around five hours' drive from Reykjavik, so I build it in as an overnight stop rather than a very long day trip.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Cost of living: what things actually cost</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1613482084286-41f25b486fa2?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Hot dogs served on a plate" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p>There is no getting around it, Iceland is expensive, especially for eating out and alcohol. The currency is the Icelandic kr&oacute;na (ISK). The good news is that the tap water is some of the best in the world, so there is no need to buy bottled water, and a hot dog from a stand is a cheap, very Icelandic lunch. Prices below are shown in pounds, converted at a rate of around 168 kr&oacute;nur to the pound, correct at the time of writing.</p>
+    <div class="weather-table-wrap">
+      <table class="weather-table">
+        <thead>
+          <tr><th>Item</th><th>Typical price</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Meal for one at an inexpensive restaurant</td><td>&pound;21 (about 3,500 kr&oacute;nur)</td></tr>
+          <tr><td>Hot dog from a Reykjavik hot dog stand</td><td>&pound;5.24 (about 880 kr&oacute;nur)</td></tr>
+          <tr><td>Local beer, one pint in a bar</td><td>&pound;10.02 (about 1,684 kr&oacute;nur)</td></tr>
+          <tr><td>Small bottle of water from a supermarket</td><td>&pound;0.77 (about 130 kr&oacute;nur)</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">Source: crowd sourced cost of living averages and published 2026 price surveys for Reykjavik, checked at time of writing. Hotel restaurants, tourist hotspots and anywhere in the countryside run higher. Pound conversion is approximate and will move around.</p>
+    {jake_tip("Happy hour is a big deal in Reykjavik and can almost halve the price of a drink, so it is worth checking times at bars near your hotel. Pick up drinks at the airport duty free shop when you land, as alcohol in shops is only sold in the state run stores and costs much more than at home.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Quick practical info</h2>
+    <p style="margin-top:14px;">The essentials, at a glance.</p>
+    <div class="weather-table-wrap" style="margin-top:22px;">
+      <table class="weather-table">
+        <tbody>
+          <tr><td>Currency</td><td>Icelandic kr&oacute;na (ISK). Cards, including contactless, are accepted almost everywhere, even for small amounts, so most visitors barely use cash. Check your card's foreign transaction fees before you go</td></tr>
+          <tr><td>Plug type</td><td>Type C and Type F (round two pin), at 230V. You will need a travel adapter, as UK plugs do not fit</td></tr>
+          <tr><td>Language</td><td>Icelandic, and English is very widely spoken</td></tr>
+          <tr><td>Flight time from the UK</td><td>Around three hours direct</td></tr>
+          <tr><td>Time difference</td><td>Iceland stays on GMT all year, so it is the same time as the UK in winter and 1 hour behind during British Summer Time</td></tr>
+          <tr><td>Entry requirements</td><td>Iceland is part of the Schengen area, so UK passport holders do not need a visa for stays of up to 90 days in any 180 day period. Your passport should be less than 10 years old and valid for at least 3 months beyond your planned departure from the Schengen area. Border checks now include fingerprint and photo registration under the EU's Entry/Exit System, and the EU's ETIAS travel authorisation is expected to become mandatory from 2027, not yet at the time of writing</td></tr>
+          <tr><td>Health</td><td>Your UK GHIC covers state healthcare in Iceland, but you still need proper travel insurance. Tap water is safe and excellent to drink. Check TravelHealthPro before you go</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">Requirements change from time to time, I always check the current rules with clients before they travel.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <p style="font-size:12px; opacity:0.6;">Photos: Jonatan Pie, Michael Held, Einar H. Reynis, Wolfgang Hasselmann, Tom Podmore, Robert Eklund, Nicolas J Leclercq, Kym Ellis, Benjamin R., Marco De Gregorio, Tom&aacute;&scaron; Mal&iacute;k, Ed Wingate, Joseph Corl, Bernd Dittrich, Martti Salmi, Gunnar Sigur&eth;arson, Himmel S, Juliann Hervio and Mateusz Feliksik via Unsplash.</p>
+  </div>
+</section>
+
+<section class="theme-dark">
+  <div class="wrap" style="text-align:center;">
+    {ad_slot()}
+    <h2>Fancy Iceland for yourself?</h2>
+    <p class="lead" style="max-width:56ch; margin:16px auto 28px;">I can build a trip around a few nights in Reykjavik, a countryside hotel under dark skies or a night at the Blue Lagoon, with the flights, hotels, tours and transfers all linked up around what you are after.</p>
+    <div class="btn-row" style="justify-content:center;">
+      <a class="btn btn-primary" href="book.html">How to Book with Jake</a>
+      <a class="btn btn-secondary" href="destinations.html">More destination guides</a>
+    </div>
+  </div>
+</section>
+
+::NEWSLETTER::
+"""
+iceland_guide_body = iceland_guide_body.replace("::NEWSLETTER::", newsletter_section())
+
+ICELAND_GUIDE_SCHEMA = article_and_faq_schema(
+    "Iceland",
+    "Jake's honest guide to Iceland: direct flights from the UK, weather by month, the best time for the northern lights, where to stay in Reykjavik and the countryside, three ways to combine it, real excursions and what it actually costs.",
+    "iceland.html",
+    "https://images.unsplash.com/photo-1488415032361-b7e238421f1b?auto=format&fit=crop&w=1200&q=80",
+    faqs=[
+        ("Can you book a holiday to Iceland for me?", "Yes. I compare prices across the flights, hotels and transfers I have access to across the suppliers I work with, to find the best fit for your dates and budget, whether that is a Reykjavik city break with day tours, a countryside hotel for the northern lights, or a twin centre with the South Coast or the north."),
+        ("How long is the flight to Iceland from the UK?", "Direct flights from the UK to Keflavik take around three hours. Iceland stays on GMT all year, so it is the same time as the UK in winter and 1 hour behind during British Summer Time."),
+        ("When is the best time to see the northern lights in Iceland?", "The northern lights season runs from around September to March, when the nights are long and dark. Clear skies and solar activity are needed, so sightings are never guaranteed. Staying at least three or four nights, and a few nights away from city lights, gives you the best chance."),
+        ("Do I need a visa for Iceland?", "No. Iceland is part of the Schengen area, so UK passport holders can stay up to 90 days in any 180 day period without a visa. Your passport should be less than 10 years old and valid for at least 3 months after you leave. I always check the current requirements with clients before they travel."),
+        ("How many nights do I need in Iceland?", "Three or four nights in Reykjavik is enough for a first taste, with a Golden Circle day trip and a northern lights tour. Five to seven nights lets you add a couple of nights in the countryside, and seven to ten nights is ideal for a twin centre with the north or the glacier lagoon."),
+        ("Is Iceland expensive?", "Yes, Iceland is one of the most expensive countries in Europe, especially for eating out and alcohol. A meal at an inexpensive restaurant costs around &pound;21 and a pint of beer around &pound;10. Tap water is excellent, so there is no need to buy bottled water."),
+    ]
+)
+with open(os.path.join(SITE, "iceland.html"), "w", encoding="utf-8") as f:
+    f.write(page(
+        "Iceland | Travel Agent Jake",
+        "Jake's honest guide to Iceland: direct flights from the UK, weather by month, the best time for the northern lights, where to stay in Reykjavik and the countryside, three ways to combine it, real excursions and what it actually costs.",
+        "destinations.html",
+        iceland_guide_body,
+        extra_schema=ICELAND_GUIDE_SCHEMA,
+        canonical_path="iceland.html"
+    ))
+print("iceland.html written")
+
+
+
 
 apd_body = f"""
 <section class="theme-dark" style="padding-bottom:36px;">
@@ -30225,6 +30525,7 @@ SITEMAP_PAGES = [
     ("antigua.html", "0.6"),
     ("vietnam.html", "0.6"),
     ("marrakech.html", "0.6"),
+    ("iceland.html", "0.6"),
     ("travel-tips.html", "0.7"),
     ("breeze-vs-airalo-esim.html", "0.6"),
     ("christmas-markets-budapest-vienna-prague.html", "0.6"),
