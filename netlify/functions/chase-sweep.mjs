@@ -27,4 +27,5 @@ export default async () => {
   return new Response(JSON.stringify({ closed }), { status: 200, headers: { "content-type": "application/json" } });
 };
 
-export const config = { schedule: "@hourly" };
+// Switched off on 1 Dec 2026: the new admin site (admin.travelagentjake.co.uk) replaced the old dashboard. Jake controls chasing himself.
+// export const config = { schedule: "@hourly" };
