@@ -13726,6 +13726,13 @@ TIPS_POSTS = [
         "excerpt": "China has confirmed British citizens can keep visiting for up to 30 days without a visa until the end of 2028. Here's who qualifies, what it covers, the passport rules and the arrival card and registration steps that still catch people out.",
         "image": "https://images.unsplash.com/photo-1508804185872-d7badad00f7d?auto=format&fit=crop&w=800&h=500&q=80",
         "image_alt": "The Great Wall of China winding along a mountain ridge",
+    },    {
+        "slug": "car-hire-excess-insurance-explained.html",
+        "meta": "Car hire",
+        "title": "Car hire excess insurance: why I'd say no at the desk, and what to buy instead",
+        "excerpt": "Desk excess waivers can cost many times more than a standalone policy and often cover less. Here's how the excess actually works, the one type of rental cheap cover won't protect, and how to avoid damage charges you didn't cause.",
+        "image": "https://images.unsplash.com/photo-1643817126291-75abf36aac82?auto=format&fit=crop&w=800&h=500&q=80",
+        "image_alt": "Coastal road winding along the mountains in southern Spain",
     },
 ]
 
@@ -30749,6 +30756,171 @@ with open(os.path.join(SITE, "china-visa-free-uk-extended-2028.html"), "w", enco
 print("china-visa-free-uk-extended-2028.html written")
 
 
+# ---------------- TIP: Car hire excess insurance explained ----------------
+carhireexcess_body = f"""
+<section class="theme-dark" style="padding-bottom:36px;">
+  <div class="wrap">
+    <div class="eyebrow"><a href="travel-tips.html" style="color:inherit;">&larr; Travel tips</a></div>
+    <h1>CAR HIRE EXCESS INSURANCE: WHY I'D SAY NO AT THE DESK, AND WHAT TO BUY INSTEAD</h1>
+    <p class="lead" style="margin-top:18px; margin-bottom:0;">You've booked a cheap hire car for your summer holiday, you land, you get to the desk, and suddenly there's a hard sell for extra cover that costs more than the car itself. It's one of the most common things clients ask me about. Here's what the excess actually is, why the desk policy is usually the worst value way to cover it, the one situation where a cheap standalone policy won't help you, and how to protect yourself against damage charges you didn't cause.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>The short version</h2>
+    <img src="https://images.unsplash.com/photo-1643817126291-75abf36aac82?auto=format&fit=crop&w=1600&h=700&q=80" alt="Coastal road winding along the mountains in southern Spain" loading="lazy" style="border-radius:6px; margin-top:18px; margin-bottom:18px; width:100%; aspect-ratio:16/7; object-fit:cover;">
+    <div class="jake-card">
+      <p style="margin:0;"><b>Most hire cars come with basic damage cover, but you're still liable for an excess if the car is damaged or stolen.</b> MoneyHelper, the government backed money guidance service, says that excess is usually somewhere between &pound;200 and &pound;2,500.</p>
+      <p style="margin-top:14px; margin-bottom:0;">You can reduce it by buying the hire company's own excess waiver at the desk, or by buying a standalone excess insurance policy online before you go. Which? has found the desk option can cost many times more, and often covers less. The standalone route is usually the better deal, as long as you understand how it works.</p>
+    </div>
+    {jake_tip("Decide how you're covering the excess before you leave home, not at the desk. Once you're tired, the kids are hungry and there's a queue behind you, saying yes to whatever's offered is the easiest thing in the world.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>What the excess actually is</h2>
+    <img src="https://images.unsplash.com/photo-1786489785813-8057d678d91e?auto=format&fit=crop&w=1600&h=700&q=80" alt="A technician repairing the bodywork of a grey car in a workshop" loading="lazy" style="border-radius:6px; margin-top:18px; margin-bottom:18px; width:100%; aspect-ratio:16/7; object-fit:cover;">
+    <p style="margin-top:14px;">The price of most hire cars in Europe includes basic insurance, normally a collision damage waiver (CDW) and theft protection. That cover doesn't mean you pay nothing if something happens. It means your bill is capped at a set amount, the excess, and the hire company covers the rest.</p>
+    <p style="margin-top:14px;">So if the excess on your car is &pound;1,200 and someone scrapes the bumper in a supermarket car park, you could be charged for the repair up to that &pound;1,200. Hire companies usually hold that amount on your credit card when you collect the car, so you'll see it come off your available balance for the length of the rental.</p>
+    <p style="margin-top:14px;">The excess is what all the extra cover is about. There are two very different ways to deal with it.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    {ad_slot()}
+    <h2>Desk waiver vs standalone excess insurance</h2>
+    <img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?auto=format&fit=crop&w=1600&h=700&q=80" alt="Person holding a bank card while booking online on a laptop" loading="lazy" style="border-radius:6px; margin-top:18px; margin-bottom:18px; width:100%; aspect-ratio:16/7; object-fit:cover;">
+    <div class="weather-table-wrap" style="margin-top:22px;">
+      <table class="weather-table">
+        <thead>
+          <tr><th></th><th>Hire company's excess waiver</th><th>Standalone excess insurance</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Where you buy it</td><td>At the desk, or added when you book with the hire company</td><td>Online from a specialist insurer, before you travel</td></tr>
+          <tr><td>How it works</td><td>The hire company reduces your excess, often to zero</td><td>You pay the hire company's charge, then claim it back from your insurer</td></tr>
+          <tr><td>Deposit on your card</td><td>Usually lower, sometimes nothing</td><td>The full excess is normally still held on your credit card</td></tr>
+          <tr><td>Cost</td><td>Charged per day, and often the most expensive option</td><td>Usually far cheaper, with annual policies available if you hire more than once a year</td></tr>
+          <tr><td>Common gaps</td><td>Tyres, windscreen, underbody, keys and misfuelling can be left out</td><td>Varies by policy, and many include these, so check the wording</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">Source: MoneyHelper, Which? car hire research and CMA guidance on selling car rental, checked at time of writing. Policies differ, so always read the wording before you buy.</p>
+    <p style="margin-top:14px;">The price difference can be huge. In Which?'s research on hire cars in Malaga, a week of the hire company's own super collision damage waiver cost &pound;177, against &pound;38 for a standalone excess policy bought through a broker and just &pound;23 bought directly from an insurer. Overall, Which? found desk waivers costing up to &pound;199 when similar or better cover was available online for as little as &pound;16.</p>
+    <p style="margin-top:14px;">It wasn't just the price. Which? found some desk policies left out things like damage to the underside of the car, putting the wrong fuel in and lost keys, which are exactly the kind of mishaps that happen on holiday.</p>
+    {jake_tip("The trade off with standalone cover is that you pay the hire company first and claim it back afterwards. That means you need enough room on a credit card for the deposit, and you'll want to keep every bit of paperwork from the desk in case you need to claim.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>The one situation where cheap excess cover won't help</h2>
+    <img src="https://images.unsplash.com/photo-1783333794944-af5647541028?auto=format&fit=crop&w=1600&h=700&q=80" alt="Close up of a car tyre tread showing wear marks" loading="lazy" style="border-radius:6px; margin-top:18px; margin-bottom:18px; width:100%; aspect-ratio:16/7; object-fit:cover;">
+    <p style="margin-top:14px;">Standalone excess insurance only works if your rental comes with a collision damage waiver in the first place, because it pays back the excess on that waiver. If there's no waiver, there's no excess to cover.</p>
+    <p style="margin-top:14px;">This isn't just theory. In 2026 Which? reported that Sixt offers a \"no extra protection\" option where, if you don't add one of its protection packages, you could be liable for the full value of the car if it's damaged or stolen. The specialist insurers Which? spoke to said a standard excess policy wouldn't cover that kind of rental. Sixt says the liability is shown clearly during booking, and Which? raised it with the BVRLA, the UK rental trade body, which said it was looking into it.</p>
+    <p style="margin-top:14px;">The lesson works for any company: before you pay, check the booking actually includes a collision damage waiver and shows a maximum excess. If the price looks unusually cheap, that's the first thing I'd look at.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    {ad_slot()}
+    <h2>Protecting yourself from damage charges</h2>
+    <img src="https://images.unsplash.com/photo-1794412523171-cfa746e0e514?auto=format&fit=crop&w=1600&h=700&q=80" alt="Coastal view of the beach and apartment buildings in Malaga, Spain" loading="lazy" style="border-radius:6px; margin-top:18px; margin-bottom:18px; width:100%; aspect-ratio:16/7; object-fit:cover;">
+    <p style="margin-top:14px;">Insurance is only half of it. In Which?'s 2026 car hire survey, 46% of people who paid a damage charge said the damage was already there when they picked the car up. These are the habits that stop that happening to you.</p>
+    <p style="margin-top:14px;"><b>Film the car before you drive off.</b> Walk all the way round it slowly on video, including the wheels, the windscreen, the roof and the inside, and make sure the date and time are recorded. Point out every mark to the staff and get it added to the rental agreement.</p>
+    <p style="margin-top:14px;"><b>Do the same when you drop it off.</b> If you can, get a member of staff to check the car with you and sign to say there's no new damage. If the office is closed when you return it, your video is your evidence.</p>
+    <p style="margin-top:14px;"><b>Pick a full to full fuel policy.</b> You collect it full and return it full. Which? advises avoiding full to empty deals, where you pay the hire company's price for a tank and can't realistically return it empty. Keep your last fuel receipt and take a photo of the fuel gauge when you drop off.</p>
+    <p style="margin-top:14px;"><b>Ask for evidence of any charge.</b> The Competition and Markets Authority's guidance for hire companies says they should give you evidence of damage before charging you for it, so you can decide whether to challenge it. Ask for photos, the repair estimate and the invoice.</p>
+    {jake_tip("Use a credit card, not a debit card, for car hire. Many hire companies won't accept a debit card for the deposit anyway, and a credit card gives you extra options to dispute a charge through your card provider if it comes to that.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>If you're charged and you don't agree</h2>
+    <img src="https://images.unsplash.com/photo-1654263937079-f63a3ea4d48b?auto=format&fit=crop&w=1600&h=700&q=80" alt="A person holding a credit card in front of a payment machine" loading="lazy" style="border-radius:6px; margin-top:18px; margin-bottom:18px; width:100%; aspect-ratio:16/7; object-fit:cover;">
+    <p style="margin-top:14px;">Complain to the hire company first, in writing, with your photos and video. If you have standalone excess insurance and you've paid a charge you think is fair, claim it back from your insurer with the rental agreement, the damage report and proof of payment.</p>
+    <p style="margin-top:14px;">If you think the charge itself is wrong and the company won't budge, the European Car Rental Conciliation Service is free for customers and handles disputes about rentals from its member companies when you've hired in a different country from the one you live in. UK residents can use it. If the company isn't a member, or you booked through a broker, you can also ask your card provider about a chargeback.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Before you book</h2>
+    <img src="https://images.unsplash.com/photo-1789069440527-ca6e2e4e1a49?auto=format&fit=crop&w=1600&h=700&q=80" alt="Aerial view of the Cap de Formentor lighthouse on a rocky cliff in Mallorca" loading="lazy" style="border-radius:6px; margin-top:18px; margin-bottom:18px; width:100%; aspect-ratio:16/7; object-fit:cover;">
+    <p style="margin-top:14px;">Check what's included and how big the excess and deposit are, make sure there's a collision damage waiver, choose full to full fuel and free cancellation, and sort your excess cover before you fly. Have a read of my guide on <a href="international-driving-permit-idp-car-hire-explained.html">whether you need an International Driving Permit</a> too, and if you're heading to the mountains this winter, my guide to <a href="winter-tyres-snow-chains-rules-driving-alps.html">winter tyre and snow chain rules</a> covers what to ask the hire desk.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Quick answers</h2>
+    <div class="jake-card" style="margin-top:18px;">
+      <h3 style="font-size:16px;">What is car hire excess insurance?</h3>
+      <p>A standalone policy you buy before you travel. If your hire car is damaged or stolen, you pay the hire company's excess charge and then claim that money back from the insurer.</p>
+    </div>
+    <div class="jake-card" style="margin-top:14px;">
+      <h3 style="font-size:16px;">Should I buy the excess waiver at the car hire desk?</h3>
+      <p>It's usually the most expensive way to cover the excess. Which? has found desk waivers costing up to &pound;199 when similar or better cover was available online for as little as &pound;16.</p>
+    </div>
+    <div class="jake-card" style="margin-top:14px;">
+      <h3 style="font-size:16px;">Will the hire company still take a deposit if I have my own excess insurance?</h3>
+      <p>Usually yes. The full excess is normally held on your credit card for the rental, so make sure you have enough available credit.</p>
+    </div>
+    <div class="jake-card" style="margin-top:14px;">
+      <h3 style="font-size:16px;">Does standalone excess insurance cover every rental?</h3>
+      <p>No. It only pays back the excess on a collision damage waiver. If your rental has no waiver, for example Sixt's no extra protection option that Which? reported on, a standard excess policy won't cover it.</p>
+    </div>
+    <div class="jake-card" style="margin-top:14px;">
+      <h3 style="font-size:16px;">How do I avoid being charged for damage I didn't cause?</h3>
+      <p>Film the whole car at pick up and drop off, get existing marks added to the rental agreement, ask staff to sign off the car when you return it, and ask for evidence before paying any damage charge.</p>
+    </div>
+  </div>
+</section>
+
+<section class="theme-dark">
+  <div class="wrap" style="text-align:center;">
+    <h2>Planning a fly drive or a holiday with a hire car?</h2>
+    <p class="lead" style="max-width:56ch; margin:16px auto 28px;">Message me where you're heading and I'll help you put the whole trip together, from flights and hotels to the right car hire for the way you want to travel.</p>
+    <div class="btn-row" style="justify-content:center;">
+      <a class="btn btn-primary" href="book.html">How to Book with Jake</a>
+      <a class="btn btn-secondary" href="travel-tips.html">More travel tips</a>
+    </div>
+  </div>
+</section>
+
+::NEWSLETTER::
+"""
+carhireexcess_body = carhireexcess_body.replace("::NEWSLETTER::", newsletter_section())
+
+CARHIREEXCESS_SCHEMA = article_and_faq_schema(
+    "Car Hire Excess Insurance: Why I'd Say No at the Desk, and What to Buy Instead",
+    "What the car hire excess is, why the desk waiver is usually the worst value way to cover it, when standalone excess insurance won't help, and how to avoid damage charges you didn't cause.",
+    "car-hire-excess-insurance-explained.html",
+    "https://images.unsplash.com/photo-1643817126291-75abf36aac82?auto=format&fit=crop&w=800&h=500&q=80",
+    faqs=[
+        ("What is car hire excess insurance?", "A standalone policy you buy before you travel. If your hire car is damaged or stolen, you pay the hire company's excess charge and then claim that money back from the insurer."),
+        ("Should I buy the excess waiver at the car hire desk?", "It's usually the most expensive way to cover the excess. Which? has found desk waivers costing up to £199 when similar or better cover was available online for as little as £16."),
+        ("Will the hire company still take a deposit if I have my own excess insurance?", "Usually yes. The full excess is normally held on your credit card for the rental, so make sure you have enough available credit."),
+        ("Does standalone excess insurance cover every rental?", "No. It only pays back the excess on a collision damage waiver. If your rental has no waiver, for example Sixt's no extra protection option that Which? reported on, a standard excess policy won't cover it."),
+        ("How do I avoid being charged for damage I didn't cause?", "Film the whole car at pick up and drop off, get existing marks added to the rental agreement, ask staff to sign off the car when you return it, and ask for evidence before paying any damage charge."),
+    ]
+)
+
+with open(os.path.join(SITE, "car-hire-excess-insurance-explained.html"), "w", encoding="utf-8") as f:
+    f.write(page(
+        "Car Hire Excess Insurance Explained | Travel Agent Jake",
+        "What the car hire excess is, why the desk waiver is usually the worst value way to cover it, when standalone excess insurance won't help, and how to avoid damage charges you didn't cause.",
+        "travel-tips.html",
+        carhireexcess_body,
+        extra_schema=CARHIREEXCESS_SCHEMA,
+        canonical_path="car-hire-excess-insurance-explained.html"
+    ))
+print("car-hire-excess-insurance-explained.html written")
+
 # ---------------- sitemap.xml ----------------
 SITEMAP_PAGES = [
     ("", "1.0"),
@@ -30872,6 +31044,7 @@ SITEMAP_PAGES = [
     ("ghic-ehic-health-card-renew-what-it-covers.html", "0.7"),
     ("winter-tyres-snow-chains-rules-driving-alps.html", "0.7"),
     ("china-visa-free-uk-extended-2028.html", "0.7"),
+    ("car-hire-excess-insurance-explained.html", "0.7"),
     ("privacy-policy.html", "0.3"),
     ("booking-conditions.html", "0.3"),
     ("club-voyages-privacy-notice.html", "0.3"),
