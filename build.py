@@ -2404,6 +2404,12 @@ DESTINATION_POSTS = [
         "title": "Iceland",
         "excerpt": "Reykjavik, the Golden Circle, the South Coast and the northern lights: direct flights from the UK, weather by month, the hotels I can price up for you, three ways to combine it and what it actually costs.",
         "image": "https://images.unsplash.com/photo-1488415032361-b7e238421f1b?auto=format&fit=crop&w=1200&q=80",
+    },    {
+        "slug": "halkidiki.html",
+        "meta": "Halkidiki, Greece",
+        "title": "Halkidiki, Greece",
+        "excerpt": "Kassandra or Sithonia, direct flights to Thessaloniki, weather by month, the hotels I can price up for you from a family resort to a boutique hideaway, three ways to combine it and what it actually costs.",
+        "image": "https://images.unsplash.com/photo-1631260513009-d0d26b1371c4?auto=format&fit=crop&w=1200&q=80",
     },
 ]
 
@@ -29550,6 +29556,301 @@ print("iceland.html written")
 
 
 
+halkidiki_guide_body = f"""
+<section class="theme-dark" style="padding-bottom:36px;">
+  <div class="wrap">
+    <div class="eyebrow"><a href="destinations.html" style="color:inherit;">&larr; Destinations</a></div>
+    <h1>HALKIDIKI, GREECE</h1>
+    <p class="lead" style="margin-top:18px; margin-bottom:0;">Halkidiki is the three fingered peninsula just south east of Thessaloniki, and it has some of the clearest water and best sandy beaches in mainland Greece. Pine forests run right down to the sea, the resorts range from lively Kassandra to the quieter coves of Sithonia, and the flight is only around three and a half hours from the UK. It is also home to some of the best family and luxury hotels in Greece. Here is exactly how I put together a holiday to Halkidiki, the hotels I can price up for you, and what it actually costs.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>What Jake says about Halkidiki</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1631260513009-d0d26b1371c4?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Aerial view of the turquoise water and pine covered rocks at Kavourotrypes beach in Sithonia" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p>The key thing to understand about Halkidiki is that the three peninsulas, or legs, feel completely different. Kassandra, the western leg, is the closest to the airport and the busiest, with lively resorts such as Kallithea and Pefkochori, pretty Afitos on the cliffs and big resort hotels around Sani. Sithonia, the middle leg, is greener, wilder and more laid back, with pine fringed coves, fishing villages like Nikiti, Neos Marmaras and Sarti, and some of the most photographed beaches in Greece. The eastern leg is Mount Athos, a self governing monastic community that most visitors see from the water on a boat trip from Ouranoupoli.</p>
+    <p style="margin-top:14px;">I compare prices across the flights, hotels and transfers I have access to across the suppliers I work with, to find the best fit for your dates and budget, whether that is a family all inclusive in Kassandra, a boutique beach hotel in Sithonia, a spa break or Halkidiki combined with a couple of nights in Thessaloniki.</p>
+    {jake_tip("Pick your peninsula before you pick your hotel. If you want nightlife, a short transfer and plenty of restaurants on your doorstep, go for Kassandra. If you want quieter beaches, scenery and a slower pace, Sithonia is worth the extra half an hour or so in the transfer.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Trip length &amp; who it suits</h2>
+    <p style="margin-top:14px;">Seven nights is the classic Halkidiki holiday and gives you time to settle in, enjoy the beach and fit in a boat trip or two. Ten to fourteen nights works brilliantly for families, or for a twin centre splitting your time between Kassandra and Sithonia, or adding two or three nights in Thessaloniki at the start or end. Short breaks of three or four nights are possible, but with a transfer of an hour or more each way I usually suggest at least five nights.</p>
+    <p style="margin-top:14px;">It suits families, as the sea is generally calm and shallow on many beaches, couples, groups of friends who want a mix of beach and nightlife in Kassandra, and anyone who loves clear water and snorkelling. It is less suited to anyone who wants a wide choice of winter sun, as most hotels close from around November to April, or travellers who want to tour without a car, as public buses between the peninsulas are slow.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Getting there</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1688542860817-da028579b51f?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Aerial view of the Thessaloniki waterfront and the sea" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p>Halkidiki is served by Thessaloniki Airport (SKG), and the direct flight from the UK takes around three and a quarter to three and a half hours. Jet2 flies direct from a number of UK airports including Manchester, East Midlands and London Gatwick, and London Luton is being added for summer 2027. easyJet flies from Bristol and is adding a weekly London Luton service from May 2027, and Ryanair flies from London Stansted. Most routes run from around May to October, routes and frequencies change by season, so I check the schedule from your nearest airport when I quote.</p>
+    <p style="margin-top:14px;">From the airport, the transfer to the Kassandra resorts takes from around an hour to Sani and the north of the peninsula to around an hour and a half to Pefkochori and Paliouri further south. Nikiti and the top of Sithonia are around an hour and a quarter away, Neos Marmaras around an hour and a half, Sarti and the far south around two hours, and Ouranoupoli near Mount Athos around two hours. I can arrange a shared or private transfer straight to your hotel.</p>
+    {jake_tip("If you are staying in the south of Sithonia, it is well worth paying a little extra for a private transfer. Shared coaches drop off at several hotels on the way and can turn a two hour journey into a much longer one, which is hard work with tired children at the end of a travel day.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    {ad_slot()}
+    <h2>Weather by month</h2>
+    <p style="margin-top:14px;">Halkidiki has hot, dry summers and cool, wet winters. July and August are the hottest months, regularly reaching the low thirties, while spring and autumn bring comfortable highs in the twenties. Winters are much cooler than the Greek islands further south, with rain most likely between November and February.</p>
+    <div class="weather-table-wrap">
+      <table class="weather-table">
+        <thead>
+          <tr><th>Month</th><th>Average high</th><th>Rainfall</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>January</td><td>10&deg;C</td><td>75mm</td></tr>
+          <tr><td>February</td><td>11&deg;C</td><td>60mm</td></tr>
+          <tr><td>March</td><td>14&deg;C</td><td>55mm</td></tr>
+          <tr><td>April</td><td>18&deg;C</td><td>40mm</td></tr>
+          <tr><td>May</td><td>24&deg;C</td><td>40mm</td></tr>
+          <tr><td>June</td><td>29&deg;C</td><td>30mm</td></tr>
+          <tr><td>July</td><td>32&deg;C</td><td>25mm</td></tr>
+          <tr><td>August</td><td>31&deg;C</td><td>20mm</td></tr>
+          <tr><td>September</td><td>27&deg;C</td><td>40mm</td></tr>
+          <tr><td>October</td><td>21&deg;C</td><td>55mm</td></tr>
+          <tr><td>November</td><td>16&deg;C</td><td>70mm</td></tr>
+          <tr><td>December</td><td>12&deg;C</td><td>85mm</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">Approximate long term monthly averages for Halkidiki, compiled and rounded from published climate data. Actual conditions vary year to year, different sources and weather stations give noticeably different figures, and the inland hills are cooler than the coast.</p>
+    {jake_tip("The sea in Halkidiki is at its warmest in August and September, so September is my favourite month: the water is still lovely, the school holidays are over, and the daytime heat has dropped to a much more comfortable level.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Best time to visit</h2>
+    <p style="margin-top:14px;">For beach holidays, the season runs from May to October. June and September are my pick for most people, with hot sunshine, warm sea and fewer crowds than the peak weeks. July and August are the hottest and busiest months, when Greek families from Thessaloniki head to the coast too, so beaches and roads get much busier and prices are at their highest. May and October are lovely for walking, sightseeing and quieter beaches, although the sea is cooler and some smaller tavernas are not yet open, or have already closed. From November to April most resort hotels close, so it is not a winter sun destination.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Where to stay</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1627652162317-4210a5069d91?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Aerial view of a sandy beach and clear water on the Kassandra peninsula" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p>Six real, bookable picks, from a big family resort and an all inclusive in Kassandra to a thermal spa resort, a boutique hideaway and a huge resort in Sithonia, and a hotel looking out to Mount Athos.</p>
+    <div class="grid-2-eq equal-cards" style="margin-top:22px;">
+      <div class="jake-card">
+        <div class="accom-category">Best for families, Kassandra</div>
+        <img src="https://images.unsplash.com/photo-1627505135941-cd0f0e8d5c93?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Pine trees running down to clear blue water on the Kassandra coast" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">Sani Beach, Sani Resort</h3>
+        <p>One of five hotels within Sani Resort, set in a protected nature reserve on the Kassandra peninsula with several kilometres of Blue Flag beach. Family rooms are made up of two connecting doubles, the beachfront family suites come with their own garden and terrace, and the resort has a creche and kids' club, which I always suggest pre-booking in peak weeks. My pick for families who want a big, polished resort with lots to do. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best all inclusive, Gerakini</div>
+        <img src="https://images.unsplash.com/photo-1604601600542-c751186db4a3?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="A white edged swimming pool looking out over the sea" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">Ikos Olivia</h3>
+        <p>A luxury all inclusive on the coast at Gerakini, between the Kassandra and Sithonia peninsulas and around an hour from the airport. It has around 290 rooms and suites in the main building and in bungalows across the gardens, a choice of a la carte restaurants alongside a buffet, heated pools and a spa, with the food and drink a step up from a typical all inclusive. My pick for couples and families who want everything included without compromising on quality. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best for a spa break, Paliouri</div>
+        <img src="https://images.unsplash.com/photo-1532909825484-d59b5ced9ac0?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="A woman relaxing on a sun lounger by a pool overlooking the sea" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">Miraggio Thermal Spa Resort</h3>
+        <p>A large beachfront resort near Paliouri at the southern tip of Kassandra, with around 300 rooms and suites, several restaurants, outdoor pools and the Myrthia Thermal Spa, which has thermal pools and treatment rooms. Some suites have their own private pool, and access to the thermal facilities is included with the Miraggio Club rooms and suites. My pick for a relaxing couples' break in a quieter corner of Kassandra. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best boutique stay, Nikiti</div>
+        <img src="https://images.unsplash.com/photo-1566170545394-2264095c8522?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="A sandy beach and calm turquoise sea at Kalamitsi in Sithonia" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">The Danai</h3>
+        <p>A small, very special hotel of just over 50 suites and villas set on a hillside above its own beach near Nikiti, at the top of the Sithonia peninsula. Most of the accommodation is suites, some with private pools and gardens, and the villas have up to four bedrooms. It is a member of The Leading Hotels of the World and is listed in the Michelin Guide. My pick for a honeymoon or a big birthday where peace and privacy matter most. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best for golf and space, Neos Marmaras</div>
+        <img src="https://images.unsplash.com/photo-1650969888342-2dee40b1a755?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Rocks and clear blue water on the Sithonia coast" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">Porto Carras Meliton</h3>
+        <p>A large five star beachfront hotel within the Porto Carras Grand Resort near Neos Marmaras, a huge estate of forest, beaches and vineyards with an 18 hole golf course, a marina and a winery. Rooms look out over the sea, the marina or the golf course, and there are several restaurants, outdoor pools and a spa. My pick for families and couples who want plenty of space, lots of activities and easy boat trips from the marina. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best for Mount Athos views, Ouranoupoli</div>
+        <img src="https://images.unsplash.com/photo-1583418853741-6eb32f86309a?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Calm blue sea below green wooded hills" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">Eagles Palace</h3>
+        <p>A five star hotel of around 150 rooms, suites and bungalows on a Blue Flag beach a few kilometres from Ouranoupoli, the gateway to Mount Athos. Some sea front suites look across to Mount Athos and the island of Ammouliani, some bungalows have private pools, and there is a spa and a choice of restaurants. It usually closes from November to April. My pick for couples who want a quieter, classic hotel and a boat trip to Mount Athos right on the doorstep. I can price this one up for you.</p>
+      </div>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">Facilities and room details as published at the time of writing and based on previous seasons. Opening dates, inclusions and facilities can change by season. I always check current pricing, board basis and availability before booking.</p>
+  </div>
+</section>
+
+{SUPPLIER_SECTION}
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Getting around</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1650969835274-374b300a8210?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="A quiet road winding through the Halkidiki countryside" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p>If you plan to stay put at your resort, you do not need a car, as taxis and organised excursions with hotel pick up cover most days out. To explore properly, a hire car is the best option, especially in Sithonia, where the coast road loops around the whole peninsula past dozens of beaches. Greeks drive on the right, the main roads are good, and the coastal roads in Sithonia are winding but manageable. KTEL buses link the resorts with Thessaloniki, but services between the peninsulas are slow and infrequent. Small ferries run from Tripiti to the island of Ammouliani, and sightseeing boats leave from Ouranoupoli for Mount Athos.</p>
+    {jake_tip("Driving from Kassandra to the south of Sithonia takes much longer than it looks on the map, because you have to go back up and round the top of each peninsula. If you want to explore both legs properly, a twin centre with a few nights on each is far more relaxing than long day trips.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Multi centre: three ways to put Halkidiki together</h2>
+    <p style="margin-top:14px;">Halkidiki works brilliantly as a single beach holiday, but it is also easy to combine with Greece's second city or the wider region. Here are three ways I would put it together.</p>
+    <div class="grid-2-eq equal-cards" style="margin-top:22px;">
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1766261010715-f5c230be72f7?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="The White Tower on the Thessaloniki seafront under a clear sky" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">City &amp; beach: Thessaloniki &amp; Kassandra</h3>
+        <p>Around 7 to 10 nights: 2 or 3 nights in Thessaloniki for the waterfront, the White Tower, Roman and Byzantine sites and some of the best food in Greece, then around an hour's drive to a Kassandra resort for 5 to 7 nights on the beach. Because the airport is on the Halkidiki side of the city, it is an easy add on at either end.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1687956737469-7d3216f588f2?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Aerial view of a cove with clear blue water in Sithonia" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">Two peninsulas: Kassandra &amp; Sithonia</h3>
+        <p>Around 10 to 14 nights: 5 to 7 nights in Kassandra for the lively resorts, Afitos and the big beaches, then around an hour and a half's drive to Sithonia for 5 to 7 nights of quieter coves, boat trips from Neos Marmaras and the beaches around Sarti. It gives you two completely different holidays in one.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1654192914089-1f1c3077ee43?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="The Meteora monasteries perched on top of tall rock pillars" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">Monasteries &amp; beach: Meteora &amp; Sithonia</h3>
+        <p>Around 9 nights: 2 nights in Kalambaka to see the extraordinary Meteora monasteries on top of their rock pillars, around three hours' drive from Thessaloniki, then back east to Sithonia for 7 nights on the beach. It suits couples who like a bit of culture and do not mind a longer drive or a private transfer.</p>
+      </div>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">These are built as separate flights, hotel bookings and transfers combined into one trip rather than a single packaged product, message Jake and he'll put the whole itinerary and transfers together for you.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Things to do</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1602028501878-f6695ba4894e?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="A white sailing boat on a calm sea" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p>A few of the bookable tours and excursions worth having on your radar, from a sightseeing cruise along the coast of Mount Athos from Ouranoupoli to sailing trips around the islets and coves of Sithonia and a day trip into Thessaloniki with hotel transfers.</p>
+    <div style="margin-top:22px;">
+      <div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-GB" data-gyg-widget="activities" data-gyg-number-of-items="4" data-gyg-partner-id="EFDILG1" data-gyg-tour-ids="394805,63125,502492,419563"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/halkidiki-l507/">GetYourGuide</a></span></div>
+      <div class="btn-row" style="margin-top:18px;">
+        <a class="btn btn-secondary" href="https://www.getyourguide.com/halkidiki-l507/?partner_id=EFDILG1&amp;utm_medium=online_publisher" target="_blank" rel="sponsored noopener">See more things to do in Halkidiki &rarr;</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Places to visit</h2>
+    <div class="grid-2-eq equal-cards" style="margin-top:22px;">
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1631260513129-e090fe3a9a74?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Swimmers in the clear water between the rocks at Kavourotrypes beach" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">Kavourotrypes &amp; the Sithonia beaches</h3>
+        <p>On the east coast of Sithonia, Kavourotrypes is a string of tiny coves of white sand and smooth rocks with water so clear it looks unreal. Nearby, Sarti has a long sandy beach with views across to Mount Athos, and Kalamitsi and Portokali in the south are lovely too. Go early in July and August, as the small coves fill up quickly.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1556174831-67210e3bd8fc?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="A historic stone building beside the sea" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">Mount Athos &amp; Ouranoupoli</h3>
+        <p>Mount Athos is a UNESCO World Heritage Site and a self governing community of around 20 Orthodox monasteries, many of them over a thousand years old. Only men with a special permit can visit the peninsula itself, so most people see the monasteries from a sightseeing cruise from Ouranoupoli, which is open to everyone. Ouranoupoli itself has a Byzantine tower, a seafront promenade and boats to the island of Ammouliani.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1665252142538-d3515d9ef62e?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Old stone walls and trees with the White Tower of Thessaloniki behind" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">Thessaloniki</h3>
+        <p>Greece's second city is an easy day trip from Kassandra and well worth a night or two. Walk the seafront to the White Tower, explore the Rotunda and the Arch of Galerius, wander the old town of Ano Poli up to the city walls, and eat your way around the markets. It has a lively, young feel thanks to its big student population.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1568105579713-3d986c26c1f5?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Green trees beside the sea on the Halkidiki coast" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">Afitos &amp; the Kassandra coast</h3>
+        <p>Afitos is the prettiest village in Kassandra, with stone houses, a cliff top square and tavernas looking out over the gulf towards Sithonia. Further south you will find the busy resorts of Kallithea and Pefkochori, and the Petralona Cave near the top of the peninsula, where an ancient human skull was found, makes a good morning out if the weather turns.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Cost of living: what things actually cost</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1763647818263-62a9256f097c?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="A platter of grilled meats, fries, olives and pita bread" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p>Halkidiki is good value compared with the most popular Greek islands, particularly once you step away from the hotel bars and the busiest beach clubs. The currency is the euro. A gyros or souvlaki wrap makes a cheap and filling lunch, and family run tavernas in the villages are usually much cheaper than eating at your hotel. Prices below are shown in pounds, converted at a rate of around 1.15 euros to the pound, correct at the time of writing.</p>
+    <div class="weather-table-wrap">
+      <table class="weather-table">
+        <thead>
+          <tr><th>Item</th><th>Typical price</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Meal for one at an inexpensive restaurant</td><td>&pound;13 (about &euro;15)</td></tr>
+          <tr><td>Local beer, one pint in a bar</td><td>&pound;4.35 (about &euro;5)</td></tr>
+          <tr><td>Cappuccino</td><td>&pound;3.25 (about &euro;3.75)</td></tr>
+          <tr><td>Small bottle of water from a supermarket</td><td>&pound;0.45 (about &euro;0.50)</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">Source: crowd sourced cost of living averages for Thessaloniki and Greece, checked at time of writing. Beach bars, hotel restaurants and the busiest resorts in July and August run higher. Pound conversion is approximate and will move around.</p>
+    {jake_tip("Many of the best beaches in Halkidiki have beach bars where the sunbeds are free if you buy drinks or food, rather than paying a separate fee. Ask how it works before you sit down, as some of the smarter beach clubs charge a set price or a minimum spend instead.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Quick practical info</h2>
+    <p style="margin-top:14px;">The essentials, at a glance.</p>
+    <div class="weather-table-wrap" style="margin-top:22px;">
+      <table class="weather-table">
+        <tbody>
+          <tr><td>Currency</td><td>Euro (EUR). Cards, including contactless, are widely accepted in hotels, shops and most restaurants, but carry some cash for small tavernas, beach bars and kiosks. Check your card's foreign transaction fees before you go</td></tr>
+          <tr><td>Plug type</td><td>Type C and Type F (round two pin), at 230V. You will need a travel adapter, as UK plugs do not fit</td></tr>
+          <tr><td>Language</td><td>Greek, and English is widely spoken in the resorts</td></tr>
+          <tr><td>Flight time from the UK</td><td>Around three and a quarter to three and a half hours direct to Thessaloniki</td></tr>
+          <tr><td>Time difference</td><td>Greece is 2 hours ahead of the UK all year</td></tr>
+          <tr><td>Entry requirements</td><td>Greece is part of the Schengen area, so UK passport holders do not need a visa for stays of up to 90 days in any 180 day period. Your passport should be less than 10 years old on the day you enter and valid for at least 3 months beyond your planned departure from the Schengen area. Border checks now include fingerprint and photo registration under the EU's Entry/Exit System, and the EU's ETIAS travel authorisation is expected to become mandatory from 2027, not yet at the time of writing</td></tr>
+          <tr><td>Tourist tax</td><td>Greece charges a climate resilience fee per room, per night, paid at the hotel. From April to October it is &euro;2 for 1 and 2 star hotels, &euro;5 for 3 star, &euro;10 for 4 star and &euro;15 for 5 star, with lower rates from November to March</td></tr>
+          <tr><td>Health</td><td>Your UK GHIC covers state healthcare in Greece, but you still need proper travel insurance. Tap water is generally safe in the resorts, although many people prefer bottled. Check TravelHealthPro before you go</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">Requirements change from time to time, I always check the current rules with clients before they travel.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <p style="font-size:12px; opacity:0.6;">Photos: Dimitris Kiriakakis, Stefanos Keramaris, Ivan Nedelchev, Philip Jahn, Cosmic Timetraveler, Branko Besevic, Panagiotis Falcos, Nikola Johnny Mirkovic, Merve Sa&#287;lam, Shp&euml;tim Ujkani, erika m, Andreas Dechert, Josef Maxson, Reiseuhu and Christopher Chung via Unsplash.</p>
+  </div>
+</section>
+
+<section class="theme-dark">
+  <div class="wrap" style="text-align:center;">
+    {ad_slot()}
+    <h2>Fancy Halkidiki for yourself?</h2>
+    <p class="lead" style="max-width:56ch; margin:16px auto 28px;">I can build a trip around a family resort in Kassandra, a quiet cove in Sithonia or a couple of nights in Thessaloniki, with the flights, hotels and transfers all linked up around what you are after.</p>
+    <div class="btn-row" style="justify-content:center;">
+      <a class="btn btn-primary" href="book.html">How to Book with Jake</a>
+      <a class="btn btn-secondary" href="destinations.html">More destination guides</a>
+    </div>
+  </div>
+</section>
+
+::NEWSLETTER::
+"""
+halkidiki_guide_body = halkidiki_guide_body.replace("::NEWSLETTER::", newsletter_section())
+
+HALKIDIKI_GUIDE_SCHEMA = article_and_faq_schema(
+    "Halkidiki, Greece",
+    "Jake's honest guide to Halkidiki: direct flights from the UK to Thessaloniki, weather by month, Kassandra vs Sithonia, the hotels I can price up for you, three ways to combine it, real excursions and what it actually costs.",
+    "halkidiki.html",
+    "https://images.unsplash.com/photo-1631260513009-d0d26b1371c4?auto=format&fit=crop&w=1200&q=80",
+    faqs=[
+        ("Can you book a holiday to Halkidiki for me?", "Yes. I compare prices across the flights, hotels and transfers I have access to across the suppliers I work with, to find the best fit for your dates and budget, whether that is a family resort in Kassandra, a boutique hotel in Sithonia, or a twin centre with Thessaloniki."),
+        ("How long is the flight to Halkidiki from the UK?", "Direct flights from the UK to Thessaloniki, the airport for Halkidiki, take around three and a quarter to three and a half hours. The transfer to your hotel then takes from around an hour in north Kassandra to around two hours in south Sithonia or Ouranoupoli."),
+        ("Is Kassandra or Sithonia better?", "Kassandra is closer to the airport and busier, with lively resorts, nightlife and big family hotels. Sithonia is greener and quieter, with pine fringed coves, fishing villages and some of the clearest water in Greece. Families and groups often prefer Kassandra, while couples and anyone wanting a slower pace usually prefer Sithonia."),
+        ("When is the best time to visit Halkidiki?", "June and September are the best months for most people, with hot sunshine, a warm sea and fewer crowds. July and August are the hottest and busiest. Most resort hotels close from around November to April."),
+        ("Can women visit Mount Athos?", "No. Only men with a special permit can enter the Mount Athos peninsula. Everyone can see the monasteries from a sightseeing cruise from Ouranoupoli, which sails along the coast."),
+        ("Do I need a visa for Greece?", "No. Greece is part of the Schengen area, so UK passport holders can stay up to 90 days in any 180 day period without a visa. Your passport should be less than 10 years old and valid for at least 3 months after you leave. I always check the current requirements with clients before they travel."),
+    ]
+)
+with open(os.path.join(SITE, "halkidiki.html"), "w", encoding="utf-8") as f:
+    f.write(page(
+        "Halkidiki, Greece | Travel Agent Jake",
+        "Jake's honest guide to Halkidiki: direct flights from the UK to Thessaloniki, weather by month, Kassandra vs Sithonia, the hotels I can price up for you, three ways to combine it, real excursions and what it actually costs.",
+        "destinations.html",
+        halkidiki_guide_body,
+        extra_schema=HALKIDIKI_GUIDE_SCHEMA,
+        canonical_path="halkidiki.html"
+    ))
+print("halkidiki.html written")
+
+
+
+
 apd_body = f"""
 <section class="theme-dark" style="padding-bottom:36px;">
   <div class="wrap">
@@ -30526,6 +30827,7 @@ SITEMAP_PAGES = [
     ("vietnam.html", "0.6"),
     ("marrakech.html", "0.6"),
     ("iceland.html", "0.6"),
+    ("halkidiki.html", "0.6"),
     ("travel-tips.html", "0.7"),
     ("breeze-vs-airalo-esim.html", "0.6"),
     ("christmas-markets-budapest-vienna-prague.html", "0.6"),
