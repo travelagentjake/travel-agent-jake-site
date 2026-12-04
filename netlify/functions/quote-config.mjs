@@ -6,6 +6,7 @@
 // Stored in the Netlify Blobs store "quote-config", one blob per quote slug.
 import { getStore } from "@netlify/blobs";
 import { sanitizeAmendments } from "../lib/quote-amend.mjs";
+import { rpc } from "../lib/supa.mjs";
 
 const CORS = { "access-control-allow-origin": "*", "access-control-allow-methods": "GET, POST, OPTIONS", "access-control-allow-headers": "content-type, x-admin-key" };
 const out = (data, status = 200) => new Response(JSON.stringify(data), { status, headers: { ...CORS, "content-type": "application/json", "cache-control": "no-store" } });
@@ -23,21 +24,20 @@ export default async (req) => {
       const list = (await status.list().catch(() => ({ blobs: [] }))).blobs;
       const closed = [];
       await Promise.all(list.map(async (b) => { const r = await status.get(b.key, { type: "json" }).catch(() => null); if (r && r.status === "closed") closed.push(b.key); }));
+      const more = await rpc("taj_closed_quotes", {});
+      if (Array.isArray(more)) more.forEach((k) => { if (!closed.includes(k)) closed.push(k); });
       return out({ closed });
     }
     const slug = clean(sp.get("slug"), 40).toLowerCase();
     if (!okSlug(slug)) return out({ error: "Bad slug" }, 400);
     const a = await store.get(slug, { type: "json" }).catch(() => null);
     const stat = await status.get(slug, { type: "json" }).catch(() => null);
-    // the rooms the customer asked for (counts only, no names): the booking form groups the passengers into them
-    let party = null;
-    try {
-      const reg = await fetch("https://taj-quotes.pages.dev/quotes.json", { signal: AbortSignal.timeout(2500) }).then((r) => r.json());
-      const q = (reg.quotes || []).find((x) => x.slug === slug);
-      const enq = q && q.enquiryId ? await getStore({ name: "enquiries", consistency: "strong" }).get(q.enquiryId, { type: "json" }).catch(() => null) : null;
-      if (enq && Array.isArray(enq.rooms) && enq.rooms.length > 1) party = enq.rooms.slice(0, 8).map((r) => ({ adults: Math.min(20, Number(r.adults) || 0), children: Math.min(10, Number(r.children) || 0) }));
-    } catch {}
-    return out({ amendments: a || null, closed: !!(stat && stat.status === "closed"), party });
+    // closed flag and the rooms the customer asked for (counts only, no names) now come from the new admin database; the old blob is only a fallback
+    const st = await rpc("taj_quote_status", { p_slug: slug });
+    const party = st && typeof st === "object" ? st.party || null : null;
+    // Closed in either place counts: a few older quotes were closed in the old dashboard and are not in the new database.
+    const closedNow = !!(st && typeof st === "object" && st.closed) || !!(stat && stat.status === "closed");
+    return out({ amendments: a || null, closed: closedNow, party });
   }
 
   if (req.method !== "POST") return out({ error: "Method not allowed" }, 405);
