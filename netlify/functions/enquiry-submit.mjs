@@ -7,6 +7,7 @@ import { getStore } from "@netlify/blobs";
 import { json, esc, SITE, waLink, jakeEmail } from "../lib/pw.mjs";
 import { SENDER, brevo, loadLogo, pdfName, b64 } from "../lib/enquiry-lib.mjs";
 import { buildEnquiryPdf, roomText } from "../lib/enquiry-pdf.mjs";
+import { rpc, ADMIN } from "../lib/supa.mjs";
 
 // Holiday cover (Jake away): from the start of 15 November to the end of 19 November 2026
 // (UK is on GMT then, so UTC midnight is UK midnight). Outside this window nothing below
@@ -130,6 +131,8 @@ export default async (req) => {
 
   // Safety net copy (never fails the request).
   try { await getStore({ name: "enquiries", consistency: "strong" }).setJSON(q.id, q); } catch (e) { console.error("Blob save", e.message); }
+  // The new admin site (admin.travelagentjake.co.uk) is where enquiries live now. Never fails the request.
+  await rpc("taj_submit_enquiry", { p: q });
 
   const party = `${adults} adult${adults === 1 ? "" : "s"}` + (children ? `, ${children} child${children === 1 ? "" : "ren"} (ages ${ages.join(", ")})` : "");
   const agesText = ages.map((a, i) => `Child ${i + 1}: ${a}`).join(", ");
@@ -158,7 +161,7 @@ ${row(pre ? "What is your total budget for everyone?" : "Budget for the whole ho
 ${row(pre ? "Anything else I should know?" : "Anything else?", q.notes)}${row(pre ? "How did you find me?" : "How did you hear about me?", q.source)}
 ${row("Marketing opt in", q.marketing ? "Yes" : "No")}
 </table>
-${cover === "asap" ? "" : `<p style="margin:16px 0 0;">${btn(SITE + "/enquiries-admin.html", "Open enquiries dashboard")}</p>`}
+${cover === "asap" ? "" : `<p style="margin:16px 0 0;">${btn(ADMIN + "/#/enquiry/" + q.id, "Open enquiry")}</p>`}
 <p style="margin:10px 0 0;font-size:13px;color:#5b6478;">Hit reply to answer them directly by email. A printable copy of this enquiry is attached.</p>`);
 
   let pdfBytes = null;
