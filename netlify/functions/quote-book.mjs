@@ -6,6 +6,7 @@
 import { getStore } from "@netlify/blobs";
 import { brevo, SENDER } from "../lib/enquiry-lib.mjs";
 import { jakeEmail, emailShell, button, esc, SITE, randomId } from "../lib/pw.mjs";
+import { rpc, ADMIN } from "../lib/supa.mjs";
 
 const CORS = { "access-control-allow-origin": "*", "access-control-allow-methods": "POST, OPTIONS", "access-control-allow-headers": "content-type" };
 const json = (d, status = 200) => new Response(JSON.stringify(d), { status, headers: { ...CORS, "content-type": "application/json", "cache-control": "no-store" } });
@@ -50,12 +51,16 @@ export default async (req) => {
     payNow, payHow, dd, passengers: pax, address, postcode, mobile, email, departDate: clean(b.departDate, 10),
   };
 
+  // Keep a copy in the new admin site (it adds the note to the enquiry and flags it as wanting to book), and a safety copy here
+  await rpc("taj_submit_booking", { p: rec });
+  let enqId = "";
   // Keep a copy, and link it to the enquiry so the dashboard shows it
   try { await getStore({ name: "quote-bookings", consistency: "strong" }).setJSON(rec.id, rec); } catch (e) { console.error("save booking", e.message); }
   try {
     const reg = await fetch("https://taj-quotes.pages.dev/quotes.json?cb=" + Date.now(), { signal: AbortSignal.timeout(4000) }).then((r) => r.json());
     const q = (reg.quotes || []).find((x) => x.slug === slug);
     if (q && q.enquiryId) {
+      enqId = q.enquiryId;
       const es = getStore({ name: "enquiries", consistency: "strong" });
       const enq = await es.get(q.enquiryId, { type: "json" }).catch(() => null);
       if (enq) {
@@ -84,7 +89,7 @@ export default async (req) => {
 <table cellpadding="0" cellspacing="0" style="font-size:15px;">${row("Hotel", esc(rec.hotel))}${row("Total", gbp(rec.total) + (extras.length ? " with " + extras.length + " extra" + (extras.length > 1 ? "s" : "") : ""))}${row("Paying today", gbp(rec.payToday) + (payNow === "full" ? ", the full amount" : payNow === "other" ? ", the amount chosen (more than the deposit)" : ", the deposit") + " by " + payLabel)}${row("Balance", payNow === "full" ? "None" : dd ? "Monthly direct debit on the " + ordinal(dd.day) + (payNow === "other" ? ", balance " + gbp(Math.max(0, rec.total - rec.payToday)) : "") + (clean(b.ddPlan, 200) ? ". " + esc(clean(b.ddPlan, 200)) : "") : "No direct debit, due about 14 weeks before travel")}${rec.departDate ? row("Departs", nice(rec.departDate)) : ""}</table>
 <h3 style="margin:18px 0 4px;color:#004AAD;">Who is travelling (as on their passports)</h3>${paxTable}
 <p style="margin:16px 0 0;">Their address, contact details and the direct debit details are on the dashboard, under their enquiry.</p>
-<p style="margin:14px 0 0;">${button(SITE + "/enquiries-admin.html#booking=" + rec.id, "See the booking details", "#004AAD", "#fff")}</p>
+<p style="margin:14px 0 0;">${button(ADMIN + "/#/" + (enqId ? "enquiry/" + enqId : "enquiries"), "See the booking details", "#004AAD", "#fff")}</p>
 <p style="margin:18px 0 0;font-size:13px;color:#5b6478;">Booking reference ${rec.id}. Hit reply to email ${esc(lead.first)} directly.</p>`);
 
   const custHtml = emailShell(`<h2 style="margin:0 0 6px;color:#004AAD;">Thank you, ${esc(lead.first)}!</h2>
