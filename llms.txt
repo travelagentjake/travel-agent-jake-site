@@ -7,7 +7,7 @@
 - ABTA number: P8503
 - Based in the UK, serves customers UK-wide (online/social-media led, not tied to one branch)
 - Contact: enquiries@travelagentjake.co.uk, bookings@travelagentjake.co.uk, WhatsApp 07899 290262
-- Booking routes: holiday enquiry form, WhatsApp, or the "Price Match Challenge" (send Jake a like for like holiday quote before you book and he will try to beat it, or at worst match it; not applicable to On the Beach or loveholidays). See /book.html. Holiday enquiry form: /enquiry.html.
+- Booking routes: holiday enquiry form, WhatsApp, or the Jet2holidays discount site (search Jet2holidays packages and book them through Jake, /jet2holidays.html). See /book.html. Holiday enquiry form: /enquiry.html.
 - Social: instagram.com/travelagentjake, tiktok.com/@travelagentjake
 
 ## Pages

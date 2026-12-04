@@ -1243,8 +1243,8 @@ about_body = """
     <div class="numbered-list" style="margin-top:28px; max-width:70ch;">
       <div style="margin-bottom:22px;"><h3 style="font-size:17px; margin-bottom:6px;">Is Travel Agent Jake ABTA protected?</h3><p style="margin:0;">Yes. Travel Agent Jake is an ABTA member (ABTA No. P8503), and package holidays booked through Jake are financially protected, so your money is covered if something goes wrong.</p></div>
       <div style="margin-bottom:22px;"><h3 style="font-size:17px; margin-bottom:6px;">What kind of holidays does Travel Agent Jake book?</h3><p style="margin:0;">All sorts, from family holidays and all-inclusive breaks to ski trips, city stays and long-haul adventures. There's no single niche; if it's a holiday, Jake can price it up.</p></div>
-      <div style="margin-bottom:22px;"><h3 style="font-size:17px; margin-bottom:6px;">Does it cost more to book through a travel agent?</h3><p style="margin:0;">No. There are no booking fees, and prices sit alongside what you'd find yourself, and often better thanks to the Price Match Challenge.</p></div>
-      <div style="margin-bottom:0;"><h3 style="font-size:17px; margin-bottom:6px;">How do I book a holiday with Travel Agent Jake?</h3><p style="margin:0;">There are three easy ways to get started: the holiday enquiry form, WhatsApp, or the Price Match Challenge. See the "How to Book" page for details.</p></div>
+      <div style="margin-bottom:22px;"><h3 style="font-size:17px; margin-bottom:6px;">Does it cost more to book through a travel agent?</h3><p style="margin:0;">No. There are no booking fees, and prices sit alongside what you'd find yourself.</p></div>
+      <div style="margin-bottom:0;"><h3 style="font-size:17px; margin-bottom:6px;">How do I book a holiday with Travel Agent Jake?</h3><p style="margin:0;">There are three easy ways to get started: the holiday enquiry form, WhatsApp, or the Jet2holidays discount site. See the "How to Book" page for details.</p></div>
     </div>
   </div>
 </section>
@@ -1276,12 +1276,12 @@ ABOUT_FAQ_SCHEMA = """<script type="application/ld+json">
     {
       "@type": "Question",
       "name": "Does it cost more to book through a travel agent?",
-      "acceptedAnswer": {"@type": "Answer", "text": "No. There are no booking fees, and prices sit alongside what you would find yourself, and often better thanks to the Price Match Challenge."}
+      "acceptedAnswer": {"@type": "Answer", "text": "No. There are no booking fees, and prices sit alongside what you would find yourself."}
     },
     {
       "@type": "Question",
       "name": "How do I book a holiday with Travel Agent Jake?",
-      "acceptedAnswer": {"@type": "Answer", "text": "There are three ways to get started: the holiday enquiry form, WhatsApp, or the Price Match Challenge."}
+      "acceptedAnswer": {"@type": "Answer", "text": "There are three ways to get started: the holiday enquiry form, WhatsApp, or the Jet2holidays discount site."}
     }
   ]
 }
@@ -1333,28 +1333,16 @@ book_body = """
       </div>
 
       <div class="jake-card">
-        <h3>Price Match Challenge</h3>
-        <p>Found a holiday you're about to book? Send it over before you do and I'll see if I can beat the price. If I can't beat it, I'll match it, so there's nothing to lose by asking.</p>
-        <p class="fine">Like for like holidays only (same hotel, dates, flights, board basis and baggage). Doesn't apply to prices from On the Beach or loveholidays.</p>
-        <a class="btn btn-primary btn-block" href="https://wa.me/447899290262?text=Hi%20Jake%2C%20I%27d%20like%20to%20try%20the%20Price%20Match%20Challenge.%20Here%27s%20a%20screenshot%20of%20the%20holiday%20I%27ve%20found%3A" target="_blank" rel="noopener">Send me your screenshot</a>
+        <h3>Jet2holidays Discount Site</h3>
+        <p>Search Jet2holidays package prices yourself and book them through me. Same flights, same hotels and same ATOL protection as booking direct.</p>
+        <p class="fine">Live prices any time, day or night, with me looking after you from search to suitcase.</p>
+        <a class="btn btn-primary btn-block" href="jet2holidays.html">Search Jet2holidays</a>
       </div>
 
     </div>
   </div>
 </section>
 
-<section class="theme-light" style="padding-top:0;">
-  <div class="wrap">
-    <div class="jake-card" style="display:flex; flex-wrap:wrap; gap:18px; align-items:center; justify-content:space-between; border-color:var(--yellow); border-width:3px;">
-      <div style="flex:1 1 360px;">
-        <img src="images/logo-jet2holidays.png" alt="Jet2holidays" width="500" height="129" style="height:40px; width:auto; display:block; margin-bottom:10px;">
-        <h3 style="margin:0 0 6px;">Search packages and book through me</h3>
-        <p style="margin:0;">Same flights, same hotels and same ATOL protection as booking direct, with me looking after you from search to suitcase. Search prices yourself and book it through me.</p>
-      </div>
-      <a class="btn btn-primary" href="jet2holidays.html">Search Jet2holidays</a>
-    </div>
-  </div>
-</section>
 
 """
 
@@ -1363,7 +1351,7 @@ book_body = book_body + how_it_works_html(True)
 with open(os.path.join(SITE, "book.html"), "w", encoding="utf-8") as f:
     f.write(page(
         "How to Book with Jake | Travel Agent Jake",
-        "Three ways to book a holiday with Travel Agent Jake: the holiday enquiry form, WhatsApp, or the Price Match Challenge.",
+        "Three ways to book a holiday with Travel Agent Jake: the holiday enquiry form, WhatsApp, or the Jet2holidays discount site.",
         "book.html",
         book_body
     ))
@@ -31074,7 +31062,7 @@ LLMS_TXT = """# Travel Agent Jake
 - ABTA number: P8503
 - Based in the UK, serves customers UK-wide (online/social-media led, not tied to one branch)
 - Contact: enquiries@travelagentjake.co.uk, bookings@travelagentjake.co.uk, WhatsApp 07899 290262
-- Booking routes: holiday enquiry form, WhatsApp, or the "Price Match Challenge" (send Jake a like for like holiday quote before you book and he will try to beat it, or at worst match it; not applicable to On the Beach or loveholidays). See /book.html. Holiday enquiry form: /enquiry.html.
+- Booking routes: holiday enquiry form, WhatsApp, or the Jet2holidays discount site (search Jet2holidays packages and book them through Jake, /jet2holidays.html). See /book.html. Holiday enquiry form: /enquiry.html.
 - Social: instagram.com/travelagentjake, tiktok.com/@travelagentjake
 
 ## Pages
