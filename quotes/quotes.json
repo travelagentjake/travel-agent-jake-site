@@ -1614,10 +1614,11 @@
    "customer": "Charlie Ring",
    "enquiryId": "mx8z5qt8zmh6",
    "quoteRequestId": "req_mx8zpbwh",
-   "title": "Majorca family holiday, 3 options from Bristol with Jet2, 5 nights all inclusive for 1 adult and 2 children (10, 13), Mon 26 Jul 2027: Blau Punta Reina Family Resort, Cabot Pollensa Park and Spa, Iberostar Waves Club Cala Barca",
+   "title": "Majorca family holiday, 5 options from Bristol with Jet2, 5 nights all inclusive for 1 adult and 2 children (10, 13), Mon 26 Jul 2027 (17:10 out, 11:30 home): Blau Punta Reina, Cabot Pollensa Park, Gavimar La Mirada, Gavimar Cala Gran, Iberostar Cala Barca",
    "created": "2026-12-04",
    "departs": "2027-07-26",
-   "fromPrice": 2120
+   "fromPrice": 1790,
+   "updated": "2026-12-04"
   }
  ]
 }
