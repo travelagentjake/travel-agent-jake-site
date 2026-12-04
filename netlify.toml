@@ -19,3 +19,9 @@
   for = "/jake/*.vcf"
   [headers.values]
     Content-Type = "text/vcard; charset=utf-8"
+
+# TEST: hidden holiday chat assistant page. Not linked anywhere, not indexed.
+[[headers]]
+  for = "/holiday-chat-test/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
