@@ -1607,6 +1607,17 @@
    "departs": "2027-09-04",
    "fromPrice": 3246,
    "updated": "2026-12-04"
+  },
+  {
+   "slug": "charliemajorca",
+   "url": "https://quotes.travelagentjake.co.uk/charliemajorca",
+   "customer": "Charlie Ring",
+   "enquiryId": "mx8z5qt8zmh6",
+   "quoteRequestId": "req_mx8zpbwh",
+   "title": "Majorca family holiday, 3 options from Bristol with Jet2, 5 nights all inclusive for 1 adult and 2 children (10, 13), Mon 26 Jul 2027: Blau Punta Reina Family Resort, Cabot Pollensa Park and Spa, Iberostar Waves Club Cala Barca",
+   "created": "2026-12-04",
+   "departs": "2027-07-26",
+   "fromPrice": 2120
   }
  ]
 }
