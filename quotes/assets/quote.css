@@ -826,3 +826,9 @@ html.a11y-hc .btn-y,html.a11y-hc .btn{border:2px solid #000}
 
 /* ski quotes: snowboard package panel at the top of About */
 .skib{margin:0 0 18px}.skib h3{margin:0 0 10px}.skib .skil{margin:12px 0 8px;padding-left:18px}.skib .skil li{margin:4px 0}
+
+/* flight only and photo free option cards */
+.hotel.nopic .hotel-grid,.deck .hotel.nopic.pk .hotel-grid{grid-template-columns:1fr;min-height:0}
+.hotel.nopic .badge.nb{position:static;display:inline-block;margin:0 0 10px}
+.hotel.nopic .hb{max-width:none}
+.hero.nohero{background:#fff;padding-top:18px}.hero.nohero .hero-logo{position:relative;top:auto;left:auto;transform:none;margin:0 auto 18px;display:flex;justify-content:center}.hero.nohero .hero-logo::before{display:none}.hero.nohero .hero-logo img{height:64px}.hero.nohero .hero-card{margin-top:0}

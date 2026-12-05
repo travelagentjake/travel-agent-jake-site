@@ -1620,6 +1620,17 @@
    "departs": "2027-07-26",
    "fromPrice": 1790,
    "updated": "2026-12-04"
+  },
+  {
+   "slug": "stephengeneva",
+   "url": "https://quotes.travelagentjake.co.uk/stephengeneva",
+   "customer": "Stephen Payne",
+   "enquiryId": "qv8ldzk7b1dn",
+   "quoteRequestId": "req_mxacb1of",
+   "title": "Business class flights only, Heathrow to Geneva, 2 adults, Sat 13 to 20 or Sat 20 to 27 Feb 2027, KLM, Air France, BA and Swiss options",
+   "created": "2026-12-05",
+   "departs": "2027-02-13",
+   "fromPrice": 1033.1
   }
  ]
 }

@@ -27,6 +27,7 @@
      departDate (YYYY-MM-DD), depositTotal, partyCount   // used by the built in monthly payment calculator
      roomCount (optional, number of rooms; normally left out because the rooms come from the customer's enquiry. A hotel can also have its own roomCount when that option needs a different number of rooms)
      priceIntro, steps: [[title, text]], smallprint, prepared,
+     flightsOnly (true for a flight only quote: no photos, no About tab, flights shown open on each option card), colName/colArea (glance table headings), hotels[].roomIcon (emoji in place of the bed),
      hideCols (optional, ['transfer'] leaves the Transfer column off the comparison table), weatherIntro (optional), noWeather (true to leave the weather section off), fullPayment (true when the holiday is paid in full at booking)
    }
 */
@@ -237,7 +238,7 @@
     return out.slice(0, 8);
   }
   var h = '';
-  h += '<div class="hero"><img class="hero-img" src="' + esc(img(Q.heroImg, 2000)) + '" alt="' + esc(Q.heroAlt) + '"' + (Q.heroPos ? ' style="object-position:' + esc(Q.heroPos) + '"' : '') + '><div class="hero-logo"><img src="https://travelagentjake.co.uk/images/logo.png" alt="Travel Agent Jake"></div><div class="wrap"><div class="hero-card">'
+  h += '<div class="hero' + (Q.heroImg ? '' : ' nohero') + '">' + (Q.heroImg ? '<img class="hero-img" src="' + esc(img(Q.heroImg, 2000)) + '" alt="' + esc(Q.heroAlt) + '"' + (Q.heroPos ? ' style="object-position:' + esc(Q.heroPos) + '"' : '') + '>' : '') + '<div class="hero-logo"><img src="https://travelagentjake.co.uk/images/logo.png" alt="Travel Agent Jake"></div><div class="wrap"><div class="hero-card">'
     + '<span class="tag">' + esc(Q.tag || 'YOUR PERSONAL QUOTE') + '</span><h1>' + esc(Q.title) + '</h1><div class="sub">' + esc(Q.subtitle) + '</div>'
     + '<p class="lead">' + esc(Q.intro) + '</p><div class="facts">'
     + (Q.facts || []).map(function (f) { return '<div class="fact"><small>' + esc(f[0]) + '</small><b>' + esc(f[1]) + '</b></div>'; }).join('')
@@ -260,7 +261,7 @@
       + (hideRating ? '' : '<button class="chipbtn" type="button" data-sort="rating" aria-pressed="false">Top rated</button>')
       + (hideTransfer ? '' : '<button class="chipbtn" type="button" data-sort="transfer" aria-pressed="false">Shortest transfer</button>')
       + (anySlides ? '<button class="chipbtn" type="button" id="slidesOnly" aria-pressed="false">Slides only</button>' : '')
-      + '</div><div class="tablebox"><table><thead><tr><th>Hotel</th><th>Resort</th>' + (hideRating ? '' : '<th>Tripadvisor</th>') + (hideTransfer ? '' : '<th>Transfer</th>') + (anySlides ? '<th>Slides</th>' : '') + '<th class="n">Total for ' + esc(party.replace(/^all /, '')) + '</th><th class="n">Per person</th></tr></thead><tbody id="ctable"></tbody></table></div><div class="cmob" id="cmob"></div>' + (Q.touristTax && Q.touristTax.amount ? '<p class="taxnote">' + esc('Prices do not include tourist tax of about ' + gbp(Q.touristTax.amount) + ', paid locally at the hotel.') + '</p>' : '') + '</div></section>';
+      + '</div><div class="tablebox"><table><thead><tr><th>' + esc(Q.colName || 'Hotel') + '</th><th>' + esc(Q.colArea || 'Resort') + '</th>' + (hideRating ? '' : '<th>Tripadvisor</th>') + (hideTransfer ? '' : '<th>Transfer</th>') + (anySlides ? '<th>Slides</th>' : '') + '<th class="n">Total for ' + esc(party.replace(/^all /, '')) + '</th><th class="n">Per person</th></tr></thead><tbody id="ctable"></tbody></table></div><div class="cmob" id="cmob"></div>' + (Q.touristTax && Q.touristTax.amount ? '<p class="taxnote">' + esc('Prices do not include tourist tax of about ' + gbp(Q.touristTax.amount) + ', paid locally at the hotel.') + '</p>' : '') + '</div></section>';
   }
   if (hotels.length) {
     h += '<section id="hotels" class="alt"><div class="wrap"><h2 class="h2">' + esc(Q.hotelsTitle || (multi ? 'The hotels' : 'Your hotel')) + '</h2>'
@@ -801,15 +802,16 @@
     el.innerHTML = ordered().map(function (x, oi) {
       var base = x.variantOf ? hotel(x.variantOf) : null, pics = (x.imgs && x.imgs.length) ? x.imgs : (base && base.imgs) || [], hid = (x.imgs && x.imgs.length) ? x.id : (base ? base.id : x.id);
       var slides = pics.map(function (u, i) { return '<img loading="' + (i ? 'lazy' : 'eager') + '" src="' + esc(img(u, 1000)) + '" srcset="' + esc(img(u, 700)) + ' 700w, ' + esc(img(u, 1000)) + ' 1000w, ' + esc(img(u, 1400)) + ' 1400w" sizes="(max-width:900px) 100vw, 600px" alt="' + esc(x.name) + ' photo ' + (i + 1) + '" data-h="' + esc(hid) + '" data-i="' + i + '">'; }).join('');
-      return '<article class="hotel' + (x.variantOf ? ' variant' : '') + (x.package ? ' pk' : '') + '" id="h-' + esc(x.id) + '"><div class="hotel-grid"><div class="slider"><div class="track">' + slides + '</div>'
+      var noPic = !pics.length;
+      return '<article class="hotel' + (x.variantOf ? ' variant' : '') + (x.package ? ' pk' : '') + (noPic ? ' nopic' : '') + (Q.flightsOnly && x.package ? ' xpkg' : '') + '" id="h-' + esc(x.id) + '"><div class="hotel-grid">' + (noPic ? '' : '<div class="slider"><div class="track">' + slides + '</div>'
         + (x.badge ? '<span class="badge">' + esc(x.badge) + '</span>' : '')
         + '<button class="arr l" type="button" aria-label="Previous photo" data-dir="-1">&#8249;</button><button class="arr r" type="button" aria-label="Next photo" data-dir="1">&#8250;</button>'
-        + '<button class="zoom" type="button" data-zoom="' + esc(x.id) + '">View full screen</button><span class="count">1 / ' + (x.imgs || []).length + '</span></div>'
-        + '<div class="hb">' + (x.package && multi ? '<div class="optl">' + esc(x.optionLabel || ('Option ' + (x.match || oi + 1))) + '</div>' + (x.variantOf && x.badge ? '<div class="vbadge">' + esc(x.badge) + '</div>' : '') : '') + '<div class="area">' + esc(x.area) + (x.country ? ', ' + esc(x.country) : '') + '</div><h3>' + esc(x.name) + '</h3>'
+        + '<button class="zoom" type="button" data-zoom="' + esc(x.id) + '">View full screen</button><span class="count">1 / ' + (x.imgs || []).length + '</span></div>')
+        + '<div class="hb">' + (noPic && x.badge ? '<span class="badge nb">' + esc(x.badge) + '</span>' : '') + (x.package && multi ? '<div class="optl">' + esc(x.optionLabel || ('Option ' + (x.match || oi + 1))) + '</div>' + (x.variantOf && x.badge ? '<div class="vbadge">' + esc(x.badge) + '</div>' : '') : '') + '<div class="area">' + esc(x.area) + (x.country ? ', ' + esc(x.country) : '') + '</div><h3>' + esc(x.name) + '</h3>'
         /* the room type sits right under the hotel name on every card (clients asked for it): roomShort if given, else rooms, plus the board */
-        + ((x.roomShort || x.rooms) ? '<div class="rtype"><span class="rti" aria-hidden="true">\ud83d\udecf\ufe0f</span><span>' + esc(x.roomShort || x.rooms) + (x.board ? '<em>' + esc(String(x.board).charAt(0).toUpperCase() + String(x.board).slice(1)) + '</em>' : '') + '</span></div>' : '')
+        + ((x.roomShort || x.rooms) ? '<div class="rtype"><span class="rti" aria-hidden="true">' + (x.roomIcon || '\ud83d\udecf\ufe0f') + '</span><span>' + esc(x.roomShort || x.rooms) + (x.board ? '<em>' + esc(String(x.board).charAt(0).toUpperCase() + String(x.board).slice(1)) + '</em>' : '') + '</span></div>' : '')
         + (x.rating ? '<div class="rating">' + dots(x.rating) + '<span><b>' + x.rating.toFixed(1) + '</b> on Tripadvisor' + (x.reviews ? ', ' + esc(x.reviews) + ' reviews' : '') + '</span></div>' : '')
-        + '<p class="why">' + esc(x.why) + '</p>' + ((x.story || (base && base.story)) ? '<p class="story">' + esc(x.story || base.story) + '</p>' : '') + (x.package ? '<button class="mbtn" type="button" data-tog="more" aria-expanded="false"><span class="m1">About the resort</span><span class="m2">About the resort</span></button>' : '')
+        + '<p class="why">' + esc(x.why) + '</p>' + ((x.story || (base && base.story)) ? '<p class="story">' + esc(x.story || base.story) + '</p>' : '') + (x.package && !Q.flightsOnly ? '<button class="mbtn" type="button" data-tog="more" aria-expanded="false"><span class="m1">About the resort</span><span class="m2">About the resort</span></button>' : '')
         + '<div class="feat">' + (x.feats || []).map(function (f) { return '<span>' + esc(f) + '</span>'; }).join('') + (x.transfer ? '<span>Transfer ' + mins(x.transfer) + '</span>' : '') + '</div>'
         + (x.rooms ? '<p class="rooms"><b>Your rooms:</b> ' + esc(x.rooms) + (x.board ? ', ' + esc(x.board) : '') + '</p>' : '')
         + '<div class="price"><div><small>TOTAL FOR ' + esc(party.toUpperCase()) + '</small><div class="big">' + gbp(x.total) + '</div></div><div class="r">' + (x.pp ? gbp(x.pp) + (x.free ? ' per paying person<br><span class="freec">' + x.free + ' free child place' + (Number(x.free) === 1 ? '' : 's') + ' included</span><br>' : ' per person<br>') : '') + (zeroOK ? '\u00a30 deposit with a monthly direct debit, or ' + gbp(Number(x.depositAmt != null ? x.depositAmt : Q.depositTotal || 0)) + ' deposit' : esc(x.deposit || '')) + (function () { if (!Q.departDate) return ''; var mp = ddPlan(Math.max(0, x.total - depOf(x)), dOf(x), 1); return (ddOK && mp.ok) ? '<br><a href="#calc" class="monthly">then about ' + money(mp.each) + ' a month</a>' : ''; })() + '</div>' + (taxText(x) ? '<p class="tax">' + esc(taxText(x)) + '</p>' : '') + '</div>'
@@ -1063,7 +1065,7 @@
     document.body.appendChild(bar);
     var tabs = document.createElement('div'); tabs.className = 'dtabs'; tabs.id = 'dTabs';
     var anyCruise = hotels.some(function (h) { return h.cruise; });
-    var TABS = [['stay', 'Package', hotelOnlyAll ? 'Package: stay and tickets' : 'Package: stay and flights'], ['about', 'About', 'About this holiday'], ['extras', 'Extras', 'Extras'], ['more', 'More', 'More info'], ['pay', 'Price', 'Price and payments']];
+    var TABS = [['stay', Q.flightsOnly ? 'Flights' : 'Package', Q.flightsOnly ? 'Your flights' : hotelOnlyAll ? 'Package: stay and tickets' : 'Package: stay and flights'], ['about', 'About', 'About this holiday'], ['extras', 'Extras', 'Extras'], ['more', 'More', 'More info'], ['pay', 'Price', 'Price and payments']];
     if (anyCruise) TABS.splice(1, 0, ['cruise', 'Itinerary', 'Your cruise and stay, day by day']);
     var anySki = hotels.some(function (h) { return h.ski; });
     if (anySki) TABS.splice(1, 0, ['ski', 'Ski', 'Your skiing: lift pass, hire and the ski area']);
@@ -1075,7 +1077,7 @@
     var prog = document.createElement('div'); prog.className = 'dprog'; prog.id = 'dProg'; bar.insertBefore(prog, bar.firstChild);
     /* about the resort panel: the hotel's own write up, resort information and things to do */
     var about = document.createElement('div'); about.id = 'aboutR'; about.className = 'aboutr';
-    var todo = document.getElementById('weather') || document.getElementById('todo'); if (todo) todo.parentNode.insertBefore(about, todo);
+    var todo = document.getElementById('weather') || document.getElementById('todo'); if (todo) todo.parentNode.insertBefore(about, todo); else hs.parentNode.insertBefore(about, hs.nextSibling);
     var areaG = document.createElement('div'); areaG.id = 'areaG'; areaG.className = 'areag';
     var cg = document.querySelector('.custom .ag'), cgs = cg ? cg.closest('section') : null;
     if (cgs) { cgs.classList.add('areag'); areaG = cgs; }
@@ -1322,7 +1324,7 @@
         /* custom sections can belong to some options only (sections[].hotels): show them only on those options */
         Array.prototype.forEach.call(document.querySelectorAll('#app > section[data-hotels]'), function (sx) { sx.hidden = (' ' + sx.getAttribute('data-hotels') + ' ').indexOf(' ' + x.id + ' ') < 0; });
         var moreNow = hasMore && Array.prototype.some.call(document.querySelectorAll('.xsec'), function (s) { return !s.hidden; });
-        var avail = { stay: true, cruise: !!x.cruise, ski: !!x.ski, about: true, extras: has('extras'), more: moreNow, pay: true };
+        var avail = { stay: true, cruise: !!x.cruise, ski: !!x.ski, about: !Q.flightsOnly, extras: has('extras'), more: moreNow, pay: true };
         if (skiP) Array.prototype.forEach.call(skiP.children, function (sk) { sk.hidden = sk.getAttribute('data-sk') !== x.id; });
         if (cruiseP) Array.prototype.forEach.call(cruiseP.children, function (cz) { cz.hidden = cz.getAttribute('data-cz') !== x.id; });
         Array.prototype.forEach.call(document.querySelectorAll('#todo .areacard[data-hotels]'), function (c) { c.hidden = (' ' + c.getAttribute('data-hotels') + ' ').indexOf(' ' + x.id + ' ') < 0; });
