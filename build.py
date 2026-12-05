@@ -2409,6 +2409,13 @@ DESTINATION_POSTS = [
         "excerpt": "Kassandra or Sithonia, direct flights to Thessaloniki, weather by month, the hotels I can price up for you from a family resort to a boutique hideaway, three ways to combine it and what it actually costs.",
         "image": "https://images.unsplash.com/photo-1631260513009-d0d26b1371c4?auto=format&fit=crop&w=1200&q=80",
     },
+    {
+        "slug": "lake-garda.html",
+        "meta": "Lake Garda, Italy",
+        "title": "Lake Garda, Italy",
+        "excerpt": "Sirmione, Malcesine, Riva del Garda and Limone: direct flights to Verona, weather by month, north vs south of the lake, the hotels I can price up for you, three ways to combine it with Verona, Venice or Lake Como and what it actually costs.",
+        "image": "https://images.unsplash.com/photo-1780592446421-e6abf5f21ec8?auto=format&fit=crop&w=1200&q=80",
+    },
 ]
 
 def destination_card(post):
@@ -29856,6 +29863,302 @@ print("halkidiki.html written")
 
 
 
+lake_garda_guide_body = f"""
+<section class="theme-dark" style="padding-bottom:36px;">
+  <div class="wrap">
+    <div class="eyebrow"><a href="destinations.html" style="color:inherit;">&larr; Destinations</a></div>
+    <h1>LAKE GARDA, ITALY</h1>
+    <p class="lead" style="margin-top:18px; margin-bottom:0;">Lake Garda is Italy's largest lake, stretching from the flat, vineyard covered south up into a dramatic fjord like north where the mountains drop straight into the water. Pretty harbour towns, lemon groves, Roman ruins, castles and some brilliant family hotels sit around its shores, Verona is on the doorstep and the flight from the UK is only around two hours. Here is exactly how I put together a holiday to Lake Garda, the hotels I can price up for you, and what it actually costs.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>What Jake says about Lake Garda</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1780592446421-e6abf5f21ec8?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="A yacht sailing past the colourful harbour of Riva del Garda with mountains behind" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p>The key thing to understand about Lake Garda is that the north and south feel like two different holidays. The southern shore, around Sirmione, Desenzano, Peschiera and Bardolino, is wide and open, closest to Verona Airport and the theme parks, with the lake looking almost like the sea. The north, around Riva del Garda, Malcesine, Limone and Torbole, is narrow and mountainous, with cliffs, cable cars, hiking, cycling and some of the best windsurfing and sailing in Europe. The west shore around Gardone Riviera and Gargnano is quieter and more elegant, with grand old hotels and villas.</p>
+    <p style="margin-top:14px;">I compare prices across the flights, hotels and transfers I have access to across the suppliers I work with, to find the best fit for your dates and budget, whether that is a family hotel with pools near the theme parks, a spa hotel above the lake, a lakefront room in Malcesine or Lake Garda combined with Verona, Venice or Lake Como.</p>
+    {jake_tip("Choose your end of the lake before you choose your hotel. If you want a short transfer, easy days out to Verona and flat lakeside walks, stay in the south or on the south east shore. If you want mountain scenery, cable cars and a more active holiday, the north is worth the extra time in the transfer.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Trip length &amp; who it suits</h2>
+    <p style="margin-top:14px;">Seven nights is the classic Lake Garda holiday and gives you time to relax by the pool, take the ferries between the towns and fit in a day in Verona. Ten to fourteen nights works well for families, or for a twin centre splitting your time between the south and the north of the lake, or adding a few nights in Verona, Venice or on Lake Como. Short breaks of three or four nights work well too, especially in the south, where the transfer from Verona Airport is under an hour.</p>
+    <p style="margin-top:14px;">It suits couples, families, walkers and cyclists, food and wine lovers, and anyone who wants a summer holiday with culture and scenery rather than a pure beach break. It is less suited to anyone who wants sandy beaches and warm sea, as the lake beaches are mostly pebbles or grass and the water is cooler than the Mediterranean, or anyone after winter sun, as many hotels close from around November to March.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Getting there</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1661098853997-6f76a4a0870d?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Looking south down the northern end of Lake Garda from the mountains above Riva del Garda" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p>The main airport for Lake Garda is Verona Airport (VRN), and the direct flight from the UK takes around two hours. Jet2, easyJet, British Airways and Ryanair fly direct from a number of UK airports including London Gatwick, London Stansted and Manchester, and Jet2 is adding a weekly Bournemouth service for summer 2027. Milan Bergamo (BGY) is another option, especially for the west shore. Routes and frequencies change by season, so I check the schedule from your nearest airport when I quote.</p>
+    <p style="margin-top:14px;">From Verona Airport, the transfer to Sirmione, Peschiera and Bardolino takes around 30 to 45 minutes. Garda and Lazise on the east shore are around 45 minutes away, Malcesine and Riva del Garda around an hour and a quarter to an hour and a half, and Limone and Gargnano on the west shore around an hour and a half. I can arrange a shared or private transfer straight to your hotel.</p>
+    {jake_tip("If you are staying in the north of the lake, a private transfer is well worth the extra cost. Summer traffic on the lakeside roads can be slow, and shared coaches stop at several hotels on the way, which can add a lot of time at the end of a travel day.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    {ad_slot()}
+    <h2>Weather by month</h2>
+    <p style="margin-top:14px;">Lake Garda has a surprisingly mild climate for northern Italy, as the lake keeps temperatures gentle and lets olive and lemon trees grow. Summers are warm to hot, with July and August regularly reaching the high twenties or low thirties, while spring and autumn are pleasantly warm. Rain is spread through the year, often falling in short afternoon thunderstorms in summer, and winters are cool and quiet.</p>
+    <div class="weather-table-wrap">
+      <table class="weather-table">
+        <thead>
+          <tr><th>Month</th><th>Average high</th><th>Rainfall</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>January</td><td>7&deg;C</td><td>50mm</td></tr>
+          <tr><td>February</td><td>9&deg;C</td><td>50mm</td></tr>
+          <tr><td>March</td><td>14&deg;C</td><td>60mm</td></tr>
+          <tr><td>April</td><td>18&deg;C</td><td>80mm</td></tr>
+          <tr><td>May</td><td>22&deg;C</td><td>95mm</td></tr>
+          <tr><td>June</td><td>26&deg;C</td><td>90mm</td></tr>
+          <tr><td>July</td><td>29&deg;C</td><td>70mm</td></tr>
+          <tr><td>August</td><td>28&deg;C</td><td>85mm</td></tr>
+          <tr><td>September</td><td>24&deg;C</td><td>85mm</td></tr>
+          <tr><td>October</td><td>18&deg;C</td><td>95mm</td></tr>
+          <tr><td>November</td><td>12&deg;C</td><td>95mm</td></tr>
+          <tr><td>December</td><td>7&deg;C</td><td>60mm</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">Approximate long term monthly averages for Lake Garda, compiled and rounded from published climate data. Actual conditions vary year to year, different sources and weather stations give noticeably different figures, and the mountainous north is often a little cooler and wetter than the south.</p>
+    {jake_tip("The lake is at its warmest for swimming from July to early September, so early September is my favourite time to go: the water is still lovely, the school holidays are over, the towns are calmer and the grape harvest is starting in the vineyards around Bardolino.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Best time to visit</h2>
+    <p style="margin-top:14px;">The main season runs from Easter to October. May, June and September are my pick for most people, with warm sunshine, long evenings and fewer crowds than the peak weeks. July and August are the hottest and busiest months, when Italian and German families arrive in big numbers, so the towns, ferries and roads get much busier and prices are at their highest. April and October are lovely for walking, cycling and sightseeing, although the lake is too cool for most people to swim. From November to March many hotels, ferries and cable cars close or run a reduced service, although Verona and the bigger towns stay open and the Christmas markets are a nice reason to visit.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Where to stay</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1581890868865-e6aaec2717f9?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="View from above over green trees down to the blue water of Lake Garda" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p>Six real, bookable picks, from a destination spa hotel and a grand old lakeside hotel on the west shore to a big family resort in Riva del Garda, a family spa hotel in Bardolino, a thermal spa hotel in Sirmione and an adults only hotel in Malcesine.</p>
+    <div class="grid-2-eq equal-cards" style="margin-top:22px;">
+      <div class="jake-card">
+        <div class="accom-category">Best for a spa break, Gargnano</div>
+        <img src="https://images.unsplash.com/photo-1786835854166-5a1c7af8c066?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="An infinity pool looking out over a lake towards snow capped mountains" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">Lefay Resort &amp; Spa Lago di Garda</h3>
+        <p>A five star resort set high on the hillside above Gargnano on the quieter west shore, with sweeping views across the lake. All of its accommodation is suites, starting at around 50 square metres, and the spa covers more than 4,000 square metres with indoor and outdoor pools, saunas and treatment rooms. It is listed in the Michelin Guide. My pick for couples who want a proper wellness break with peace, space and a view. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best classic lakeside hotel, Gardone Riviera</div>
+        <img src="https://images.unsplash.com/photo-1594720714877-26b3506bc184?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Green trees beside the calm blue water of Lake Garda on a spring day" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">Grand Hotel Fasano</h3>
+        <p>A five star hotel right on the water at Gardone Riviera, made up of the main building and the 19th century Villa Principe, with around 80 rooms and suites, many with lake views and balconies. It sits in a park of around 12,000 square metres with a swimming pool, a private lakeside area and a restaurant terrace over the water. My pick for a romantic, old school Italian lakes stay. Ask for a lake view room, as the rooms facing inland look towards a busy road. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best for families, Riva del Garda</div>
+        <img src="https://images.unsplash.com/photo-1760519142992-972ab6cf3f66?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Colourful buildings and boats around a lakeside harbour with mountains behind" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">Du Lac et Du Parc Grand Resort</h3>
+        <p>A large resort in landscaped gardens of around seven hectares on the edge of Riva del Garda, with a short walk to the lakeside beach and promenade. It has outdoor pools including a children's pool, an indoor pool, a spa and a kids' club, and alongside the hotel rooms there are bungalows in the gardens that work brilliantly for families. My pick for families who want the mountains of the north with plenty of space and facilities. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best family spa hotel, Bardolino</div>
+        <img src="https://images.unsplash.com/photo-1780937022926-75e1bc7803f7?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Swimming pools and a marina with mountains behind under a cloudy sky" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">Aqualux Hotel Spa Suite &amp; Terme</h3>
+        <p>A modern four star hotel of around 125 rooms and suites in Bardolino on the south east shore, well known for its water: there are several indoor and outdoor pools, including pools for children, and a thermal spa. Family suites are available, and Verona, the theme parks and the wineries of Bardolino and Valpolicella are all close by. My pick for families and couples who want pools and spa facilities without the long transfer. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best for Sirmione, thermal spa</div>
+        <img src="https://images.unsplash.com/photo-1535065050-93491d71721f?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="The castle and old houses of Sirmione beside the lake" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">Grand Hotel Terme Sirmione</h3>
+        <p>A five star hotel of around 55 rooms and suites at the entrance to Sirmione's old town, right on the lake, with most rooms looking out over the water. Its spa uses Sirmione's own thermal spring water and has thermal pools, saunas and steam rooms, and the public Aquaria thermal spa is a few minutes' walk away. Staying here means you can enjoy the old town in the evening once the day trippers have gone. My pick for couples and a relaxing short break. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best adults only, Malcesine</div>
+        <img src="https://images.unsplash.com/photo-1640590758312-c22cb191fae4?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="The castle and village of Malcesine on a hill above the lake" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">Hotel Bellevue San Lorenzo</h3>
+        <p>An adults only hotel of around 50 rooms close to Malcesine, set in gardens above the lake on the north east shore, with an outdoor pool looking out over the water, a spa and a restaurant. Malcesine's old town, castle and the Monte Baldo cable car are close by. My pick for couples who want a peaceful base in the most scenic part of the lake. I can price this one up for you.</p>
+      </div>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">Facilities and room details as published at the time of writing and based on previous seasons. Opening dates, inclusions and facilities can change by season. I always check current pricing, board basis and availability before booking.</p>
+  </div>
+</section>
+
+{SUPPLIER_SECTION}
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Getting around</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1594641535662-a7a5c7f392c5?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="A lake ferry moored in the harbour at Malcesine" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p>The best way to get around Lake Garda is by boat. Public ferries, fast boats and hydrofoils link the main towns from spring to autumn, so you can hop from Sirmione to Garda or Bardolino, or from Malcesine across to Limone, without a car, and a car ferry crosses the middle of the lake between Toscolano Maderno and Torri del Benaco. Buses run along the shores too, and Peschiera del Garda and Desenzano have railway stations on the main line between Milan and Venice, with fast trains to Verona in around 15 to 20 minutes. A hire car is useful for exploring the hills, wineries and mountain villages, but summer traffic on the lakeside roads can be slow and parking in the old towns is limited.</p>
+    {jake_tip("Check the ferry timetable the day before a trip, as the services change through the season and the last boat back can be earlier than you expect. The fast boats cost more but save a lot of time on longer journeys up and down the lake.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Multi centre: three ways to put Lake Garda together</h2>
+    <p style="margin-top:14px;">Lake Garda works brilliantly on its own, but it is also one of the easiest places in Italy to combine with somewhere else, thanks to the airport and the railway on its southern edge. Here are three ways I would put it together.</p>
+    <div class="grid-2-eq equal-cards" style="margin-top:22px;">
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1660312829388-95b65a28a401?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="The Roman Arena in the centre of Verona" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">City &amp; lake: Verona &amp; Lake Garda</h3>
+        <p>Around 7 to 10 nights: 2 or 3 nights in Verona for the Roman Arena, the old town, Juliet's balcony and evening opera in summer, then around 40 minutes to the lake for 5 to 7 nights in Sirmione, Bardolino or Garda. Verona Airport sits between the two, so it is an easy add on at either end.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1514890547357-a9ee288728e0?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Boats on the Grand Canal in Venice seen from the Accademia Bridge" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">Canals &amp; mountains: Venice &amp; Lake Garda</h3>
+        <p>Around 9 to 10 nights: 2 or 3 nights in Venice for St Mark's Square, the canals and the islands, then around an hour and a half by train to Peschiera or Desenzano for 7 nights on the lake. You can fly into Venice and home from Verona, or the other way round, so there is no need to backtrack.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1620927894688-8bcade170468?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Aerial view of a town on the shore of Lake Como with mountains behind" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">Two lakes: Lake Garda &amp; Lake Como</h3>
+        <p>Around 10 to 14 nights: 5 to 7 nights on Lake Garda for the pools, ferries and Verona, then around two and a half to three hours by road or rail to Lake Como for 4 or 5 nights among the villas and gardens of Bellagio and Varenna, flying home from Milan. It is the classic Italian lakes twin centre for couples.</p>
+      </div>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">These are built as separate flights, hotel bookings and transfers combined into one trip rather than a single packaged product, message Jake and he'll put the whole itinerary and transfers together for you.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Things to do</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1626111415350-f29b44a9d1eb?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="A paraglider's view over Malcesine and the blue water of Lake Garda" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p>A few of the bookable tours and excursions worth having on your radar, from a short boat trip around the Sirmione peninsula to a full day tour of the lake by coach and ferry and a wine and food tour in the Valpolicella hills.</p>
+    <div style="margin-top:22px;">
+      <div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-GB" data-gyg-widget="activities" data-gyg-number-of-items="4" data-gyg-partner-id="EFDILG1" data-gyg-tour-ids="332346,469033,64512,122747"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/lake-garda-l64/">GetYourGuide</a></span></div>
+      <div class="btn-row" style="margin-top:18px;">
+        <a class="btn btn-secondary" href="https://www.getyourguide.com/lake-garda-l64/?partner_id=EFDILG1&amp;utm_medium=online_publisher" target="_blank" rel="sponsored noopener">See more things to do in Lake Garda &rarr;</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Places to visit</h2>
+    <div class="grid-2-eq equal-cards" style="margin-top:22px;">
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1648209015232-4cdb02cd217b?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="A boat moored in front of the Scaliger Castle in Sirmione" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">Sirmione</h3>
+        <p>Sirmione sits on a narrow peninsula reaching into the south of the lake, entered over a drawbridge at its moated Scaliger Castle. Wander the old town's lanes, walk out to the Grottoes of Catullus, the remains of a huge Roman villa at the tip of the peninsula, and swim from the flat rocks of Jamaica Beach. It gets very busy in the middle of the day, so go early or stay into the evening.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1636382667057-0752bc8492a6?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="The village of Limone sul Garda on the shore below steep mountains" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">Limone sul Garda</h3>
+        <p>Squeezed between cliffs and the water on the north west shore, Limone is one of the prettiest villages on the lake, with a little harbour, narrow lanes and historic lemon houses, the terraced stone structures once used to grow citrus this far north. The lakeside cycle path that clings to the cliffs north of the village is spectacular, and the ferry across to Malcesine makes a lovely day out.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1538855693164-12ad557fb96c?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Golden grass on the slopes of Monte Baldo above Lake Garda" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">Malcesine &amp; Monte Baldo</h3>
+        <p>Malcesine has a cobbled old town, a castle on a rock above the water and a cable car with rotating cabins that climbs to the ridge of Monte Baldo at around 1,700 metres, with views over the whole lake and walking trails along the top. A return ticket was around &euro;30 for an adult in 2026, a little less if you book online, and it usually runs from April to early November.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1595238530567-c6acebcb8a2b?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Green trees beside the water at the Bay of the Sirens near Garda" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">Garda, Bardolino &amp; the theme parks</h3>
+        <p>The south east shore has some of the lake's liveliest towns, with Garda, Bardolino and Lazise all linked by a lakeside promenade, plus wine tasting in the Bardolino vineyards. Families love Gardaland near Castelnuovo del Garda, Italy's best known theme park. On the west shore, Il Vittoriale degli Italiani in Gardone Riviera, the extraordinary hillside estate of the poet Gabriele D'Annunzio, is well worth a morning.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Cost of living: what things actually cost</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1762922425310-cf31b9befba0?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Two pizzas with a glass of red wine" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p>Lake Garda is a little more expensive than the Italian average, particularly in Sirmione and on the lakefront in the busiest towns, but it is still good value away from the main squares. The currency is the euro. Pizza and pasta make an affordable meal, a coffee standing at the bar is much cheaper than sitting at a table, and local Bardolino and Valpolicella wines are very reasonably priced. Prices below are shown in pounds, converted at a rate of around 1.15 euros to the pound, correct at the time of writing.</p>
+    <div class="weather-table-wrap">
+      <table class="weather-table">
+        <thead>
+          <tr><th>Item</th><th>Typical price</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Meal for one at an inexpensive restaurant</td><td>&pound;15.50 (about &euro;18)</td></tr>
+          <tr><td>Local beer, half a litre in a bar</td><td>&pound;5.20 (about &euro;6)</td></tr>
+          <tr><td>Cappuccino</td><td>&pound;1.65 (about &euro;1.90)</td></tr>
+          <tr><td>Small bottle of water from a supermarket</td><td>&pound;0.45 (about &euro;0.50)</td></tr>
+          <tr><td>Monte Baldo cable car, adult return</td><td>&pound;26 (about &euro;30)</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">Source: crowd sourced cost of living averages for Verona and the cable car operator's published 2026 fares, checked at time of writing. Lakefront bars and restaurants in Sirmione and the busiest towns in July and August run higher. Pound conversion is approximate and will move around.</p>
+    {jake_tip("Many Italian restaurants add a cover charge, called the coperto, per person for bread and table service, so check the menu before you sit down. Tipping is not expected in the way it is at home, rounding up or leaving a few euros for good service is plenty.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Quick practical info</h2>
+    <p style="margin-top:14px;">The essentials, at a glance.</p>
+    <div class="weather-table-wrap" style="margin-top:22px;">
+      <table class="weather-table">
+        <tbody>
+          <tr><td>Currency</td><td>Euro (EUR). Cards, including contactless, are widely accepted in hotels, shops and most restaurants, but carry some cash for small cafes, markets and ferry ticket kiosks. Check your card's foreign transaction fees before you go</td></tr>
+          <tr><td>Plug type</td><td>Type C, Type F and Type L, at 230V. You will need a travel adapter, as UK plugs do not fit</td></tr>
+          <tr><td>Language</td><td>Italian, with German also widely spoken around the lake, and English spoken in most hotels and tourist areas</td></tr>
+          <tr><td>Flight time from the UK</td><td>Around two hours direct to Verona</td></tr>
+          <tr><td>Time difference</td><td>Italy is 1 hour ahead of the UK all year</td></tr>
+          <tr><td>Entry requirements</td><td>Italy is part of the Schengen area, so UK passport holders do not need a visa for stays of up to 90 days in any 180 day period. Your passport should be less than 10 years old on the day you enter and valid for at least 3 months beyond your planned departure from the Schengen area. Border checks now include fingerprint and photo registration under the EU's Entry/Exit System, and the EU's ETIAS travel authorisation is expected to become mandatory from 2027, not yet at the time of writing</td></tr>
+          <tr><td>Tourist tax</td><td>Each town around the lake sets its own tourist tax, charged per person, per night and paid at the hotel. It is typically a few euros a night depending on the town, the season and the hotel's star rating, and children are often exempt</td></tr>
+          <tr><td>Health</td><td>Your UK GHIC covers state healthcare in Italy, but you still need proper travel insurance. Tap water is safe to drink. Check TravelHealthPro before you go</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">Requirements change from time to time, I always check the current rules with clients before they travel.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <p style="font-size:12px; opacity:0.6;">Photos: Sue Winston, Marek Omasta, Julia Boiun, Md Alamin Akonda, Elisabetta Falco, Wolfgang Weiser, Bryan Dijkhuizen, Viviana Rishe, Andreas Felske, Marco Ghirello, Rui Alves, Henrique Ferreira, Nirmal Rajendharkumar, Mohamed Osama, Patrick Pahlke, Michel Bosma and Jessie Maxwell via Unsplash.</p>
+  </div>
+</section>
+
+<section class="theme-dark">
+  <div class="wrap" style="text-align:center;">
+    {ad_slot()}
+    <h2>Fancy Lake Garda for yourself?</h2>
+    <p class="lead" style="max-width:56ch; margin:16px auto 28px;">I can build a trip around a family hotel near the theme parks, a spa hotel above the lake or a lakefront room in Malcesine, or combine Lake Garda with Verona, Venice or Lake Como, with the flights, hotels and transfers all linked up around what you are after.</p>
+    <div class="btn-row" style="justify-content:center;">
+      <a class="btn btn-primary" href="book.html">How to Book with Jake</a>
+      <a class="btn btn-secondary" href="destinations.html">More destination guides</a>
+    </div>
+  </div>
+</section>
+
+::NEWSLETTER::
+"""
+lake_garda_guide_body = lake_garda_guide_body.replace("::NEWSLETTER::", newsletter_section())
+
+LAKE_GARDA_GUIDE_SCHEMA = article_and_faq_schema(
+    "Lake Garda, Italy",
+    "Jake's honest guide to Lake Garda: direct flights from the UK to Verona, weather by month, north vs south of the lake, the hotels I can price up for you, three ways to combine it, real excursions and what it actually costs.",
+    "lake-garda.html",
+    "https://images.unsplash.com/photo-1780592446421-e6abf5f21ec8?auto=format&fit=crop&w=1200&q=80",
+    faqs=[
+        ("Can you book a holiday to Lake Garda for me?", "Yes. I compare prices across the flights, hotels and transfers I have access to across the suppliers I work with, to find the best fit for your dates and budget, whether that is a family hotel in Bardolino or Riva del Garda, a spa hotel on the west shore, or a twin centre with Verona, Venice or Lake Como."),
+        ("How long is the flight to Lake Garda from the UK?", "Direct flights from the UK to Verona, the main airport for Lake Garda, take around two hours. The transfer to your hotel then takes from around 30 to 45 minutes for Sirmione, Peschiera and Bardolino to around an hour and a half for Riva del Garda, Malcesine and Limone."),
+        ("Which is the best part of Lake Garda to stay in?", "The south, around Sirmione, Peschiera, Bardolino and Garda, is closest to the airport, Verona and the theme parks, and suits families and short breaks. The north, around Riva del Garda, Malcesine and Limone, has the most dramatic mountain scenery and suits walkers, cyclists and couples. The west shore is quieter and more elegant."),
+        ("When is the best time to visit Lake Garda?", "May, June and September are the best months for most people, with warm sunshine and fewer crowds. July and August are the hottest and busiest. Many hotels, ferries and cable cars close or run reduced services from November to March."),
+        ("Can you swim in Lake Garda?", "Yes. The lake is clean and popular for swimming, with pebble beaches, lidos and grassy lakeside parks. The water is warmest from July to early September. Most beaches are pebbles rather than sand, so water shoes are a good idea."),
+        ("Do I need a visa for Italy?", "No. Italy is part of the Schengen area, so UK passport holders can stay up to 90 days in any 180 day period without a visa. Your passport should be less than 10 years old and valid for at least 3 months after you leave. I always check the current requirements with clients before they travel."),
+    ]
+)
+with open(os.path.join(SITE, "lake-garda.html"), "w", encoding="utf-8") as f:
+    f.write(page(
+        "Lake Garda, Italy | Travel Agent Jake",
+        "Jake's honest guide to Lake Garda: direct flights from the UK to Verona, weather by month, north vs south of the lake, the hotels I can price up for you, three ways to combine it, real excursions and what it actually costs.",
+        "destinations.html",
+        lake_garda_guide_body,
+        extra_schema=LAKE_GARDA_GUIDE_SCHEMA,
+        canonical_path="lake-garda.html"
+    ))
+print("lake-garda.html written")
+
+
+
+
 apd_body = f"""
 <section class="theme-dark" style="padding-bottom:36px;">
   <div class="wrap">
@@ -30998,6 +31301,7 @@ SITEMAP_PAGES = [
     ("marrakech.html", "0.6"),
     ("iceland.html", "0.6"),
     ("halkidiki.html", "0.6"),
+    ("lake-garda.html", "0.6"),
     ("travel-tips.html", "0.7"),
     ("breeze-vs-airalo-esim.html", "0.6"),
     ("christmas-markets-budapest-vienna-prague.html", "0.6"),
