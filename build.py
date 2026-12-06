@@ -2416,6 +2416,13 @@ DESTINATION_POSTS = [
         "excerpt": "Sirmione, Malcesine, Riva del Garda and Limone: direct flights to Verona, weather by month, north vs south of the lake, the hotels I can price up for you, three ways to combine it with Verona, Venice or Lake Como and what it actually costs.",
         "image": "https://images.unsplash.com/photo-1780592446421-e6abf5f21ec8?auto=format&fit=crop&w=1200&q=80",
     },
+    {
+        "slug": "kefalonia.html",
+        "meta": "Kefalonia, Greece",
+        "title": "Kefalonia, Greece",
+        "excerpt": "Myrtos, Assos, Fiskardo and the Melissani cave: direct flights from the UK, weather by month, where to stay from Lassi to Fiskardo, the hotels I can price up for you, three ways to combine it with Zante, Ithaca or Lefkada and what it actually costs.",
+        "image": "https://images.unsplash.com/photo-1535375569272-9c2fad27ca6a?auto=format&fit=crop&w=1200&q=80",
+    },
 ]
 
 def destination_card(post):
@@ -30156,6 +30163,299 @@ with open(os.path.join(SITE, "lake-garda.html"), "w", encoding="utf-8") as f:
     ))
 print("lake-garda.html written")
 
+kefalonia_guide_body = f"""
+<section class="theme-dark" style="padding-bottom:36px;">
+  <div class="wrap">
+    <div class="eyebrow"><a href="destinations.html" style="color:inherit;">&larr; Destinations</a></div>
+    <h1>KEFALONIA, GREECE</h1>
+    <p class="lead" style="margin-top:18px; margin-bottom:0;">Kefalonia is the largest of the Ionian Islands, a green, mountainous island of white pebble beaches, turquoise water, Venetian villages and caves you can row a boat through. It is big enough that it never feels crowded away from the most famous beaches, the direct flight from the UK is under four hours and Ithaca, Zante and Lefkada are all a short ferry ride away. Here is exactly how I put together a holiday to Kefalonia, the hotels I can price up for you, and what it actually costs.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>What Jake says about Kefalonia</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1535375569272-9c2fad27ca6a?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Aerial view of the white pebble beach and turquoise water at Myrtos Beach in Kefalonia" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p>The key thing to understand about Kefalonia is its size. It is a big island with a mountain range down the middle, so where you stay shapes the whole holiday. Lassi and the area around Argostoli, the capital, is closest to the airport and has the most hotels, restaurants and sandy beaches. Skala in the south east is a laid back family resort with a long sandy beach. Sami and Agia Efimia on the east coast are the base for the caves, Antisamos Beach and boat trips to Ithaca, and Fiskardo in the far north is the prettiest harbour village on the island, popular with yachts and couples.</p>
+    <p style="margin-top:14px;">I compare prices across the flights, hotels and transfers I have access to across the suppliers I work with, to find the best fit for your dates and budget, whether that is a family hotel on the beach in Lassi or Skala, an adults only hotel near Argostoli, a nature resort above the sea near Fiskardo or Kefalonia combined with Zante, Ithaca or Lefkada.</p>
+    {jake_tip("Hire a car for at least a few days. Kefalonia's best sights, from Myrtos and Assos to Fiskardo and the Melissani cave, are spread right across the island, and the buses are limited. The roads are winding and slow in places, so allow more time than the map suggests.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Trip length &amp; who it suits</h2>
+    <p style="margin-top:14px;">Seven nights is the classic Kefalonia holiday and gives you time for the beach, a day exploring Myrtos, Assos and Fiskardo, and a boat trip or a visit to the caves. Ten to fourteen nights works well for families, or for a twin centre with Ithaca, Zante or Lefkada, all reachable by ferry. Short breaks are less suited, as the flight is closer to four hours than two and the island rewards slowing down.</p>
+    <p style="margin-top:14px;">It suits couples, families, walkers, anyone who loves beautiful beaches and clear water, and anyone after a greener, less developed Greek island with good local food and wine. It is less suited to anyone after big nightlife or huge all inclusive resorts, or to anyone who does not want to drive or take excursions, as the best of the island is spread out.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Getting there</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1603806684893-7640dfcd485a?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="A white ferry sailing past the green, wooded coastline of Kefalonia" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p>Kefalonia International Airport (EFL) sits just outside Argostoli, and direct flights from the UK take around three and a half to four hours. Jet2 flies direct in summer from a long list of UK airports, including Birmingham, Bristol, East Midlands, Edinburgh, Glasgow, Leeds Bradford, London Gatwick, London Stansted, Manchester and Newcastle, with London Luton due to be added in May 2027. easyJet flies from London Gatwick and Manchester and is adding a new London Luton route for summer 2027. Flights are seasonal, roughly May to October, and routes and frequencies change by season, so I check the schedule from your nearest airport when I quote.</p>
+    <p style="margin-top:14px;">The airport is close to the main resort area. The transfer to Lassi and Argostoli takes around 10 to 15 minutes, Lourdas around 25 minutes, Sami around 40 to 50 minutes, Skala around 50 minutes to an hour and Fiskardo, in the far north, around an hour and a quarter to an hour and a half. I can arrange a shared or private transfer straight to your hotel.</p>
+    {jake_tip("If you are staying in Fiskardo or anywhere in the north of the island, a private transfer or a hire car from the airport is well worth it. The road north is beautiful but slow, and a shared coach stopping at several hotels can make it a very long end to a travel day.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    {ad_slot()}
+    <h2>Weather by month</h2>
+    <p style="margin-top:14px;">Kefalonia has a typical Ionian climate: hot, dry, sunny summers and mild, wet winters. It is greener than the Aegean islands precisely because it gets more rain in winter, but from June to August rain is rare and July and August regularly reach around 30&deg;C. The sea is warmest from July to September.</p>
+    <div class="weather-table-wrap">
+      <table class="weather-table">
+        <thead>
+          <tr><th>Month</th><th>Average high</th><th>Rainfall</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>January</td><td>13&deg;C</td><td>150mm</td></tr>
+          <tr><td>February</td><td>13&deg;C</td><td>120mm</td></tr>
+          <tr><td>March</td><td>15&deg;C</td><td>90mm</td></tr>
+          <tr><td>April</td><td>18&deg;C</td><td>60mm</td></tr>
+          <tr><td>May</td><td>23&deg;C</td><td>30mm</td></tr>
+          <tr><td>June</td><td>27&deg;C</td><td>15mm</td></tr>
+          <tr><td>July</td><td>30&deg;C</td><td>10mm</td></tr>
+          <tr><td>August</td><td>30&deg;C</td><td>15mm</td></tr>
+          <tr><td>September</td><td>27&deg;C</td><td>45mm</td></tr>
+          <tr><td>October</td><td>22&deg;C</td><td>135mm</td></tr>
+          <tr><td>November</td><td>18&deg;C</td><td>165mm</td></tr>
+          <tr><td>December</td><td>15&deg;C</td><td>185mm</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">Approximate long term monthly averages for Argostoli, compiled and rounded from published climate data. Actual conditions vary year to year, different sources and weather stations give noticeably different figures, and the mountains and the north of the island can be a little cooler and wetter.</p>
+    {jake_tip("September is my favourite month in Kefalonia. The sea is still at its warmest after the summer, the school holidays are over, the beaches and roads are quieter and prices start to drop, while the weather is usually still hot and sunny for most of the month.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Best time to visit</h2>
+    <p style="margin-top:14px;">The main season runs from May to October. June and September are my pick for most people, with hot sunshine, warm sea and fewer crowds than the peak weeks. July and August are the hottest and busiest months, when the most famous beaches such as Myrtos and Antisamos get very busy in the middle of the day and prices are at their highest. May and October are lovely for walking and sightseeing, although the sea is cooler in May and October can bring some heavy showers. From November to April most hotels close and there are no direct flights from the UK.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Where to stay</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1559576587-ddf2a82285d1?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Aerial view of a village of houses on a green peninsula beside the blue sea in Kefalonia" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p>Six real, bookable picks, from a nature resort above the sea near Fiskardo and a boutique hotel on the Argostoli waterfront to a family beach hotel in Lassi, an adults only hotel near Makris Gialos, a resort with a spa near Sami and a family hotel village in Skala.</p>
+    <div class="grid-2-eq equal-cards" style="margin-top:22px;">
+      <div class="jake-card">
+        <div class="accom-category">Best luxury hideaway, Fiskardo</div>
+        <img src="https://images.unsplash.com/photo-1592668282321-4a9d6891d4b3?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Green wooded hills running down to the blue sea on the coast of Kefalonia" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">Emelisse Nature Resort</h3>
+        <p>A small luxury resort of around 60 rooms, suites and family maisonettes set among cypress and olive trees above Emblisi Bay, a short drive from Fiskardo harbour. Its infinity pool looks straight out over the sea towards Ithaca, there is a separate children's pool, and kayaking, sailing and yoga are on offer. My pick for couples and families who want peace, space and the prettiest part of the island. It opens for the summer season only, and a hire car is a good idea. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best town base, Argostoli</div>
+        <img src="https://images.unsplash.com/photo-1664389088528-11b3107247bc?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="The calm water of the bay at Argostoli surrounded by green hills" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">Kefalonia Grand</h3>
+        <p>A boutique hotel of around 40 rooms and suites on the Argostoli waterfront, a couple of minutes' walk from the main square, Vallianou Square, with its cafes, shops and restaurants. There is a restaurant, a bar and a cafe with a waterfront terrace, and spa treatments are available. It does not have a pool, so it suits couples who want to explore the island by car and enjoy the town in the evening rather than a pool holiday. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best for families on the beach, Lassi</div>
+        <img src="https://images.unsplash.com/photo-1718939050480-a19862c5b3b7?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="A hotel swimming pool with a sandy beach and the sea behind" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">Mediterranee Hotel</h3>
+        <p>A large four star hotel set in gardens right on a sandy beach in Lassi, around 2km from Argostoli and only around 10 to 15 minutes from the airport. It has an outdoor pool with a separate children's area, two restaurants and two bars, tennis and Greek music nights. My pick for families who want a beachfront hotel with a short transfer, and Lassi's restaurants and bars a walk away. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best adults only, Lassi</div>
+        <img src="https://images.unsplash.com/photo-1603995393909-9af9bb3e7617?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="A calm blue sea under a clear sky seen from a hillside terrace" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">Thalassa Boutique Hotel</h3>
+        <p>An adults only boutique hotel of around 35 rooms and suites in Lassi, a few minutes' walk from the sandy beach at Makris Gialos and close to the tavernas and bars of the resort. It has an outdoor pool, a restaurant, a gym and massage treatments, and Argostoli is a short taxi ride away. My pick for couples who want a peaceful, stylish base with the beach and restaurants on the doorstep. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best for the caves &amp; Ithaca, near Sami</div>
+        <img src="https://images.unsplash.com/photo-1585102036046-dc6d22ccf0f2?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="A white pebble beach and clear water below green hills in Greece" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">Ionian Emerald Resort</h3>
+        <p>A resort of around 46 rooms and suites at Karavomylos, just outside Sami on the east coast, a short walk from the beach and only a few minutes from the Melissani cave. It has an infinity pool, a children's pool, a spa with a sauna and hot tub, and two restaurants, and many rooms look out over the sea. My pick for couples and families who want to explore the caves, Antisamos Beach and Ithaca. It opens for the summer season only. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best for families, Skala</div>
+        <img src="https://images.unsplash.com/photo-1697544663361-4b3247acb212?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Aerial view of a long sandy beach beside clear blue water" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">Porto Skala Hotel Village</h3>
+        <p>A family friendly hotel village of low rise buildings in gardens near the resort of Skala in the south east of the island, a short walk from the sea, with an outdoor pool, a children's pool and a fitness centre. Skala's long sand and shingle Blue Flag beach, tavernas and shops are close by. My pick for families who want a relaxed resort with a sandy beach and a pool, away from the busier Argostoli area. I can price this one up for you.</p>
+      </div>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">Facilities and room details as published at the time of writing and based on previous seasons. Opening dates, inclusions and facilities can change by season. I always check current pricing, board basis and availability before booking.</p>
+  </div>
+</section>
+
+{SUPPLIER_SECTION}
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Getting around</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1626644426991-6561fbd913bd?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="A small white and blue boat on a calm blue sea" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p>The best way to see Kefalonia is with a hire car, even if only for a few days of your stay. The island's highlights are spread out, the roads are mostly good but winding, and the drive to Myrtos, Assos and Fiskardo along the west coast is one of the most beautiful in Greece. Local KTEL buses link Argostoli with Lassi, Sami, Skala, Poros and Fiskardo, but services are limited and timed for locals rather than holidaymakers. Taxis are easy to find in Argostoli and Lassi, and boat trips and excursions run from Sami, Agia Efimia, Fiskardo and Argostoli. Ferries link Sami with Ithaca in around 30 minutes, Pessada with Zante, Fiskardo with Lefkada and Poros with Kyllini on the mainland.</p>
+    {jake_tip("Fill up with fuel before heading north or into the mountains, as petrol stations are few and far between outside the main towns. And go to Myrtos and the caves early in the morning in July and August, before the coaches arrive and the car parks fill up.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Multi centre: three ways to put Kefalonia together</h2>
+    <p style="margin-top:14px;">Kefalonia works brilliantly on its own, but it sits right in the middle of the Ionian Islands, with short ferry crossings to its neighbours. Here are three ways I would put it together.</p>
+    <div class="grid-2-eq equal-cards" style="margin-top:22px;">
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1578435523710-4850af873b9d?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="The shipwreck on Navagio Beach in Zante below tall white cliffs" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">Two islands: Kefalonia &amp; Zante</h3>
+        <p>Around 10 to 14 nights: 7 nights on Kefalonia, then the ferry from Pessada in the south of the island to Agios Nikolaos in the north of <a href="zante.html">Zante</a>, which takes around an hour and a half, for 4 or 5 nights on the beaches and boat trips to Navagio, the famous Shipwreck Beach. You can fly into one island and home from the other, so there is no need to backtrack.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1780334157887-297acc93c797?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="A tourist map of the Greek islands of Lefkada, Kefalonia and Ithaca with a boat route marked" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">Island hop: Kefalonia &amp; Ithaca</h3>
+        <p>Around 10 nights: 7 nights on Kefalonia, then the short ferry from Sami to Ithaca, which takes around 30 minutes, for 3 nights in the harbour town of Vathy or the little fishing village of Kioni. Ithaca is Odysseus's legendary home island, quiet, green and with no airport, so it feels a world away from the busier resorts. A lovely add on for couples.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1505945560602-a3af2f6e950e?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="The white sand beach and turquoise water of Porto Katsiki on Lefkada below white cliffs" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">Ionian beaches: Kefalonia &amp; Lefkada</h3>
+        <p>Around 10 to 14 nights: 7 nights on Kefalonia, ideally finishing in Fiskardo, then the summer ferry from Fiskardo to Vasiliki on Lefkada, which takes around an hour, for 4 or 5 nights near beaches such as Porto Katsiki and Egremni. Fly home from Preveza, the nearest airport to Lefkada, which is linked to the island by a causeway.</p>
+      </div>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">These are built as separate flights, hotel bookings, ferries and transfers combined into one trip rather than a single packaged product, message Jake and he'll put the whole itinerary and transfers together for you. Ferry timetables change by season and some routes only run in summer.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Things to do</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1661284187297-56fec992b5a1?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Swimmers and sunbathers on a white pebble beach with turquoise water in Kefalonia" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p>A few of the bookable tours and excursions worth having on your radar, from a full day tour of the island with Myrtos, Melissani and Fiskardo to a shorter caves tour and two ways to spend a day on Ithaca.</p>
+    <div style="margin-top:22px;">
+      <div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-GB" data-gyg-widget="activities" data-gyg-number-of-items="4" data-gyg-partner-id="EFDILG1" data-gyg-tour-ids="351381,517919,443191,456299"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/kefalonia-l32475/">GetYourGuide</a></span></div>
+      <div class="btn-row" style="margin-top:18px;">
+        <a class="btn btn-secondary" href="https://www.getyourguide.com/kefalonia-l32475/?partner_id=EFDILG1&amp;utm_medium=online_publisher" target="_blank" rel="sponsored noopener">See more things to do in Kefalonia &rarr;</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Places to visit</h2>
+    <div class="grid-2-eq equal-cards" style="margin-top:22px;">
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1573316135633-e3269a4329e5?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Aerial view of the village of Assos on its wooded peninsula in Kefalonia" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">Myrtos Beach &amp; Assos</h3>
+        <p>Myrtos is the picture postcard beach of Kefalonia, a long sweep of white pebbles below towering cliffs on the north west coast, reached by a road of hairpin bends with a viewpoint at the top. A few minutes further north, the little village of Assos sits on a narrow isthmus below a wooded peninsula topped by a 16th century Venetian castle. Go early or late in the day in summer, as Myrtos gets busy.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1790549955512-3ce393f35e4d?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="People in rowing boats on the turquoise water inside the Melissani cave in Kefalonia" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">Melissani &amp; Drogarati caves</h3>
+        <p>Near Sami, the Melissani cave is an underground lake with a collapsed roof, where boatmen row you across water that glows an unreal blue when the sun is overhead, so go around midday for the best colour. The nearby Drogarati cave is a huge cavern full of stalactites. Entry was around &euro;10 for Melissani and &euro;6 for Drogarati per adult in 2026. Afterwards, head to Antisamos Beach just over the hill from Sami.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1658742758848-e9496d31a8b6?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Tables and chairs outside a waterfront cafe in Fiskardo" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">Fiskardo</h3>
+        <p>Fiskardo was the only village on Kefalonia left standing after the 1953 earthquake, so it still has its pastel coloured Venetian buildings around a pretty harbour full of yachts. It is the island's most stylish spot for an evening drink and a seafood dinner, with lovely swimming coves nearby such as Emblisi and Foki. Boat trips leave from the harbour to Ithaca and the nearby coast.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1437622368342-7a3d73a34c8f?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="A sea turtle swimming in clear blue water" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">Argostoli, the turtles &amp; Mount Ainos</h3>
+        <p>Argostoli, rebuilt after the earthquake, is a lively little capital with a big pedestrianised square and a long waterfront. Loggerhead turtles often swim in the harbour in the morning, when the fishing boats come back in. Inland, Mount Ainos rises to around 1,628 metres, the highest point in the Ionian Islands, with a national park covering forests of the rare Kefalonian fir and huge views, and the Robola wine villages of the Omala valley sit on its slopes.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Cost of living: what things actually cost</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1606735584785-1848fdcaea57?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="A classic Greek salad with tomato, cucumber and feta" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p>Kefalonia is good value by Mediterranean standards, especially away from Fiskardo harbour and the busiest beach bars. The currency is the euro. A taverna meal with local wine is very reasonably priced, beach sunbeds are often free if you buy drinks or food from the bar, and island specialities such as Kefalonian meat pie and Robola wine are well worth trying. Prices below are shown in pounds, converted at a rate of around 1.15 euros to the pound, correct at the time of writing.</p>
+    <div class="weather-table-wrap">
+      <table class="weather-table">
+        <thead>
+          <tr><th>Item</th><th>Typical price</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Meal for one at an inexpensive taverna</td><td>&pound;13 (about &euro;15)</td></tr>
+          <tr><td>Local beer, half a litre in a bar</td><td>&pound;4.35 (about &euro;5)</td></tr>
+          <tr><td>Cappuccino</td><td>&pound;3 (about &euro;3.50)</td></tr>
+          <tr><td>Small bottle of water from a supermarket</td><td>&pound;0.45 (about &euro;0.50)</td></tr>
+          <tr><td>Melissani cave entry, adult</td><td>&pound;8.70 (about &euro;10)</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">Source: crowd sourced cost of living averages for Greece and published 2026 cave entry prices, checked at time of writing. Waterfront restaurants in Fiskardo and beach bars at the most famous beaches in July and August run higher. Pound conversion is approximate and will move around.</p>
+    {jake_tip("Many beach bars on Kefalonia let you use their sunbeds for free as long as you order drinks or food, while others charge a set price for a pair of loungers and an umbrella. Ask before you sit down, and carry some cash, as smaller tavernas and beach bars do not always take cards.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Quick practical info</h2>
+    <p style="margin-top:14px;">The essentials, at a glance.</p>
+    <div class="weather-table-wrap" style="margin-top:22px;">
+      <table class="weather-table">
+        <tbody>
+          <tr><td>Currency</td><td>Euro (EUR). Cards, including contactless, are widely accepted in hotels, shops and most restaurants, but carry some cash for small tavernas, beach bars and sunbeds. Check your card's foreign transaction fees before you go</td></tr>
+          <tr><td>Plug type</td><td>Type C and Type F (round two pin), at 230V. You will need a travel adapter, as UK plugs do not fit</td></tr>
+          <tr><td>Language</td><td>Greek, and English is widely spoken in the resorts</td></tr>
+          <tr><td>Flight time from the UK</td><td>Around three and a half to four hours direct to Kefalonia</td></tr>
+          <tr><td>Time difference</td><td>Greece is 2 hours ahead of the UK all year</td></tr>
+          <tr><td>Entry requirements</td><td>Greece is part of the Schengen area, so UK passport holders do not need a visa for stays of up to 90 days in any 180 day period. Your passport should be less than 10 years old on the day you enter and valid for at least 3 months beyond your planned departure from the Schengen area. Border checks now include fingerprint and photo registration under the EU's Entry/Exit System, and the EU's ETIAS travel authorisation is expected to become mandatory from 2027, not yet at the time of writing</td></tr>
+          <tr><td>Tourist tax</td><td>Greece charges a climate resilience fee per room, per night, paid at the hotel. From April to October it is &euro;2 for 1 and 2 star hotels, &euro;5 for 3 star, &euro;10 for 4 star and &euro;15 for 5 star, with lower rates from November to March</td></tr>
+          <tr><td>Health</td><td>Your UK GHIC covers state healthcare in Greece, but you still need proper travel insurance. Tap water is generally safe, although many people prefer bottled. Check TravelHealthPro before you go</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">Requirements change from time to time, I always check the current rules with clients before they travel.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <p style="font-size:12px; opacity:0.6;">Photos: George Prentzas, Ale Paraschiv, George Hiles, Dmitry Rodionov, Ollie Tulett, Michael Lock, Dimitris Kiriakakis, Evan Verni, Jack Prew, Rafael Hoyos Weht, Matteo Marsullo, Margo Evardson, Zoe Stefanatou, Victor Malyushev, A Perry, Eleanor Brooke, Wexor Tmg and Loes Klinker via Unsplash.</p>
+  </div>
+</section>
+
+<section class="theme-dark">
+  <div class="wrap" style="text-align:center;">
+    {ad_slot()}
+    <h2>Fancy Kefalonia for yourself?</h2>
+    <p class="lead" style="max-width:56ch; margin:16px auto 28px;">I can build a trip around a family hotel on the beach in Lassi or Skala, an adults only hotel near Argostoli or a nature resort near Fiskardo, or combine Kefalonia with Zante, Ithaca or Lefkada, with the flights, hotels, ferries and transfers all linked up around what you are after.</p>
+    <div class="btn-row" style="justify-content:center;">
+      <a class="btn btn-primary" href="book.html">How to Book with Jake</a>
+      <a class="btn btn-secondary" href="destinations.html">More destination guides</a>
+    </div>
+  </div>
+</section>
+
+::NEWSLETTER::
+"""
+kefalonia_guide_body = kefalonia_guide_body.replace("::NEWSLETTER::", newsletter_section())
+
+KEFALONIA_GUIDE_SCHEMA = article_and_faq_schema(
+    "Kefalonia, Greece",
+    "Jake's honest guide to Kefalonia: direct flights from the UK, weather by month, where to stay from Lassi to Fiskardo, the hotels I can price up for you, three ways to combine it, real excursions and what it actually costs.",
+    "kefalonia.html",
+    "https://images.unsplash.com/photo-1535375569272-9c2fad27ca6a?auto=format&fit=crop&w=1200&q=80",
+    faqs=[
+        ("Can you book a holiday to Kefalonia for me?", "Yes. I compare prices across the flights, hotels and transfers I have access to across the suppliers I work with, to find the best fit for your dates and budget, whether that is a family hotel in Lassi or Skala, an adults only hotel near Argostoli, a resort near Fiskardo, or a twin centre with Zante, Ithaca or Lefkada."),
+        ("How long is the flight to Kefalonia from the UK?", "Direct flights from the UK to Kefalonia take around three and a half to four hours. The airport is just outside Argostoli, so the transfer to Lassi and Argostoli takes only around 10 to 15 minutes, while Skala and Fiskardo are around an hour or more away."),
+        ("Which is the best part of Kefalonia to stay in?", "Lassi and the Argostoli area are closest to the airport and have the most hotels, restaurants and sandy beaches. Skala suits families who want a long sandy beach and a relaxed resort. Sami and Agia Efimia are best for the caves and Ithaca, and Fiskardo in the north is the prettiest harbour village and suits couples."),
+        ("When is the best time to visit Kefalonia?", "June and September are the best months for most people, with hot sunshine, warm sea and fewer crowds. July and August are the hottest and busiest. Most hotels close and there are no direct UK flights from around November to April."),
+        ("Do I need a car in Kefalonia?", "It is not essential if you are happy to stay in your resort and book excursions, but a hire car is the best way to see the island, as the main sights such as Myrtos Beach, Assos, Fiskardo and the caves are spread out and the buses are limited."),
+        ("Do I need a visa for Greece?", "No. Greece is part of the Schengen area, so UK passport holders can stay up to 90 days in any 180 day period without a visa. Your passport should be less than 10 years old and valid for at least 3 months after you leave. I always check the current requirements with clients before they travel."),
+    ]
+)
+with open(os.path.join(SITE, "kefalonia.html"), "w", encoding="utf-8") as f:
+    f.write(page(
+        "Kefalonia, Greece | Travel Agent Jake",
+        "Jake's honest guide to Kefalonia: direct flights from the UK, weather by month, where to stay from Lassi to Fiskardo, the hotels I can price up for you, three ways to combine it, real excursions and what it actually costs.",
+        "destinations.html",
+        kefalonia_guide_body,
+        extra_schema=KEFALONIA_GUIDE_SCHEMA,
+        canonical_path="kefalonia.html"
+    ))
+print("kefalonia.html written")
+
 
 
 
@@ -31302,6 +31602,7 @@ SITEMAP_PAGES = [
     ("iceland.html", "0.6"),
     ("halkidiki.html", "0.6"),
     ("lake-garda.html", "0.6"),
+    ("kefalonia.html", "0.6"),
     ("travel-tips.html", "0.7"),
     ("breeze-vs-airalo-esim.html", "0.6"),
     ("christmas-markets-budapest-vienna-prague.html", "0.6"),
