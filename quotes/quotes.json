@@ -1631,6 +1631,17 @@
    "created": "2026-12-05",
    "departs": "2027-02-13",
    "fromPrice": 1033.1
+  },
+  {
+   "slug": "julieagadir",
+   "url": "https://quotes.travelagentjake.co.uk/julieagadir",
+   "customer": "Julie Ridley",
+   "enquiryId": "mxc1ojk9mwqq",
+   "quoteRequestId": "req_mxc251e8",
+   "title": "Agadir Christmas and New Year, 3 options from Gatwick, 10 nights all inclusive for 2 adults, Wed 23 Dec 2026: Pickalbatros Palais des Roses (easyJet), Iberostar Waves Founty Beach (easyJet), Riu Palace Tikida Taghazout (TUI)",
+   "created": "2026-12-06",
+   "departs": "2026-12-23",
+   "fromPrice": 4163
   }
  ]
 }
