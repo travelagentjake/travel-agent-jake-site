@@ -2423,6 +2423,13 @@ DESTINATION_POSTS = [
         "excerpt": "Myrtos, Assos, Fiskardo and the Melissani cave: direct flights from the UK, weather by month, where to stay from Lassi to Fiskardo, the hotels I can price up for you, three ways to combine it with Zante, Ithaca or Lefkada and what it actually costs.",
         "image": "https://images.unsplash.com/photo-1535375569272-9c2fad27ca6a?auto=format&fit=crop&w=1200&q=80",
     },
+    {
+        "slug": "sicily.html",
+        "meta": "Sicily, Italy",
+        "title": "Sicily, Italy",
+        "excerpt": "Taormina, Etna, Ortigia, Cefalu and the Valley of the Temples: direct flights to Catania and Palermo, weather by month, which base suits you, the hotels I can price up for you, three ways to combine it with Malta, the Aeolian Islands or the Amalfi Coast and what it actually costs.",
+        "image": "https://images.unsplash.com/photo-1683978392614-e49bbaa2c531?auto=format&fit=crop&w=1200&q=80",
+    },
 ]
 
 def destination_card(post):
@@ -30456,6 +30463,300 @@ with open(os.path.join(SITE, "kefalonia.html"), "w", encoding="utf-8") as f:
     ))
 print("kefalonia.html written")
 
+sicily_guide_body = f"""
+<section class="theme-dark" style="padding-bottom:36px;">
+  <div class="wrap">
+    <div class="eyebrow"><a href="destinations.html" style="color:inherit;">&larr; Destinations</a></div>
+    <h1>SICILY, ITALY</h1>
+    <p class="lead" style="margin-top:18px; margin-bottom:0;">Sicily is the largest island in the Mediterranean, a place of Greek temples, baroque towns, a smoking volcano and some of the best food in Italy. Taormina hangs above the sea on the east coast with Mount Etna behind it, Syracuse has the beautiful old island town of Ortigia, Cefalu is a perfect little beach town near Palermo and the south coast has the Valley of the Temples. Direct flights from the UK take around three hours. Here is exactly how I put together a holiday to Sicily, the hotels I can price up for you, and what it actually costs.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>What Jake says about Sicily</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1683978392614-e49bbaa2c531?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="The Taormina coastline seen through the ancient stone arches of the Greek theatre" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p>The key thing to understand about Sicily is that it is big, roughly the size of Wales, and the two airports sit at opposite ends. Catania, on the east coast, is the gateway to Taormina, Giardini Naxos, Mount Etna and Syracuse, and it is where most people go for a first visit. Palermo, in the north west, is the gateway to the capital itself, the beach town of Cefalu and the quieter west and south coasts, including the Valley of the Temples at Agrigento. Choosing the right airport and the right base makes all the difference, because driving across the island takes around three hours.</p>
+    <p style="margin-top:14px;">I compare prices across the flights, hotels and transfers I have access to across the suppliers I work with, to find the best fit for your dates and budget, whether that is a classic hotel in Taormina, a beach hotel below the town, a boutique stay in Ortigia, a family resort with a kids' club, or a twin centre with Malta, the Aeolian Islands or the Amalfi Coast.</p>
+    {jake_tip("For a first trip, I nearly always suggest flying into Catania and splitting your stay between Taormina and Syracuse. You get Etna, the beaches below Taormina and the old town of Ortigia without ever spending more than an hour and a half in a car.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Trip length &amp; who it suits</h2>
+    <p style="margin-top:14px;">Seven nights is the classic Sicily holiday from one base, with time for the beach, a day on Etna and a trip to Syracuse or Taormina. Ten to fourteen nights lets you split the stay between two bases, such as Taormina and Ortigia, or Cefalu and Palermo, or add Malta or the Aeolian Islands. A long weekend works for a city break in Palermo or Catania, but you will only scratch the surface.</p>
+    <p style="margin-top:14px;">It suits couples, food and wine lovers, anyone interested in history, walkers, and families who want a beach holiday with plenty to do. It is less suited to anyone after big all inclusive resorts with lots of entertainment, as Sicily is more about hotels, towns and eating out, or to anyone who wants long stretches of soft sand right outside every hotel, as many of the most beautiful beaches are pebbly coves.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Getting there</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1612834857321-08085283147b?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="View from Isola Bella across the turquoise bay to the green hillside of Taormina" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p>Sicily has two main airports. Catania Fontanarossa (CTA), on the east coast, has the most UK flights: Jet2 flies there from airports including Birmingham, Edinburgh, Leeds Bradford, London Stansted and Manchester, easyJet and Ryanair fly from several UK airports including London, and British Airways flies from London Gatwick in summer. Palermo Falcone Borsellino (PMO), in the north west, is served by easyJet from Bristol, London Gatwick and London Luton, Ryanair, and Jet2 from Birmingham, Manchester and Newcastle. The flight takes around three hours from London and a little longer from the north of England and Scotland. Many routes are seasonal, roughly spring to autumn, and schedules change by season, so I check the flights from your nearest airport when I quote.</p>
+    <p style="margin-top:14px;">From Catania airport, the transfer to Taormina takes around an hour, Giardini Naxos around 45 minutes to an hour and Syracuse around an hour. From Palermo airport, Palermo city centre is around 40 minutes away and Cefalu around an hour and a quarter. The resort at Verdura, near Sciacca on the south west coast, is around an hour and a half to two hours from Palermo. I can arrange a shared or private transfer straight to your hotel.</p>
+    {jake_tip("Check which airport suits your hotel before you book the flights, not after. Flying into Palermo for a holiday in Taormina, or Catania for a holiday in Cefalu, adds around three hours each way on the road.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    {ad_slot()}
+    <h2>Weather by month</h2>
+    <p style="margin-top:14px;">Sicily is one of the sunniest and warmest places in Europe. Summers are hot and dry, with July and August regularly reaching the low 30s&deg;C on the coast and hotter inland, and almost no rain. Spring and autumn are warm and pleasant, and winters are mild, with most of the year's rain falling between October and February. The sea is warmest from July to September.</p>
+    <div class="weather-table-wrap">
+      <table class="weather-table">
+        <thead>
+          <tr><th>Month</th><th>Average high</th><th>Rainfall</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>January</td><td>16&deg;C</td><td>55mm</td></tr>
+          <tr><td>February</td><td>16&deg;C</td><td>50mm</td></tr>
+          <tr><td>March</td><td>18&deg;C</td><td>50mm</td></tr>
+          <tr><td>April</td><td>21&deg;C</td><td>35mm</td></tr>
+          <tr><td>May</td><td>25&deg;C</td><td>15mm</td></tr>
+          <tr><td>June</td><td>29&deg;C</td><td>10mm</td></tr>
+          <tr><td>July</td><td>32&deg;C</td><td>5mm</td></tr>
+          <tr><td>August</td><td>32&deg;C</td><td>15mm</td></tr>
+          <tr><td>September</td><td>29&deg;C</td><td>50mm</td></tr>
+          <tr><td>October</td><td>25&deg;C</td><td>85mm</td></tr>
+          <tr><td>November</td><td>21&deg;C</td><td>75mm</td></tr>
+          <tr><td>December</td><td>17&deg;C</td><td>80mm</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">Approximate long term monthly averages for Catania, compiled and rounded from published climate data. Actual conditions vary year to year, different sources and weather stations give noticeably different figures, Palermo and the north coast are a little cooler in summer, and Taormina and the mountains are cooler than the coast below.</p>
+    {jake_tip("Late May, June and September are my favourite times in Sicily. It is warm enough for the beach, the sea is pleasant, and it is far more comfortable for sightseeing at Etna, Syracuse and the Valley of the Temples than the heat of July and August.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Best time to visit</h2>
+    <p style="margin-top:14px;">The main beach season runs from May to October. Late May, June and September are my pick for most people, with hot sunshine, a warm sea and fewer crowds than the peak weeks. July and August are the hottest and busiest months, when Taormina, the beaches below it and the main sights get very busy and prices are at their highest, and the heat inland can make sightseeing hard work. April and October are lovely for walking, food and sightseeing, though the sea is cooler and October can bring heavy showers. Winter is mild and quiet, good for a city break in Palermo or Catania, but many beach hotels close and UK flights are fewer.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Where to stay</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1524942434100-2b3f200f5b40?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Aerial view of the old town of Cefalu with its cathedral and the rock behind, beside the sea" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p><strong>Taormina</strong> is the classic choice, a beautiful hilltop town of piazzas, shops and restaurants with views of Etna and the sea, linked to the beaches below by a cable car. <strong>Taormina Mare and Giardini Naxos</strong>, at sea level, put you right by the water, with Giardini Naxos the more affordable, family friendly option. <strong>Syracuse and Ortigia</strong> suit couples who love history, food and an evening stroll. <strong>Cefalu</strong> is a lovely small beach town with a Norman cathedral, an hour from Palermo. The <strong>south west coast</strong>, around Sciacca, is quieter and home to the island's best family and golf resort.</p>
+    <p style="margin-top:14px;">Six real, bookable picks, from a grand hotel next to Taormina's Greek theatre to a hotel with its own sea platform below the town, a family run villa hotel in Taormina, a boutique hotel in Ortigia, a beach hotel in Cefalu and a luxury family resort on the south west coast.</p>
+    <div class="grid-2-eq equal-cards" style="margin-top:22px;">
+      <div class="jake-card">
+        <div class="accom-category">Best luxury, Taormina</div>
+        <img src="https://images.unsplash.com/photo-1597838202619-a8edb200595f?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="People walking across Piazza IX Aprile in Taormina with the church and clock tower" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">Grand Hotel Timeo, A Belmond Hotel</h3>
+        <p>Taormina's most famous hotel, set in terraced gardens right beside the ancient Greek theatre, a couple of minutes' walk from the main street, Corso Umberto. It has around 70 rooms and suites plus more in the separate Villa Timeo, many with views over the sea or towards Etna, an outdoor pool, a gym and a terrace restaurant and bar with one of the best views in Sicily. My pick for a special occasion. The pool is seasonal and closes over the winter. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best by the sea, Taormina Mare</div>
+        <img src="https://images.unsplash.com/photo-1506186773396-2a6370e52c1f?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Swimmers in the clear turquoise water of a pebble beach below Taormina" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">Atlantis Bay</h3>
+        <p>A luxury hotel built into the rocks on the bay at Taormina Mare, below the town, where every room and suite has a balcony or terrace looking out over the sea. It has its own sea platform with loungers for swimming straight off the rocks, a seasonal pool and a panoramic restaurant, and the cable car up to Taormina is close by. My pick for couples who want to be right on the water with the town a short ride away. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best value in town, Taormina</div>
+        <img src="https://images.unsplash.com/photo-1523365154888-8a758819b722?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="A house on a green clifftop above the blue sea on the Sicilian coast" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">Hotel Villa Belvedere</h3>
+        <p>A family run hotel of around 50 rooms in a villa dating from the end of the 19th century, close to the public gardens and a short walk from Corso Umberto. Its seasonal pool sits in terraced gardens with views over the bay, most rooms look out over the sea, the gardens or the pool, and a shuttle runs to the beaches below for a small charge. My pick for couples who want to stay in the heart of Taormina without paying grand hotel prices. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best boutique stay, Ortigia</div>
+        <img src="https://images.unsplash.com/photo-1744978049934-885897ef2c34?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Aerial view of the old town of Ortigia in Syracuse surrounded by the sea" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">Ortea Palace Hotel, Sicily, Autograph Collection</h3>
+        <p>A five star hotel of around 75 rooms in Syracuse's grand former post office, built in 1920, on the edge of Ortigia overlooking the little harbour of Porto Piccolo. It has a rooftop restaurant with views over the old town, a spa with an indoor pool and sauna, and all of Ortigia's lanes, markets and seafront are on the doorstep. My pick for couples who want a stylish city stay, or the second half of a twin centre with Taormina. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best beach hotel, Cefalu</div>
+        <img src="https://images.unsplash.com/photo-1570875619601-48e7996cab73?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="The old town of Cefalu beside the sea in the sunshine" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">Hotel Kalura</h3>
+        <p>A four star hotel of around 80 rooms on a rocky headland just east of Cefalu, with direct access to its own small beach and Caldura Beach a few minutes' walk away. There is a seasonal outdoor pool with a separate children's pool and a playground, and most rooms have a balcony looking over the sea. Cefalu's old town and long sandy beach are a short drive or a longer walk away. My pick for families and couples who want a relaxed seaside base on the north coast. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best for families &amp; golf, south west coast</div>
+        <img src="https://images.unsplash.com/photo-1625483544906-ba85acc8974c?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Aerial view of a green, tree covered coastline beside a clear blue sea in Sicily" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">Verdura Resort, a Rocco Forte Hotel</h3>
+        <p>A large luxury resort of around 200 rooms and suites on two kilometres of private coastline near Sciacca, each with a terrace looking over the sea or the golf. It has two 18 hole golf courses and a nine hole course, a big spa, several pools and restaurants, and a free kids' club for 4 to 12 year olds, with a paid nursery for little ones. My pick for families and golfers who want everything on site. It is around an hour and a half to two hours from Palermo airport. I can price this one up for you.</p>
+      </div>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">Facilities and room details as published at the time of writing and based on previous seasons. Opening dates, inclusions and facilities can change by season. I always check current pricing, board basis and availability before booking.</p>
+  </div>
+</section>
+
+{SUPPLIER_SECTION}
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Getting around</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1766928101668-69fb173662a0?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Buildings lining the waterfront promenade on the west side of Ortigia in Syracuse" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p>If you are staying in Taormina, Ortigia or Cefalu and happy to book excursions, you do not need a car, as all three are best explored on foot and tours to Etna, Syracuse and the other big sights pick up from the main resorts. A cable car links Taormina with Mazzaro and the beaches below, and regional trains and buses run along the east coast between Catania airport, Taormina-Giardini and Syracuse, and along the north coast between Palermo and Cefalu. For touring, the south coast or the countryside, a hire car gives you far more freedom. The motorways are good, but driving in Palermo and Catania is chaotic, parking in the old towns is very limited and many historic centres have restricted traffic zones, called ZTLs, where you can be fined for driving in without a permit.</p>
+    {jake_tip("If you hire a car, pick it up when you leave the city rather than the day you land, and ask your hotel where to park before you arrive. ZTL fines are photographed automatically and can arrive months later via the hire company, with an admin fee on top.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Multi centre: three ways to put Sicily together</h2>
+    <p style="margin-top:14px;">Sicily works brilliantly on its own, but it also sits close to Malta, the Aeolian Islands and the Italian mainland. Here are three ways I would put it together.</p>
+    <div class="grid-2-eq equal-cards" style="margin-top:22px;">
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1663535907182-aab825b412fa?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Honey coloured buildings along the water in Malta" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">Two islands: Sicily &amp; Malta</h3>
+        <p>Around 10 to 14 nights: 7 nights in Taormina or Syracuse, then the fast ferry from Pozzallo on Sicily's south coast to Valletta, which takes around an hour and three quarters, for 4 or 5 nights in <a href="malta.html">Malta</a>. You can fly into Catania and home from Malta, so there is no need to backtrack, and Malta adds Valletta, the Blue Lagoon and Gozo.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1732445343462-8592575f3dbf?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="The volcanic peaks of the Aeolian Islands silhouetted against the sea at sunset" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">Island hop: Sicily &amp; the Aeolian Islands</h3>
+        <p>Around 10 to 14 nights: 7 nights in Taormina or Cefalu, then a hydrofoil from Milazzo on the north east coast out to the Aeolian Islands for 3 or 4 nights on Lipari, the main island, or Salina, the greenest. From there you can take boat trips to Vulcano's mud baths and to Stromboli, one of the few volcanoes in the world that erupts almost constantly. A lovely add on for couples in early summer or September.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1609186796344-b9222f036f84?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Aerial view of the colourful cliffside village of Positano on the Amalfi Coast" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">Italy twin centre: Sicily &amp; the Amalfi Coast</h3>
+        <p>Around 10 to 14 nights: 7 nights in Sicily, then a short flight of around an hour from Catania or Palermo to Naples for 4 or 5 nights in <a href="italy-sorrento-amalfi-coast.html">Sorrento or on the Amalfi Coast</a>, with Pompeii, Capri and Positano close by. Fly home from Naples, which has direct flights to the UK, for two of Italy's most beautiful coastlines in one trip.</p>
+      </div>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">These are built as separate flights, hotel bookings, ferries and transfers combined into one trip rather than a single packaged product, message Jake and he'll put the whole itinerary and transfers together for you. Ferry and hydrofoil timetables change by season and some routes run less often outside summer.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Things to do</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1559424092-88b61cb7a6c2?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="The dark slopes of Mount Etna rising above the Sicilian countryside" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p>A few of the bookable tours and excursions worth having on your radar, from a full day on Etna with time in Taormina to a boat trip around Ortigia's sea caves, a sunset tour of the Valley of the Temples and a boat trip to Isola Bella.</p>
+    <div style="margin-top:22px;">
+      <div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-GB" data-gyg-widget="activities" data-gyg-number-of-items="4" data-gyg-partner-id="EFDILG1" data-gyg-tour-ids="37175,419880,480838,475062"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/sicily-l65/">GetYourGuide</a></span></div>
+      <div class="btn-row" style="margin-top:18px;">
+        <a class="btn btn-secondary" href="https://www.getyourguide.com/sicily-l65/?partner_id=EFDILG1&amp;utm_medium=online_publisher" target="_blank" rel="sponsored noopener">See more things to do in Sicily &rarr;</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Places to visit</h2>
+    <div class="grid-2-eq equal-cards" style="margin-top:22px;">
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1720210746040-c8cdca7ea391?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="One of the Silvestri craters on the side of Mount Etna" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">Mount Etna</h3>
+        <p>Europe's highest active volcano dominates the east of the island at well over 3,000 metres. Most visits start at Rifugio Sapienza on the southern side, where you can walk around the Silvestri craters, take the cable car and 4x4 buses higher up, or join a guided jeep tour with a lava cave. Take a warm layer and proper shoes even in summer, as it is much colder at altitude, and remember that access to the summit areas depends on volcanic activity.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1691160330023-dd009437068a?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Buildings of Ortigia island in Syracuse along the water" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">Syracuse &amp; Ortigia</h3>
+        <p>Syracuse was one of the greatest cities of the ancient Greek world, and its Neapolis archaeological park has a huge Greek theatre and the cave known as the Ear of Dionysius. The real joy is Ortigia, the old town on its own little island, with a baroque cathedral square, a lively morning market, Arethusa's freshwater spring and a seafront perfect for an evening drink. Boat trips around the island visit the sea caves.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1597233504485-57609f598957?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="The columns of the Temple of Juno in the Valley of the Temples at Agrigento" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">The Valley of the Temples, Agrigento</h3>
+        <p>On the south coast, the Valley of the Temples is a UNESCO World Heritage Site with some of the best preserved ancient Greek temples anywhere, including the Temple of Concordia. Adult entry was &euro;17 at the time of writing, and entry is free on the first Sunday of the month. Go early or late in the day in summer, as there is very little shade, and combine it with the white cliffs of the Scala dei Turchi nearby.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1728822953022-cb255a2d7c79?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="The cathedral of Palermo with its clock tower" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">Palermo, Monreale &amp; Cefalu</h3>
+        <p>Palermo is loud, chaotic and fascinating, with Arab Norman churches, a huge cathedral, the gilded mosaics of the Palatine Chapel and street markets such as Ballaro, where you can try arancine and panelle. Just outside the city, Monreale Cathedral has some of the finest mosaics in the world. An hour along the coast, Cefalu has a sandy town beach, a medieval old town and a Norman cathedral below a huge rock you can climb for the views.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Cost of living: what things actually cost</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1690642109209-18176b898182?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Golden fried rice balls served on a green plate" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p>Sicily is one of the best value parts of Italy, especially away from Taormina's main street and the waterfront in Ortigia. The currency is the euro. Street food such as arancini, granita with a brioche and cannoli is cheap and delicious, a coffee standing at the bar costs very little, and local wines from Etna and the west of the island are very reasonably priced. Prices below are shown in pounds, converted at a rate of around 1.15 euros to the pound, correct at the time of writing.</p>
+    <div class="weather-table-wrap">
+      <table class="weather-table">
+        <thead>
+          <tr><th>Item</th><th>Typical price</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Meal for one at an inexpensive restaurant</td><td>&pound;13 (about &euro;15)</td></tr>
+          <tr><td>Local beer, half a litre in a bar</td><td>&pound;3.50 (about &euro;4)</td></tr>
+          <tr><td>Cappuccino</td><td>&pound;1.30 (about &euro;1.50)</td></tr>
+          <tr><td>Small bottle of water from a supermarket</td><td>&pound;0.45 (about &euro;0.50)</td></tr>
+          <tr><td>Valley of the Temples entry, adult</td><td>&pound;14.80 (about &euro;17)</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">Source: crowd sourced cost of living averages for Sicily and the Valley of the Temples' published admission price, checked at time of writing. Restaurants and bars on Taormina's Corso Umberto and the busiest waterfronts in July and August run higher. Pound conversion is approximate and will move around.</p>
+    {jake_tip("Many Italian restaurants add a cover charge, called the coperto, per person for bread and table service, so check the menu before you sit down. Tipping is not expected in the way it is at home, rounding up or leaving a few euros for good service is plenty.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Quick practical info</h2>
+    <p style="margin-top:14px;">The essentials, at a glance.</p>
+    <div class="weather-table-wrap" style="margin-top:22px;">
+      <table class="weather-table">
+        <tbody>
+          <tr><td>Currency</td><td>Euro (EUR). Cards, including contactless, are widely accepted in hotels, shops and most restaurants, but carry some cash for street food, markets, small cafes and beach sunbeds. Check your card's foreign transaction fees before you go</td></tr>
+          <tr><td>Plug type</td><td>Type C, Type F and Type L, at 230V. You will need a travel adapter, as UK plugs do not fit</td></tr>
+          <tr><td>Language</td><td>Italian, and English is spoken in most hotels and tourist areas, though less so away from the main resorts</td></tr>
+          <tr><td>Flight time from the UK</td><td>Around three hours direct to Catania or Palermo</td></tr>
+          <tr><td>Time difference</td><td>Italy is 1 hour ahead of the UK all year</td></tr>
+          <tr><td>Entry requirements</td><td>Italy is part of the Schengen area, so UK passport holders do not need a visa for stays of up to 90 days in any 180 day period. Your passport should be less than 10 years old on the day you enter and valid for at least 3 months beyond your planned departure from the Schengen area. Border checks now include fingerprint and photo registration under the EU's Entry/Exit System, and the EU's ETIAS travel authorisation is expected to become mandatory from 2027, not yet at the time of writing</td></tr>
+          <tr><td>Tourist tax</td><td>Each town sets its own tourist tax, charged per person, per night and paid at the hotel. It is typically a few euros a night depending on the town, the season and the hotel's star rating, with Taormina among the higher rates, and children are often exempt</td></tr>
+          <tr><td>Health</td><td>Your UK GHIC covers state healthcare in Italy, but you still need proper travel insurance. Tap water is generally safe, although many people prefer bottled. Check TravelHealthPro before you go</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">Requirements change from time to time, I always check the current rules with clients before they travel.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <p style="font-size:12px; opacity:0.6;">Photos: Stepan Dudycha, Lyle Wilkinson, Jacek Dylag, Ilona Bellotto, Ruth Troughton, Sam Ferrara, Daniele Mason, Paolo Chiabrando, Marco Di Baudo, Alain Rouiller, Sergey Konstantinov, Salvatore Tonnara, Janis Beitins, Asa Rodger, Aron Marinelli, Alexandra Smielova, Kees Kortmulder, Vincenzo Inzone and Deeliver via Unsplash.</p>
+  </div>
+</section>
+
+<section class="theme-dark">
+  <div class="wrap" style="text-align:center;">
+    {ad_slot()}
+    <h2>Fancy Sicily for yourself?</h2>
+    <p class="lead" style="max-width:56ch; margin:16px auto 28px;">I can build a trip around a classic hotel in Taormina, a beach hotel below the town, a boutique stay in Ortigia or a family resort on the coast, or combine Sicily with Malta, the Aeolian Islands or the Amalfi Coast, with the flights, hotels, ferries and transfers all linked up around what you are after.</p>
+    <div class="btn-row" style="justify-content:center;">
+      <a class="btn btn-primary" href="book.html">How to Book with Jake</a>
+      <a class="btn btn-secondary" href="destinations.html">More destination guides</a>
+    </div>
+  </div>
+</section>
+
+::NEWSLETTER::
+"""
+sicily_guide_body = sicily_guide_body.replace("::NEWSLETTER::", newsletter_section())
+
+SICILY_GUIDE_SCHEMA = article_and_faq_schema(
+    "Sicily, Italy",
+    "Jake's honest guide to Sicily: direct flights from the UK to Catania and Palermo, weather by month, Taormina vs Ortigia vs Cefalu, the hotels I can price up for you, three ways to combine it, real excursions and what it actually costs.",
+    "sicily.html",
+    "https://images.unsplash.com/photo-1683978392614-e49bbaa2c531?auto=format&fit=crop&w=1200&q=80",
+    faqs=[
+        ("Can you book a holiday to Sicily for me?", "Yes. I compare prices across the flights, hotels and transfers I have access to across the suppliers I work with, to find the best fit for your dates and budget, whether that is a hotel in Taormina, a boutique stay in Ortigia, a beach hotel in Cefalu, a family resort on the south west coast, or a twin centre with Malta, the Aeolian Islands or the Amalfi Coast."),
+        ("How long is the flight to Sicily from the UK?", "Direct flights from the UK to Catania or Palermo take around three hours from London, and a little longer from the north of England and Scotland. Catania is the best airport for Taormina, Etna and Syracuse, and Palermo is best for Palermo itself, Cefalu and the west of the island."),
+        ("Which is the best part of Sicily to stay in?", "Taormina is the classic choice for a first visit, with Etna, beaches below the town and easy day trips. Syracuse and Ortigia suit couples who love history and food. Cefalu is a lovely small beach town near Palermo, and the south west coast around Sciacca is quieter and home to the island's best family and golf resort."),
+        ("When is the best time to visit Sicily?", "Late May, June and September are the best months for most people, with hot sunshine, a warm sea and fewer crowds. July and August are the hottest and busiest. April and October are good for sightseeing and walking, and winter is mild and quiet but many beach hotels close."),
+        ("Do I need a car in Sicily?", "Not if you stay in Taormina, Ortigia or Cefalu and book excursions, as all three are walkable and tours pick up from the main resorts. A hire car is the best way to tour the island or explore the south coast, but avoid driving in Palermo and Catania and watch out for restricted traffic zones in the old towns."),
+        ("Do I need a visa for Italy?", "No. Italy is part of the Schengen area, so UK passport holders can stay up to 90 days in any 180 day period without a visa. Your passport should be less than 10 years old and valid for at least 3 months after you leave. I always check the current requirements with clients before they travel."),
+    ]
+)
+with open(os.path.join(SITE, "sicily.html"), "w", encoding="utf-8") as f:
+    f.write(page(
+        "Sicily, Italy | Travel Agent Jake",
+        "Jake's honest guide to Sicily: direct flights from the UK to Catania and Palermo, weather by month, Taormina vs Ortigia vs Cefalu, the hotels I can price up for you, three ways to combine it, real excursions and what it actually costs.",
+        "destinations.html",
+        sicily_guide_body,
+        extra_schema=SICILY_GUIDE_SCHEMA,
+        canonical_path="sicily.html"
+    ))
+print("sicily.html written")
+
 
 
 
@@ -31603,6 +31904,7 @@ SITEMAP_PAGES = [
     ("halkidiki.html", "0.6"),
     ("lake-garda.html", "0.6"),
     ("kefalonia.html", "0.6"),
+    ("sicily.html", "0.6"),
     ("travel-tips.html", "0.7"),
     ("breeze-vs-airalo-esim.html", "0.6"),
     ("christmas-markets-budapest-vienna-prague.html", "0.6"),
