@@ -1,6 +1,17 @@
 {
  "quotes": [
   {
+   "slug": "martinnewyork",
+   "url": "https://quotes.travelagentjake.co.uk/martinnewyork",
+   "customer": "Martin Miller",
+   "enquiryId": "9874d1p61fa7",
+   "quoteRequestId": "req_mxd1wv8r",
+   "title": "New York 50th birthday, 4 nights B&B by Times Square for 2 adults, Virgin Atlantic Premium Economy from Heathrow, Mon 15 to Sat 20 Mar 2027 (Riu Plaza New York Times Square, Riu Plaza Manhattan Times Square, New York Marriott Marquis)",
+   "created": "2026-12-07",
+   "departs": "2027-03-15",
+   "fromPrice": 4535
+  },
+  {
    "slug": "naomi",
    "url": "https://quotes.travelagentjake.co.uk/naomi",
    "customer": "Naomi Dobbs",
