@@ -13753,6 +13753,14 @@ TIPS_POSTS = [
         "image": "https://images.unsplash.com/photo-1643817126291-75abf36aac82?auto=format&fit=crop&w=800&h=500&q=80",
         "image_alt": "Coastal road winding along the mountains in southern Spain",
     },
+    {
+        "slug": "airport-drop-off-charges-uk.html",
+        "meta": "Airports",
+        "title": "Airport drop-off charges: what UK airports charge now, and how to drop off for free",
+        "excerpt": "Every one of the UK's 20 busiest airports now charges to drop off at the terminal, with Gatwick and Stansted at £10. Here's what the main airports charge, where you can still drop off for free, the payment deadlines that lead to fines and the Blue Badge rules.",
+        "image": "https://images.unsplash.com/photo-1561380263-46623ae537fb?auto=format&fit=crop&w=800&h=500&q=80",
+        "image_alt": "Cars on the road outside a modern glass terminal building",
+    },
 ]
 
 
@@ -31823,6 +31831,175 @@ with open(os.path.join(SITE, "car-hire-excess-insurance-explained.html"), "w", e
     ))
 print("car-hire-excess-insurance-explained.html written")
 
+
+# ---------------- TIP: UK airport drop-off charges ----------------
+dropoff_body = f"""
+<section class="theme-dark" style="padding-bottom:36px;">
+  <div class="wrap">
+    <div class="eyebrow"><a href="travel-tips.html" style="color:inherit;">&larr; Travel tips</a></div>
+    <h1>AIRPORT DROP-OFF CHARGES: WHAT UK AIRPORTS CHARGE NOW, AND HOW TO DROP OFF FOR FREE</h1>
+    <p class="lead" style="margin-top:18px; margin-bottom:0;">Getting a lift to the airport used to be the cheap option. Now a quick stop outside the terminal can cost &pound;10, and if you forget to pay afterwards you can end up with a fine worth more than the flight. With Christmas getaways coming up, here's what the main UK airports charge right now, where you can still drop off for free, and the payment rules that catch people out.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>The short version</h2>
+    <img src="https://images.unsplash.com/photo-1561380263-46623ae537fb?auto=format&fit=crop&w=1600&h=700&q=80" alt="Cars on the road outside a modern glass terminal building" loading="lazy" style="border-radius:6px; margin-top:18px; margin-bottom:18px; width:100%; aspect-ratio:16/7; object-fit:cover;">
+    <div class="jake-card">
+      <p style="margin:0;"><b>Every one of the UK's 20 busiest airports now charges to drop off outside the terminal.</b> The RAC found 16 of them put their prices up over the last year, with the typical charge rising by &pound;1.70 to around &pound;7. Gatwick and Stansted are now at &pound;10.</p>
+      <p style="margin-top:14px; margin-bottom:0;">Most big airports still have a free option, usually in a long stay or mid stay car park with a shuttle bus or a short walk to the terminal. And because most drop-off zones have no barriers, you normally have to pay online or by phone afterwards, usually by midnight the next day.</p>
+    </div>
+    {jake_tip("Whoever is driving you needs to know the payment rules, not just you. It's the driver who gets the penalty letter, and it's very easy to forget when it's someone else's flight.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Why it keeps going up</h2>
+    <img src="https://images.unsplash.com/photo-1617575521548-a814a13af2b3?auto=format&fit=crop&w=1600&h=700&q=80" alt="Yellow and black signage outside an airport terminal" loading="lazy" style="border-radius:6px; margin-top:18px; margin-bottom:18px; width:100%; aspect-ratio:16/7; object-fit:cover;">
+    <p style="margin-top:14px;">Airports say the charges help manage congestion on the roads outside the terminal and push more people onto public transport. Gatwick said its rise to &pound;10 in January was down to a big increase in its business rates. The RAC points out that none of the EU's ten busiest airports charge for drop-offs at all.</p>
+    <p style="margin-top:14px;">The government has now agreed to review airport drop-off charges after the latest round of rises. It's worth knowing what that does and doesn't mean: a review doesn't give ministers the power to set or cap the fees, so it won't change what you pay this Christmas.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    {ad_slot()}
+    <h2>What the main airports charge, and the free alternative</h2>
+    <img src="https://images.unsplash.com/photo-1761397300888-348e0dbdcc09?auto=format&fit=crop&w=1600&h=700&q=80" alt="Shuttle bus waiting outside an airport terminal at night" loading="lazy" style="border-radius:6px; margin-top:18px; margin-bottom:18px; width:100%; aspect-ratio:16/7; object-fit:cover;">
+    <div class="weather-table-wrap" style="margin-top:22px;">
+      <table class="weather-table">
+        <thead>
+          <tr><th>Airport</th><th>Terminal drop-off</th><th>Free option</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Heathrow</td><td>&pound;7 every time you enter a drop-off zone, however long you stay</td><td>Park &amp; Ride car parks, with a short free stay and a free shuttle to the terminal (the free time varies by terminal)</td></tr>
+          <tr><td>Gatwick</td><td>&pound;10 for up to 10 minutes, then &pound;1 a minute, up to 30 minutes</td><td>North or South Terminal Long Stay car park, free for up to 2 hours, with a free 24 hour shuttle</td></tr>
+          <tr><td>Stansted</td><td>&pound;10 for up to 15 minutes, &pound;28 if you stay longer</td><td>Mid Stay car park, free for up to 60 minutes</td></tr>
+          <tr><td>Luton</td><td>&pound;9 for up to 12 minutes, then &pound;1 a minute, up to 30 minutes</td><td>Long Stay car park, free for up to 2 hours, with a shuttle bus of about 10 minutes</td></tr>
+          <tr><td>Manchester</td><td>Charged by time at the terminal, short stays only</td><td>Free drop-off point next to JetParks 1, with a free 24/7 shuttle to every terminal</td></tr>
+          <tr><td>Birmingham</td><td>Premium set down at the terminal is charged</td><td>Drop Off car park, about 400 metres from the terminal, with the first 10 minutes free</td></tr>
+          <tr><td>Edinburgh</td><td>&pound;8.50 for up to 10 minutes, then &pound;1 a minute</td><td>Free zone in the Long Stay car park for 30 minutes, about a 10 minute walk with no shuttle</td></tr>
+          <tr><td>Bristol</td><td>From &pound;8.50 for up to 10 minutes in the Drop Off &amp; Pick Up car park</td><td>A free Waiting Zone for up to an hour, mainly useful if you're collecting someone</td></tr>
+          <tr><td>London City</td><td>&pound;8 for up to 5 minutes, then &pound;1 a minute, up to 10 minutes</td><td>No free drop-off zone at the terminal</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">Source: each airport's own website and the RAC's 2026 drop-off research, checked at time of writing. Airports change these prices often, so check the airport's site before you set off.</p>
+    <p style="margin-top:14px;">Watch the time limits as much as the price. At Stansted, going a minute over 15 minutes takes you from &pound;10 to &pound;28. At Heathrow it's a flat &pound;7 for each visit, so going round again because you missed the turning costs you twice.</p>
+    {jake_tip("If you're dropping off at Gatwick or Luton, the free Long Stay option gives you two hours. That's enough time to unload calmly, say a proper goodbye and let the shuttle take the strain, instead of hurling cases out of the boot against the clock.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>How the free car park options work</h2>
+    <img src="https://images.unsplash.com/photo-1772461355574-3fcd84c6016b?auto=format&fit=crop&w=1600&h=700&q=80" alt="Cars parked in a multi level airport car park with direction signs" loading="lazy" style="border-radius:6px; margin-top:18px; margin-bottom:18px; width:100%; aspect-ratio:16/7; object-fit:cover;">
+    <p style="margin-top:14px;">The free options are almost always further from the terminal, so the catch is time rather than money. You drive into a long stay or mid stay car park, your number plate is recorded on the way in, and as long as you leave within the free period you don't pay anything.</p>
+    <p style="margin-top:14px;">Then it's a shuttle bus or a walk. Gatwick says its Long Stay shuttles take roughly 5 to 10 minutes to the South Terminal and 10 to 12 minutes to the North Terminal, running every 10 to 12 minutes, and longer at busy times. At Edinburgh there's no shuttle at all, just a walk of around ten minutes. That's fine on a dry day, but less fun in December with two big cases and a car seat.</p>
+    <p style="margin-top:14px;"><b>Allow an extra 20 to 30 minutes</b> if you're using a free option, especially at Christmas when car parks and shuttles are at their busiest.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    {ad_slot()}
+    <h2>Paying: the bit that gets people fined</h2>
+    <img src="https://images.unsplash.com/photo-1600266511717-1cf08f902b56?auto=format&fit=crop&w=1600&h=700&q=80" alt="Person starting a parking payment on a mobile phone" loading="lazy" style="border-radius:6px; margin-top:18px; margin-bottom:18px; width:100%; aspect-ratio:16/7; object-fit:cover;">
+    <p style="margin-top:14px;">Most UK drop-off zones are now barrier free. Cameras read the number plate, and there's nowhere to tap a card as you leave. If you don't pay, the airport traces the car and sends the registered keeper a penalty.</p>
+    <p style="margin-top:14px;"><b>The usual deadline is midnight the day after your visit.</b> Gatwick, Stansted, Luton, Manchester and London City all work this way, and you can pay online or by phone. Heathrow lets you pay in advance or after each visit.</p>
+    <p style="margin-top:14px;"><b>The penalties are much bigger than the charge.</b> Luton's enforcement charge for overstaying is &pound;95, reduced to &pound;55 if you pay within 14 days. London City's is &pound;100, reduced to &pound;60.</p>
+    <p style="margin-top:14px;"><b>Set up autopay if you drop off regularly.</b> Some airports, Gatwick included, let you register your number plate on an Autopay account so the charge is taken automatically. If you don't, set a reminder on your phone before you drive off the forecourt.</p>
+    {jake_tip("Pay the moment you've parked up at home, before the kettle goes on. Almost every drop-off fine I hear about is from someone who meant to pay later and simply forgot.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Blue Badge holders</h2>
+    <img src="https://images.unsplash.com/photo-1758986264687-fb767b9bb65a?auto=format&fit=crop&w=1600&h=700&q=80" alt="Open car boot packed with luggage ready for a trip" loading="lazy" style="border-radius:6px; margin-top:18px; margin-bottom:18px; width:100%; aspect-ratio:16/7; object-fit:cover;">
+    <p style="margin-top:14px;">There are often exemptions, but the rules are different at every airport and you usually have to register first. Turning up and showing the badge isn't always enough.</p>
+    <p style="margin-top:14px;"><b>Gatwick</b> exempts Blue Badge holders from the drop-off charge, but you must register in advance, any time from three months before your flight up to the day before you travel. <b>London City</b> also has an exemption, but you need to apply at least 7 days ahead. <b>Manchester</b> lets vehicles carrying a Blue Badge holder use its drop-off zone free for drop-offs. <b>Luton</b> has no concession in its main drop-off zone, but gives Blue Badge holders 30 minutes free in Terminal Car Park 1 instead. <b>Edinburgh</b> gives vehicles carrying a Blue Badge holder free access to its car parks for an hour.</p>
+    <p style="margin-top:14px;">If you've booked special assistance, my guide to <a href="hidden-disability-travel-sunflower-lanyard.html">travelling with a hidden disability</a> covers what else to arrange before you fly.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Is a lift still the cheapest way to get there?</h2>
+    <img src="https://images.unsplash.com/photo-1703075596302-2a425c80799c?auto=format&fit=crop&w=1600&h=700&q=80" alt="Busy airport station with people and transport links" loading="lazy" style="border-radius:6px; margin-top:18px; margin-bottom:18px; width:100%; aspect-ratio:16/7; object-fit:cover;">
+    <p style="margin-top:14px;">Usually, yes, especially if you use the free car park option. Just remember a lift is two return trips for whoever is driving you, plus the charge at each end if they pick you up too. Picking someone up usually costs money too.</p>
+    <p style="margin-top:14px;">For a family of four, a lift and a free drop-off will almost always beat the train. For a solo traveller near a good rail link, the train can work out similar once you add fuel and two drop-off charges. If you're driving yourself, my <a href="airport-extras.html">airport extras</a> page is the place to compare parking, hotels and lounges in one go.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Quick answers</h2>
+    <div class="jake-card" style="margin-top:18px;">
+      <h3 style="font-size:16px;">How much does it cost to drop off at a UK airport?</h3>
+      <p>The RAC found the typical charge at the UK's busiest airports is now around &pound;7. Gatwick and Stansted charge &pound;10, Luton &pound;9, Edinburgh and Bristol &pound;8.50, London City &pound;8 and Heathrow &pound;7.</p>
+    </div>
+    <div class="jake-card" style="margin-top:14px;">
+      <h3 style="font-size:16px;">Can I still drop off for free?</h3>
+      <p>At most big airports, yes, but not outside the terminal. Gatwick and Luton give you up to 2 hours free in their Long Stay car parks, Stansted up to 60 minutes in its Mid Stay car park, Manchester has a free drop-off point at JetParks 1 and Heathrow offers a short free stay at its Park &amp; Ride car parks, all with a shuttle bus or a walk to the terminal.</p>
+    </div>
+    <div class="jake-card" style="margin-top:14px;">
+      <h3 style="font-size:16px;">When do I have to pay the drop-off charge?</h3>
+      <p>At most barrier free drop-off zones, by midnight the day after your visit, online or by phone. Miss the deadline and the registered keeper of the car gets a penalty charge.</p>
+    </div>
+    <div class="jake-card" style="margin-top:14px;">
+      <h3 style="font-size:16px;">Do Blue Badge holders pay airport drop-off charges?</h3>
+      <p>Often not, but it depends on the airport and you usually need to register in advance. Gatwick asks you to register before you travel and London City at least 7 days ahead, while Luton offers free time in a terminal car park instead of an exemption.</p>
+    </div>
+    <div class="jake-card" style="margin-top:14px;">
+      <h3 style="font-size:16px;">Is the government capping airport drop-off fees?</h3>
+      <p>No. The government has agreed to review drop-off charges, but the review doesn't give it the power to set or cap the fees, so prices stay in the hands of each airport for now.</p>
+    </div>
+  </div>
+</section>
+
+<section class="theme-dark">
+  <div class="wrap" style="text-align:center;">
+    <h2>Want the whole trip sorted, airport to hotel?</h2>
+    <p class="lead" style="max-width:56ch; margin:16px auto 28px;">Message me where you're flying from and where you'd like to go, and I'll help you put it all together, from flights and hotels to parking and transfers.</p>
+    <div class="btn-row" style="justify-content:center;">
+      <a class="btn btn-primary" href="book.html">How to Book with Jake</a>
+      <a class="btn btn-secondary" href="travel-tips.html">More travel tips</a>
+    </div>
+  </div>
+</section>
+
+::NEWSLETTER::
+"""
+dropoff_body = dropoff_body.replace("::NEWSLETTER::", newsletter_section())
+
+DROPOFF_SCHEMA = article_and_faq_schema(
+    "Airport Drop-Off Charges: What UK Airports Charge Now, and How to Drop Off for Free",
+    "What the main UK airports charge to drop off outside the terminal, where you can still drop off for free, the payment deadlines that lead to fines and the Blue Badge exemptions.",
+    "airport-drop-off-charges-uk.html",
+    "https://images.unsplash.com/photo-1561380263-46623ae537fb?auto=format&fit=crop&w=800&h=500&q=80",
+    faqs=[
+        ("How much does it cost to drop off at a UK airport?", "The RAC found the typical charge at the UK's busiest airports is now around £7. Gatwick and Stansted charge £10, Luton £9, Edinburgh and Bristol £8.50, London City £8 and Heathrow £7."),
+        ("Can I still drop off for free?", "At most big airports, yes, but not outside the terminal. Gatwick and Luton give you up to 2 hours free in their Long Stay car parks, Stansted up to 60 minutes in its Mid Stay car park, Manchester has a free drop-off point at JetParks 1 and Heathrow offers a short free stay at its Park & Ride car parks, all with a shuttle bus or a walk to the terminal."),
+        ("When do I have to pay the drop-off charge?", "At most barrier free drop-off zones, by midnight the day after your visit, online or by phone. Miss the deadline and the registered keeper of the car gets a penalty charge."),
+        ("Do Blue Badge holders pay airport drop-off charges?", "Often not, but it depends on the airport and you usually need to register in advance. Gatwick asks you to register before you travel and London City at least 7 days ahead, while Luton offers free time in a terminal car park instead of an exemption."),
+        ("Is the government capping airport drop-off fees?", "No. The government has agreed to review drop-off charges, but the review doesn't give it the power to set or cap the fees, so prices stay in the hands of each airport for now."),
+    ]
+)
+
+with open(os.path.join(SITE, "airport-drop-off-charges-uk.html"), "w", encoding="utf-8") as f:
+    f.write(page(
+        "UK Airport Drop-Off Charges 2026 | Travel Agent Jake",
+        "What the main UK airports charge to drop off outside the terminal, where you can still drop off for free, the payment deadlines that lead to fines and the Blue Badge exemptions.",
+        "travel-tips.html",
+        dropoff_body,
+        extra_schema=DROPOFF_SCHEMA,
+        canonical_path="airport-drop-off-charges-uk.html"
+    ))
+print("airport-drop-off-charges-uk.html written")
+
 # ---------------- sitemap.xml ----------------
 SITEMAP_PAGES = [
     ("", "1.0"),
@@ -31950,6 +32127,7 @@ SITEMAP_PAGES = [
     ("winter-tyres-snow-chains-rules-driving-alps.html", "0.7"),
     ("china-visa-free-uk-extended-2028.html", "0.7"),
     ("car-hire-excess-insurance-explained.html", "0.7"),
+    ("airport-drop-off-charges-uk.html", "0.7"),
     ("privacy-policy.html", "0.3"),
     ("booking-conditions.html", "0.3"),
     ("club-voyages-privacy-notice.html", "0.3"),
