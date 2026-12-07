@@ -231,9 +231,12 @@
     if (!Q.departDate || Q.noWeather) return [];
     var seen = {}, out = [];
     hotels.forEach(function (x) {
-      var place = (x.area || '').trim(), country = (x.country || '').trim(); if (!place && !country) return;
+      /* optional hotels[].wxPlace / wxCountry: what the weather lookup searches for, when the area name finds the wrong place */
+      var wp = function (y) { return ((y.wxPlace || y.area || '') + '|' + (y.wxCountry || y.country || '')).toLowerCase(); };
+      var area = (x.area || '').trim(), place = (x.wxPlace || area).trim(), country = (x.wxCountry || x.country || '').trim(); if (!place && !country) return;
       var key = (place + '|' + country).toLowerCase(); if (seen[key]) return; seen[key] = 1;
-      out.push({ key: key, place: place, country: country, label: place ? place.replace(/^nr\s+/i, '') + (country ? ', ' + country : '') : country, hotels: hotels.filter(function (y) { return ((y.area || '') + '|' + (y.country || '')).toLowerCase() === key; }).map(function (y) { return y.name; }) });
+      var lc = (x.country || country).trim();
+      out.push({ key: key, place: place, country: country, label: area ? area.replace(/^nr\s+/i, '') + (lc ? ', ' + lc : '') : (lc || place), hotels: hotels.filter(function (y) { return wp(y) === key; }).map(function (y) { return y.name; }) });
     });
     return out.slice(0, 8);
   }
@@ -1220,6 +1223,7 @@
       tanzania: ['Tanzania', 'Tanzanian shilling (TZS)', 'Type D and G, 230V', 'Left', 'Swahili and English', 'tanzania'],
       'south africa': ['South Africa', 'South African rand (ZAR)', 'Type M and N, 230V', 'Left', 'English and several other national languages', 'south-africa'],
       'cape verde': ['Cape Verde', 'Cape Verdean escudo (CVE)', 'Type C and F, 230V', 'Right', 'Portuguese and Creole', 'cape-verde'],
+      'antigua and barbuda': ['Antigua', 'Eastern Caribbean dollar (XCD), US dollars are widely accepted', 'Type A and B (US style), mostly 110V', 'Left', 'English', 'antigua-and-barbuda'],
       'sri lanka': ['Sri Lanka', 'Sri Lankan rupee (LKR)', 'Type D, G and M, 230V', 'Left', 'Sinhala and Tamil, English is widely spoken', 'sri-lanka'],
       india: ['India', 'Indian rupee (INR)', 'Type C, D and M, 230V', 'Left', 'Hindi and English', 'india']
     };
@@ -1265,6 +1269,7 @@
       tanzania: ['Usually 2 or 3 hours ahead of the UK', 'Bottled water only', 'Tips are expected for guides and drivers on safari', ''],
       'south africa': ['Usually 1 or 2 hours ahead of the UK', 'Safe in most cities, bottled is common elsewhere', 'Around 10 to 15% in restaurants, and tips for guides and fuel attendants', ''],
       'cape verde': ['Usually 1 hour behind the UK', 'Bottled water only', 'Around 10% in restaurants', ''],
+      'antigua and barbuda': ['4 hours behind the UK in winter and 5 hours in the UK summer', 'Bottled water is recommended', 'A 10% service charge is often added, a little extra for great service is appreciated', '911'],
       'sri lanka': ['Usually 4 or 5 hours ahead of the UK', 'Bottled water only', 'Around 10% if no service charge is added', '119'],
       india: ['Usually 4.5 or 5.5 hours ahead of the UK', 'Bottled water only', 'Around 10% in restaurants, and tips for drivers and guides', '112'],
       indonesia: ['Between 6 and 8 hours ahead of the UK, depending on the island', 'Bottled water only', 'Around 10% if service is not included', ''],
@@ -1273,7 +1278,7 @@
       czech: ['Usually 1 hour ahead of the UK', 'Safe to drink', 'Around 10% in restaurants for good service, check the bill as some add it already', '112']
     };
     var GHIC = { czech: 1, poland: 1, spain: 1, portugal: 1, greece: 1, cyprus: 1, malta: 1, italy: 1, france: 1, croatia: 1, netherlands: 1, belgium: 1, germany: 1, austria: 1, finland: 1, switzerland: 1, norway: 1, iceland: 1 };
-    var CF_ALIAS = { 'czech republic': 'czech', czechia: 'czech', prague: 'czech', 'united states': 'usa', 'united states of america': 'usa', us: 'usa', america: 'usa', florida: 'usa', california: 'usa', 'new jersey': 'usa', 'new york': 'usa', orlando: 'usa', 'las vegas': 'usa', nevada: 'usa', hawaii: 'usa', madeira: 'portugal', azores: 'portugal', algarve: 'portugal', tenerife: 'spain', lanzarote: 'spain', fuerteventura: 'spain', 'gran canaria': 'spain', 'canary islands': 'spain', mallorca: 'spain', majorca: 'spain', menorca: 'spain', ibiza: 'spain', 'costa del sol': 'spain', crete: 'greece', rhodes: 'greece', corfu: 'greece', kos: 'greece', zante: 'greece', zakynthos: 'greece', santorini: 'greece', bali: 'indonesia', 'united arab emirates': 'uae', dubai: 'uae', 'abu dhabi': 'uae', 'the maldives': 'maldives', 'the netherlands': 'netherlands', 'the usa': 'usa', cabo: 'mexico', cancun: 'mexico' };
+    var CF_ALIAS = { antigua: 'antigua and barbuda', barbuda: 'antigua and barbuda', 'czech republic': 'czech', czechia: 'czech', prague: 'czech', 'united states': 'usa', 'united states of america': 'usa', us: 'usa', america: 'usa', florida: 'usa', california: 'usa', 'new jersey': 'usa', 'new york': 'usa', orlando: 'usa', 'las vegas': 'usa', nevada: 'usa', hawaii: 'usa', madeira: 'portugal', azores: 'portugal', algarve: 'portugal', tenerife: 'spain', lanzarote: 'spain', fuerteventura: 'spain', 'gran canaria': 'spain', 'canary islands': 'spain', mallorca: 'spain', majorca: 'spain', menorca: 'spain', ibiza: 'spain', 'costa del sol': 'spain', crete: 'greece', rhodes: 'greece', corfu: 'greece', kos: 'greece', zante: 'greece', zakynthos: 'greece', santorini: 'greece', bali: 'indonesia', 'united arab emirates': 'uae', dubai: 'uae', 'abu dhabi': 'uae', 'the maldives': 'maldives', 'the netherlands': 'netherlands', 'the usa': 'usa', cabo: 'mexico', cancun: 'mexico' };
     function cfFor(x) {
       var raw = String((x && x.country) || '').toLowerCase().trim(), k = CF_ALIAS[raw] || raw;
       if (!CF[k]) { var a = String((x && x.area) || '').toLowerCase(); for (var n in CF_ALIAS) if (a.indexOf(n) > -1) { k = CF_ALIAS[n]; break; } }
