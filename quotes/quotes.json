@@ -1653,6 +1653,17 @@
    "created": "2026-12-06",
    "departs": "2026-12-23",
    "fromPrice": 4163
+  },
+  {
+   "slug": "scotthedley",
+   "url": "https://quotes.travelagentjake.co.uk/scotthedley",
+   "customer": "Scott Hedley",
+   "enquiryId": "mxc4ra2sk8zc",
+   "quoteRequestId": "req_mxd0v0st",
+   "title": "Servatur Hotel Altamadores, Amadores Gran Canaria, 7 nights All Inclusive for 2 adults and 2 children (9, 11), Jet2holidays from Newcastle, Thu 19 Aug or Thu 26 Aug 2027",
+   "created": "2026-12-07",
+   "departs": "2027-08-19",
+   "fromPrice": 3776
   }
  ]
 }
