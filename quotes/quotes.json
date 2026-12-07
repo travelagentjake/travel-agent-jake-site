@@ -1687,6 +1687,17 @@
    "created": "2026-12-07",
    "departs": "2027-01-05",
    "fromPrice": 2338
+  },
+  {
+   "slug": "patriciaduffy",
+   "url": "https://quotes.travelagentjake.co.uk/patriciaduffy",
+   "customer": "Patricia Duffy",
+   "enquiryId": "mxdjdiaxvzfz",
+   "quoteRequestId": "req_mxdobu13",
+   "title": "Sorrento, 3 nights B&B for 4 adults in 2 rooms, Sat 1 May 2027, 2 from Manchester (easyJet) and 2 from Edinburgh (Jet2): Hotel Admiral, Grand Hotel President, Hotel Regina",
+   "created": "2026-12-07",
+   "departs": "2027-05-01",
+   "fromPrice": 3228
   }
  ]
 }
