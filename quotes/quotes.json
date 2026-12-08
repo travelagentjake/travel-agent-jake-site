@@ -1720,6 +1720,17 @@
    "created": "2026-12-07",
    "departs": "2027-05-01",
    "fromPrice": 3228
+  },
+  {
+   "slug": "lucykrakow2",
+   "url": "https://quotes.travelagentjake.co.uk/lucykrakow2",
+   "customer": "Lucy",
+   "enquiryId": "mxevwdob2cnt",
+   "quoteRequestId": "req_mxewucuw",
+   "title": "Krakow birthday city break, 2 adults B&B from Manchester (Ryanair via TUI): Art and Garden, Golden Tulip, Polski Pod Bialym Orlem, 5 nights Sat 30 Jan or 4 nights Fri 29 Jan 2027",
+   "created": "2026-12-08",
+   "departs": "2027-01-29",
+   "fromPrice": 639.64
   }
  ]
 }
