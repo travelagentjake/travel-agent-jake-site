@@ -1731,6 +1731,17 @@
    "created": "2026-12-08",
    "departs": "2027-01-29",
    "fromPrice": 639.64
+  },
+  {
+   "slug": "jeanettevinton",
+   "url": "https://quotes.travelagentjake.co.uk/jeanettevinton",
+   "customer": "Jeanette Vinton",
+   "enquiryId": "mxf35wflny5o",
+   "quoteRequestId": "req_mxf3c3ky",
+   "title": "Secrets Sunny Beach Resort & Spa, adults only, 7 nights All Inclusive Plus for 2 adults from Newcastle with Jet2holidays, Tue 18 May 2027",
+   "created": "2026-12-08",
+   "departs": "2027-05-18",
+   "fromPrice": 1748
   }
  ]
 }

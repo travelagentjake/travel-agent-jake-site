@@ -1058,7 +1058,11 @@
     { k: 'orlando', m: /international drive|orlando/, t: 'International Drive, Orlando', i: 'Orlando\'s busiest tourist strip, packed with restaurants, shops and attractions, with the big theme parks close by. It is well set up for families, with free trolleys and a huge choice of food.',
       eat: ['Huge choice of restaurants, from burgers and steaks to Asian and Italian', 'Restaurant Row on Sand Lake Road for something special', 'ICON Park and Pointe Orlando for evening meals'],
       feel: ['Busy, lively and very well set up for visitors', 'Plenty of shops and attractions within a short ride', 'A hire car or taxi helps for the parks, though free trolleys run along International Drive'],
-      near: [['about 10 mins', 'ICON Park', 'A giant observation wheel, shops and restaurants'], ['about 10 mins', 'SeaWorld Orlando', 'Rides, shows and marine life'], ['about 15 mins', 'Universal Orlando', 'Harry Potter, Volcano Bay and thrill rides'], ['about 25 mins', 'Walt Disney World', 'Magic Kingdom, EPCOT, Animal Kingdom and Hollywood Studios']] }
+      near: [['about 10 mins', 'ICON Park', 'A giant observation wheel, shops and restaurants'], ['about 10 mins', 'SeaWorld Orlando', 'Rides, shows and marine life'], ['about 15 mins', 'Universal Orlando', 'Harry Potter, Volcano Bay and thrill rides'], ['about 25 mins', 'Walt Disney World', 'Magic Kingdom, EPCOT, Animal Kingdom and Hollywood Studios']] },
+    { k: 'sunnybeachnorth', m: /secrets sunny beach|dreams sunny beach|sveti vlas|st vlas/, t: 'North Sunny Beach and St Vlas, Bulgaria', i: 'The quieter, smarter northern end of Sunny Beach, where the long golden beach meets the leafy hills of St Vlas. It is calm and relaxed here, with the beach right on the doorstep, but the bars, restaurants and nightlife of central Sunny Beach are only a short taxi ride along the coast, and the old town of Nessebar is close by too.',
+      eat: ['Beach bars and seafood restaurants along the northern promenade', 'Smart restaurants and cafes around St Vlas marina', 'Traditional Bulgarian taverns in Nessebar old town, try shopska salad and grilled fish'],
+      feel: ['Calm and grown up, away from the busy party strip', 'A long, flat beach promenade for evening strolls', 'Taxis are easy and cheap, and boats run along the coast to Nessebar in summer'],
+      near: [['about 10 mins', 'Central Sunny Beach', 'Bars, restaurants and nightlife along the main strip'], ['about 10 mins', 'St Vlas marina', 'Yachts, cafes and a pretty seafront'], ['about 20 mins', 'Nessebar old town', 'Cobbled streets and ancient churches on a peninsula'], ['about 1 hour', 'Sozopol', 'A charming old fishing town with sandy coves']] },
   ];
   function areaGuideFor(x) {
     if (x.areaKey) { var g = AREA_GUIDES.filter(function (a) { return a.k === x.areaKey; })[0]; if (g) return g; }
@@ -1183,6 +1187,7 @@
 
     /* useful facts by country (new quotes switch this on with "travelFacts" in the quote data) */
     var CF = {
+      bulgaria: ['Bulgaria', 'Euro (€)', 'Type C and F, 230V', 'Right', 'Bulgarian, English is widely spoken in resorts', 'bulgaria'],
       spain: ['Spain', 'Euro (€)', 'Type C and F, 230V', 'Right', 'Spanish', 'spain'],
       portugal: ['Portugal', 'Euro (€)', 'Type C and F, 230V', 'Right', 'Portuguese', 'portugal'],
       greece: ['Greece', 'Euro (€)', 'Type C and F, 230V', 'Right', 'Greek', 'greece'],
@@ -1233,6 +1238,7 @@
     };
     /* extra facts: [time vs UK, tap water, tipping, emergency number] */
     var CF2 = {
+      bulgaria: ['Usually 2 hours ahead of the UK', 'Safe to drink in most places, though bottled is widely preferred', 'Around 10% in restaurants for good service', '112'],
       spain: ['Usually 1 hour ahead of the UK (mainland and islands except the Canaries, which match the UK)', 'Safe to drink, though many visitors prefer bottled for taste', 'Not expected. Rounding up or 5 to 10% for great service is appreciated', '112'],
       portugal: ['Same time as the UK (the Azores are 1 hour behind)', 'Safe to drink, though many visitors prefer bottled', 'Not expected. Rounding up or about 5 to 10% in restaurants', '112'],
       greece: ['Usually 2 hours ahead of the UK', 'Safe in most places, but bottled is widely preferred on the islands', 'Round up or leave 5 to 10% in restaurants', '112'],
@@ -1281,7 +1287,7 @@
       poland: ['Usually 1 hour ahead of the UK', 'Safe to drink, though many visitors prefer bottled for taste', 'Around 10% in restaurants for good service', '112'],
       czech: ['Usually 1 hour ahead of the UK', 'Safe to drink', 'Around 10% in restaurants for good service, check the bill as some add it already', '112']
     };
-    var GHIC = { czech: 1, poland: 1, spain: 1, portugal: 1, greece: 1, cyprus: 1, malta: 1, italy: 1, france: 1, croatia: 1, netherlands: 1, belgium: 1, germany: 1, austria: 1, finland: 1, switzerland: 1, norway: 1, iceland: 1 };
+    var GHIC = { bulgaria: 1, czech: 1, poland: 1, spain: 1, portugal: 1, greece: 1, cyprus: 1, malta: 1, italy: 1, france: 1, croatia: 1, netherlands: 1, belgium: 1, germany: 1, austria: 1, finland: 1, switzerland: 1, norway: 1, iceland: 1 };
     var CF_ALIAS = { antigua: 'antigua and barbuda', barbuda: 'antigua and barbuda', 'czech republic': 'czech', czechia: 'czech', prague: 'czech', 'united states': 'usa', 'united states of america': 'usa', us: 'usa', america: 'usa', florida: 'usa', california: 'usa', 'new jersey': 'usa', 'new york': 'usa', orlando: 'usa', 'las vegas': 'usa', nevada: 'usa', hawaii: 'usa', madeira: 'portugal', azores: 'portugal', algarve: 'portugal', tenerife: 'spain', lanzarote: 'spain', fuerteventura: 'spain', 'gran canaria': 'spain', 'canary islands': 'spain', mallorca: 'spain', majorca: 'spain', menorca: 'spain', ibiza: 'spain', 'costa del sol': 'spain', crete: 'greece', rhodes: 'greece', corfu: 'greece', kos: 'greece', zante: 'greece', zakynthos: 'greece', santorini: 'greece', bali: 'indonesia', 'united arab emirates': 'uae', dubai: 'uae', 'abu dhabi': 'uae', 'the maldives': 'maldives', 'the netherlands': 'netherlands', 'the usa': 'usa', cabo: 'mexico', cancun: 'mexico' };
     function cfFor(x) {
       var raw = String((x && x.country) || '').toLowerCase().trim(), k = CF_ALIAS[raw] || raw;
