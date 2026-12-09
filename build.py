@@ -13775,6 +13775,14 @@ TIPS_POSTS = [
         "image": "https://images.unsplash.com/photo-1561380263-46623ae537fb?auto=format&fit=crop&w=800&h=500&q=80",
         "image_alt": "Cars on the road outside a modern glass terminal building",
     },
+    {
+        "slug": "section-75-chargeback-buy-now-pay-later-holiday-protection.html",
+        "meta": "Consumer rights",
+        "title": "Section 75, chargeback and Buy Now Pay Later: how the way you pay protects your holiday",
+        "excerpt": "Credit card, debit card or Buy Now Pay Later? Here's how Section 75 and chargeback protect your holiday booking, why a credit card deposit covers the whole trip, what the July 2026 BNPL rules changed and how to claim if things go wrong.",
+        "image": "https://images.unsplash.com/photo-1698128255721-f9a9ad2da830?auto=format&fit=crop&w=800&h=500&q=80",
+        "image_alt": "Woman holding a credit card while booking on a laptop",
+    },
 ]
 
 
@@ -32602,6 +32610,165 @@ with open(os.path.join(SITE, "airport-drop-off-charges-uk.html"), "w", encoding=
     ))
 print("airport-drop-off-charges-uk.html written")
 
+# ---------------- Section 75, chargeback and BNPL holiday protection ----------------
+paycover_body = f"""
+<section class="theme-dark" style="padding-bottom:36px;">
+  <div class="wrap">
+    <div class="eyebrow"><a href="travel-tips.html" style="color:inherit;">&larr; Travel tips</a></div>
+    <h1>SECTION 75, CHARGEBACK AND BUY NOW PAY LATER: HOW THE WAY YOU PAY PROTECTS YOUR HOLIDAY</h1>
+    <p class="lead" style="margin-top:18px; margin-bottom:0;">January is when most of us book next summer's holiday, and the card you reach for at the checkout matters more than you might think. Pay one way and your bank can be on the hook if things go wrong. Pay another way and you could be relying on goodwill. And for the first time this booking season, Buy Now Pay Later comes with proper protection too. Here's how it all works, in plain English.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>The short version</h2>
+    <img src="https://images.unsplash.com/photo-1698128255721-f9a9ad2da830?auto=format&fit=crop&w=1600&h=700&q=80" alt="Woman holding a credit card while booking on a laptop" loading="lazy" style="border-radius:6px; margin-top:18px; margin-bottom:18px; width:100%; aspect-ratio:16/7; object-fit:cover;">
+    <div class="jake-card">
+      <p style="margin:0;"><b>Credit card:</b> the strongest option. Under Section 75 of the Consumer Credit Act, your card provider is equally liable with the company you paid if something costing over &pound;100 and up to &pound;30,000 goes wrong. That's a legal right.</p>
+      <p style="margin-top:14px;"><b>Debit card:</b> no Section 75, but you can ask your bank for a chargeback. It's a card scheme rule rather than the law, and there are strict time limits.</p>
+      <p style="margin-top:14px;"><b>Buy Now Pay Later:</b> since 15 July 2026, interest free BNPL from regulated lenders gets Section 75 protection on the same &pound;100 to &pound;30,000 purchases. Older agreements don't.</p>
+      <p style="margin-top:14px; margin-bottom:0;"><b>Bank transfer or cash:</b> no card protection at all, so you're relying on the company and any ATOL or other financial protection that comes with the booking.</p>
+    </div>
+    {jake_tip("Even if you'd rather pay most of the holiday another way, put the deposit on a credit card. A small part payment is enough to bring the whole booking under Section 75.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Section 75: why credit cards win</h2>
+    <img src="https://images.unsplash.com/photo-1556740720-776b84291f8e?auto=format&fit=crop&w=1600&h=700&q=80" alt="Person holding a card payment terminal" loading="lazy" style="border-radius:6px; margin-top:18px; margin-bottom:18px; width:100%; aspect-ratio:16/7; object-fit:cover;">
+    <p style="margin-top:14px;">Section 75 makes your credit card provider jointly responsible with the company you bought from. If the hotel, airline or holiday company breaks the contract, misrepresents what you're getting or goes bust, you can claim from the card provider instead, and they can't just tell you to go back to the company.</p>
+    <p style="margin-top:14px;"><b>The price rules.</b> The cash price has to be more than &pound;100 and no more than &pound;30,000. That's the price of the single thing you bought, not your basket total. A holiday or a flight booking easily clears &pound;100, but two separate &pound;60 excursions bought as separate items wouldn't.</p>
+    <p style="margin-top:14px;"><b>You don't have to pay it all on the card.</b> This is the bit most people don't know. MoneyHelper's example is a &pound;200 purchase with just a &pound;20 deposit on a credit card: you're still covered for the full &pound;200. The same principle applies to a holiday deposit.</p>
+    <p style="margin-top:14px;"><b>It's the cardholder who's covered.</b> Pay with your own card in your own name. If someone else pays for your trip on their card, the claim is theirs to make.</p>
+    <p style="margin-top:14px;">UK businesses haven't been allowed to add a surcharge for paying by a personal credit card since January 2018, so in most cases using one doesn't cost you more. Just clear the balance in full when the bill arrives, otherwise the interest can quickly outweigh any benefit.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    {ad_slot()}
+    <h2>Debit cards and chargeback</h2>
+    <img src="https://images.unsplash.com/photo-1609429019995-8c40f49535a5?auto=format&fit=crop&w=1600&h=700&q=80" alt="Debit card resting on a laptop keyboard" loading="lazy" style="border-radius:6px; margin-top:18px; margin-bottom:18px; width:100%; aspect-ratio:16/7; object-fit:cover;">
+    <p style="margin-top:14px;">Debit cards aren't covered by Section 75. What you get instead is chargeback, where your bank asks the card scheme (Visa, Mastercard or Amex) to reverse the payment. It can work well, but it's weaker in three ways.</p>
+    <p style="margin-top:14px;"><b>It's not a legal right.</b> The Financial Ombudsman describes chargeback as a voluntary scheme run by the card networks. Banks don't have to raise one, although the Ombudsman does expect them to try where there's a reasonable chance of success.</p>
+    <p style="margin-top:14px;"><b>The time limits are tight.</b> The usual window is 120 days. For something booked in advance, like a flight or a holiday, that clock normally starts from when you should have received it rather than the day you paid. If the company goes bust, the rules vary by card scheme: with Visa and Amex it's typically 120 days from when you find out your booking won't happen, with Mastercard 120 days from when the holiday was due to start. There's often an outer limit of 540 days from the payment, which can catch out people who book a long way ahead.</p>
+    <p style="margin-top:14px;"><b>You only get back what you paid on that card.</b> There's no equivalent of the Section 75 deposit trick.</p>
+    {jake_tip("If something goes wrong and you paid by debit card, don't wait to see if the company sorts it out. Ring your bank and ask about a chargeback as soon as you know there's a problem.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Buy Now Pay Later: what changed in July 2026</h2>
+    <img src="https://images.unsplash.com/photo-1713947506242-8fcae733d158?auto=format&fit=crop&w=1600&h=700&q=80" alt="Woman paying on her smartphone with a card in hand" loading="lazy" style="border-radius:6px; margin-top:18px; margin-bottom:18px; width:100%; aspect-ratio:16/7; object-fit:cover;">
+    <p style="margin-top:14px;">Until this summer, interest free Buy Now Pay Later plans were unregulated, so splitting a holiday into instalments with a BNPL app meant giving up Section 75. That changed on 15 July 2026, when the Financial Conduct Authority started regulating these plans, which it calls Deferred Payment Credit.</p>
+    <p style="margin-top:14px;"><b>What you get now:</b> Section 75 protection on eligible purchases from &pound;100 to &pound;30,000, affordability checks before you're lent the money, clearer information before you sign up, and the right to take a complaint to the Financial Ombudsman Service.</p>
+    <p style="margin-top:14px;"><b>The catches.</b> Any BNPL agreement taken out before 15 July 2026 stays unregulated, so an older plan for a holiday you booked last spring doesn't get the new protection. And instalment plans a company offers directly, without a separate lender, aren't covered by the new rules either.</p>
+    <p style="margin-top:14px;">BNPL is still borrowing. Missed payments can hurt your credit file, and it's easy to lose track of several plans at once, so only use it if the instalments genuinely fit your budget.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Pay monthly holiday plans</h2>
+    <img src="https://images.unsplash.com/photo-1584132869994-873f9363a562?auto=format&fit=crop&w=1600&h=700&q=80" alt="Wooden sun loungers on a deck over the water at a beach hotel" loading="lazy" style="border-radius:6px; margin-top:18px; margin-bottom:18px; width:100%; aspect-ratio:16/7; object-fit:cover;">
+    <p style="margin-top:14px;">Lots of tour operators let you book with a low deposit and spread the rest over the months before you travel. That isn't a loan, it's the holiday company letting you pay in stages, so the protection depends on how you pay each instalment.</p>
+    <p style="margin-top:14px;">This is where the deposit rule earns its keep. Pay the deposit on a credit card and the whole holiday falls under Section 75, even if every monthly payment after that comes from your debit card or bank account.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    {ad_slot()}
+    <h2>Watch out for middlemen</h2>
+    <img src="https://images.unsplash.com/photo-1503365113766-4a362681eac5?auto=format&fit=crop&w=1600&h=700&q=80" alt="Airport information board showing gate closing times" loading="lazy" style="border-radius:6px; margin-top:18px; margin-bottom:18px; width:100%; aspect-ratio:16/7; object-fit:cover;">
+    <p style="margin-top:14px;">Section 75 relies on a direct link between you, your card provider and the company that supplies what you bought. Put someone in the middle and that link can break.</p>
+    <p style="margin-top:14px;"><b>PayPal and other payment services.</b> Paying through PayPal, even when it's funded by your credit card, can mean the card provider says Section 75 doesn't apply. Ombudsman decisions have gone both ways depending on the details, so it's a grey area you're better off avoiding on a big booking.</p>
+    <p style="margin-top:14px;"><b>Booking sites and agents.</b> Whether a booking site or agent counts as the supplier depends on how the booking is set up. Some Ombudsman cases have treated an online travel agency as the supplier, others have said the agent was just passing money on and the chain was broken. Where you can, pay the company your contract is with, and check whose name appears on your card statement.</p>
+    <p style="margin-top:14px;">If you're booking a package, ATOL protection is your first line of defence if the company fails, and card protection is the backup. My guide to <a href="travel-company-goes-bust-atol-abta-protection.html">what happens if your travel company goes bust</a> explains how ATOL and ABTA work.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>How to make a claim</h2>
+    <img src="https://images.unsplash.com/photo-1632152133952-98b268dc4b86?auto=format&fit=crop&w=1600&h=700&q=80" alt="Papers and a pen on a wooden table" loading="lazy" style="border-radius:6px; margin-top:18px; margin-bottom:18px; width:100%; aspect-ratio:16/7; object-fit:cover;">
+    <p style="margin-top:14px;"><b>1. Try the company first.</b> Unless it's gone bust, give the hotel, airline or holiday company the chance to put things right, and keep a copy of everything you send.</p>
+    <p style="margin-top:14px;"><b>2. Go to your card or BNPL provider.</b> Make a Section 75 claim in writing, or ask your bank for a chargeback if you paid by debit card. Include your booking confirmation, the card statement showing the payment and any emails or photos that show what went wrong.</p>
+    <p style="margin-top:14px;"><b>3. Complain if they say no.</b> If the provider rejects the claim, make a formal complaint. They usually have up to 8 weeks to send a final response.</p>
+    <p style="margin-top:14px;"><b>4. Take it to the Financial Ombudsman.</b> It's free, and you have 6 months from the date of the final response to bring your complaint. Miss that and the Ombudsman usually can't help, unless there were exceptional circumstances.</p>
+    {jake_tip("Screenshot your booking page and save every confirmation email the day you book. If you ever need to claim, being able to show exactly what you were promised makes everything faster.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Quick answers</h2>
+    <div class="jake-card" style="margin-top:18px;">
+      <h3 style="font-size:16px;">Is it better to pay for a holiday by credit card or debit card?</h3>
+      <p>Credit card, if you can clear the balance. Section 75 makes the card provider jointly liable for purchases over &pound;100 and up to &pound;30,000, which is a legal right. Debit cards only offer chargeback, a voluntary card scheme process with strict time limits.</p>
+    </div>
+    <div class="jake-card" style="margin-top:14px;">
+      <h3 style="font-size:16px;">Am I covered if I only paid the deposit on my credit card?</h3>
+      <p>Yes. Section 75 can cover the full price even if only part of it went on a credit card, as long as the total cost is over &pound;100 and no more than &pound;30,000.</p>
+    </div>
+    <div class="jake-card" style="margin-top:14px;">
+      <h3 style="font-size:16px;">Does Buy Now Pay Later have Section 75 protection?</h3>
+      <p>For agreements with a regulated lender taken out on or after 15 July 2026, yes, on eligible purchases from &pound;100 to &pound;30,000. Agreements taken out before that date stay unregulated, and instalment plans offered directly by the company you're buying from aren't covered by the new rules.</p>
+    </div>
+    <div class="jake-card" style="margin-top:14px;">
+      <h3 style="font-size:16px;">How long do I have to ask for a chargeback?</h3>
+      <p>Usually 120 days, but for a holiday or flight the clock normally starts from when you should have travelled, not when you paid. If the company has gone bust, the start date depends on whether you paid by Visa, Mastercard or Amex, and there's often an outer limit of 540 days from the payment.</p>
+    </div>
+    <div class="jake-card" style="margin-top:14px;">
+      <h3 style="font-size:16px;">Does paying through PayPal keep Section 75?</h3>
+      <p>Not reliably. A payment service in the middle can break the link Section 75 depends on, and Ombudsman decisions have gone both ways. For a big booking, pay the company directly by credit card where you can.</p>
+    </div>
+  </div>
+</section>
+
+<section class="theme-dark">
+  <div class="wrap" style="text-align:center;">
+    <h2>Ready to book next summer?</h2>
+    <p class="lead" style="max-width:56ch; margin:16px auto 28px;">Message me where you'd like to go and when, and I'll find you the right holiday and talk you through the protection that comes with it.</p>
+    <div class="btn-row" style="justify-content:center;">
+      <a class="btn btn-primary" href="book.html">How to Book with Jake</a>
+      <a class="btn btn-secondary" href="travel-tips.html">More travel tips</a>
+    </div>
+  </div>
+</section>
+
+::NEWSLETTER::
+"""
+paycover_body = paycover_body.replace("::NEWSLETTER::", newsletter_section())
+
+PAYCOVER_SCHEMA = article_and_faq_schema(
+    "Section 75, Chargeback and Buy Now Pay Later: How the Way You Pay Protects Your Holiday",
+    "How Section 75 credit card protection, debit card chargeback and the new Buy Now Pay Later rules protect your holiday booking, the deposit trick, the middleman trap and how to claim.",
+    "section-75-chargeback-buy-now-pay-later-holiday-protection.html",
+    "https://images.unsplash.com/photo-1698128255721-f9a9ad2da830?auto=format&fit=crop&w=800&h=500&q=80",
+    faqs=[
+        ("Is it better to pay for a holiday by credit card or debit card?", "Credit card, if you can clear the balance. Section 75 makes the card provider jointly liable for purchases over £100 and up to £30,000, which is a legal right. Debit cards only offer chargeback, a voluntary card scheme process with strict time limits."),
+        ("Am I covered if I only paid the deposit on my credit card?", "Yes. Section 75 can cover the full price even if only part of it went on a credit card, as long as the total cost is over £100 and no more than £30,000."),
+        ("Does Buy Now Pay Later have Section 75 protection?", "For agreements with a regulated lender taken out on or after 15 July 2026, yes, on eligible purchases from £100 to £30,000. Agreements taken out before that date stay unregulated, and instalment plans offered directly by the company you're buying from aren't covered by the new rules."),
+        ("How long do I have to ask for a chargeback?", "Usually 120 days, but for a holiday or flight the clock normally starts from when you should have travelled, not when you paid. If the company has gone bust, the start date depends on whether you paid by Visa, Mastercard or Amex, and there's often an outer limit of 540 days from the payment."),
+        ("Does paying through PayPal keep Section 75?", "Not reliably. A payment service in the middle can break the link Section 75 depends on, and Ombudsman decisions have gone both ways. For a big booking, pay the company directly by credit card where you can."),
+    ]
+)
+
+with open(os.path.join(SITE, "section-75-chargeback-buy-now-pay-later-holiday-protection.html"), "w", encoding="utf-8") as f:
+    f.write(page(
+        "Section 75, Chargeback & BNPL Holiday Protection | Travel Agent Jake",
+        "How Section 75 credit card protection, debit card chargeback and the new Buy Now Pay Later rules protect your holiday booking, the deposit trick, the middleman trap and how to claim.",
+        "travel-tips.html",
+        paycover_body,
+        extra_schema=PAYCOVER_SCHEMA,
+        canonical_path="section-75-chargeback-buy-now-pay-later-holiday-protection.html"
+    ))
+print("section-75-chargeback-buy-now-pay-later-holiday-protection.html written")
+
 # ---------------- sitemap.xml ----------------
 SITEMAP_PAGES = [
     ("", "1.0"),
@@ -32732,6 +32899,7 @@ SITEMAP_PAGES = [
     ("china-visa-free-uk-extended-2028.html", "0.7"),
     ("car-hire-excess-insurance-explained.html", "0.7"),
     ("airport-drop-off-charges-uk.html", "0.7"),
+    ("section-75-chargeback-buy-now-pay-later-holiday-protection.html", "0.7"),
     ("privacy-policy.html", "0.3"),
     ("booking-conditions.html", "0.3"),
     ("club-voyages-privacy-notice.html", "0.3"),
