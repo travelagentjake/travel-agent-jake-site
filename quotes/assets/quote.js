@@ -255,7 +255,7 @@
   h += '<nav class="snav" aria-label="Quote sections"><div class="wrap">' + nav.map(function (n) { return '<a href="#' + n[0] + '">' + esc(n[1]) + '</a>'; }).join('') + '</div></nav>';
 
   if (multi) {
-    h += '<section id="compare"><div class="wrap"><h2 class="h2">' + (Q.compareTitle ? esc(Q.compareTitle) : 'Your ' + (hotels.length === 2 ? 'two' : hotels.length === 3 ? 'three' : hotels.length === 4 ? 'four' : hotels.length === 5 ? 'five' : hotels.length === 6 ? 'six' : hotels.length) + ' hotels at a glance') + '</h2>'
+    h += '<section id="compare"><div class="wrap"><h2 class="h2">' + (Q.compareTitle ? esc(Q.compareTitle) : 'Your ' + (hotels.length === 2 ? 'two' : hotels.length === 3 ? 'three' : hotels.length === 4 ? 'four' : hotels.length === 5 ? 'five' : hotels.length === 6 ? 'six' : hotels.length) + (hotels.some(function (a, i) { return hotels.some(function (b, j) { return j !== i && a.name === b.name; }); }) ? ' options' : ' hotels') + ' at a glance') + '</h2>'
       + (Q.compareIntro ? '<p class="intro">' + esc(Q.compareIntro) + '</p>' : '')
       + '<div class="ctrl" role="group" aria-label="Sort hotels"><span>Sort by</span>'
       + '<select id="sortSel" class="sortsel" aria-label="Sort hotels"><option value="match">Sort: Best match</option><option value="price">Sort: Lowest price</option>' + (hideRating ? '' : '<option value="rating">Sort: Top rated</option>') + (hideTransfer ? '' : '<option value="transfer">Sort: Shortest transfer</option>') + '</select>'
