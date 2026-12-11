@@ -1764,6 +1764,17 @@
    "created": "2026-12-08",
    "departs": "2027-05-18",
    "fromPrice": 1748
+  },
+  {
+   "slug": "bonniemajorca",
+   "url": "https://quotes.travelagentjake.co.uk/bonniemajorca",
+   "customer": "Bonnie Spencer",
+   "enquiryId": "mxiq6iwauwcr",
+   "quoteRequestId": "req_mxiwx23g",
+   "title": "Cala d'Or adults only girls holiday, 7 nights for 2 adults with Jet2holidays from Manchester, Wed 23 Jun 2027, 06:30 out and 21:55 home (Hotel Rocamarina B&B, Monsuau Cala d'Or B&B, AluaSoul Mallorca half board)",
+   "created": "2026-12-11",
+   "departs": "2027-06-23",
+   "fromPrice": 1866
   }
  ]
 }
