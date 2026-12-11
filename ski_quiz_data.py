@@ -14,7 +14,7 @@
 #
 # BUDGET TESTER: after the 10 scored questions, a separate budget question
 # (low/mid/high) is asked. It does NOT affect the persona, only which 3 of
-# the persona's 5 resorts get shown, so a genuinely affordable pick surfaces
+# the persona's 5 resorts get shown, so a affordable pick surfaces
 # for people who ask for one instead of every result skewing expensive.
 #
 # STYLE NOTE: no em dashes or en dashes anywhere in this copy (site-wide
@@ -63,7 +63,7 @@ QUESTIONS = [
         },
     },
     {
-        "question": "What's genuinely non-negotiable on this trip?",
+        "question": "What's non-negotiable on this trip?",
         "answers": {
             "A": "Miles. I want to have skied the whole area by the end.",
             "B": "At least one day doing something other than piste skiing.",
@@ -83,7 +83,7 @@ QUESTIONS = [
         },
     },
     {
-        "question": "Be honest, what's the evening actually about?",
+        "question": "Be honest, what's the evening about?",
         "answers": {
             "A": "An early night. Tomorrow's a big ski day.",
             "B": "Whatever's next on the list: ice driving, snowmobiling, anything.",
@@ -103,7 +103,7 @@ QUESTIONS = [
         },
     },
     {
-        "question": "What will you actually be posting about?",
+        "question": "What will you be posting about?",
         "answers": {
             "A": "The stats: km skied, vertical drop, the lot.",
             "B": "The one moment that scared me a bit, in a good way.",
@@ -209,7 +209,7 @@ PERSONAS = {
             {
                 "name": "Bansko, Bulgaria",
                 "budget": "low",
-                "blurb": "Bulgaria's biggest ski area, and proof that big mileage doesn't have to mean a big price tag. Wide, well-groomed pistes and lift queues you can actually live with.",
+                "blurb": "Bulgaria's biggest ski area, and proof that big mileage doesn't have to mean a big price tag. Wide, well-groomed pistes and lift queues you can live with.",
                 "piste_km": 75,
                 "runs_green": 8,
                 "runs_blue": 13,
@@ -296,7 +296,7 @@ PERSONAS = {
             {
                 "name": "Jasná, Slovakia",
                 "budget": "low",
-                "blurb": "The Tatras' best-kept secret. Genuinely varied terrain and proper backcountry pockets, at a fraction of what you'd pay for the same adventure further west.",
+                "blurb": "One most UK skiers overlook. Varied terrain and proper backcountry pockets, at a fraction of what you'd pay for the same adventure further west.",
                 "piste_km": 52,
                 "runs_green": 10,
                 "runs_blue": 12,
@@ -493,7 +493,7 @@ PERSONAS = {
             {
                 "name": "Kitzbühel, Austria",
                 "budget": "high",
-                "blurb": "A genuinely beautiful old town with brilliant mountain restaurants scattered across the slopes.",
+                "blurb": "A beautiful old town with brilliant mountain restaurants scattered across the slopes.",
                 "piste_km": 158,
                 "runs_green": 10,
                 "runs_blue": 22,
