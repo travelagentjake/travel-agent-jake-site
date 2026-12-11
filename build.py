@@ -13797,6 +13797,14 @@ TIPS_POSTS = [
         "image": "https://images.unsplash.com/photo-1698128255721-f9a9ad2da830?auto=format&fit=crop&w=800&h=500&q=80",
         "image_alt": "Woman holding a credit card while booking on a laptop",
     },
+    {
+        "slug": "travelling-abroad-with-medication-rules.html",
+        "meta": "Health &amp; medication",
+        "title": "Travelling abroad with medication: the rules that catch Brits out",
+        "excerpt": "Some everyday UK medicines are controlled or banned abroad. How to pack and paperwork your prescriptions, the 3 month rule for controlled drugs, liquids at security, and the strict rules in Japan, the UAE, Egypt and Turkey.",
+        "image": "https://images.unsplash.com/photo-1577401132921-cb39bb0adcff?auto=format&fit=crop&w=800&h=500&q=80",
+        "image_alt": "Blister packs of colourful medicine tablets",
+    },
 ]
 
 
@@ -33393,6 +33401,168 @@ with open(os.path.join(SITE, "section-75-chargeback-buy-now-pay-later-holiday-pr
     ))
 print("section-75-chargeback-buy-now-pay-later-holiday-protection.html written")
 
+# ---------------- Travelling abroad with medication ----------------
+meds_body = f"""
+<section class="theme-dark" style="padding-bottom:36px;">
+  <div class="wrap">
+    <div class="eyebrow"><a href="travel-tips.html" style="color:inherit;">&larr; Travel tips</a></div>
+    <h1>TRAVELLING ABROAD WITH MEDICATION: THE RULES THAT CATCH BRITS OUT</h1>
+    <p class="lead" style="margin-top:18px; margin-bottom:0;">Most of us throw our tablets in the wash bag without a second thought. But some everyday medicines, including a few you can buy over the counter in any UK pharmacy, are controlled or even banned in other countries. With winter sun and long haul trips booked for the new year, and cold and flu season in full swing, here's how to travel with your medication properly, and the destinations where it really matters.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>The short version</h2>
+    <img src="https://images.unsplash.com/photo-1577401132921-cb39bb0adcff?auto=format&fit=crop&w=1600&h=700&q=80" alt="Blister packs of colourful medicine tablets" loading="lazy" style="border-radius:6px; margin-top:18px; margin-bottom:18px; width:100%; aspect-ratio:16/7; object-fit:cover;">
+    <div class="jake-card">
+      <p style="margin:0;"><b>Pack it in your hand luggage</b>, in the original pharmacy packaging, with a copy of your prescription.</p>
+      <p style="margin-top:14px;"><b>Get a letter from your prescriber</b> listing the generic names of your medicines, the doses and the condition they treat. For controlled drugs it's strongly recommended, and you may be asked for it at the border.</p>
+      <p style="margin-top:14px;"><b>Check your destination before you fly.</b> Every country page in the government's foreign travel advice has a health section that tells you whether medicines are controlled there.</p>
+      <p style="margin-top:14px; margin-bottom:0;"><b>Watch the big three.</b> Japan bans some common cold and flu medicines, the UAE needs advance approval for controlled medication, and Egypt may need permission from its Ministry of Health before you arrive.</p>
+    </div>
+    {jake_tip("Take a photo of your prescription, your prescriber's letter and the boxes your medicines came in, and keep them on your phone. If a bag goes missing, it makes replacing anything abroad far easier.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Leaving the UK: controlled drugs and the 3 month rule</h2>
+    <img src="https://images.unsplash.com/photo-1758691461990-03b49d969495?auto=format&fit=crop&w=1600&h=700&q=80" alt="Doctor writing notes on a patient's chart" loading="lazy" style="border-radius:6px; margin-top:18px; margin-bottom:18px; width:100%; aspect-ratio:16/7; object-fit:cover;">
+    <p style="margin-top:14px;">Some medicines are controlled drugs under UK law. That includes common prescriptions such as strong painkillers containing codeine or tramadol, and many ADHD and anxiety medicines. You can travel with them, but the Home Office has rules.</p>
+    <p style="margin-top:14px;"><b>Under 3 months' supply.</b> You don't need a licence, but GOV.UK recommends carrying a letter from your doctor or prescribing clinician. It should show your name, the medicines with their dose, strength and how often you take them, and the prescriber's signature and professional registration details. The quantities and your travel dates should make it clear you're not carrying more than 3 months' supply.</p>
+    <p style="margin-top:14px;"><b>3 months' supply or more.</b> If you're away for 3 months or longer, or carrying enough to last that long, you need a personal licence from the Home Office. Apply at least 15 working days before you travel. Requests for more than 3 months' supply are only considered in exceptional circumstances.</p>
+    <p style="margin-top:14px;"><b>Ask your GP early.</b> GPs aren't obliged to write travel letters under the NHS, and many surgeries charge for them, so leave plenty of time. Some practices suggest talking to them about travel plans around 2 months before you go.</p>
+    <p style="margin-top:14px;">Most importantly, the UK rules only cover leaving and coming back. GOV.UK is clear that you could be fined or even go to prison if you travel with a medicine that's illegal in the country you're visiting, so the destination's rules matter just as much.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    {ad_slot()}
+    <h2>At the airport: liquids, needles and hand luggage</h2>
+    <img src="https://images.unsplash.com/photo-1571680301128-d9344ac2da15?auto=format&fit=crop&w=1600&h=700&q=80" alt="Bags on a conveyor belt at an airport" loading="lazy" style="border-radius:6px; margin-top:18px; margin-bottom:18px; width:100%; aspect-ratio:16/7; object-fit:cover;">
+    <p style="margin-top:14px;"><b>Keep it with you.</b> Medicines belong in your hand luggage, somewhere easy to reach. If your suitcase is delayed or lost, you won't be left without them, and you'll have them if your flight is held up.</p>
+    <p style="margin-top:14px;"><b>Liquid medicines over 100ml.</b> UK airport rules allow essential medicines over 100ml in hand luggage, but you'll need proof they're prescribed to you, such as a doctor's letter or a copy of the prescription. They have to be carried separately and declared at security. Check with your airline before you fly too. Tablets, and liquids in containers of 100ml or less, don't need proof.</p>
+    <p style="margin-top:14px;"><b>Needles, syringes and medical kit.</b> Declare syringes, needles and equipment such as an insulin pump to security staff, and carry a doctor's letter explaining why you need them. It's worth checking with your airline before you fly with needles in your hand luggage.</p>
+    <p style="margin-top:14px;">Some UK airports have relaxed their liquid rules for everyone, but plenty haven't, and the airport you fly home from may still apply the old limits. My guide to <a href="100ml-liquid-rule-uk-airports.html">the 100ml liquid rule at UK airports</a> explains where things stand.</p>
+    {jake_tip("Pack a few days' extra supply in case of delays, and if there are two of you travelling, split your medication between both hand luggage bags.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Japan: check your cold and flu tablets</h2>
+    <img src="https://images.unsplash.com/photo-1542051841857-5f90071e7989?auto=format&fit=crop&w=1600&h=700&q=80" alt="Cars driving through a neon lit Shibuya crossing in Tokyo at night" loading="lazy" style="border-radius:6px; margin-top:18px; margin-bottom:18px; width:100%; aspect-ratio:16/7; object-fit:cover;">
+    <p style="margin-top:14px;">Japan has some of the strictest medicine rules anywhere, and they catch out plenty of visitors.</p>
+    <p style="margin-top:14px;"><b>Pseudoephedrine.</b> The UK government's Japan travel advice warns that Vicks inhalers, and allergy, sinus, cold and flu medicines containing pseudoephedrine, are restricted. Pseudoephedrine is a decongestant found in some cold and flu tablets sold over the counter in the UK, so check the active ingredients on the box before you pack anything for a winter trip.</p>
+    <p style="margin-top:14px;"><b>Stimulant ADHD medicines.</b> Japan's Ministry of Health says amphetamine, the active ingredient in Adderall, can't be brought into Japan, even for treatment. If you take any ADHD medication, check its status with the Japanese embassy well before you book.</p>
+    <p style="margin-top:14px;"><b>Everyday prescriptions.</b> For prescription medicines that aren't prohibited, you can bring up to one month's supply for your own use without any special paperwork, as long as they're tablets, capsules or creams rather than injections. For more than a month's supply you need an import certificate, often called a Yakkan Shoumei, which you apply for online before you travel.</p>
+    <p style="margin-top:14px;">The FCDO notes that foreign nationals have been detained and deported for these offences, so this really isn't one to guess at.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>UAE: get approval before you fly</h2>
+    <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=1600&h=700&q=80" alt="The Burj Khalifa and Dubai skyline at sunrise" loading="lazy" style="border-radius:6px; margin-top:18px; margin-bottom:18px; width:100%; aspect-ratio:16/7; object-fit:cover;">
+    <p style="margin-top:14px;">Dubai and Abu Dhabi are two of the most popular winter sun trips from the UK, and this is where most problems happen.</p>
+    <p style="margin-top:14px;"><b>Some UK medicines are controlled.</b> The FCDO says some prescribed and over the counter medicines from the UK are treated as controlled substances in the UAE. Codeine is one of them. For those, you must get approval in advance from the UAE Ministry of Health and Prevention, which you apply for through its website or app. The FCDO says applications are processed within 5 working days.</p>
+    <p style="margin-top:14px;"><b>What happens if you don't.</b> If you arrive without evidence of approval, the medication won't be allowed into the country and you may be prosecuted.</p>
+    <p style="margin-top:14px;"><b>How much you can bring.</b> Visitors can bring up to 3 months' supply of medication, dropping to one month's supply for medicines on the list that need approval. You'll need your prescription, and the Ministry asks for one issued within the last 3 months.</p>
+    <p style="margin-top:14px;"><b>Just changing planes?</b> If you're only connecting at a UAE airport and not passing through immigration, you don't need to go through the approval process.</p>
+    <p style="margin-top:14px;">Thinking about a trip? Have a look at my guides to <a href="dubai.html">Dubai</a> and <a href="abu-dhabi.html">Abu Dhabi</a>.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    {ad_slot()}
+    <h2>Egypt, Turkey and everywhere else</h2>
+    <img src="https://images.unsplash.com/photo-1775546727603-7d73fa01ecfa?auto=format&fit=crop&w=1600&h=700&q=80" alt="Travellers with luggage waiting outside a pharmacy" loading="lazy" style="border-radius:6px; margin-top:18px; margin-bottom:18px; width:100%; aspect-ratio:16/7; object-fit:cover;">
+    <p style="margin-top:14px;"><b>Egypt.</b> The FCDO warns that some prescribed and over the counter medicines may be controlled in Egypt, and you may need permission from Egypt's Ministry of Health before you arrive. Without it, you won't be allowed to take the medication in and you could be prosecuted. It also advises carrying a GP letter that covers the condition you're being treated for, the amount you're carrying and that it's for your personal use only. If you take anything containing codeine or tramadol, check with the Egyptian embassy before you go.</p>
+    <p style="margin-top:14px;"><b>Turkey.</b> Some common medicines are controlled in Turkey, and the FCDO points travellers to the Turkish embassy or consulate for the paperwork they need. Also worth knowing: British prescriptions aren't accepted in Turkish pharmacies, so take everything you'll need for the whole trip.</p>
+    <p style="margin-top:14px;"><b>Everywhere else.</b> Look up your destination on the GOV.UK foreign travel advice pages and open the health section. If it says medicines are controlled, contact that country's embassy in the UK before you travel. It takes a few minutes and it's the most reliable answer you'll get.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Don't forget your travel insurance</h2>
+    <img src="https://images.unsplash.com/photo-1763380064985-6c99cbb9955d?auto=format&fit=crop&w=1600&h=700&q=80" alt="Packed suitcase with clothes and toiletries inside" loading="lazy" style="border-radius:6px; margin-top:18px; margin-bottom:18px; width:100%; aspect-ratio:16/7; object-fit:cover;">
+    <p style="margin-top:14px;">If you take regular medication, you'll usually need to tell your travel insurer about the condition it's for when you buy the policy. Leaving it off can mean a claim connected to that condition isn't paid. If your diagnosis or medication changes between booking and travelling, tell your insurer about that too.</p>
+    <p style="margin-top:14px;">If you're struggling to find cover for a serious medical condition, MoneyHelper runs a free travel insurance directory of specialist providers.</p>
+    <p style="margin-top:14px;">And if you're heading to Europe, carry your GHIC or a valid EHIC as well as your insurance. My guide to <a href="ghic-ehic-health-card-renew-what-it-covers.html">what the GHIC and EHIC actually cover</a> explains why the card isn't a replacement for a proper policy.</p>
+    {jake_tip("When you book a holiday with me, tell me about any medication you travel with. If you're heading somewhere with strict rules, I'll flag it early so there's time to sort the paperwork.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Quick answers</h2>
+    <div class="jake-card" style="margin-top:18px;">
+      <h3 style="font-size:16px;">Do I need a doctor's letter to take medication abroad?</h3>
+      <p>It isn't always a legal requirement, but it's strongly recommended, and for controlled drugs GOV.UK advises carrying one. It should list your medicines by generic name, the doses and the condition they treat, and be signed by your prescriber.</p>
+    </div>
+    <div class="jake-card" style="margin-top:14px;">
+      <h3 style="font-size:16px;">How much medication can I take out of the UK?</h3>
+      <p>For controlled drugs, you can carry up to 3 months' supply without a licence. For 3 months or more you need a Home Office personal licence, applied for at least 15 working days before you travel. The country you're visiting may have a lower limit, such as one month for some medicines in Japan and the UAE.</p>
+    </div>
+    <div class="jake-card" style="margin-top:14px;">
+      <h3 style="font-size:16px;">Can I take cold and flu tablets to Japan?</h3>
+      <p>Not if they contain pseudoephedrine. The UK government warns that Vicks inhalers and allergy, sinus, cold and flu medicines containing pseudoephedrine are restricted in Japan, so check the active ingredients before you pack.</p>
+    </div>
+    <div class="jake-card" style="margin-top:14px;">
+      <h3 style="font-size:16px;">Do I need permission to take codeine to Dubai?</h3>
+      <p>Codeine is on the UAE's controlled list, so you need approval from the UAE Ministry of Health and Prevention before you travel. Without it, the medication won't be allowed in and you may be prosecuted. You don't need approval if you're only changing planes and not passing through immigration.</p>
+    </div>
+    <div class="jake-card" style="margin-top:14px;">
+      <h3 style="font-size:16px;">Can I take liquid medicine over 100ml in my hand luggage?</h3>
+      <p>Yes, if it's essential, but you'll need proof it's prescribed to you, such as a doctor's letter or a copy of the prescription. Carry it separately, declare it at security and check with your airline before you fly.</p>
+    </div>
+  </div>
+</section>
+
+<section class="theme-dark">
+  <div class="wrap" style="text-align:center;">
+    <h2>Planning a trip?</h2>
+    <p class="lead" style="max-width:56ch; margin:16px auto 28px;">Message me where you'd like to go and when, and I'll find you the right holiday and point out anything you need to sort before you fly.</p>
+    <div class="btn-row" style="justify-content:center;">
+      <a class="btn btn-primary" href="book.html">How to Book with Jake</a>
+      <a class="btn btn-secondary" href="travel-tips.html">More travel tips</a>
+    </div>
+  </div>
+</section>
+
+::NEWSLETTER::
+"""
+meds_body = meds_body.replace("::NEWSLETTER::", newsletter_section())
+
+MEDS_SCHEMA = article_and_faq_schema(
+    "Travelling Abroad With Medication: The Rules That Catch Brits Out",
+    "How to travel abroad with prescription and over the counter medicines: UK controlled drug rules, doctor's letters, liquids at airport security, and the strict rules in Japan, the UAE, Egypt and Turkey.",
+    "travelling-abroad-with-medication-rules.html",
+    "https://images.unsplash.com/photo-1577401132921-cb39bb0adcff?auto=format&fit=crop&w=800&h=500&q=80",
+    faqs=[
+        ("Do I need a doctor's letter to take medication abroad?", "It isn't always a legal requirement, but it's strongly recommended, and for controlled drugs GOV.UK advises carrying one. It should list your medicines by generic name, the doses and the condition they treat, and be signed by your prescriber."),
+        ("How much medication can I take out of the UK?", "For controlled drugs, you can carry up to 3 months' supply without a licence. For 3 months or more you need a Home Office personal licence, applied for at least 15 working days before you travel. The country you're visiting may have a lower limit, such as one month for some medicines in Japan and the UAE."),
+        ("Can I take cold and flu tablets to Japan?", "Not if they contain pseudoephedrine. The UK government warns that Vicks inhalers and allergy, sinus, cold and flu medicines containing pseudoephedrine are restricted in Japan, so check the active ingredients before you pack."),
+        ("Do I need permission to take codeine to Dubai?", "Codeine is on the UAE's controlled list, so you need approval from the UAE Ministry of Health and Prevention before you travel. Without it, the medication won't be allowed in and you may be prosecuted. You don't need approval if you're only changing planes and not passing through immigration."),
+        ("Can I take liquid medicine over 100ml in my hand luggage?", "Yes, if it's essential, but you'll need proof it's prescribed to you, such as a doctor's letter or a copy of the prescription. Carry it separately, declare it at security and check with your airline before you fly."),
+    ]
+)
+
+with open(os.path.join(SITE, "travelling-abroad-with-medication-rules.html"), "w", encoding="utf-8") as f:
+    f.write(page(
+        "Travelling Abroad With Medication: The Rules | Travel Agent Jake",
+        "How to travel abroad with prescription and over the counter medicines: UK controlled drug rules, doctor's letters, liquids at airport security, and the strict rules in Japan, the UAE, Egypt and Turkey.",
+        "travel-tips.html",
+        meds_body,
+        extra_schema=MEDS_SCHEMA,
+        canonical_path="travelling-abroad-with-medication-rules.html"
+    ))
+print("travelling-abroad-with-medication-rules.html written")
+
 # ---------------- sitemap.xml ----------------
 SITEMAP_PAGES = [
     ("", "1.0"),
@@ -33526,6 +33696,7 @@ SITEMAP_PAGES = [
     ("car-hire-excess-insurance-explained.html", "0.7"),
     ("airport-drop-off-charges-uk.html", "0.7"),
     ("section-75-chargeback-buy-now-pay-later-holiday-protection.html", "0.7"),
+    ("travelling-abroad-with-medication-rules.html", "0.7"),
     ("privacy-policy.html", "0.3"),
     ("booking-conditions.html", "0.3"),
     ("club-voyages-privacy-notice.html", "0.3"),
