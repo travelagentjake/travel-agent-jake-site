@@ -1775,6 +1775,17 @@
    "created": "2026-12-11",
    "departs": "2027-06-23",
    "fromPrice": 1866
+  },
+  {
+   "slug": "katiebenidorm",
+   "url": "https://quotes.travelagentjake.co.uk/katiebenidorm",
+   "customer": "Katie Way",
+   "enquiryId": "mxjb7wks9hsb",
+   "quoteRequestId": "req_mxjbbxcu",
+   "title": "Benidorm birthday holiday, 7 nights half board for 2 adults with easyJet holidays from Birmingham, Thu 24 Jun 2027, 06:10 out and 10:25 home (RH Canfali, RH Royal, RH Victoria)",
+   "created": "2026-12-11",
+   "departs": "2027-06-24",
+   "fromPrice": 1457
   }
  ]
 }
