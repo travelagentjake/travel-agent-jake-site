@@ -503,6 +503,8 @@ SEO_META = {
  "Getting to New Zealand, when to go, where to stay in Queenstown, and adding Auckland, Rotorua or Mount Cook. Plus what the trip costs."),
 "norway-fjords-northern-lights.html": ("Norway fjords and northern lights guide" + S,
  "Bergen's fjords or Tromso's northern lights? Weather by month, the hotels I book, three ways to see more of Norway and what it costs."),
+"oman.html": ("Oman holidays: Muscat, mountains, desert" + S,
+ "Muscat beaches, Nizwa, Jabal Akhdar and a night in the Wahiba Sands. Direct flights, weather by month, the hotels I book and what a trip costs."),
 "orlando.html": ("Orlando holidays: Disney and Universal" + S,
  "Walt Disney World, Universal or International Drive? Where to stay, weather by month, the hotels I book and what an Orlando holiday costs."),
 "peru.html": ("Peru and Machu Picchu holiday guide" + S,
@@ -2738,6 +2740,12 @@ DESTINATION_POSTS = [
         "title": "Abu Dhabi",
         "excerpt": "The Grand Mosque, the Louvre, Saadiyat Island beaches and the Yas Island theme parks: direct flights from the UK, weather by month, which area to stay in, the hotels I can price up for you, three ways to combine it with Dubai, the Maldives or Oman and what it costs.",
         "image": "https://images.unsplash.com/photo-1512632578888-169bbbc64f33?auto=format&fit=crop&w=1200&q=80",
+    },    {
+        "slug": "oman.html",
+        "meta": "Oman",
+        "title": "Oman",
+        "excerpt": "Muscat, the Grand Mosque, Nizwa, Jabal Akhdar, Wadi Shab and the Wahiba Sands: direct flights from Heathrow, weather by month, where to stay, the hotels I can price up for you, three ways to plan the route with Dubai or Salalah and what it costs.",
+        "image": "https://images.unsplash.com/photo-1585134339424-0fc98d0bfe86?auto=format&fit=crop&w=1200&q=80",
     },
 ]
 
@@ -32288,6 +32296,313 @@ with open(os.path.join(SITE, "abu-dhabi.html"), "w", encoding="utf-8") as f:
     ))
 print("abu-dhabi.html written")
 
+oman_guide_body = f"""
+<section class="theme-dark" style="padding-bottom:36px;">
+  <div class="wrap">
+    <div class="eyebrow"><a href="destinations.html" style="color:inherit;">&larr; Destinations</a></div>
+    <h1>OMAN</h1>
+    <p class="lead" style="margin-top:18px; margin-bottom:0;">Oman is the Gulf at a slower pace. Warm winter sunshine, mountains that drop straight into the sea, old mud brick forts, palm filled wadis you can swim in and the big orange dunes of the Wahiba Sands, all around seven hours from Heathrow on a direct flight. This is how I put a trip to Oman together, where to stay in Muscat, the mountains and the desert, the hotels I can price up for you, three ways to plan the route and what it all costs.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>What Jake says about Oman</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1585134339424-0fc98d0bfe86?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Rugged mountains dropping into the blue sea on the coast near Muscat" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p>If you like the winter sun of Dubai but want something that feels a bit more real, Oman is the one I point people to. Muscat has no skyscrapers. It's a low, white city squeezed between rocky mountains and the sea, with a proper old souk on the Mutrah waterfront and one of the most beautiful mosques in the region. Two hours inland you're in the mountains around Nizwa, and two hours the other way you can be sleeping in a desert camp or swimming in the green pools of Wadi Shab.</p>
+    <p style="margin-top:14px;">I compare prices across the flights, hotels and transfers I have access to across the suppliers I work with, to find the best fit for your dates and budget, whether that's a week on the beach in Muscat, a family resort with a kids' club, a road trip through the mountains and desert with a hire car, or a twin centre with Dubai.</p>
+    {jake_tip("Oman works best when you see more than one part of it. Even on a beach week I'd add a night in the mountains or the desert. It's the bit people talk about when they get home.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Trip length &amp; who it suits</h2>
+    <p style="margin-top:14px;">Seven to ten nights is right for most people. That gives you four or five nights on the coast in Muscat plus a couple of nights each in the mountains and the desert. A week purely on the beach in Muscat works fine too, with day trips out to Nizwa and the wadis. Ten to fourteen nights lets you do the full loop at an easy pace, or add Dubai or a few nights in Salalah in the far south.</p>
+    <p style="margin-top:14px;">It suits couples, families with children who are happy in the car for a couple of hours, walkers, and anyone who wants winter sun with a bit of culture and scenery. It's not the place for nightlife, as alcohol is only served in licensed hotels and restaurants, and it's too hot to do much outdoors from May to September.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Getting there</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1634198402204-86f773ed851d?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Boats in the harbour below the mountains of old Muscat" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p>Flights land at Muscat International Airport, around 20 to 25 minutes from the hotels at Qurum and Shatti Al Qurum and 35 to 45 minutes from the resorts at Barr Al Jissah, south of the old town. At the time of writing, Oman Air is the only airline flying direct from the UK, with a daily flight from London Heathrow on a Boeing 787, and a second flight on some days. It takes around seven hours going out and a little longer coming home. British Airways stopped flying to Muscat in March 2026 and hasn't announced a return.</p>
+    <p style="margin-top:14px;">From Manchester, Birmingham, Glasgow and other regional airports, the easiest way is to connect with Emirates through Dubai, Qatar Airways through Doha or Etihad through Abu Dhabi. The second flight into Muscat is only an hour or so. Schedules across the Gulf have changed a lot this year, so I always check the latest flights from your nearest airport when I quote.</p>
+    {jake_tip("Oman Air's Heathrow flight usually leaves in the evening and lands in Muscat early the next morning. I'd book your first night's room from the night before, so it's ready the moment you arrive and you can sleep straight away.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    {ad_slot()}
+    <h2>Weather by month</h2>
+    <p style="margin-top:14px;">Muscat has a hot desert climate. From November to March it's warm and sunny, with highs of around 25 to 30&deg;C, which is ideal for the beach and for getting out to the mountains and wadis. From May to September it's very hot, often near 40&deg;C, and humid on the coast. What little rain there is mostly falls between December and March, usually as a short heavy shower. Up in the mountains at Jabal Akhdar, around 2,000m up, it's roughly 10&deg;C cooler than Muscat and can be chilly at night in winter. Salalah in the far south is different again, with the khareef monsoon bringing mist, drizzle and green hills from late June to September.</p>
+    <div class="weather-table-wrap">
+      <table class="weather-table">
+        <thead>
+          <tr><th>Month</th><th>Average high</th><th>Rainfall</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>January</td><td>25&deg;C</td><td>14mm</td></tr>
+          <tr><td>February</td><td>26&deg;C</td><td>7mm</td></tr>
+          <tr><td>March</td><td>29&deg;C</td><td>12mm</td></tr>
+          <tr><td>April</td><td>35&deg;C</td><td>Under 5mm</td></tr>
+          <tr><td>May</td><td>40&deg;C</td><td>Under 5mm</td></tr>
+          <tr><td>June</td><td>40&deg;C</td><td>Under 5mm</td></tr>
+          <tr><td>July</td><td>37&deg;C</td><td>Under 5mm</td></tr>
+          <tr><td>August</td><td>36&deg;C</td><td>Under 5mm</td></tr>
+          <tr><td>September</td><td>36&deg;C</td><td>Under 5mm</td></tr>
+          <tr><td>October</td><td>35&deg;C</td><td>Under 5mm</td></tr>
+          <tr><td>November</td><td>30&deg;C</td><td>Under 5mm</td></tr>
+          <tr><td>December</td><td>27&deg;C</td><td>10mm</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">Approximate 1991 to 2020 averages for Muscat (Seeb airport), rounded. Rainfall varies a lot from year to year, and a rare storm or cyclone can bring more than a whole year's average in a day or two.</p>
+    {jake_tip("If you're heading to Jabal Akhdar or the desert in December or January, pack a fleece. The days are lovely but the evenings in the mountains and on the dunes get properly cold.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Best time to visit</h2>
+    <p style="margin-top:14px;">October to April is the best time for most people, and November to March is the sweet spot, with sunny days in the mid to high twenties and warm sea. Christmas, New Year and February half term are the busiest weeks, so book early for those. October and April are hotter but still good for a beach holiday, though I'd keep desert nights to the cooler months. From May to September it's very hot, the desert camps close for the summer and only a beach and pool holiday really works, although hotel prices drop. During Ramadan, expected to run from around 8 February to 9 March 2027, you mustn't eat, drink or smoke in public during daylight hours, whatever your religion. Hotels carry on looking after guests, and the evenings after sunset are lively.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Where to stay</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1725600462847-0317804cc466?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Low white buildings of Muscat with mountains behind" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p><strong>Muscat</strong> is where most people spend the bulk of their trip. The beach hotels around Qurum and Al Ghubra are close to the Grand Mosque and the Opera House, about 25 minutes from Mutrah. The resorts at <strong>Barr Al Jissah</strong>, south of the old town, sit in their own cove with mountains all around and are the best choice for families. <strong>Al Mouj</strong>, near the airport, is a newer marina development with a long beach. For the mountains, <strong>Jabal Akhdar</strong> is around two and a half hours from Muscat and gives you cool air and huge canyon views, and the <strong>Wahiba Sands</strong> desert camps are around two to two and a half hours away.</p>
+    <p style="margin-top:14px;">Six real, bookable picks, from a boutique beach hotel and three resorts in and around Muscat to a cliff edge hotel in the mountains and a camp in the dunes.</p>
+    <div class="grid-2-eq equal-cards" style="margin-top:22px;">
+      <div class="jake-card">
+        <div class="accom-category">Best boutique beach hotel, Muscat</div>
+        <img src="https://images.unsplash.com/photo-1621680696874-edd80ce57b72?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Muscat lit up at night along the coast" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">The Chedi Muscat</h3>
+        <p>Opened in 2003 on the beach at Al Ghubra, with around 160 rooms and suites in calm, low white buildings set around water gardens. It has three pools, including the adults only Long Pool at 103m, a private beach of around 370m and a spa, and it's about 20 minutes from the airport. My pick for couples who want somewhere stylish and peaceful but still close to the sights. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best for families, Barr Al Jissah</div>
+        <img src="https://images.unsplash.com/photo-1723883480638-95ac2fdd1dfa?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="A calm bay with the coast of Muscat behind" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">DoubleTree by Hilton Muscat Al Waha</h3>
+        <p>The family hotel at the Barr Al Jissah resort, which many people still know as the Shangri-La. Hilton took over all three hotels here in January 2026. It has 302 rooms, including family rooms with two connecting bedrooms and two bathrooms, the Cool Zone kids' club, a splash pad and what Hilton calls one of the only lazy rivers in Oman, all on a sandy beach backed by mountains. My pick for families who want everything on site. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best adults only, Barr Al Jissah</div>
+        <img src="https://images.unsplash.com/photo-1788277936015-4b3e8dd30a9d?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="A sandy beach below rocky cliffs and white buildings" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">Al Husn Hotel Muscat</h3>
+        <p>The quiet, upmarket hotel at Barr Al Jissah, with 180 rooms and suites on the headland above the bay and its own private beach. It's for adults only, so it's peaceful, and guests can still walk down to the restaurants of the wider resort. Hilton plans to turn it into a Waldorf Astoria in 2027, so I'll check for any building work on your dates. My pick for couples and honeymooners. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best modern beach resort, Al Mouj</div>
+        <img src="https://images.unsplash.com/photo-1723883752728-0d52c8ec98df?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="An aerial view of a coast road beside the sea in Oman" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">Kempinski Hotel Muscat</h3>
+        <p>A large beach hotel that opened in 2018 at Al Mouj, around 10 minutes from the airport, with 310 rooms and suites. Guests get free cabanas on the beach, two pools plus a children's pool, a kids' club and a tennis court, and the marina's cafes are a short walk away. My pick for a short first or last stop, or a family beach week with an easy transfer. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best in the mountains, Jabal Akhdar</div>
+        <img src="https://images.unsplash.com/photo-1565523886401-5fcb906cf69a?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Layers of rocky mountains in Oman under a clear sky" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">Anantara Al Jabal Al Akhdar Resort</h3>
+        <p>Opened in 2016 on the rim of a canyon on the Saiq Plateau, with 82 rooms with canyon views and 33 pool villas. The infinity pool sits right on the cliff edge, there's a spa, and the air is far cooler than down in Muscat. You need a 4x4 to drive up past the police checkpoint, or I can arrange a transfer. My pick for two or three nights in the mountains as part of a longer trip. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best desert camp, Wahiba Sands</div>
+        <img src="https://images.unsplash.com/photo-1765192174719-5979a0a42572?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="A desert camp among the dunes at sunset" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">Desert Nights Camp, Wahiba Sands</h3>
+        <p>A comfortable camp in the dunes near Al Wasil, now also listed as Desert Nights Resort, with air conditioned Bedouin style tents that have their own bathrooms, plus deluxe rooms and a few pool villas. You can go dune bashing, ride camels or try quad biking, and children are welcome. If you're not in a 4x4 the camp collects you from the edge of the sand. It closes over the summer, usually from May to the end of August. I can price this one up for you.</p>
+      </div>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">Facilities and room details as published at the time of writing. The well known Al Bustan Palace closed in July 2026 for a renovation of up to two years, so I've left it out until it reopens. Hotel bills in Oman include a tourism fee, a service charge and VAT, and facilities can change or close for refurbishment. I always check current pricing, any extra charges and availability before booking.</p>
+  </div>
+</section>
+
+{SUPPLIER_SECTION}
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Getting around</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1642536660368-1fe47ec78309?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Taxis waiting on the Mutrah Corniche at night with a mosque lit up behind" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p>Oman is a road trip country. The roads are good and quiet, people drive on the right, and petrol costs around 45p a litre, so hiring a car is the easiest way to see the mountains, wadis and desert. Nizwa is around one and three quarter hours from Muscat, Wadi Shab around an hour and a half down the coast road, and the Wahiba Sands around two to two and a half hours. The road up to Jabal Akhdar has a police checkpoint that only lets 4x4s through, so book the right car if you're heading up there. In Muscat itself, taxis are easy to find and you can book them through the OTaxi app. A taxi from the airport to the city costs roughly OMR 6 to 10, and the Mwasalat bus from the airport into town costs OMR 1.</p>
+    {jake_tip("If you'd rather not drive, I can arrange a private driver guide for the mountain and desert part of the trip. It costs more than a hire car, but you get local knowledge, no navigating and no worrying about the 4x4 rules.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Multi centre: three ways to put Oman together</h2>
+    <p style="margin-top:14px;">Oman is made for combining places, whether that's a loop round the country or adding a second stop. Here are three ways I'd put it together.</p>
+    <div class="grid-2-eq equal-cards" style="margin-top:22px;">
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1691520326140-05a37ea5d9c9?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="A pool of water among palm trees and mountains in Oman" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">The classic loop: Muscat, mountains &amp; desert</h3>
+        <p>Around 10 nights by hire car or with a driver: 3 nights in Muscat, 2 nights at Jabal Akhdar for Nizwa and the mountain villages, 1 or 2 nights in a Wahiba Sands camp, then back up the coast past Wadi Shab for 3 nights on the beach in Muscat before you fly home. The longest drive on any day is around two and a half hours.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="The Burj Khalifa and Downtown Dubai skyline at sunrise" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">Old &amp; new: Oman &amp; Dubai</h3>
+        <p>Around 10 nights: 6 or 7 nights in Oman, then a flight of around an hour to <a class="body-copy" href="dubai.html">Dubai</a> for 3 or 4 nights of the Burj Khalifa, the souks and the beach. Dubai has direct flights home to many more UK airports, which suits you if you don't live near Heathrow. You could add <a class="body-copy" href="abu-dhabi.html">Abu Dhabi</a> instead, as it's only a little further.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1682197294829-1554c0c866dc?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="A sandy beach beside clear water in Oman" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">North &amp; south: Muscat &amp; Salalah</h3>
+        <p>Around 10 to 12 nights between October and April: 5 or 6 nights in and around Muscat, then a domestic flight of under two hours to Salalah in the far south for 5 nights of long empty beaches, frankincense trees and banana plantations. Oman Air and SalamAir fly the route many times a day.</p>
+      </div>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">These are built as separate flights, hotel bookings, car hire and transfers combined into one trip, not a single packaged product, message Jake and he'll put the whole itinerary together for you. Flying into one country and home from another depends on the schedules for your dates, and entry rules for the UAE are separate from Oman.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Things to do</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1680180645260-cf8fc26789c7?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="The shadow of a person walking across the Wahiba Sands dunes" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p>A few of the bookable tours worth having on your radar if you'd rather not drive yourself, from a full day round the sights of Muscat and a day trip to Nizwa and Jabal Akhdar to the Wahiba Sands with a swim at Wadi Bani Khalid and a snorkelling trip to the Daymaniyat Islands.</p>
+    <div style="margin-top:22px;">
+      <div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-GB" data-gyg-widget="activities" data-gyg-number-of-items="4" data-gyg-partner-id="EFDILG1" data-gyg-tour-ids="782422,590478,456543,455864"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/muscat-l233/">GetYourGuide</a></span></div>
+      <div class="btn-row" style="margin-top:18px;">
+        <a class="btn btn-secondary" href="https://www.getyourguide.com/muscat-l233/?partner_id=EFDILG1&amp;utm_medium=online_publisher" target="_blank" rel="sponsored noopener">See more things to do in Muscat &rarr;</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Places to visit</h2>
+    <div class="grid-2-eq equal-cards" style="margin-top:22px;">
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1555300873-660313ab1518?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="The arched eastern hallway of the Sultan Qaboos Grand Mosque" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">Sultan Qaboos Grand Mosque</h3>
+        <p>Muscat's huge sandstone and marble mosque, with a prayer hall carpet that took years to weave and a vast chandelier above it. Entry is free, and non-Muslim visitors can go in on Saturday to Thursday mornings from around 8am to 11am. It's closed to tourists on Fridays. Cover your arms and legs, and women need to cover their hair, though you can borrow an abaya at the entrance.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1597725095342-a4796c65bbec?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Sunrise over the Mutrah Corniche in Muscat" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">Mutrah Souq &amp; Corniche</h3>
+        <p>The old covered market on the Mutrah waterfront, a maze of lanes selling frankincense, silver, spices and pashminas. It's free to wander, shuts for a break in the middle of the day and opens later on Fridays, so go in the morning or evening. Walk the corniche at sunset, and since November 2026 a new cable car runs from the port up to Rayah Peak for views over the bay.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1623680904963-5580d963e18e?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="The round tower of Nizwa Fort under a blue sky" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">Nizwa</h3>
+        <p>The old inland capital, around one and three quarter hours from Muscat, with a 17th century fort and a huge round tower you can climb for views over the palm groves. Entry is around OMR 5. Go on a Friday morning for the goat market, then look round the souq for pottery and dates. The restored Bahla Fort, a UNESCO site, is about half an hour further on.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1763375632445-e7e658c60b27?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="A mountain village with terraced fields in the Al Hajar Mountains" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">Jabal Akhdar</h3>
+        <p>The "Green Mountain", a high plateau around 2,000m up in the Al Hajar range with terraced villages, rose gardens and walking trails along the canyon edge. It's much cooler than the coast, and the roses are in bloom around April. You need a 4x4 to get up the road from Birkat Al Mouz, and you can stay overnight or come up on a day trip with a driver.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1763377357842-039959a0012a?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Tall canyon walls above a green pool at Wadi Shab" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">Wadi Shab</h3>
+        <p>Oman's best known wadi, around an hour and a half down the coast from Muscat. A short boat ride takes you across the first pool, then it's roughly 45 minutes on foot between the canyon walls to a series of green pools you can swim through, ending at a cave with a waterfall inside. Wear shoes that can get wet and bring a dry bag. Cover up on the walk out of respect for the villages.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1680180486530-ef36f1bfc606?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Orange sand dunes of the Wahiba Sands under a blue sky" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">Wahiba Sands</h3>
+        <p>A sea of orange dunes around two to two and a half hours from Muscat. Most people stay a night in a camp, with dune driving, a camel ride, sunset from the top of a dune and dinner under the stars. On the way, stop at Wadi Bani Khalid, where the pools are easier to reach than at Wadi Shab, so it suits families with younger children.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Cost of living: what things cost</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1629738601425-494c3d6ba3e2?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="A bowl of dates" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p>Oman is good value once you're out of the big hotels. Local cafes and Indian and Arabic restaurants are cheap, petrol is very cheap, and most of the best sights are free or cost a few pounds. Drinks and meals in the beach resorts cost about what you'd pay in a smart UK hotel, or more, and alcohol is only served in licensed hotels and restaurants. Prices below are shown in pounds, converted at a rate of around &pound;2 to the Omani rial, correct at the time of writing.</p>
+    <div class="weather-table-wrap">
+      <table class="weather-table">
+        <thead>
+          <tr><th>Item</th><th>Typical price</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Bus from the airport into Muscat</td><td>about &pound;2 (OMR 1)</td></tr>
+          <tr><td>Taxi from the airport to the city</td><td>about &pound;12 to &pound;20 (OMR 6 to 10)</td></tr>
+          <tr><td>Petrol, per litre</td><td>about 45p (229 baisa)</td></tr>
+          <tr><td>Sultan Qaboos Grand Mosque</td><td>free</td></tr>
+          <tr><td>National Museum or Nizwa Fort, adult</td><td>about &pound;10 (OMR 5)</td></tr>
+          <tr><td>Shawarma from a local cafe</td><td>about &pound;1 to &pound;2 (OMR 0.5 to 1)</td></tr>
+          <tr><td>Beer in a hotel bar</td><td>about &pound;8 to &pound;14 (OMR 4 to 7)</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">Source: published transport fares, fuel prices and attraction prices, plus typical prices checked at time of writing. Hotel bills add a 4% tourism fee, an 8% service charge and 5% VAT, and some add a municipality fee, so allow roughly 17 to 22% on top of a room-only rate booked locally. Pound conversion is approximate and will move around.</p>
+    {jake_tip("When I quote a hotel in Oman I check exactly which taxes and charges are included, so there are no surprises at check out. If you see a cheap headline rate elsewhere, check whether those extras have been added.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Quick practical info</h2>
+    <p style="margin-top:14px;">The essentials, at a glance.</p>
+    <div class="weather-table-wrap" style="margin-top:22px;">
+      <table class="weather-table">
+        <tbody>
+          <tr><td>Currency</td><td>Omani rial (OMR), split into 1,000 baisa. Cards are accepted in hotels, malls and most restaurants, but carry some cash for souqs, fuel stations in the interior and small cafes. Always choose to pay in rials when a card machine asks</td></tr>
+          <tr><td>Plug type</td><td>Type G, the same three pin plug as the UK, at 230 to 240V, so UK chargers work without an adapter</td></tr>
+          <tr><td>Language</td><td>Arabic, with English widely spoken in hotels, restaurants and shops</td></tr>
+          <tr><td>Flight time from the UK</td><td>Around seven hours direct from London Heathrow</td></tr>
+          <tr><td>Time difference</td><td>Oman is 4 hours ahead of the UK in winter and 3 hours ahead during UK summer time, as it does not change its clocks</td></tr>
+          <tr><td>Entry requirements</td><td>Holders of a full British passport can currently visit for up to 14 days without a visa. For a longer stay you need an eVisa from the Royal Oman Police before you travel. Your passport must be valid for at least 6 months from the date you arrive. Check the current rules on GOV.UK before you travel</td></tr>
+          <tr><td>Travel advice</td><td>The Foreign Office was warning of regional tensions at the time of writing, after the conflict in the region earlier in 2026. The US and several European governments advise against travel to the Musandam peninsula after drone strikes there in July 2026, so I'm not recommending Musandam for now. Read the latest FCDO advice for Oman before you book and again before you fly, and check your travel insurance covers you</td></tr>
+          <tr><td>Local customs</td><td>The weekend is Friday and Saturday. Dress modestly away from the pool and beach, with shoulders and knees covered. Drinking alcohol in public is illegal, and during Ramadan nobody may eat, drink or smoke in public in daylight hours</td></tr>
+          <tr><td>Health</td><td>There is no reciprocal healthcare agreement with the UK, and private medical treatment is expensive, so travel insurance with good medical cover is essential. Check TravelHealthPro before you go</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">Requirements and travel advice change from time to time, I always check the current rules and the latest Foreign Office advice with clients before they travel.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <p style="font-size:12px; opacity:0.6;">Photos: Katerina Kerdi, Gilles Gravier, Eduard Galitskiy, Muhammad Shoaib, thomas, Alinson torres, Riaan De Bruin, Mohamed Abira, Amalia Peigneux, David Rodrigo, Monika Guzikowska, Daniele Levis Pelusi, Niklas Weiss, Mr MaroX, Ruben Hanssen, Sebastian S and VD Photography via Unsplash.</p>
+  </div>
+</section>
+
+<section class="theme-dark">
+  <div class="wrap" style="text-align:center;">
+    {ad_slot()}
+    <h2>Fancy Oman for yourself?</h2>
+    <p class="lead" style="max-width:56ch; margin:16px auto 28px;">I can build a trip around a beach hotel in Muscat, a family resort at Barr Al Jissah, a road trip through the mountains and the desert, or Oman combined with Dubai or Salalah, with the flights, hotels, car hire and transfers all linked up around what you're after.</p>
+    <div class="btn-row" style="justify-content:center;">
+      <a class="btn btn-primary" href="book.html">How to Book with Jake</a>
+      <a class="btn btn-secondary" href="destinations.html">More destination guides</a>
+    </div>
+  </div>
+</section>
+
+::NEWSLETTER::
+"""
+oman_guide_body = oman_guide_body.replace("::NEWSLETTER::", newsletter_section())
+
+OMAN_GUIDE_SCHEMA = article_and_faq_schema(
+    "Oman",
+    "My guide to Oman: direct flights from Heathrow, weather by month, where to stay in Muscat, the mountains and the Wahiba Sands, the hotels I can price up for you, three ways to plan the route, real tours and what it costs.",
+    "oman.html",
+    "https://images.unsplash.com/photo-1585134339424-0fc98d0bfe86?auto=format&fit=crop&w=1200&q=80",
+    faqs=[
+        ("Can you book a holiday to Oman for me?", "Yes. I compare prices across the flights, hotels, car hire and transfers I have access to across the suppliers I work with, to find the best fit for your dates and budget, whether that is a beach hotel in Muscat, a family resort at Barr Al Jissah, a road trip through the mountains and desert, or a twin centre with Dubai or Salalah."),
+        ("How long is the flight to Oman from the UK?", "Direct flights from London Heathrow to Muscat take around seven hours going out and a little longer coming home. At the time of writing, Oman Air is the only airline flying direct from the UK. From other UK airports you can connect through Dubai, Doha or Abu Dhabi."),
+        ("Where is the best area to stay in Oman?", "Most people base themselves in Muscat, either at the beach hotels around Qurum and Al Ghubra, the resorts at Barr Al Jissah, which are best for families, or Al Mouj near the airport. For a longer trip, add a couple of nights in the mountains at Jabal Akhdar and a night in a desert camp in the Wahiba Sands."),
+        ("When is the best time to visit Oman?", "October to April is the best time, and November to March is ideal, with sunny days in the mid to high twenties. From May to September it is very hot, often near 40 degrees in Muscat, and the desert camps close for the summer, though hotel prices are lower."),
+        ("Do I need a visa for Oman?", "Holders of a full British passport can currently visit Oman for up to 14 days without a visa. For a longer stay you need an eVisa from the Royal Oman Police before you travel, and your passport must be valid for at least six months from the date you arrive. I always check the current rules and the latest Foreign Office advice with clients before they travel."),
+        ("Do I need a 4x4 in Oman?", "Not for most of the country. The main roads between Muscat, Nizwa, Sur and the edge of the Wahiba Sands are good tarmac and fine in a normal hire car, and the desert camps collect you from the edge of the sand. You do need a 4x4 to drive up to Jabal Akhdar, as a police checkpoint turns other cars back."),
+    ]
+)
+with open(os.path.join(SITE, "oman.html"), "w", encoding="utf-8") as f:
+    f.write(page(
+        "Oman | Travel Agent Jake",
+        "My guide to Oman: direct flights from Heathrow, weather by month, where to stay in Muscat, the mountains and the Wahiba Sands, the hotels I can price up for you, three ways to plan the route, real tours and what it costs.",
+        "destinations.html",
+        oman_guide_body,
+        extra_schema=OMAN_GUIDE_SCHEMA,
+        canonical_path="oman.html"
+    ))
+print("oman.html written")
+
 
 
 
@@ -33930,6 +34245,7 @@ SITEMAP_PAGES = [
     ("bulgaria-sunny-beach-golden-sands.html", "0.6"),
     ("new-york.html", "0.6"),
     ("abu-dhabi.html", "0.6"),
+    ("oman.html", "0.6"),
     ("travel-tips.html", "0.7"),
     ("breeze-vs-airalo-esim.html", "0.6"),
     ("christmas-markets-budapest-vienna-prague.html", "0.6"),
