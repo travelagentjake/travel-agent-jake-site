@@ -515,6 +515,8 @@ SEO_META = {
  "Flights, weather by month and the Rhodes hotels I book, plus Rhodes Old Town, Lindos and what a week on the island costs."),
 "santorini.html": ("Santorini holidays: where to stay" + S,
  "Oia, Fira or the beaches? The caldera hotels I book, getting there, weather by month, adding Mykonos, Athens or Crete, and real costs."),
+"seychelles.html": ("Seychelles holidays: which islands to choose" + S,
+ "Mah\u00e9, Praslin or La Digue? Flights from the UK, weather by month, the hotels I book, three ways to island hop and what a trip costs."),
 "sicily.html": ("Sicily holidays: where to stay" + S,
  "Taormina, Ortigia or Cefalu? Flights to Catania and Palermo, weather by month, the hotels I book, day trips and what Sicily costs."),
 "south-africa.html": ("South Africa tours and holiday guide" + S,
@@ -2746,6 +2748,13 @@ DESTINATION_POSTS = [
         "title": "Oman",
         "excerpt": "Muscat, the Grand Mosque, Nizwa, Jabal Akhdar, Wadi Shab and the Wahiba Sands: direct flights from Heathrow, weather by month, where to stay, the hotels I can price up for you, three ways to plan the route with Dubai or Salalah and what it costs.",
         "image": "https://images.unsplash.com/photo-1585134339424-0fc98d0bfe86?auto=format&fit=crop&w=1200&q=80",
+    },
+    {
+        "slug": "seychelles.html",
+        "meta": "Seychelles",
+        "title": "The Seychelles",
+        "excerpt": "Mah\u00e9, Praslin and La Digue, Anse Source d'Argent and the Vall\u00e9e de Mai: flights from the UK, weather by month, which island to stay on, the hotels I can price up for you, three ways to island hop and what it costs.",
+        "image": "https://images.unsplash.com/photo-1706088843591-77d9f1fcb584?auto=format&fit=crop&w=1200&q=80",
     },
 ]
 
@@ -32603,6 +32612,311 @@ with open(os.path.join(SITE, "oman.html"), "w", encoding="utf-8") as f:
     ))
 print("oman.html written")
 
+seychelles_guide_body = f"""
+<section class="theme-dark" style="padding-bottom:36px;">
+  <div class="wrap">
+    <div class="eyebrow"><a href="destinations.html" style="color:inherit;">&larr; Destinations</a></div>
+    <h1>THE SEYCHELLES</h1>
+    <p class="lead" style="margin-top:18px; margin-bottom:0;">The Seychelles is the one people picture when they think of a perfect beach. Pink granite boulders, powder white sand, warm clear water and green mountains behind, spread across a handful of islands in the Indian Ocean. It's warm all year and a long way from home, so it's worth getting the islands and the hotels right. This is how I put a Seychelles holiday together, which islands to stay on, the hotels I can price up for you, three ways to plan an island hop and what it all costs.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>What Jake says about the Seychelles</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1706088843591-77d9f1fcb584?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="An aerial view of granite boulders and white sand at Anse Source d'Argent on La Digue" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p>If the Maldives is about the water, the Seychelles is about the islands. You get proper scenery here: jungle covered mountains, huge smooth boulders on the beaches, giant tortoises wandering about and the odd coco de mer palm in a prehistoric looking forest. Most people fly into Mah&eacute;, the biggest island, then take a short flight or ferry across to Praslin and on to La Digue, where bikes outnumber cars.</p>
+    <p style="margin-top:14px;">I compare prices across the flights, hotels and transfers I have access to across the suppliers I work with, to find the best fit for your dates and budget, whether that's a honeymoon in a pool villa, a family resort with a kids' club on Mah&eacute;, or a twin or three island trip linked up with ferries and inter island flights.</p>
+    {jake_tip("Don't try to see the Seychelles from one hotel. Even on a ten night trip I'd split it between Mah&eacute; and Praslin, with a day across to La Digue. Each island feels different, and the ferry ride between them is part of the fun.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Trip length &amp; who it suits</h2>
+    <p style="margin-top:14px;">With a long journey each way, I'd say ten nights is the minimum, and twelve to fourteen nights is better. That gives you four or five nights on Mah&eacute; and five or six on Praslin, or a few nights on La Digue as well. A week can work if you stay on one island, but you'll spend a good chunk of it getting over the flights.</p>
+    <p style="margin-top:14px;">It's ideal for honeymooners and couples, anyone celebrating something special, snorkellers and walkers, and families with children who are happy on a long flight. It's not a party destination or a budget one. Even the simpler hotels cost more than you'd pay in most beach destinations, and eating out adds up quickly.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Getting there</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1724053377885-2b5512cf21d9?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="An aerial view of green forested islands surrounded by blue sea in the Seychelles" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p>All international flights land at Seychelles International Airport on Mah&eacute;, a few miles south of the capital, Victoria. British Airways has flown non-stop from Heathrow in past seasons, in around ten hours, but at the time of writing I couldn't find a direct flight on sale for this winter, so most people now fly with one stop. Emirates through Dubai, Qatar Airways through Doha and Turkish Airlines through Istanbul are the usual choices, and Emirates and Qatar Airways both connect from several UK regional airports as well as London. Allow around 13 to 16 hours door to door, depending on the connection.</p>
+    <p style="margin-top:14px;">From Mah&eacute;, Air Seychelles flies to Praslin in around 15 to 20 minutes, several times a day, and the Cat Cocos fast ferry takes around an hour to an hour and a quarter from Victoria. La Digue has no airport, so you reach it by a short ferry from Praslin, or on a longer ferry straight from Mah&eacute;.</p>
+    {jake_tip("Flights from the Gulf usually land on Mah&eacute; early in the morning. If you're going straight on to Praslin, I'll line up the inter island flight or ferry for the same day so you don't lose a night, and book your first room from the night before if you'd rather sleep the moment you arrive.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    {ad_slot()}
+    <h2>Weather by month</h2>
+    <p style="margin-top:14px;">The Seychelles is hot and humid all year, with highs of around 29 to 32&deg;C every month and the sea at bath temperature. What changes is the wind and the rain. From around December to March the northwest monsoon brings the hottest, most humid weather and the heaviest rain, usually as short tropical downpours with sunshine in between. From around May to September the southeast trade winds blow, which keeps it a little cooler and drier, but the sea can be choppy and some southeast facing beaches get seaweed. April and October to November are the calm months in between. The main islands sit outside the usual cyclone belt.</p>
+    <div class="weather-table-wrap">
+      <table class="weather-table">
+        <thead>
+          <tr><th>Month</th><th>Average high</th><th>Rainfall</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>January</td><td>30&deg;C</td><td>405mm</td></tr>
+          <tr><td>February</td><td>31&deg;C</td><td>250mm</td></tr>
+          <tr><td>March</td><td>31&deg;C</td><td>200mm</td></tr>
+          <tr><td>April</td><td>32&deg;C</td><td>185mm</td></tr>
+          <tr><td>May</td><td>31&deg;C</td><td>160mm</td></tr>
+          <tr><td>June</td><td>30&deg;C</td><td>115mm</td></tr>
+          <tr><td>July</td><td>29&deg;C</td><td>90mm</td></tr>
+          <tr><td>August</td><td>29&deg;C</td><td>120mm</td></tr>
+          <tr><td>September</td><td>29&deg;C</td><td>165mm</td></tr>
+          <tr><td>October</td><td>30&deg;C</td><td>180mm</td></tr>
+          <tr><td>November</td><td>30&deg;C</td><td>190mm</td></tr>
+          <tr><td>December</td><td>30&deg;C</td><td>305mm</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">Approximate 1991 to 2020 averages for Victoria on Mah&eacute; (Seychelles International Airport), rounded. Rainfall is much heavier up in the mountains, and varies a lot from year to year and from one side of an island to the other.</p>
+    {jake_tip("Don't let the rainfall figures put you off. Even in January it usually comes as a heavy shower that clears in an hour, and there's plenty of sunshine around it.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Best time to visit</h2>
+    <p style="margin-top:14px;">There's no bad time to go, but April to May and October to November are the sweet spots, with lighter winds, calm clear water for snorkelling and diving, and less rain than the middle of winter. June to September is drier and a touch cooler, and good value outside the school holidays, though the sea can be rough on the southeast facing beaches. December to March is the hottest and wettest stretch, but it's still lovely, and it's when most people from the UK want winter sun. Christmas, New Year, February half term and Easter are the busiest and most expensive weeks, so book early for those.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Where to stay</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1775499409519-aec7dfca58f5?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Boats in the marina at Eden Island with the green hills of Mahe behind" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p><strong>Mah&eacute;</strong> is the biggest island and the busiest, with the airport, the little capital Victoria, mountain trails and more than 60 beaches. <strong>Beau Vallon</strong> in the northwest is the liveliest beach, with restaurants and water sports, while the west and south coasts are quieter and more spread out. <strong>Praslin</strong>, the second island, is calmer and greener, home to the Vall&eacute;e de Mai and some of the best beaches in the country, with most hotels around C&ocirc;te d'Or and Anse Kerlan. <strong>La Digue</strong> is tiny and slow, with very few cars, small guest houses and a couple of resorts, and it's the base for Anse Source d'Argent.</p>
+    <p style="margin-top:14px;">Six real, bookable picks, three on Mah&eacute;, two on Praslin and one on La Digue.</p>
+    <div class="grid-2-eq equal-cards" style="margin-top:22px;">
+      <div class="jake-card">
+        <div class="accom-category">Best for families, Mah&eacute;</div>
+        <img src="https://images.unsplash.com/photo-1704317653969-0a8a5ea0dd10?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="An aerial view of a curved beach and turquoise water in the Seychelles" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">Constance Eph&eacute;lia</h3>
+        <p>A big resort spread across two beaches at Port Launay on Mah&eacute;'s quieter west coast, next to a marine park. There's a free kids' club for ages 4 to 11, family villas with more than one bedroom, several pools and restaurants, a spa and water sports. Rooms run from junior suites up to villas with their own pools. My pick for families who want everything on site, or couples who want lots of choice. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best near the action, Beau Vallon</div>
+        <img src="https://images.unsplash.com/photo-1663330350777-d59a483d8024?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="A boat moored off a sandy beach with a green hill behind on Mahe" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">Savoy Seychelles Resort &amp; Spa</h3>
+        <p>A large five star hotel right by Beau Vallon beach, Mah&eacute;'s liveliest stretch of sand, with balcony rooms and suites, big pools, a full spa, a gym, tennis and a kids' club. The beach bars, restaurants and dive centres of Beau Vallon are a short walk away. My pick if you want a resort with life outside the gates, or a few easy nights at the start or end of an island hop. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best adults only, Mah&eacute;</div>
+        <img src="https://images.unsplash.com/photo-1506405211174-1c41d7bc9ed6?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Granite rocks and blue sea along the coast of the Seychelles" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">Hilton Seychelles Northolme Resort &amp; Spa</h3>
+        <p>A small, peaceful resort of villas on the rocks at Glacis, around five minutes' drive from Beau Vallon and around 30 minutes from the airport. Guests must be 13 or over, many villas have their own pool and sea views, and there's an infinity pool, a spa and snorkelling and kayaking off its own little beach. My pick for honeymooners and couples on Mah&eacute;. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best luxury resort, Praslin</div>
+        <img src="https://images.unsplash.com/photo-1596250470244-d172e7eb4054?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Palm trees and green hills beside a calm turquoise bay" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">Constance Lemuria</h3>
+        <p>A five star resort in the northwest of Praslin with three beaches, the only 18 hole golf course in the Seychelles and suites and villas set among the gardens, most just steps from the sand. Walk across the golf course and you reach Anse Georgette, one of the most beautiful beaches in the country. My pick for a special occasion on Praslin. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best value beach hotel, Praslin</div>
+        <img src="https://images.unsplash.com/photo-1617362985992-d0b6814cacef?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="A small boat on clear water beside palm trees" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">Paradise Sun Hotel</h3>
+        <p>A relaxed four star hotel right on the long, calm beach at C&ocirc;te d'Or, with around 80 Creole style rooms with wooden shutters opening onto a balcony or terrace, including family rooms. It was refurbished in 2025, and it's an easy walk to the cafes and shops of the bay. My pick for a good value base on Praslin, and it works well for families. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best on La Digue</div>
+        <img src="https://images.unsplash.com/photo-1624964562918-0b8cf87deee6?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="A palm tree leaning over a white sand beach on La Digue" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">Le Domaine de L'Orangeraie Resort &amp; Spa</h3>
+        <p>The best known resort on La Digue, around five minutes from the ferry jetty at La Passe, with villas climbing the hillside among the gardens, some of them built on stilts like treehouses. The restaurants, two pools and spa sit by the sea, and you can hire bikes to ride to Anse Source d'Argent. My pick for two or three nights on La Digue as part of an island hop. I can price this one up for you.</p>
+      </div>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">Facilities and room details as published at the time of writing. Since January 2026 most hotels with more than 24 rooms add an environmental levy of SCR 75 to 100 per person per night, roughly &pound;4 to &pound;5, with children aged 12 and under exempt. Facilities can change or close for refurbishment, and I always check current pricing, any extra charges and availability before booking.</p>
+  </div>
+</section>
+
+{SUPPLIER_SECTION}
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Getting around</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1709843038603-7d8d91a9c8c6?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="An aerial view of a small island in the open ocean" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p>On Mah&eacute; and Praslin, hiring a car is the easiest way to explore. They drive on the left, like the UK, but the roads are narrow, steep and twisty with deep gutters, so take it slowly. The public buses are cheap, at a flat fare of a few rupees, but they get busy and don't run late. Taxis are easy to find, though they're pricey, so agree the fare before you get in. Between the islands, the Cat Cocos ferry runs between Mah&eacute; and Praslin, the inter island ferry takes around 15 minutes from Praslin to La Digue, and Air Seychelles flies between Mah&eacute; and Praslin. On La Digue almost everyone gets around by bike, and the hotels can arrange one for you.</p>
+    {jake_tip("The ferries can be bumpy when the trade winds are blowing from May to September. If you get seasick, I'd fly between Mah&eacute; and Praslin and only take the short hop across to La Digue by boat.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Multi centre: three ways to put the Seychelles together</h2>
+    <p style="margin-top:14px;">The Seychelles is made for island hopping, and it's worth it after such a long flight. Here are three ways I'd put it together.</p>
+    <div class="grid-2-eq equal-cards" style="margin-top:22px;">
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1509057095372-215f8cc53d1a?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="A wide sandy bay with green hills along the coast of the Seychelles" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">The classic twin: Mah&eacute; &amp; Praslin</h3>
+        <p>Around 10 to 12 nights: 4 or 5 nights on Mah&eacute; for Beau Vallon, the mountain trails and a boat trip into the Sainte Anne Marine Park, then a short flight or ferry to Praslin for 6 or 7 nights of calmer beaches, the Vall&eacute;e de Mai and a day trip by boat to La Digue.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1553829176-61484f865ac3?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Huge granite boulders beside clear water on La Digue" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">Three islands: Mah&eacute;, Praslin &amp; La Digue</h3>
+        <p>Around 12 to 14 nights: 3 or 4 nights on Mah&eacute;, 5 nights on Praslin, then the 15 minute ferry to La Digue for 3 or 4 nights of cycling between beaches before you head back to Mah&eacute; to fly home. It's the most varied way to see the Seychelles, with a different pace on each island.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1742664142349-cff27bcdbcfd?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="An aerial view of a white sand beach and turquoise sea" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">Break the journey: Dubai &amp; the Seychelles</h3>
+        <p>Around 12 nights: 2 or 3 nights in <a class="body-copy" href="dubai.html">Dubai</a> on the way out to get over the first flight, then around 9 nights split between Mah&eacute; and Praslin. Emirates flies to Dubai from several UK airports, so it suits you if you don't live near London. <a class="body-copy" href="abu-dhabi.html">Abu Dhabi</a> works the same way.</p>
+      </div>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">These are built as separate flights, hotel bookings, ferries and transfers combined into one trip, not a single packaged product. Message Jake and he'll put the whole itinerary together for you. Ferry and inter island flight times depend on the timetables for your dates, and entry rules for the UAE are separate from the Seychelles.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Things to do</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1624976507762-37b9fd7c20f4?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Smooth granite boulders beside shallow turquoise water on La Digue" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p>A few of the bookable tours worth having on your radar, from a day round the sights of Mah&eacute; with a driver to a full day trip across to Praslin and La Digue, with the Vall&eacute;e de Mai, Anse Source d'Argent and lunch included.</p>
+    <div style="margin-top:22px;">
+      <div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-GB" data-gyg-widget="activities" data-gyg-number-of-items="4" data-gyg-partner-id="EFDILG1" data-gyg-tour-ids="473907,247657,427566,431541"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/mahe-l1014/">GetYourGuide</a></span></div>
+      <div class="btn-row" style="margin-top:18px;">
+        <a class="btn btn-secondary" href="https://www.getyourguide.com/mahe-l1014/?partner_id=EFDILG1&amp;utm_medium=online_publisher" target="_blank" rel="sponsored noopener">See more things to do in Mah&eacute; &rarr;</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Places to visit</h2>
+    <div class="grid-2-eq equal-cards" style="margin-top:22px;">
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1624978478827-59c58ef74e6e?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Granite boulders along the shoreline at Anse Source d'Argent" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">Anse Source d'Argent, La Digue</h3>
+        <p>The famous one, with sculpted pink granite boulders, shallow clear water and fine white sand. It sits inside L'Union Estate, an old coconut plantation with giant tortoises, and the entrance fee is around SCR 150, about &pound;8. Go early or late in the day to beat the day trippers, and check the tides, as the water gets very shallow at low tide.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1768295037683-99d69f6a1f31?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Large nuts hanging from a palm tree in the forest" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">Vall&eacute;e de Mai, Praslin</h3>
+        <p>A UNESCO listed palm forest in the middle of Praslin and one of the only places the coco de mer grows wild, with the biggest seed of any plant in the world. Easy marked trails wind through the forest, and if you're lucky you'll spot the rare black parrot. Entry is around SCR 450, about &pound;24, and children under 12 go free.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1542487121137-168451d21e71?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Boulders at the end of the beach at Anse Lazio on Praslin" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">Anse Lazio, Praslin</h3>
+        <p>A curve of soft white sand on Praslin's northwest tip, with granite boulders at each end and good snorkelling around the rocks. It's free, there's a couple of restaurants behind the beach for lunch, and the water is usually calm from October to April. Bring snorkel gear and something for shade.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1624964650973-c280337755c7?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Green trees above the rocky shore near Beau Vallon on Mahe" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">Beau Vallon, Mah&eacute;</h3>
+        <p>Mah&eacute;'s best known beach, a long sweep of sand in the northwest with water sports, dive centres and beach bars. It's great for a sunset, but rip currents can be strong here when the sea is rough, so swim where others are swimming and keep an eye on the flags.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1519554394232-0ff1b0cea832?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="A giant tortoise eating leaves in the Seychelles" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">Curieuse Island</h3>
+        <p>A short boat ride from Praslin, Curieuse is a protected island with a colony of Aldabra giant tortoises roaming free around the old ranger station. Most boat trips walk you through the mangroves to Anse St Jos&eacute; for lunch, then stop to snorkel on the way back. It's a brilliant day out for children.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1660902412005-89f477e13328?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="The view from Nid d'Aigle over La Digue and the sea" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">Nid d'Aigle, La Digue</h3>
+        <p>The highest point on La Digue, reached on a steep walk up through the forest. From the top you look out over the whole island to Praslin and the smaller islands around it. Go in the morning before the heat builds, wear proper shoes and take plenty of water. On Mah&eacute;, the Morne Blanc trail gives you a similar view from the mountains.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Cost of living: what things cost</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1670234069735-a9b32837cee4?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="A flag flying on a sandy beach in the Seychelles" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p>The Seychelles is one of the more expensive places I book. Almost everything is imported, so restaurant meals, drinks and shop prices are high, and hotel bars and restaurants cost at least what you'd pay in a smart UK hotel. You can keep costs down with half board, Creole takeaways and picnics on the beach. Ferries are priced in euros, while most other things are in Seychelles rupees. Prices below are shown in pounds, converted at a rate of around SCR 19 to the pound, correct at the time of writing.</p>
+    <div class="weather-table-wrap">
+      <table class="weather-table">
+        <thead>
+          <tr><th>Item</th><th>Typical price</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Cat Cocos ferry, Mah&eacute; to Praslin, one way</td><td>about &pound;45 to &pound;65 (around &euro;55 to &euro;75)</td></tr>
+          <tr><td>Ferry, Praslin to La Digue, one way</td><td>about &pound;13 to &pound;17 (around &euro;15 to &euro;19)</td></tr>
+          <tr><td>Public bus, any distance</td><td>under &pound;1</td></tr>
+          <tr><td>Vall&eacute;e de Mai, adult</td><td>about &pound;24 (SCR 450)</td></tr>
+          <tr><td>L'Union Estate and Anse Source d'Argent</td><td>about &pound;8 (SCR 150)</td></tr>
+          <tr><td>Environmental levy at most hotels, per person per night</td><td>about &pound;4 to &pound;5 (SCR 75 to 100)</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">Source: published ferry fares, attraction prices and the 2026 environmental levy rates, plus typical prices checked at time of writing. Ferry fares vary by operator, date and class of seat. Pound conversion is approximate and will move around.</p>
+    {jake_tip("Half board is often the best value in the Seychelles, as eating out every night adds up fast. I'll compare room only, half board and all inclusive for your dates, so you can see what each one really costs.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Quick practical info</h2>
+    <p style="margin-top:14px;">The essentials, at a glance.</p>
+    <div class="weather-table-wrap" style="margin-top:22px;">
+      <table class="weather-table">
+        <tbody>
+          <tr><td>Currency</td><td>Seychelles rupee (SCR). Cards are accepted in hotels and most restaurants, and euros are widely taken for ferries and some tours, but carry some rupees for buses, small shops and cafes. Always choose to pay in rupees when a card machine asks</td></tr>
+          <tr><td>Plug type</td><td>Type G, the same three pin plug as the UK, at 240V, so UK chargers work without an adapter</td></tr>
+          <tr><td>Language</td><td>Seychellois Creole, English and French. English is spoken everywhere you're likely to go</td></tr>
+          <tr><td>Flight time from the UK</td><td>Around 13 to 16 hours with one stop, usually in Dubai, Doha or Istanbul</td></tr>
+          <tr><td>Time difference</td><td>The Seychelles is 4 hours ahead of the UK in winter and 3 hours ahead during UK summer time, as it does not change its clocks</td></tr>
+          <tr><td>Entry requirements</td><td>Holders of a full British passport don't need a visa and are given a free visitor's permit on arrival. You must apply online for a Seychelles Travel Authorisation before you fly, which costs from around &euro;10, and you'll need your return ticket and accommodation details. Your passport must be valid for your whole stay. Check the current rules on GOV.UK before you travel</td></tr>
+          <tr><td>Swimming safety</td><td>Some beaches have strong currents, particularly when the sea is rough, and most have no lifeguards. The Foreign Office warns about rip currents at Beau Vallon at times and says beaches at Mah&eacute;'s southern tip are not suitable for swimming. Ask at your hotel which beaches are safe that day</td></tr>
+          <tr><td>Health</td><td>Travel insurance with good medical cover is essential, as serious cases may need evacuation to another country. Check TravelHealthPro before you go</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">Requirements and travel advice change from time to time, I always check the current rules and the latest Foreign Office advice with clients before they travel.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <p style="font-size:12px; opacity:0.6;">Photos: seytales, Secret Travel Guide, Donavan Whyte, Michaela B&ouml;hm, Kirill Sirazheev, Vitalii Ustymenko, Luka Odak, Alessandro Russo, Datingscout, Marc Schmittbuhl, Sebastien, Christian Cacciamani, Johnny Africa, Bram Wouters, Maksim Shutov, Alin Meceanu, Datingjungle and Pawe&#322; Wiel&#261;dek via Unsplash.</p>
+  </div>
+</section>
+
+<section class="theme-dark">
+  <div class="wrap" style="text-align:center;">
+    {ad_slot()}
+    <h2>Fancy the Seychelles for yourself?</h2>
+    <p class="lead" style="max-width:56ch; margin:16px auto 28px;">I can build a trip around a family resort on Mah&eacute;, a honeymoon pool villa, an island hop between Mah&eacute;, Praslin and La Digue, or a stopover in Dubai on the way, with the flights, hotels, ferries and transfers all linked up around what you're after.</p>
+    <div class="btn-row" style="justify-content:center;">
+      <a class="btn btn-primary" href="book.html">How to Book with Jake</a>
+      <a class="btn btn-secondary" href="destinations.html">More destination guides</a>
+    </div>
+  </div>
+</section>
+
+::NEWSLETTER::
+"""
+seychelles_guide_body = seychelles_guide_body.replace("::NEWSLETTER::", newsletter_section())
+
+SEYCHELLES_GUIDE_SCHEMA = article_and_faq_schema(
+    "The Seychelles",
+    "My guide to the Seychelles: flights from the UK, weather by month, which islands to stay on, the hotels I can price up for you on Mahé, Praslin and La Digue, three ways to island hop, real tours and what it costs.",
+    "seychelles.html",
+    "https://images.unsplash.com/photo-1706088843591-77d9f1fcb584?auto=format&fit=crop&w=1200&q=80",
+    faqs=[
+        ("Can you book a holiday to the Seychelles for me?", "Yes. I compare prices across the flights, hotels, ferries and transfers I have access to across the suppliers I work with, to find the best fit for your dates and budget, whether that is a family resort on Mahé, a honeymoon pool villa, or an island hop between Mahé, Praslin and La Digue."),
+        ("How long is the flight to the Seychelles from the UK?", "Most people fly with one stop, usually with Emirates through Dubai, Qatar Airways through Doha or Turkish Airlines through Istanbul, and the whole journey takes around 13 to 16 hours. British Airways has flown non-stop from Heathrow in past seasons in around ten hours, so I always check what is running for your dates."),
+        ("Which Seychelles island is best to stay on?", "Most people split their time between Mahé and Praslin. Mahé has the airport, Beau Vallon beach and the mountain trails, while Praslin is calmer, with the Vallée de Mai and beaches like Anse Lazio. La Digue is tiny and quiet and works well for two or three nights, or as a day trip from Praslin."),
+        ("When is the best time to visit the Seychelles?", "It is warm all year, with highs of around 29 to 32 degrees. April to May and October to November are the best months, with calm seas and lighter winds. December to March is hotter and wetter, and June to September is drier but windier, with choppier seas on some beaches."),
+        ("Do I need a visa for the Seychelles?", "Holders of a full British passport do not need a visa and are given a free visitor's permit on arrival. You must apply online for a Seychelles Travel Authorisation before you fly, and you will need your return ticket and accommodation details. I always check the current rules and the latest Foreign Office advice with clients before they travel."),
+        ("How do you get between the Seychelles islands?", "Air Seychelles flies between Mahé and Praslin in around 15 to 20 minutes, and the Cat Cocos fast ferry takes around an hour to an hour and a quarter. La Digue is around 15 minutes by ferry from Praslin. I can book the flights and ferries as part of your trip so the connections line up."),
+    ]
+)
+with open(os.path.join(SITE, "seychelles.html"), "w", encoding="utf-8") as f:
+    f.write(page(
+        "The Seychelles | Travel Agent Jake",
+        "My guide to the Seychelles: flights from the UK, weather by month, which islands to stay on, the hotels I can price up for you on Mahé, Praslin and La Digue, three ways to island hop, real tours and what it costs.",
+        "destinations.html",
+        seychelles_guide_body,
+        extra_schema=SEYCHELLES_GUIDE_SCHEMA,
+        canonical_path="seychelles.html"
+    ))
+print("seychelles.html written")
+
 
 
 
@@ -34246,6 +34560,7 @@ SITEMAP_PAGES = [
     ("new-york.html", "0.6"),
     ("abu-dhabi.html", "0.6"),
     ("oman.html", "0.6"),
+    ("seychelles.html", "0.6"),
     ("travel-tips.html", "0.7"),
     ("breeze-vs-airalo-esim.html", "0.6"),
     ("christmas-markets-budapest-vienna-prague.html", "0.6"),
