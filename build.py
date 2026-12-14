@@ -517,6 +517,8 @@ SEO_META = {
  "Oia, Fira or the beaches? The caldera hotels I book, getting there, weather by month, adding Mykonos, Athens or Crete, and real costs."),
 "seychelles.html": ("Seychelles holidays: which islands to choose" + S,
  "Mah\u00e9, Praslin or La Digue? Flights from the UK, weather by month, the hotels I book, three ways to island hop and what a trip costs."),
+"singapore.html": ("Singapore holidays: where to stay" + S,
+ "Marina Bay, Chinatown or Sentosa? Non-stop flights, weather by month, the hotels I book, pairing it with Bali or Thailand and real costs."),
 "sicily.html": ("Sicily holidays: where to stay" + S,
  "Taormina, Ortigia or Cefalu? Flights to Catania and Palermo, weather by month, the hotels I book, day trips and what Sicily costs."),
 "south-africa.html": ("South Africa tours and holiday guide" + S,
@@ -2755,6 +2757,12 @@ DESTINATION_POSTS = [
         "title": "The Seychelles",
         "excerpt": "Mah\u00e9, Praslin and La Digue, Anse Source d'Argent and the Vall\u00e9e de Mai: flights from the UK, weather by month, which island to stay on, the hotels I can price up for you, three ways to island hop and what it costs.",
         "image": "https://images.unsplash.com/photo-1706088843591-77d9f1fcb584?auto=format&fit=crop&w=1200&q=80",
+    },    {
+        "slug": "singapore.html",
+        "meta": "Singapore",
+        "title": "Singapore",
+        "excerpt": "Marina Bay, Gardens by the Bay, Chinatown, the hawker centres and Sentosa: non-stop flights from the UK, weather by month, where to stay, the hotels I can price up for you, three ways to pair it with Bali, Thailand or Australia and what it costs.",
+        "image": "https://images.unsplash.com/photo-1624003974266-7cdbf877ec00?auto=format&fit=crop&w=1200&q=80",
     },
 ]
 
@@ -32917,6 +32925,312 @@ with open(os.path.join(SITE, "seychelles.html"), "w", encoding="utf-8") as f:
     ))
 print("seychelles.html written")
 
+singapore_guide_body = f"""
+<section class="theme-dark" style="padding-bottom:36px;">
+  <div class="wrap">
+    <div class="eyebrow"><a href="destinations.html" style="color:inherit;">&larr; Destinations</a></div>
+    <h1>SINGAPORE</h1>
+    <p class="lead" style="margin-top:18px; margin-bottom:0;">Singapore packs a lot into a small island. Futuristic gardens, a skyline lit up over the water, some of the best cheap food in the world and a spotless, easy to use city that's warm all year. It works brilliantly as a short city break on its own, but it really comes into its own as a stopover or as the first part of a bigger trip. This is how I put a Singapore holiday together, where to stay, the hotels I can price up for you, three ways to pair it with a beach and what it all costs.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>What Jake says about Singapore</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1624003974266-7cdbf877ec00?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="The Marina Bay skyline in Singapore at sunset" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p>Singapore is the easiest introduction to Asia I know. English is spoken everywhere, the trains are cheap and spotless, it's very safe and you can see a lot in a few days. One minute you're walking under the Supertrees at Gardens by the Bay, the next you're eating a plate of chicken rice for a few pounds in a hawker centre, then having a drink with a view over Marina Bay. It's not a beach destination, though. Sentosa has sand, but most people come for the city and then fly on.</p>
+    <p style="margin-top:14px;">I compare prices across the flights, hotels and transfers I have access to across the suppliers I work with, to find the best fit for your dates and budget, whether that's three nights on the way to Bali or Australia, a family trip with Sentosa and the Night Safari, or a bucket list stay at Marina Bay Sands or Raffles.</p>
+    {jake_tip("Treat Singapore as the start of something bigger. Three or four nights here, then a short flight to Bali, Phuket or the Maldives, breaks up the long journey and gives you a city and a beach in one trip.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Trip length &amp; who it suits</h2>
+    <p style="margin-top:14px;">Three or four nights is the sweet spot for Singapore on its own, enough for Marina Bay, Gardens by the Bay, Chinatown, Little India, the Night Safari and a day on Sentosa. Two nights works as a stopover. Five or more nights suits families who want time at Universal Studios and the beach on Sentosa, or anyone who wants to slow down and eat their way round the city.</p>
+    <p style="margin-top:14px;">It's great for first timers in Asia, families, foodies, couples on the way to a beach and anyone heading on to Australia or New Zealand. It's not a cheap city for hotels or drinks, and it's hot and humid every day of the year, so it suits people who are happy to pace themselves and dive into air conditioning now and then.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Getting there</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1686054606267-9681d1ebc797?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="The airport Skytrain passing the indoor waterfall at Jewel Changi Airport" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p>Singapore is one of the best connected cities in the world, and you can fly there non-stop from the UK. Singapore Airlines flies from Heathrow several times a day and also flies non-stop from Manchester, and British Airways flies non-stop from Heathrow. The flight takes around 13 hours on the way out and a little longer coming home. With one stop, Emirates through Dubai, Qatar Airways through Doha and Turkish Airlines through Istanbul all connect from a range of UK regional airports.</p>
+    <p style="margin-top:14px;">You land at Changi, one of the nicest airports anywhere, with Jewel and its huge indoor waterfall right next to Terminal 1. The city centre is around 20 to 30 minutes away by taxi or Grab, or around 45 minutes on the MRT with one change.</p>
+    {jake_tip("Most flights from the UK land in Singapore in the late afternoon or early morning. If yours lands early, I'll look at booking your room from the night before so you can go straight to bed, rather than waiting around for a 3pm check in.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    {ad_slot()}
+    <h2>Weather by month</h2>
+    <p style="margin-top:14px;">Singapore sits just north of the equator, so it's hot and humid all year, with highs of around 31 to 32&deg;C every month and warm nights. There's no dry season as such. It rains a lot, usually as a heavy afternoon or evening thunderstorm that clears within an hour or two. November to January is the wettest stretch, when the northeast monsoon can bring longer spells of rain, while February is usually the driest and sunniest month. Some years, smoke haze from fires in Indonesia drifts over between around August and October.</p>
+    <div class="weather-table-wrap">
+      <table class="weather-table">
+        <thead>
+          <tr><th>Month</th><th>Average high</th><th>Rainfall</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>January</td><td>31&deg;C</td><td>220mm</td></tr>
+          <tr><td>February</td><td>32&deg;C</td><td>105mm</td></tr>
+          <tr><td>March</td><td>32&deg;C</td><td>150mm</td></tr>
+          <tr><td>April</td><td>32&deg;C</td><td>165mm</td></tr>
+          <tr><td>May</td><td>32&deg;C</td><td>165mm</td></tr>
+          <tr><td>June</td><td>32&deg;C</td><td>135mm</td></tr>
+          <tr><td>July</td><td>31&deg;C</td><td>145mm</td></tr>
+          <tr><td>August</td><td>31&deg;C</td><td>145mm</td></tr>
+          <tr><td>September</td><td>32&deg;C</td><td>125mm</td></tr>
+          <tr><td>October</td><td>32&deg;C</td><td>170mm</td></tr>
+          <tr><td>November</td><td>31&deg;C</td><td>250mm</td></tr>
+          <tr><td>December</td><td>31&deg;C</td><td>330mm</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">Approximate 1991 to 2020 averages for the Changi climate station from the Meteorological Service Singapore, rounded. Rainfall varies a lot from year to year.</p>
+    {jake_tip("Don't plan your days around the rain. Pack a small umbrella, do the outdoor sights in the morning and save the museums, malls and hawker centres for the afternoon, when the storms usually roll in.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Best time to visit</h2>
+    <p style="margin-top:14px;">Singapore works all year, and because most people stop here on the way somewhere else, the best time often depends on where you're going next. February to April is usually the driest and most comfortable stretch. June to August is a little less wet and lines up well with a trip on to Bali. November to January is the wettest, but it's also when the city is decorated for Christmas, and the Orchard Road lights are worth seeing. Chinese New Year, usually in late January or February, is colourful but some small shops and hawker stalls close for a few days. Hotel prices jump during big events like the Formula 1 night race, usually in September or October.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Where to stay</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1672068245918-d99e9bf4b1e2?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="The Singapore skyline at night seen from the top of a tall building" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p><strong>Marina Bay</strong> is the postcard view, with the big hotels, the waterfront and Gardens by the Bay on your doorstep. <strong>The Civic District and Clarke Quay</strong> sit just behind it, handy for the river, the museums and the restaurants. <strong>Chinatown</strong> is great value, packed with hawker stalls and close to the centre. <strong>Orchard Road</strong> is the shopping street, with big hotels that suit families. <strong>Sentosa</strong> is the resort island just off the south coast, with beaches, Universal Studios and family resorts. <strong>Katong</strong> in the east is quieter and more local, with colourful Peranakan shophouses and great food.</p>
+    <p style="margin-top:14px;">Six real, bookable picks across the city and Sentosa.</p>
+    <div class="grid-2-eq equal-cards" style="margin-top:22px;">
+      <div class="jake-card">
+        <div class="accom-category">Best for the wow factor, Marina Bay</div>
+        <img src="https://images.unsplash.com/photo-1712430653440-f1e82043d469?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="The Singapore skyline at sunset seen from high above Marina Bay" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">Marina Bay Sands</h3>
+        <p>The three towers joined by a giant ship shaped SkyPark, with the famous rooftop infinity pool 57 floors up looking out over the city. The pool is for hotel guests only, which is the main reason people stay. Below there's a huge mall, dozens of restaurants and Gardens by the Bay just across the bridge. It's big and busy, but it's a proper bucket list stay. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best for a special occasion, Civic District</div>
+        <img src="https://images.unsplash.com/photo-1628058664962-5718e7d149ad?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="A white and green heritage building in Singapore" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">Raffles Hotel Singapore</h3>
+        <p>The grand old colonial hotel that opened in 1887 and was restored in 2019. Every room is a suite, there's butler service, a rooftop pool, a spa and leafy courtyards, and the Long Bar, where the Singapore Sling was created, is downstairs. It's a short walk to the river and Marina Bay. My pick for a honeymoon or a big birthday. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best for couples, Chinatown</div>
+        <img src="https://images.unsplash.com/photo-1620055103363-6b2b80a46215?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Flowers and greenery beside a walkway in Singapore" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">PARKROYAL COLLECTION Pickering</h3>
+        <p>The hotel in a garden, with tiers of tropical sky gardens spilling down the outside of the building, right on the edge of Chinatown. There's an infinity pool on the fifth floor looking out over the city, with cabanas and a garden walk around it, plus a spa. It's walking distance to Chinatown's hawker centres and a short ride to Marina Bay. My pick for good looks at a fair price. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best for families in the city, Orchard</div>
+        <img src="https://images.unsplash.com/photo-1774083599657-aa87510aa87b?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Modern buildings and a big wheel lit up in Singapore" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">Pan Pacific Orchard</h3>
+        <p>One of Singapore's newer hotels, a short walk from Orchard Road, built around four open air terraces themed as forest, beach, garden and cloud. The beach terrace has a pool with a gentle slope into the water, which is good for little ones, and there are family rooms. My pick for families who want a stylish city base with space to cool off. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best for a beach, Sentosa</div>
+        <img src="https://images.unsplash.com/photo-1694763746530-266a68710e05?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Palm trees and umbrellas on a sandy beach on Sentosa" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">Shangri-La Rasa Sentosa</h3>
+        <p>The only beachfront resort in Singapore, right on Siloso Beach on Sentosa, with sea view balconies, a big pool with waterslides, a kids' club and family rooms, some with a play area for children. Universal Studios and the other Sentosa attractions are close by, and the city is around 20 minutes away. My pick for families, or a few beach days at the end of a trip. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best for a local feel, Katong</div>
+        <img src="https://images.unsplash.com/photo-1559329146-2dae6153a7a9?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="People walking past buildings on a street in Singapore" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">Hotel Indigo Singapore Katong</h3>
+        <p>A boutique hotel full of Peranakan colour, on the site of the old Joo Chiat police station in Katong, one of Singapore's most characterful neighbourhoods. The rooftop infinity pool is 16 floors up, and the streets around it are full of pastel shophouses, laksa stalls and bakeries. It's further from the centre, so it suits a second or repeat visit. I can price this one up for you.</p>
+      </div>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">Facilities and room details as published at the time of writing. Restaurant and bar prices in Singapore hotels usually have a 10% service charge and 9% GST added, shown on menus as &quot;++&quot;. Facilities can change or close for refurbishment, and I always check current pricing, any extra charges and availability before booking.</p>
+  </div>
+</section>
+
+{SUPPLIER_SECTION}
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Getting around</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1593951761179-2859097c0625?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="People walking along a train station platform in Singapore" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p>Singapore is one of the easiest cities in the world to get around. The MRT trains are fast, cheap, air conditioned and reach almost everywhere you'll want to go, and the buses fill in the gaps. You don't need to buy a ticket: just tap in and out with a contactless bank card or your phone, and the fare is worked out for you. Foreign cards pay a small admin fee for each day you travel. Taxis are metered and good value, and Grab, the local ride hailing app, works well too. To reach Sentosa, take the Sentosa Express monorail from VivoCity, or walk across the Sentosa Boardwalk.</p>
+    {jake_tip("Walking looks easy on the map, but the heat and humidity wear you down fast. Hop on the MRT for anything over 15 minutes, and use the covered walkways and underground links between the malls.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Multi centre: three ways to put Singapore together</h2>
+    <p style="margin-top:14px;">Singapore is one of the best places in the world to start or break up a bigger trip. Here are three ways I'd put it together.</p>
+    <div class="grid-2-eq equal-cards" style="margin-top:22px;">
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1555400038-63f5ba517a47?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Green rice terraces and palm trees in Bali" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">City and island: Singapore &amp; Bali</h3>
+        <p>Around 12 to 14 nights: 3 or 4 nights in Singapore, then a flight of around two and a half hours to <a class="body-copy" href="bali.html">Bali</a> for 9 or 10 nights, split between Ubud's rice terraces and a beach in Seminyak, Nusa Dua or Uluwatu. It's my most popular way to use Singapore, and it works especially well from June to September.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1551418843-01c6b62e864d?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Longtail boats on a sandy beach in Thailand" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">City and beach: Singapore &amp; Thailand</h3>
+        <p>Around 10 to 14 nights: 3 nights in Singapore, then a flight of around an hour and a half to Phuket or Krabi in <a class="body-copy" href="thailand.html">Thailand</a> for a week or more of beaches, island hopping and longtail boats. The Andaman coast is at its best from November to April, which lines up nicely with a winter break.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1523428096881-5bd79d043006?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Sydney Opera House and the Harbour Bridge" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">The stopover: Singapore on the way to Australia</h3>
+        <p>2 or 3 nights in Singapore on the way out to <a class="body-copy" href="australia.html">Australia</a> or <a class="body-copy" href="new-zealand.html">New Zealand</a>, and another 2 nights on the way home if you can. It splits a very long journey in two, helps with the jet lag and adds a city to the trip for very little extra flying.</p>
+      </div>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">These are built as separate flights, hotel bookings and transfers combined into one trip, not a single packaged product. Message Jake and he'll put the whole itinerary together for you. Flight times depend on the schedules for your dates, and entry rules for Indonesia, Thailand, Australia and New Zealand are separate from Singapore.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Things to do</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1671646022478-92db3cadba17?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="People walking on a skyway between the Supertrees at Gardens by the Bay" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p>A few of the bookable tours and tickets worth having on your radar, from the Night Safari and the domes at Gardens by the Bay to a guided walk round Chinatown's hawker stalls with plenty of tastings.</p>
+    <div style="margin-top:22px;">
+      <div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-GB" data-gyg-widget="activities" data-gyg-number-of-items="4" data-gyg-partner-id="EFDILG1" data-gyg-tour-ids="1197143,289680,309013,1107601"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/singapore-l170/">GetYourGuide</a></span></div>
+      <div class="btn-row" style="margin-top:18px;">
+        <a class="btn btn-secondary" href="https://www.getyourguide.com/singapore-l170/?partner_id=EFDILG1&amp;utm_medium=online_publisher" target="_blank" rel="sponsored noopener">See more things to do in Singapore &rarr;</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Places to visit</h2>
+    <div class="grid-2-eq equal-cards" style="margin-top:22px;">
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1560580652-cd41f0dcc565?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="The Supertree Grove at Gardens by the Bay in Singapore" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">Gardens by the Bay</h3>
+        <p>Singapore's must see. The outdoor gardens and the Supertree Grove are free, and the Garden Rhapsody light and music show runs under the Supertrees most evenings at 7.45pm and 8.45pm. You pay for the two giant glass domes, the Flower Dome and the Cloud Forest with its indoor waterfall, which cost around S$50, about &pound;29, for both. Go in the late afternoon and stay for the show.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1768117173988-5ebfdde4fdd3?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="The Merlion statue with the Singapore skyline behind" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">Marina Bay &amp; the Merlion</h3>
+        <p>Walk the waterfront loop past the Merlion, the Esplanade and Marina Bay Sands, ideally at sunset. The free Spectra light and water show plays out in front of Marina Bay Sands most evenings, and you can head up to the SkyPark Observation Deck for the view from the top, for around S$30, about &pound;18.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1694270290097-af940b76313e?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Old shophouses and colourful shops on a street in Chinatown, Singapore" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">Chinatown, Little India &amp; Kampong Glam</h3>
+        <p>Three historic neighbourhoods, each with its own feel. Chinatown has temples, shophouses and Maxwell Food Centre. Little India is all colour, spice shops and flower garlands. Kampong Glam has the golden domed Sultan Mosque and the boutiques and cafes of Haji Lane. All three are easy to reach on the MRT and great for wandering.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1739857554154-80c15b7b1af7?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="People walking through the Lau Pa Sat hawker centre in Singapore" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">The hawker centres</h3>
+        <p>Singapore's hawker culture is on UNESCO's heritage list, and eating at the hawker centres is half the fun of a trip. Try chicken rice, laksa, chilli crab and satay at Maxwell, Lau Pa Sat, Chinatown Complex or Newton. A plate usually costs around S$4 to S$6, a few pounds, and some stalls have Michelin recognition. Reserve a table with a packet of tissues, like the locals do.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1662385825401-d529115306a4?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Boats and people on a beach on Sentosa island" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">Sentosa</h3>
+        <p>The resort island off the south coast, with Siloso, Palawan and Tanjong beaches, beach clubs, the S.E.A. Aquarium and Universal Studios Singapore. A one day adult ticket for Universal Studios costs around S$83 to S$86, about &pound;49 to &pound;51. It's an easy day out from the city, or a good base for a few nights with children.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1665844706096-ce023e1cfdb6?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="The Rain Vortex indoor waterfall at Jewel Changi Airport" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">Jewel Changi &amp; the Night Safari</h3>
+        <p>Jewel, at the airport, is worth a visit in its own right for the Rain Vortex, the world's tallest indoor waterfall, set in a forest under a glass dome, and it's free to walk round. For something completely different, the Night Safari in Mandai lets you see animals after dark from a tram, with adult tickets from around S$50 to S$60, about &pound;30 to &pound;35.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Cost of living: what things cost</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1581601442673-c3370bb99d8d?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="A plate of chicken rice from a hawker stall in Singapore" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p>Singapore is a city of two price tags. Hotels, alcohol and restaurant meals are expensive, often more than in London, but the hawker centres and public transport are some of the best value anywhere. Mix the two and it needn't break the bank. Prices below are shown in pounds, converted at a rate of around S$1.70 to the pound, correct at the time of writing.</p>
+    <div class="weather-table-wrap">
+      <table class="weather-table">
+        <thead>
+          <tr><th>Item</th><th>Typical price</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Plate of chicken rice at a hawker centre</td><td>about &pound;2.50 to &pound;3.50 (S$4 to S$6)</td></tr>
+          <tr><td>MRT journey with a contactless card</td><td>about &pound;0.80 to &pound;1.60 (from around S$1.40)</td></tr>
+          <tr><td>Beer in a bar</td><td>about &pound;7 to &pound;11 (S$12 to S$18)</td></tr>
+          <tr><td>Singapore Sling at the Long Bar, Raffles</td><td>about &pound;30 with service charge and tax (around S$44++)</td></tr>
+          <tr><td>Flower Dome and Cloud Forest, adult</td><td>about &pound;29 (around S$50)</td></tr>
+          <tr><td>Universal Studios Singapore, one day adult</td><td>about &pound;49 to &pound;51 (S$83 to S$86)</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">Source: published transport fares and attraction prices, plus typical prices checked at time of writing. Attraction prices vary by date and ticket type, and train and bus fares rise slightly from late December 2026. Pound conversion is approximate and will move around.</p>
+    {jake_tip("Eat at the hawker centres at least once a day. You'll eat better and cheaper than in most restaurants, and it leaves room in the budget for a cocktail with a view at the end of the day.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Quick practical info</h2>
+    <p style="margin-top:14px;">The essentials, at a glance.</p>
+    <div class="weather-table-wrap" style="margin-top:22px;">
+      <table class="weather-table">
+        <tbody>
+          <tr><td>Currency</td><td>Singapore dollar (S$ or SGD). Cards and phone payments are accepted almost everywhere, though some hawker stalls are cash only or take local payment apps, so carry a little cash. Always choose to pay in Singapore dollars when a card machine asks</td></tr>
+          <tr><td>Plug type</td><td>Type G, the same three pin plug as the UK, at 230V, so UK chargers work without an adapter</td></tr>
+          <tr><td>Language</td><td>English, Malay, Mandarin and Tamil. English is the main working language and is spoken everywhere</td></tr>
+          <tr><td>Flight time from the UK</td><td>Around 13 hours non-stop from Heathrow or Manchester, a little longer on the way home</td></tr>
+          <tr><td>Time difference</td><td>Singapore is 8 hours ahead of the UK in winter and 7 hours ahead during UK summer time, as it does not change its clocks</td></tr>
+          <tr><td>Entry requirements</td><td>Holders of a full British passport don't need a visa for a holiday, and are normally allowed to stay for up to 30 or 90 days. You must fill in the free SG Arrival Card online in the three days before you arrive, using the official ICA website or the MyICA app, and avoid unofficial sites that charge a fee. Your passport should be valid for at least six months. Check the current rules on GOV.UK before you travel</td></tr>
+          <tr><td>Local laws</td><td>Vapes and e-cigarettes are banned, and it is illegal to bring them into the country, even for your own use, with heavy fines. You can't bring chewing gum in to sell, and fines for littering, smoking in the wrong place and jaywalking are enforced. Some prescription medicines need approval before you travel, so read my guide to <a class="body-copy" href="travelling-abroad-with-medication-rules.html">travelling abroad with medication</a></td></tr>
+          <tr><td>Tax free shopping</td><td>Visitors can claim back the 9% GST on purchases of S$100 or more from shops in the tourist refund scheme, at the airport before you fly home</td></tr>
+          <tr><td>Health</td><td>Tap water is safe to drink and healthcare is excellent, but very expensive, so travel insurance with good medical cover is essential. Dengue fever is present, so use insect repellent. Check TravelHealthPro before you go</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">Requirements and travel advice change from time to time, I always check the current rules and the latest Foreign Office advice with clients before they travel.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <p style="font-size:12px; opacity:0.6;">Photos: Arul Kumaran, Edwin Petrus, Dennis Schmidt, Subhajit Ganguly, Anh Tuan To, Tamal Mukhopadhyay, Sigrid, Sohan Rayguru, K8, Robynne O, Niklas Weiss, The DK Photography, April Pethybridge, Nanbo Wang, Nick Fewings, Gokul, Kush Dwivedi, Scribbling Geek, Aparna Johri, Udara Karunarathna and Nauris P&#363;&#311;is via Unsplash.</p>
+  </div>
+</section>
+
+<section class="theme-dark">
+  <div class="wrap" style="text-align:center;">
+    {ad_slot()}
+    <h2>Fancy Singapore for yourself?</h2>
+    <p class="lead" style="max-width:56ch; margin:16px auto 28px;">I can build a trip around a few nights at Marina Bay or Raffles, a family stay on Sentosa, a stopover on the way to Australia, or Singapore paired with Bali, Thailand or the Maldives, with the flights, hotels and transfers all linked up around what you're after.</p>
+    <div class="btn-row" style="justify-content:center;">
+      <a class="btn btn-primary" href="book.html">How to Book with Jake</a>
+      <a class="btn btn-secondary" href="destinations.html">More destination guides</a>
+    </div>
+  </div>
+</section>
+
+::NEWSLETTER::
+"""
+singapore_guide_body = singapore_guide_body.replace("::NEWSLETTER::", newsletter_section())
+
+SINGAPORE_GUIDE_SCHEMA = article_and_faq_schema(
+    "Singapore",
+    "My guide to Singapore: non-stop flights from the UK, weather by month, where to stay, the hotels I can price up for you at Marina Bay, Chinatown, Orchard, Sentosa and Katong, three ways to pair it with Bali, Thailand or Australia, real tours and what it costs.",
+    "singapore.html",
+    "https://images.unsplash.com/photo-1624003974266-7cdbf877ec00?auto=format&fit=crop&w=1200&q=80",
+    faqs=[
+        ("Can you book a holiday to Singapore for me?", "Yes. I compare prices across the flights, hotels and transfers I have access to across the suppliers I work with, to find the best fit for your dates and budget, whether that is a city break, a family stay on Sentosa, a stopover on the way to Australia, or Singapore paired with Bali or Thailand."),
+        ("How long is the flight to Singapore from the UK?", "Around 13 hours non-stop. Singapore Airlines flies from Heathrow and Manchester, and British Airways flies from Heathrow. With one stop, Emirates, Qatar Airways and Turkish Airlines connect from a range of UK regional airports."),
+        ("How many nights do you need in Singapore?", "Three or four nights is ideal for Marina Bay, Gardens by the Bay, Chinatown, the Night Safari and a day on Sentosa. Two nights works well as a stopover, and families may want five or more for Universal Studios and the beach."),
+        ("When is the best time to visit Singapore?", "Singapore is hot and humid all year, with highs of around 31 to 32 degrees. February to April is usually the driest and most comfortable time, while November to January is the wettest. Rain usually comes as a short afternoon storm, so it rarely spoils a trip."),
+        ("Do I need a visa for Singapore?", "Holders of a full British passport do not need a visa for a holiday. You must fill in the free SG Arrival Card online in the three days before you arrive, using the official website or app. I always check the current rules and the latest Foreign Office advice with clients before they travel."),
+        ("Can I take a vape to Singapore?", "No. Vapes and e-cigarettes are banned in Singapore, and bringing them into the country is illegal even for personal use. They will be confiscated and you could be fined, so leave them at home."),
+    ]
+)
+with open(os.path.join(SITE, "singapore.html"), "w", encoding="utf-8") as f:
+    f.write(page(
+        "Singapore | Travel Agent Jake",
+        "My guide to Singapore: non-stop flights from the UK, weather by month, where to stay, the hotels I can price up for you at Marina Bay, Chinatown, Orchard, Sentosa and Katong, three ways to pair it with Bali, Thailand or Australia, real tours and what it costs.",
+        "destinations.html",
+        singapore_guide_body,
+        extra_schema=SINGAPORE_GUIDE_SCHEMA,
+        canonical_path="singapore.html"
+    ))
+print("singapore.html written")
+
 
 
 
@@ -34561,6 +34875,7 @@ SITEMAP_PAGES = [
     ("abu-dhabi.html", "0.6"),
     ("oman.html", "0.6"),
     ("seychelles.html", "0.6"),
+    ("singapore.html", "0.6"),
     ("travel-tips.html", "0.7"),
     ("breeze-vs-airalo-esim.html", "0.6"),
     ("christmas-markets-budapest-vienna-prague.html", "0.6"),
