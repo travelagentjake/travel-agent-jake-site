@@ -593,6 +593,8 @@ SEO_META = {
  "EE, Vodafone, Three and Sky Mobile charge for using your phone in the EU, while O2 and others don't. Who charges what and how to avoid a big bill."),
 "eu261-flight-compensation-reform-2026.html": ("EU flight compensation changes 2026" + S,
  "The EU has agreed the biggest change to flight delay compensation since 2004. What stays the same, what's new, when it starts and whether it affects you."),
+"family-seating-fees-sit-with-children-on-flights.html": ("Paying to sit with your children on flights" + S,
+ "Airlines may soon have to seat children under 14 with a parent for free, but it isn't law yet. What BA, TUI, Jet2, easyJet and Ryanair do now."),
 "flight-delay-cancellation-compensation.html": ("Flight delay compensation explained" + S,
  "How much you can claim for a delayed or cancelled flight under UK261, what extraordinary circumstances means and what to do next time it happens."),
 "ghic-ehic-health-card-renew-what-it-covers.html": ("GHIC and EHIC: renew and what it covers" + S,
@@ -14110,6 +14112,14 @@ TIPS_POSTS = [
         "excerpt": "Some everyday UK medicines are controlled or banned abroad. How to pack and paperwork your prescriptions, the 3 month rule for controlled drugs, liquids at security, and the strict rules in Japan, the UAE, Egypt and Turkey.",
         "image": "https://images.unsplash.com/photo-1577401132921-cb39bb0adcff?auto=format&fit=crop&w=800&h=500&q=80",
         "image_alt": "Blister packs of colourful medicine tablets",
+    },
+    {
+        "slug": "family-seating-fees-sit-with-children-on-flights.html",
+        "meta": "Flying with children",
+        "title": "Do you have to pay to sit with your children on a flight? Where the rules stand now",
+        "excerpt": "The government plans to stop airlines charging parents to sit with children under 14, but it isn't law yet. What the plan says, what BA, TUI, Jet2, easyJet and Ryanair do now, and how to make sure you sit together.",
+        "image": "https://images.unsplash.com/photo-1790579985325-558e18dc6c19?auto=format&fit=crop&w=800&h=500&q=80",
+        "image_alt": "Rows of blue seats inside an aircraft cabin",
     },
 ]
 
@@ -34787,6 +34797,155 @@ with open(os.path.join(SITE, "travelling-abroad-with-medication-rules.html"), "w
     ))
 print("travelling-abroad-with-medication-rules.html written")
 
+# ---------------- Family seating fees on flights ----------------
+seating_body = f"""
+<section class="theme-dark" style="padding-bottom:36px;">
+  <div class="wrap">
+    <div class="eyebrow"><a href="travel-tips.html" style="color:inherit;">&larr; Travel tips</a></div>
+    <h1>DO YOU HAVE TO PAY TO SIT WITH YOUR CHILDREN ON A FLIGHT? WHERE THE RULES STAND NOW</h1>
+    <p class="lead" style="margin-top:18px; margin-bottom:0;">In October the government said it would stop airlines charging parents to sit next to their children. Plenty of people read that as a ban that's already in place. It isn't yet. If you're booking a family holiday for Easter or next summer, here's what the plan actually says, what the airlines do today and how to make sure you're sat together without paying more than you need to.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>The short version</h2>
+    <img src="https://images.unsplash.com/photo-1790579985325-558e18dc6c19?auto=format&fit=crop&w=1600&h=700&q=80" alt="Rows of blue seats inside an aircraft cabin" loading="lazy" style="border-radius:6px; margin-top:18px; margin-bottom:18px; width:100%; aspect-ratio:16/7; object-fit:cover;">
+    <div class="jake-card">
+      <p style="margin:0;"><b>The ban is a plan, not a law yet.</b> The government wants airlines to seat children under 14 with a parent or accompanying adult for free, but it depends on a bill that's still going through Parliament, followed by a consultation.</p>
+      <p style="margin-top:14px;"><b>There's no legal right to sit together today.</b> The Civil Aviation Authority's guidance asks airlines to seat children close to their adults, but it isn't a legal requirement.</p>
+      <p style="margin-top:14px;"><b>Most big UK airlines already do it without charging.</b> British Airways and TUI, for example, seat children under 12 with at least one adult on the booking. Ryanair changed its policy in June 2026 after the competition regulator stepped in.</p>
+      <p style="margin-top:14px; margin-bottom:0;"><b>Book everyone together and check in early.</b> It's the simplest way to give the airline's system the best chance of seating you side by side.</p>
+    </div>
+    {jake_tip("Before you pay for seats on a family booking, check the airline's family seating policy. A lot of parents pay for seats out of worry when the airline would have sat their children with them anyway.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>What the government has announced</h2>
+    <img src="https://images.unsplash.com/photo-1775050151252-3e1b3306e91e?auto=format&fit=crop&w=1600&h=700&q=80" alt="Passengers seated in an aircraft cabin" loading="lazy" style="border-radius:6px; margin-top:18px; margin-bottom:18px; width:100%; aspect-ratio:16/7; object-fit:cover;">
+    <p style="margin-top:14px;">On 2 October 2026 the Department for Transport announced two changes it wants to make for passengers.</p>
+    <p style="margin-top:14px;"><b>Free family seating.</b> Airlines would have to seat children under 14 with a parent or accompanying adult, free of charge. The Department says that at the moment, sitting together can cost a parent and child up to £104 on a return trip.</p>
+    <p style="margin-top:14px;"><b>Free fixes for simple name mistakes.</b> Passengers would be able to correct minor errors in the name on a booking without paying. The government says some charges for this have been as high as £40. The airline trade body Airlines UK responded that UK airlines already let passengers correct minor name errors for free.</p>
+    <p style="margin-top:14px;">Some headlines made it sound as though both changes started that day. They didn't. The powers to make these rules are in the Civil Aviation (Consumer Protection and Regulatory Reform) Bill, and the government has said it will consult on the detail once the bill is approved. So there's no start date yet.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    {ad_slot()}
+    <h2>Where the bill has got to</h2>
+    <img src="https://images.unsplash.com/photo-1776161558001-eb66ae9f42eb?auto=format&fit=crop&w=1600&h=700&q=80" alt="A model aeroplane next to a computer keyboard" loading="lazy" style="border-radius:6px; margin-top:18px; margin-bottom:18px; width:100%; aspect-ratio:16/7; object-fit:cover;">
+    <p style="margin-top:14px;">The bill started in the House of Lords on 14 May 2026 and passed its Lords stages in July. It had its second reading in the Commons on 9 September, went through committee from 20 October, and its Commons report stage was scheduled for 16 December.</p>
+    <p style="margin-top:14px;">Even once it becomes law, the seating rule won't switch on straight away. The bill gives the government the power to make the rules, and it has said it will consult first. Realistically, that means the free seating guarantee isn't something you can rely on for flights you're booking now, even for next summer.</p>
+    <p style="margin-top:14px;">I'll update this guide when there's a firm date.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>What the airlines do now</h2>
+    <img src="https://images.unsplash.com/photo-1505164294036-5fad98506d20?auto=format&fit=crop&w=1600&h=700&q=80" alt="Passengers seated either side of a narrow aircraft aisle" loading="lazy" style="border-radius:6px; margin-top:18px; margin-bottom:18px; width:100%; aspect-ratio:16/7; object-fit:cover;">
+    <p style="margin-top:14px;">Until the new rules arrive, what happens depends on the airline's own policy. The Civil Aviation Authority says airlines should aim to seat children close to their parents or guardians, but that's guidance rather than law.</p>
+    <p style="margin-top:14px;"><b>British Airways and TUI</b> both guarantee that children under 12 will be seated with at least one adult from their booking. The rest of a bigger group may still be split up.</p>
+    <p style="margin-top:14px;"><b>Jet2</b> allocates seats for free and aims to seat children under 12 with an adult from their booking.</p>
+    <p style="margin-top:14px;"><b>easyJet</b> says it has never made parents pay to sit with their children. Families are placed together where possible, though if you want particular seats, or want the whole group in one row, you'll still need to pay to choose them.</p>
+    <p style="margin-top:14px;"><b>Ryanair</b> was the airline the fuss was about. In June 2026 the Competition and Markets Authority opened an investigation after a complaint from Which?, looking at whether making families pay for seats to sit with their children was an unfair term under the Consumer Rights Act 2015. The CMA said Ryanair was the only major airline flying from the UK that imposed the charge. Within weeks, Ryanair changed its policy: parents who don't buy a seat now get free seats, usually towards the back of the plane, with the children on their booking seated alongside them. The CMA said it would test thoroughly whether the new policy complies with the law, and its investigation remained open.</p>
+    <p style="margin-top:14px;">Airline policies change, so always check the current family seating rules on the airline's website before you book.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    {ad_slot()}
+    <h2>How to make sure you sit together</h2>
+    <img src="https://images.unsplash.com/photo-1641447093043-241f064568fb?auto=format&fit=crop&w=1600&h=700&q=80" alt="A row of empty seats in an aircraft cabin" loading="lazy" style="border-radius:6px; margin-top:18px; margin-bottom:18px; width:100%; aspect-ratio:16/7; object-fit:cover;">
+    <p style="margin-top:14px;"><b>Put everyone on one booking.</b> Family seating policies work on the booking, so if adults and children are booked separately the system has no way of knowing they belong together.</p>
+    <p style="margin-top:14px;"><b>Check in as soon as you can.</b> If you aren't paying for seats, check in the moment it opens. There are more seats to choose from early on, which makes it easier for the system to keep you together.</p>
+    <p style="margin-top:14px;"><b>Read the policy before you pay.</b> If the airline already guarantees a child will sit with an adult, you may only need to pay if you want the whole family in one row or a specific seat.</p>
+    <p style="margin-top:14px;"><b>If you're split up, speak up.</b> Talk to the gate staff before boarding, or the cabin crew once you're on. They'll usually move people to keep a young child with a parent, but it's much easier before everyone has sat down.</p>
+    <p style="margin-top:14px;"><b>Flying with a baby on your lap?</b> Under twos travelling on a parent's lap don't have their own seat, so the question is really where the adult sits. British Airways, for example, lets you choose seats for free when you're travelling with a baby on your lap, so it's worth checking your airline's rules.</p>
+    {jake_tip("When I book a family package holiday, I check the airline's seating policy for you. If paying for seats is worth it on your flight, I'll tell you before you book, so it's not a nasty surprise at check in.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Spotted a typo in a name? Fix it early</h2>
+    <img src="https://images.unsplash.com/photo-1622967752036-9e4fd162725f?auto=format&fit=crop&w=1600&h=700&q=80" alt="Blue and white seats on an aircraft" loading="lazy" style="border-radius:6px; margin-top:18px; margin-bottom:18px; width:100%; aspect-ratio:16/7; object-fit:cover;">
+    <p style="margin-top:14px;">The name on your booking needs to match your passport. A single wrong letter can mean questions at check in, so check every name as soon as your confirmation arrives.</p>
+    <p style="margin-top:14px;">Most UK airlines say they already correct small mistakes for free, but it isn't a legal right yet, and it's much easier to sort weeks before you fly than at the bag drop. If your passport has been renewed or your name has changed since you booked, tell the airline or your travel agent straight away.</p>
+    <p style="margin-top:14px;">While you're checking names, check the passports themselves. My guide to <a href="passport-10-year-rule-spain-greece-turkey-egypt.html">the passport 10 year rule</a> explains why a passport that looks in date can still be turned away. And if you're taking a child abroad without the other parent, read about <a href="parental-consent-letter-child-travel-abroad.html">parental consent letters</a> too.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Quick answers</h2>
+    <div class="jake-card" style="margin-top:18px;">
+      <h3 style="font-size:16px;">Is it illegal for airlines to charge parents to sit with their children?</h3>
+      <p>Not yet. The government announced in October 2026 that it wants to require airlines to seat children under 14 with a parent or accompanying adult for free, but it depends on the Civil Aviation Bill becoming law and a consultation after that. There's no start date yet.</p>
+    </div>
+    <div class="jake-card" style="margin-top:14px;">
+      <h3 style="font-size:16px;">Will my child be seated next to me if I don't pay for seats?</h3>
+      <p>On most major UK airlines, a young child will be seated with at least one adult from the booking. British Airways and TUI guarantee this for children under 12. Always check the airline's own policy, because it's set by the airline rather than the law.</p>
+    </div>
+    <div class="jake-card" style="margin-top:14px;">
+      <h3 style="font-size:16px;">Does Ryanair still charge parents to sit with their children?</h3>
+      <p>Ryanair changed its policy in June 2026 after the Competition and Markets Authority opened an investigation. Parents who don't buy a seat now get free seats, usually towards the back of the plane, with the children on their booking seated with them.</p>
+    </div>
+    <div class="jake-card" style="margin-top:14px;">
+      <h3 style="font-size:16px;">How much does it cost to sit with your child on a flight?</h3>
+      <p>The Department for Transport says it can cost a parent and child up to £104 on a return trip where an airline charges for it. On many airlines it costs nothing, unless you want to choose specific seats.</p>
+    </div>
+    <div class="jake-card" style="margin-top:14px;">
+      <h3 style="font-size:16px;">Can I correct a spelling mistake in my name on a flight booking?</h3>
+      <p>Usually, yes. Airlines UK says UK airlines already correct minor name errors for free, and the government plans to make free correction of simple mistakes a requirement. Contact the airline or your travel agent as soon as you spot it.</p>
+    </div>
+  </div>
+</section>
+
+<section class="theme-dark">
+  <div class="wrap" style="text-align:center;">
+    <h2>Booking a family holiday?</h2>
+    <p class="lead" style="max-width:56ch; margin:16px auto 28px;">Tell me where you'd like to go, when and who's travelling. I'll find the right holiday and flag anything worth knowing, from seating policies to passport rules, before you book.</p>
+    <div class="btn-row" style="justify-content:center;">
+      <a class="btn btn-primary" href="book.html">How to Book with Jake</a>
+      <a class="btn btn-secondary" href="travel-tips.html">More travel tips</a>
+    </div>
+  </div>
+</section>
+
+::NEWSLETTER::
+"""
+seating_body = seating_body.replace("::NEWSLETTER::", newsletter_section())
+
+SEATING_SCHEMA = article_and_faq_schema(
+    "Do You Have to Pay to Sit With Your Children on a Flight? Where the Rules Stand Now",
+    "The government plans to stop airlines charging parents to sit with children under 14, but it isn't law yet. What the plan says, what airlines do now and how to sit together.",
+    "family-seating-fees-sit-with-children-on-flights.html",
+    "https://images.unsplash.com/photo-1790579985325-558e18dc6c19?auto=format&fit=crop&w=800&h=500&q=80",
+    faqs=[
+        ("Is it illegal for airlines to charge parents to sit with their children?", "Not yet. The government announced in October 2026 that it wants to require airlines to seat children under 14 with a parent or accompanying adult for free, but it depends on the Civil Aviation Bill becoming law and a consultation after that. There's no start date yet."),
+        ("Will my child be seated next to me if I don't pay for seats?", "On most major UK airlines, a young child will be seated with at least one adult from the booking. British Airways and TUI guarantee this for children under 12. Always check the airline's own policy, because it's set by the airline rather than the law."),
+        ("Does Ryanair still charge parents to sit with their children?", "Ryanair changed its policy in June 2026 after the Competition and Markets Authority opened an investigation. Parents who don't buy a seat now get free seats, usually towards the back of the plane, with the children on their booking seated with them."),
+        ("How much does it cost to sit with your child on a flight?", "The Department for Transport says it can cost a parent and child up to £104 on a return trip where an airline charges for it. On many airlines it costs nothing, unless you want to choose specific seats."),
+        ("Can I correct a spelling mistake in my name on a flight booking?", "Usually, yes. Airlines UK says UK airlines already correct minor name errors for free, and the government plans to make free correction of simple mistakes a requirement. Contact the airline or your travel agent as soon as you spot it."),
+    ]
+)
+
+with open(os.path.join(SITE, "family-seating-fees-sit-with-children-on-flights.html"), "w", encoding="utf-8") as f:
+    f.write(page(
+        "Paying to Sit With Your Children on Flights | Travel Agent Jake",
+        "The government plans to stop airlines charging parents to sit with children under 14, but it isn't law yet. What the plan says, what airlines do now and how to sit together.",
+        "travel-tips.html",
+        seating_body,
+        extra_schema=SEATING_SCHEMA,
+        canonical_path="family-seating-fees-sit-with-children-on-flights.html"
+    ))
+print("family-seating-fees-sit-with-children-on-flights.html written")
+
 # ---------------- sitemap.xml ----------------
 SITEMAP_PAGES = [
     ("", "1.0"),
@@ -34924,6 +35083,7 @@ SITEMAP_PAGES = [
     ("airport-drop-off-charges-uk.html", "0.7"),
     ("section-75-chargeback-buy-now-pay-later-holiday-protection.html", "0.7"),
     ("travelling-abroad-with-medication-rules.html", "0.7"),
+    ("family-seating-fees-sit-with-children-on-flights.html", "0.7"),
     ("privacy-policy.html", "0.3"),
     ("booking-conditions.html", "0.3"),
     ("club-voyages-privacy-notice.html", "0.3"),
