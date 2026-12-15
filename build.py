@@ -477,6 +477,8 @@ SEO_META = {
  "Rovaniemi, Saariselka or Levi? Weather by month, the hotels I book, meeting Santa, husky rides and what a Lapland break costs."),
 "las-vegas.html": ("Las Vegas holiday guide" + S,
  "A Las Vegas city break or a Western USA tour taking in the canyons? Weather by month, where to stay on the Strip and what a trip costs."),
+"lisbon.html": ("Lisbon city break guide: where to stay" + S,
+ "Chiado, Alfama or Baixa? Flights from the UK, weather by month, the hotels I book, Sintra and Cascais, adding Porto or the Algarve, and real costs."),
 "luxor-valley-of-the-kings.html": ("Luxor and Valley of the Kings guide" + S,
  "Karnak, the Valley of the Kings, Luxor Temple and the West Bank. Weather by month, where to stay in Luxor and what the trip costs."),
 "madeira.html": ("Madeira holidays: where to stay" + S,
@@ -2765,6 +2767,12 @@ DESTINATION_POSTS = [
         "title": "Singapore",
         "excerpt": "Marina Bay, Gardens by the Bay, Chinatown, the hawker centres and Sentosa: non-stop flights from the UK, weather by month, where to stay, the hotels I can price up for you, three ways to pair it with Bali, Thailand or Australia and what it costs.",
         "image": "https://images.unsplash.com/photo-1624003974266-7cdbf877ec00?auto=format&fit=crop&w=1200&q=80",
+    },    {
+        "slug": "lisbon.html",
+        "meta": "Portugal",
+        "title": "Lisbon",
+        "excerpt": "Alfama, Bel\u00e9m, the yellow trams and day trips to Sintra and Cascais: flights from the UK, weather by month, where to stay, the hotels I can price up for you, three ways to add Porto, the Algarve or Madeira and what it costs.",
+        "image": "https://images.unsplash.com/photo-1501927023255-9063be98970c?auto=format&fit=crop&w=1200&q=80",
     },
 ]
 
@@ -33241,6 +33249,311 @@ with open(os.path.join(SITE, "singapore.html"), "w", encoding="utf-8") as f:
     ))
 print("singapore.html written")
 
+lisbon_guide_body = f"""
+<section class="theme-dark" style="padding-bottom:36px;">
+  <div class="wrap">
+    <div class="eyebrow"><a href="destinations.html" style="color:inherit;">&larr; Destinations</a></div>
+    <h1>LISBON</h1>
+    <p class="lead" style="margin-top:18px; margin-bottom:0;">Lisbon is a city of hills, yellow trams and tiled houses tumbling down to a wide river, with more sunshine than almost any other capital in Europe. It's under three hours from the UK, it's still good value next to Paris or Rome, and the palaces of Sintra and the beaches of Cascais are a short train ride away. This is how I put a Lisbon trip together, where to stay, the hotels I can price up for you, three ways to add more of Portugal and what it all costs.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>What Jake says about Lisbon</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1501927023255-9063be98970c?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Looking out over the rooftops of Alfama in Lisbon" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p>Lisbon is one of my favourite city breaks to send people on, because it does a bit of everything. You get the history in Alfama and Belém, the views from the miradouros, great food and wine for less than you'd pay at home, and a proper day out in Sintra or by the sea in Cascais. It's hilly, though. Those cobbled streets are steep and slippery, so comfy shoes matter more here than almost anywhere else I send people.</p>
+    <p style="margin-top:14px;">I compare prices across the flights, hotels and transfers I have access to across the suppliers I work with, to find the best fit for your dates and budget, whether that's a long weekend in the old town, a family trip with a day at the Oceanário, a few nights by the sea in Cascais, or Lisbon paired with Porto, the Algarve or Madeira.</p>
+    {jake_tip("Don't try to cram Sintra into a spare afternoon. Give it a full day, get there early and pre book your timed entry for Pena Palace, as the queues and the crowds build fast from mid morning.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Trip length &amp; who it suits</h2>
+    <p style="margin-top:14px;">Three or four nights is the sweet spot for a first visit, enough for Alfama and the castle, Baixa and Chiado, Belém and a day trip to Sintra. A long weekend of two or three nights works if you skip the day trips. Five nights or more lets you add Cascais and the coast, or slow down and enjoy the food and the viewpoints.</p>
+    <p style="margin-top:14px;">It's great for couples, friends, foodies, first time city breakers and families with older children. It's less suited to anyone who struggles with hills and steps, as a lot of the old town is steep and cobbled, although the trams, funiculars and the Santa Justa lift help.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Getting there</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1653580978823-2f087049fa04?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="A view over Lisbon's rooftops to the river Tagus" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p>Lisbon is easy to reach from the UK, with the flight taking around 2 hours 30 minutes to 2 hours 45 minutes from London. British Airways flies from Heathrow, and TAP Air Portugal flies from Heathrow, Gatwick and Manchester. easyJet flies from several UK airports, including Gatwick, Luton, Liverpool and Glasgow, and Ryanair flies from Stansted.</p>
+    <p style="margin-top:14px;">Lisbon's Humberto Delgado airport is very close to the city. The metro's red line runs from the airport and gets you to the centre in around 25 minutes with one change, and a taxi or an Uber or Bolt to Baixa usually costs around &euro;10 to &euro;15, about &pound;9 to &pound;13, depending on traffic and the time of day.</p>
+    {jake_tip("If you've got bags and you're staying up in Alfama or Bairro Alto, skip the metro and take a taxi or a private transfer. The walk from the nearest station is often uphill on cobbles, which is no fun with a suitcase.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    {ad_slot()}
+    <h2>Weather by month</h2>
+    <p style="margin-top:14px;">Lisbon has a mild Mediterranean climate, with warm, dry summers and cool, wetter winters. Highs sit around 15&deg;C in January and climb to the high 20s in July and August, when there's very little rain. Most of the rain falls between October and February, often in heavy bursts with sunny spells in between. The breeze off the Atlantic usually keeps summer more comfortable than inland Spain, though heatwaves do happen.</p>
+    <div class="weather-table-wrap">
+      <table class="weather-table">
+        <thead>
+          <tr><th>Month</th><th>Average high</th><th>Rainfall</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>January</td><td>15&deg;C</td><td>104mm</td></tr>
+          <tr><td>February</td><td>16&deg;C</td><td>78mm</td></tr>
+          <tr><td>March</td><td>19&deg;C</td><td>69mm</td></tr>
+          <tr><td>April</td><td>20&deg;C</td><td>72mm</td></tr>
+          <tr><td>May</td><td>23&deg;C</td><td>58mm</td></tr>
+          <tr><td>June</td><td>26&deg;C</td><td>14mm</td></tr>
+          <tr><td>July</td><td>28&deg;C</td><td>3mm</td></tr>
+          <tr><td>August</td><td>29&deg;C</td><td>5mm</td></tr>
+          <tr><td>September</td><td>26&deg;C</td><td>39mm</td></tr>
+          <tr><td>October</td><td>23&deg;C</td><td>111mm</td></tr>
+          <tr><td>November</td><td>18&deg;C</td><td>134mm</td></tr>
+          <tr><td>December</td><td>15&deg;C</td><td>109mm</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">Approximate 1991 to 2020 averages for the Lisboa Geof&iacute;sico climate station from IPMA, Portugal's weather service, rounded. Rainfall varies a lot from year to year.</p>
+    {jake_tip("The Atlantic stays cool all year, usually around 15 to 20&deg;C even in summer, so if a dip in the sea is a big part of your trip, go for July to September and be ready for a bracing swim.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Best time to visit</h2>
+    <p style="margin-top:14px;">For most people, April to June and September to October are the best months, warm enough to sit outside in the evening without the peak summer heat and crowds. July and August are hot and busy, and hotel prices are at their highest, but it's the best time to combine the city with the beach. June brings the Santo Ant&oacute;nio festivities, with grilled sardines and street parties all over the old town, especially around 12 and 13 June. November to March is cooler and wetter, but it's the cheapest time for hotels, the sights are quieter and there are still plenty of sunny days.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Where to stay</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1578859651203-c7126a106b59?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Lisbon's houses and rooftops running down to the river" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p><strong>Baixa</strong> is the flat, central grid of streets between Rossio and the river, the easiest base for a first visit. <strong>Chiado</strong>, just uphill, is smart and lively, with shops, cafes and theatres. <strong>Bairro Alto</strong> next door is quiet by day and busy with bars at night. <strong>Alfama</strong> is the oldest part of the city, a maze of lanes under the castle, full of character but steep. <strong>Avenida da Liberdade</strong> and the area around the Marqu&ecirc;s de Pombal is where you'll find the big hotels and designer shops. <strong>Cascais</strong>, around 40 minutes away by train, suits anyone who wants the sea and a slower pace.</p>
+    <p style="margin-top:14px;">Six real, bookable picks across the city and the coast.</p>
+    <div class="grid-2-eq equal-cards" style="margin-top:22px;">
+      <div class="jake-card">
+        <div class="accom-category">Best for a special occasion, Chiado</div>
+        <img src="https://images.unsplash.com/photo-1550173068-5681fe59460c?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="A yellow tram passing through a street in central Lisbon" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">Bairro Alto Hotel</h3>
+        <p>A five star hotel of around 87 rooms on Pra&ccedil;a Lu&iacute;s de Cam&otilde;es, right where Chiado meets Bairro Alto. The rooftop terrace has some of the best views of the river in the city, and the restaurant, BAHR, is a big draw in its own right. You can walk to almost everything. My pick for a birthday or anniversary weekend. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best for couples, Alfama</div>
+        <img src="https://images.unsplash.com/photo-1616862890964-fd20e9dd106d?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Houses in Alfama running down towards the river" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">Memmo Alfama</h3>
+        <p>A small, stylish boutique hotel with around 42 rooms tucked into the lanes of Alfama, with a terrace and pool looking out over the rooftops to the river. It doesn't accept guests under 16, so it's calm and grown up, and the fado houses and the castle are on your doorstep. My pick for couples who want character and a view. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best for families, Chiado</div>
+        <img src="https://images.unsplash.com/photo-1776187007773-aa0f3e56ef4a?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="A yellow tram on a cobbled street in Lisbon" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">Martinhal Lisbon Chiado Family Suites</h3>
+        <p>A townhouse hotel of 37 suites built around families, each with a living area and a kitchen, plus cots, high chairs and bunk beds. There's a kids' club for little ones from six months, and babysitting can be arranged. It's in the heart of Chiado, so the trams, shops and riverfront are all close by. My pick for a city break with young children. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best for location, Baixa</div>
+        <img src="https://images.unsplash.com/photo-1548707309-dcebeab9ea9b?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="People in Pra&ccedil;a do Com&eacute;rcio in Lisbon" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">Avenida Palace</h3>
+        <p>A grand old hotel that first opened in 1892, right by Rossio and Restauradores, with classic rooms, marble bathrooms and a lovely old fashioned lounge. Rossio station, for the train to Sintra, is next door and the metro is a couple of minutes' walk away. It's flat around here too, which is rare in Lisbon. My pick for a classic, central base. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best for luxury, Avenida da Liberdade</div>
+        <img src="https://images.unsplash.com/photo-1726182408945-3bbed11afa2c?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="A view across Lisbon from one of its hills" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">Four Seasons Hotel Ritz Lisbon</h3>
+        <p>Lisbon's classic luxury hotel, facing Eduardo VII Park at the top of the city. There's a heated indoor pool in the spa, an outdoor pool from May to September and a 400 metre running track on the roof with views down to the river. It's a little out of the old town, but a short taxi or metro ride gets you there. My pick for a big treat. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best for the seaside, Cascais</div>
+        <img src="https://images.unsplash.com/photo-1587973878097-ef3aabd5eeaa?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Boats in the bay in front of the Cascais waterfront" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">Pestana Cidadela Cascais</h3>
+        <p>A five star hotel set inside the old citadel walls in Cascais, overlooking the marina, with an indoor pool, an outdoor pool, a spa and an art district of galleries and studios inside the fortress. The beaches and the old town are a short walk away and the train back into Lisbon takes around 40 minutes. My pick for a few nights by the sea at the end of a city break. I can price this one up for you.</p>
+      </div>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">Facilities and room details as published at the time of writing. Lisbon charges a tourist tax of &euro;4 per person, per night, for up to seven nights, which is usually paid at the hotel. Facilities can change or close for refurbishment, and I always check current pricing, any extra charges and availability before booking.</p>
+  </div>
+</section>
+
+{SUPPLIER_SECTION}
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Getting around</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1656611586580-4dd89c5cb318?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="One of Lisbon's old trams on its route through the city" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p>The centre of Lisbon is compact enough to walk, as long as you're happy with hills. The metro is cheap and simple, the old trams are a sight in themselves, and the funiculars and the Santa Justa lift take the strain out of the steepest climbs. Buy a reusable navegante card at any metro station and top it up, as it works out much cheaper than paying the driver on board. Trains to Sintra leave from Rossio and trains to Cascais leave from Cais do Sodr&eacute;, and both take around 40 minutes. Taxis, Uber and Bolt are all easy to find and good value.</p>
+    {jake_tip("Tram 28 is famous, but it's packed by mid morning and a favourite spot for pickpockets. Ride it early, around 8am, or take the quieter tram 12 for a similar loop round the old town, and keep your phone and wallet zipped away.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Multi centre: three ways to put Lisbon together</h2>
+    <p style="margin-top:14px;">Lisbon is a brilliant start to a bigger trip around Portugal. Here are three ways I'd put it together.</p>
+    <div class="grid-2-eq equal-cards" style="margin-top:22px;">
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1780840918046-379d54b7c89f?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Porto's riverside buildings along the Douro with boats in front" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">Two cities: Lisbon &amp; Porto</h3>
+        <p>Around 6 to 7 nights: 3 or 4 nights in Lisbon, then the fast Alfa Pendular train to Porto, which takes around 3 hours, for 3 nights of port lodges, the riverside and perhaps a day in the Douro Valley. Fly into one city and home from the other, so there's no doubling back.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1627826676942-576ea238e0cc?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="People on a beach below golden cliffs in the Algarve" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">City and beach: Lisbon &amp; the Algarve</h3>
+        <p>Around 10 nights: 3 nights in Lisbon, then a train of around 3 hours down to Faro or a drive to the <a class="body-copy" href="algarve.html">Algarve</a> for a week on the beach in Albufeira, Lagos or Vilamoura. It works best from May to October, when the Algarve is warm enough for proper beach days.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1674333362725-84e9996aa6fb?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="A view over Funchal and the sea in Madeira" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">City and island: Lisbon &amp; Madeira</h3>
+        <p>Around 8 to 10 nights: 3 nights in Lisbon, then a short flight of under 2 hours to <a class="body-copy" href="madeira.html">Madeira</a> for a week of levada walks, gardens and sea views in Funchal. Madeira is mild all year, so this one works well for a winter or spring break too.</p>
+      </div>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">These are built as separate flights, trains, hotel bookings and transfers combined into one trip, not a single packaged product. Message Jake and he'll put the whole itinerary together for you. Journey times depend on the schedules for your dates.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Things to do</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1676158667885-9bef507aab93?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="The sun rising behind the 25 de Abril bridge over the river Tagus" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p>A few of the bookable tours worth having on your radar, from a small group day out to Sintra, Pena Palace and Cascais to a sunset sail on the Tagus, a tuk tuk ride round the old town and an evening of fado with food.</p>
+    <div style="margin-top:22px;">
+      <div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-GB" data-gyg-widget="activities" data-gyg-number-of-items="4" data-gyg-partner-id="EFDILG1" data-gyg-tour-ids="612,103919,63541,48172"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/lisbon-l42/">GetYourGuide</a></span></div>
+      <div class="btn-row" style="margin-top:18px;">
+        <a class="btn btn-secondary" href="https://www.getyourguide.com/lisbon-l42/?partner_id=EFDILG1&amp;utm_medium=online_publisher" target="_blank" rel="sponsored noopener">See more things to do in Lisbon &rarr;</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Places to visit</h2>
+    <div class="grid-2-eq equal-cards" style="margin-top:22px;">
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1557910686-2cb749b87e68?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="The rooftops and churches of old Lisbon seen from above" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">Alfama &amp; S&atilde;o Jorge Castle</h3>
+        <p>The oldest part of Lisbon, a tangle of lanes, washing lines and tiny squares climbing up to the castle. The castle walls give you the best view over the city, and an adult ticket costs around &euro;17, about &pound;15. Stop at the Santa Luzia and Portas do Sol viewpoints on the way down, and come back in the evening for fado.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1793005783236-50b6463870e4?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Carved stone arches in the cloisters of the Jer&oacute;nimos Monastery" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">Bel&eacute;m</h3>
+        <p>A short tram or train ride west of the centre, home to the Jer&oacute;nimos Monastery, the Monument to the Discoveries and Bel&eacute;m Tower. The monastery church is free, and the cloisters cost around &euro;18, about &pound;16. Don't leave without a warm custard tart from Past&eacute;is de Bel&eacute;m, which has been baking them since 1837.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1565865735988-fd5752a02846?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="The colourful Pena Palace on a hilltop in Sintra" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">Sintra</h3>
+        <p>A fairytale town in the hills, around 40 minutes by train from Rossio, packed with palaces and gardens. The colourful Pena Palace is the star, with a park and palace ticket of around &euro;20, about &pound;17, and a timed entry slot. Quinta da Regaleira, with its spiral initiation well, and the Moorish Castle are close by.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1650538233207-b079becd518b?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Palm trees along the seafront by a sandy beach" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">Cascais &amp; the coast</h3>
+        <p>An old fishing town turned seaside resort, around 40 minutes from Cais do Sodr&eacute; on a train that runs right along the coast. It has small sandy beaches, a pretty old town and a seafront path you can walk or cycle to Boca do Inferno. Cabo da Roca, mainland Europe's most westerly point, is a short drive away.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1599069158346-684fee0e414a?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="The yellow Elevador da Bica funicular on a steep Lisbon street" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">Chiado, Bairro Alto &amp; the viewpoints</h3>
+        <p>Chiado is the elegant shopping and cafe district, and Bairro Alto above it fills up with bars spilling into the street after dark. Ride the Bica funicular, watch the sunset from the S&atilde;o Pedro de Alc&acirc;ntara or Santa Catarina viewpoints, and graze your way round the Time Out Market down by Cais do Sodr&eacute;.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1725824957994-8efb253b64df?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Bel&eacute;m Tower standing in the river Tagus" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">The river &amp; the Ocean&aacute;rio</h3>
+        <p>The Tagus is at the heart of Lisbon. Take a sunset sail past Bel&eacute;m Tower and under the 25 de Abril bridge, or hop on the ferry across to Cacilhas for fish lunches and views back to the city. Families love the Ocean&aacute;rio in Parque das Na&ccedil;&otilde;es, one of Europe's biggest aquariums, with adult tickets from around &euro;25, about &pound;22.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Cost of living: what things cost</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1591107576521-87091dc07797?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="A tray of pastel de nata custard tarts" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p>Lisbon has got pricier over the last few years, especially for hotels, but day to day it's still cheaper than most Western European capitals. Coffee, custard tarts, local wine and public transport are all great value, and a set lunch in a neighbourhood tasca is often a bargain. Rooftop bars and the busiest tourist squares charge a lot more. Prices below are shown in pounds, converted at a rate of around &euro;1.15 to the pound, correct at the time of writing.</p>
+    <div class="weather-table-wrap">
+      <table class="weather-table">
+        <thead>
+          <tr><th>Item</th><th>Typical price</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Pastel de nata custard tart</td><td>about &pound;1.15 to &pound;1.30 (&euro;1.30 to &euro;1.50)</td></tr>
+          <tr><td>Espresso (a bica) at the counter</td><td>about 70p to &pound;1 (&euro;0.80 to &euro;1.20)</td></tr>
+          <tr><td>Small draught beer (an imperial)</td><td>about &pound;1.75 to &pound;2.60 (&euro;2 to &euro;3), more on a rooftop</td></tr>
+          <tr><td>Metro journey with a navegante card</td><td>about &pound;1.65 (around &euro;1.90)</td></tr>
+          <tr><td>Pena Palace, park and palace, adult</td><td>about &pound;17 (around &euro;20)</td></tr>
+          <tr><td>Tourist tax</td><td>about &pound;3.50 (&euro;4) per person, per night, for up to 7 nights</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">Source: published transport fares and attraction prices, plus typical prices checked at time of writing. Attraction prices vary by date and ticket type. Pound conversion is approximate and will move around.</p>
+    {jake_tip("When you sit down in a traditional restaurant, bread, olives and cheese often arrive on the table without you asking. They aren't free. If you don't want them, just say so and they'll be taken away, and nothing will be added to the bill.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Quick practical info</h2>
+    <p style="margin-top:14px;">The essentials, at a glance.</p>
+    <div class="weather-table-wrap" style="margin-top:22px;">
+      <table class="weather-table">
+        <tbody>
+          <tr><td>Currency</td><td>Euro (EUR). Cards and phone payments are accepted almost everywhere, but carry a little cash for small cafes and market stalls. Always choose to pay in euros when a card machine asks</td></tr>
+          <tr><td>Plug type</td><td>Type C and Type F, at 230V. You will need a travel adapter, as UK plugs do not fit</td></tr>
+          <tr><td>Language</td><td>Portuguese. English is widely spoken in hotels, restaurants and shops in the city</td></tr>
+          <tr><td>Flight time from the UK</td><td>Around 2 hours 30 minutes to 2 hours 45 minutes from London, a little longer from the north of England and Scotland</td></tr>
+          <tr><td>Time difference</td><td>Lisbon is on the same time as the UK all year, and the clocks change on the same dates</td></tr>
+          <tr><td>Entry requirements</td><td>Portugal is in the EU and the Schengen area, so UK passport holders can stay up to 90 days in any 180 day period without a visa, and the EU's Entry/Exit System applies at the border. Your passport should be less than 10 years old and valid for at least 3 months after you leave. Check the current rules on GOV.UK before you travel</td></tr>
+          <tr><td>Tourist tax</td><td>&euro;4 per person, per night, for up to seven nights, usually paid at the hotel. Cascais and Sintra charge their own smaller tourist taxes</td></tr>
+          <tr><td>Health</td><td>Your UK GHIC is valid in Portugal for state healthcare, but it is not a replacement for proper travel insurance with medical cover, which is essential. Tap water is safe to drink. Check TravelHealthPro before you go</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">Requirements and travel advice change from time to time, I always check the current rules and the latest Foreign Office advice with clients before they travel.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <p style="font-size:12px; opacity:0.6;">Photos: Liam McKay, Lisha Riabinina, Louis Droege, Claudio Schwarz, Jo&atilde;o Reguengos, Mehmet Bozgedik, CALIN STAN, Hans, Alex Lian, Cassia Tofano, Sofia Vila Flor, Eurico Craveiro, Alice Butenko, Alexandra Zelena, Katia De Juan, Leandro Silva, Andr&eacute; Lergier, Kasia Derenda and Nick Fewings via Unsplash.</p>
+  </div>
+</section>
+
+<section class="theme-dark">
+  <div class="wrap" style="text-align:center;">
+    {ad_slot()}
+    <h2>Fancy Lisbon for yourself?</h2>
+    <p class="lead" style="max-width:56ch; margin:16px auto 28px;">I can build a trip around a long weekend in Alfama or Chiado, a family stay with a day at the Ocean&aacute;rio, a few nights by the sea in Cascais, or Lisbon paired with Porto, the Algarve or Madeira, with the flights, hotels and transfers all linked up around what you're after.</p>
+    <div class="btn-row" style="justify-content:center;">
+      <a class="btn btn-primary" href="book.html">How to Book with Jake</a>
+      <a class="btn btn-secondary" href="destinations.html">More destination guides</a>
+    </div>
+  </div>
+</section>
+
+::NEWSLETTER::
+"""
+lisbon_guide_body = lisbon_guide_body.replace("::NEWSLETTER::", newsletter_section())
+
+LISBON_GUIDE_SCHEMA = article_and_faq_schema(
+    "Lisbon",
+    "My guide to Lisbon: flights from the UK, weather by month, which area to stay in, the hotels I can price up for you in Chiado, Alfama, Baixa and Cascais, day trips to Sintra, three ways to add Porto, the Algarve or Madeira, real tours and what it costs.",
+    "lisbon.html",
+    "https://images.unsplash.com/photo-1501927023255-9063be98970c?auto=format&fit=crop&w=1200&q=80",
+    faqs=[
+        ("Can you book a holiday to Lisbon for me?", "Yes. I compare prices across the flights, hotels and transfers I have access to across the suppliers I work with, to find the best fit for your dates and budget, whether that is a city break, a family trip, a few nights in Cascais, or Lisbon paired with Porto, the Algarve or Madeira."),
+        ("How long is the flight to Lisbon from the UK?", "Around 2 hours 30 minutes to 2 hours 45 minutes from London. British Airways and TAP Air Portugal fly from Heathrow, TAP also flies from Gatwick and Manchester, easyJet flies from several UK airports and Ryanair flies from Stansted."),
+        ("How many nights do you need in Lisbon?", "Three or four nights is ideal for a first visit, enough for Alfama, Baixa, Chiado, Belem and a day trip to Sintra. Two or three nights works as a long weekend, and five or more lets you add Cascais and the coast."),
+        ("When is the best time to visit Lisbon?", "April to June and September to October are the best months for most people, with warm days and fewer crowds. July and August are hot, busy and the most expensive, while November to March is cooler and wetter but the best value."),
+        ("Is it worth doing a day trip to Sintra from Lisbon?", "Yes. Sintra is around 40 minutes by train from Rossio station and is full of palaces and gardens, including Pena Palace and Quinta da Regaleira. Give it a full day, go early and book your timed entry to Pena Palace in advance."),
+        ("Is there a tourist tax in Lisbon?", "Yes. Lisbon charges a tourist tax of 4 euros per person, per night, for up to seven nights. It is usually paid at the hotel when you check in or check out."),
+    ]
+)
+with open(os.path.join(SITE, "lisbon.html"), "w", encoding="utf-8") as f:
+    f.write(page(
+        "Lisbon | Travel Agent Jake",
+        "My guide to Lisbon: flights from the UK, weather by month, which area to stay in, the hotels I can price up for you in Chiado, Alfama, Baixa and Cascais, day trips to Sintra, three ways to add Porto, the Algarve or Madeira, real tours and what it costs.",
+        "destinations.html",
+        lisbon_guide_body,
+        extra_schema=LISBON_GUIDE_SCHEMA,
+        canonical_path="lisbon.html"
+    ))
+print("lisbon.html written")
+
 
 
 
@@ -35035,6 +35348,7 @@ SITEMAP_PAGES = [
     ("oman.html", "0.6"),
     ("seychelles.html", "0.6"),
     ("singapore.html", "0.6"),
+    ("lisbon.html", "0.6"),
     ("travel-tips.html", "0.7"),
     ("breeze-vs-airalo-esim.html", "0.6"),
     ("christmas-markets-budapest-vienna-prague.html", "0.6"),
