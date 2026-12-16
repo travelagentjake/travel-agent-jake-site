@@ -407,6 +407,8 @@ SEO_META = {
  "Getting to Sydney, the best time to go, where to stay, and how to add Cairns, Melbourne or Uluru. Plus what a trip to Australia costs from the UK."),
 "bali.html": ("Bali holidays: where to stay" + S,
  "Ubud, Seminyak, Uluwatu or Nusa Dua? How to get there, weather by month, hotels from jungle retreats to pool villas, and what Bali costs."),
+"barcelona.html": ("Barcelona city break guide: where to stay" + S,
+ "Gothic Quarter, Eixample or the beach? Flights from the UK, weather by month, the hotels I book, Gaudi, Montserrat, adding the Costa Brava, and real costs."),
 "barbados.html": ("Barbados holidays: where to stay" + S,
  "The Platinum Coast, St Lawrence Gap or Bridgetown? Weather by month, where to stay, things to do and what a holiday in Barbados costs."),
 "benidorm.html": ("Benidorm holidays: hotels and weather" + S,
@@ -2773,6 +2775,12 @@ DESTINATION_POSTS = [
         "title": "Lisbon",
         "excerpt": "Alfama, Bel\u00e9m, the yellow trams and day trips to Sintra and Cascais: flights from the UK, weather by month, where to stay, the hotels I can price up for you, three ways to add Porto, the Algarve or Madeira and what it costs.",
         "image": "https://images.unsplash.com/photo-1501927023255-9063be98970c?auto=format&fit=crop&w=1200&q=80",
+    },    {
+        "slug": "barcelona.html",
+        "meta": "Spain",
+        "title": "Barcelona",
+        "excerpt": "The Sagrada Fam\u00edlia, Park G\u00fcell, the Gothic Quarter and the city beaches: flights from the UK, weather by month, where to stay, the hotels I can price up for you, three ways to add the Costa Brava, Majorca or Valencia and what it costs.",
+        "image": "https://images.unsplash.com/photo-1759941030423-728417b4bd41?auto=format&fit=crop&w=1200&q=80",
     },
 ]
 
@@ -33554,6 +33562,311 @@ with open(os.path.join(SITE, "lisbon.html"), "w", encoding="utf-8") as f:
     ))
 print("lisbon.html written")
 
+barcelona_guide_body = f"""
+<section class="theme-dark" style="padding-bottom:36px;">
+  <div class="wrap">
+    <div class="eyebrow"><a href="destinations.html" style="color:inherit;">&larr; Destinations</a></div>
+    <h1>BARCELONA</h1>
+    <p class="lead" style="margin-top:18px; margin-bottom:0;">Barcelona is a city break and a beach holiday rolled into one. You get Gaud&iacute;'s Sagrada Fam&iacute;lia and Park G&uuml;ell, the medieval lanes of the Gothic Quarter, tapas bars that stay busy until midnight and a long stretch of sand a short metro ride from the centre. It's around two hours from the UK, with flights from all over the country. This is how I put a Barcelona trip together, where to stay, the hotels I can price up for you, three ways to see more of Spain and what it all costs.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>What Jake says about Barcelona</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1759941030423-728417b4bd41?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="The Barcelona skyline with the Sagrada Fam&iacute;lia rising above the rooftops" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p>Barcelona is the city I suggest when a couple or a group of friends can't decide between culture and a bit of sun. Mornings at the Sagrada Fam&iacute;lia or wandering the Gothic Quarter, afternoons on the beach at Barceloneta, and late dinners of tapas and cava. It's flat enough to walk most of it, the metro is easy, and there's a huge choice of hotels from rooftop pools on La Rambla to big resort style stays on the seafront.</p>
+    <p style="margin-top:14px;">I compare prices across the flights, hotels and transfers I have access to across the suppliers I work with, to find the best fit for your dates and budget, whether that's a long weekend of Gaud&iacute; and tapas, a family trip with time on the beach, a few nights by the sea in Sitges, or Barcelona paired with the Costa Brava, Majorca or Valencia.</p>
+    {jake_tip("Book the Sagrada Fam&iacute;lia and Park G&uuml;ell before you fly. Both sell timed entry slots online and the good times go days or even weeks ahead in spring and summer, so don't count on buying a ticket on the door.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Trip length &amp; who it suits</h2>
+    <p style="margin-top:14px;">Three or four nights is the sweet spot for a first visit, enough for the Sagrada Fam&iacute;lia, Park G&uuml;ell, the Gothic Quarter, a stroll down Passeig de Gr&agrave;cia and an afternoon on the beach. A long weekend of two or three nights works if you pick your Gaud&iacute; sights carefully. Five nights or more lets you add a day trip to Montserrat or Sitges, or turn it into a proper city and beach holiday in summer.</p>
+    <p style="margin-top:14px;">It suits couples, friends, foodies, football fans, first time city breakers and families with children of any age, as the beach, the aquarium and the cable cars up Montju&iuml;c keep younger ones busy. It's less suited to anyone wanting a quiet, sleepy break in high summer, when the old town and the beaches are very busy.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Getting there</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1583422409516-2895a77efded?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="An aerial view over Barcelona's city blocks towards the sea" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p>Barcelona is one of the easiest cities in Europe to reach from the UK, with the flight taking around 2 hours from London. British Airways flies from Heathrow and London City, Vueling flies from Gatwick and other UK airports, Ryanair flies from Stansted, easyJet flies from several UK airports and Jet2 flies from regional airports including Birmingham. There are direct flights from most of the big airports in England, Scotland and Northern Ireland.</p>
+    <p style="margin-top:14px;">Barcelona El Prat airport is around 30 minutes from the centre. The Aerob&uacute;s express runs around the clock to Pla&ccedil;a de Catalunya for around &euro;7.75, about &pound;6.75, and takes 30 to 35 minutes. The L9 Sud metro line also serves both terminals, but it needs its own airport ticket of &euro;5.90, about &pound;5.10. A taxi to the centre runs on the meter and usually costs around &euro;26 to &euro;36, about &pound;23 to &pound;31, including the airport supplement.</p>
+    {jake_tip("Your normal metro tickets, including the T-casual, don't work on the airport metro stations. If you're heading straight into town with bags, the Aerob&uacute;s is the simplest option, or I can add a private transfer to your booking.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    {ad_slot()}
+    <h2>Weather by month</h2>
+    <p style="margin-top:14px;">Barcelona has a Mediterranean climate, with hot, humid summers and mild winters. Highs sit around 14&deg;C in January and climb to the high 20s in July and August. Rain is fairly light for most of the year, but September and October are the wettest months, usually in short, heavy storms rather than days of drizzle. Winter days are often bright and sunny, which makes it a good off season city break.</p>
+    <div class="weather-table-wrap">
+      <table class="weather-table">
+        <thead>
+          <tr><th>Month</th><th>Average high</th><th>Rainfall</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>January</td><td>14&deg;C</td><td>37mm</td></tr>
+          <tr><td>February</td><td>14&deg;C</td><td>35mm</td></tr>
+          <tr><td>March</td><td>16&deg;C</td><td>36mm</td></tr>
+          <tr><td>April</td><td>18&deg;C</td><td>40mm</td></tr>
+          <tr><td>May</td><td>21&deg;C</td><td>47mm</td></tr>
+          <tr><td>June</td><td>25&deg;C</td><td>30mm</td></tr>
+          <tr><td>July</td><td>28&deg;C</td><td>21mm</td></tr>
+          <tr><td>August</td><td>29&deg;C</td><td>62mm</td></tr>
+          <tr><td>September</td><td>26&deg;C</td><td>81mm</td></tr>
+          <tr><td>October</td><td>22&deg;C</td><td>91mm</td></tr>
+          <tr><td>November</td><td>17&deg;C</td><td>59mm</td></tr>
+          <tr><td>December</td><td>14&deg;C</td><td>40mm</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">Approximate 1981 to 2010 averages for the Barcelona Aeropuerto station from AEMET, Spain's weather service, rounded. Rainfall varies a lot from year to year.</p>
+    {jake_tip("The sea is warm enough for a proper swim from late June to early October, peaking at around 25&deg;C in August. If the beach matters as much as the sights, aim for June or September, when it's warm but less crowded than peak summer.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Best time to visit</h2>
+    <p style="margin-top:14px;">For most people, April to June and September to October are the best months, warm enough to eat outside in the evening without the heat and crowds of peak summer. July and August are hot, humid and busy, and hotel prices are at their highest, but it's the time to go if you want beach days with your sightseeing. Late September brings La Merc&egrave;, the city's biggest festival, with free concerts, fireworks and human towers. November to March is cooler and quieter, hotels are at their cheapest and the queues for Gaud&iacute;'s buildings are shorter, and there are still plenty of sunny days.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Where to stay</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1592303985550-82e3f38f1a25?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Looking down over the grid of the Eixample district in Barcelona" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p>The <strong>Gothic Quarter</strong> and <strong>El Born</strong> are the old town, a maze of medieval lanes full of bars, shops and history, and the most atmospheric base for a first visit. <strong>La Rambla</strong> runs down the side of it, handy but noisy and busy. The <strong>Eixample</strong>, around Passeig de Gr&agrave;cia, is the smart grid of wide streets with Gaud&iacute;'s houses, designer shops and many of the best hotels. <strong>Gr&agrave;cia</strong>, further up, feels like a village of little squares and local bars. <strong>Barceloneta</strong> and the <strong>Olympic Port</strong> put you by the beach, and <strong>Sitges</strong>, around 40 minutes away by train, suits anyone who wants a seaside town with Barcelona on the side.</p>
+    <p style="margin-top:14px;">Six real, bookable picks across the city and the coast.</p>
+    <div class="grid-2-eq equal-cards" style="margin-top:22px;">
+      <div class="jake-card">
+        <div class="accom-category">Best for luxury by the beach, Olympic Port</div>
+        <img src="https://images.unsplash.com/photo-1590758351375-6a95b47f98d3?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Sunrise over the beach and the glass towers by Barcelona's Olympic Port" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">Hotel Arts Barcelona</h3>
+        <p>A landmark luxury hotel in one of the two glass towers by the Olympic Port, part of the Ritz-Carlton family, a few steps from the beach. There are outdoor pools in the gardens, a spa and sea views from the higher floors, with the restaurants and bars of the port on the doorstep. The old town is a short taxi or metro ride away. My pick for a beach and city treat. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best for couples, La Rambla</div>
+        <img src="https://images.unsplash.com/photo-1591537358436-68a8bd90600f?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Bicycles parked in a narrow street in the Gothic Quarter" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">Hotel 1898</h3>
+        <p>A stylish hotel of around 169 rooms in a grand old building on La Rambla, named after the year Spain lost the Philippines. The rooftop terrace has a seasonal outdoor pool and views over the old town, and there's an indoor pool in the spa downstairs. The Gothic Quarter, the Boqueria market and the Liceu opera house are all a few minutes' walk away. My pick for a central base with a pool. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best for a special occasion, Passeig de Gr&agrave;cia</div>
+        <img src="https://images.unsplash.com/photo-1651940774004-c1b6e2f6de6a?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="The roof of Casa Batll&oacute; on Passeig de Gr&agrave;cia" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">Majestic Hotel &amp; Spa Barcelona</h3>
+        <p>A family run grand hotel that has stood on Passeig de Gr&agrave;cia since 1918, with Casa Batll&oacute; and La Pedrera just along the street. The rooftop terrace, La Dolce Vitae, has a small plunge pool and views across to the Sagrada Fam&iacute;lia, and it's a lovely spot for a drink at sunset. My pick for a birthday or anniversary weekend. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best for character, Gr&agrave;cia</div>
+        <img src="https://images.unsplash.com/photo-1587113271726-5c1aba665440?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Barcelona's rooftops seen from the hill at Park G&uuml;ell" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">Hotel Casa Fuster</h3>
+        <p>A beautiful modernista building from 1908 by Llu&iacute;s Dom&egrave;nech i Montaner, at the top of Passeig de Gr&agrave;cia where it meets the Gr&agrave;cia neighbourhood. The ground floor Caf&eacute; Vien&eacute;s is a grand old cafe and bar, and the rooftop terrace has a small plunge pool and views down the boulevard. Gr&agrave;cia's squares and bars are right behind you. My pick for architecture lovers. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best for families, Olympic Village</div>
+        <img src="https://images.unsplash.com/photo-1628541289614-b70c327da0bf?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="People relaxing on a sandy city beach in Barcelona" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">H10 Marina Barcelona</h3>
+        <p>A modern hotel in the Olympic Village with family rooms and a rooftop pool and sun terrace with views over the city and the sea. Bogatell beach is around a 10 minute walk away and the Olympic Port is close by, so it's easy to mix sightseeing with time on the sand. My pick for a family city break with a beach. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best for the seaside, Sitges</div>
+        <img src="https://images.unsplash.com/photo-1599484206596-adc1a429c2a0?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="People on the beach in front of the seafront at Sitges" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">Meli&aacute; Sitges</h3>
+        <p>A big, relaxed hotel on the quieter side of Sitges with a large outdoor pool and a separate children's pool, a few minutes' walk from Balmins and Aiguadol&ccedil; beaches. The old town is around a 20 minute walk away and the train into central Barcelona takes around 40 minutes. My pick for a few nights by the sea at the end of a city break. I can price this one up for you.</p>
+      </div>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">Facilities and room details as published at the time of writing. Barcelona charges a tourist tax per person, per night, made up of a Catalan regional rate that depends on the hotel category plus a &euro;5 city surcharge, usually paid at the hotel. Rooftop pools are often small and open seasonally. Facilities can change or close for refurbishment, and I always check current pricing, any extra charges and availability before booking.</p>
+  </div>
+</section>
+
+{SUPPLIER_SECTION}
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Getting around</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1610605941775-ffbeb8c589ba?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Passengers in Pla&ccedil;a de Catalunya metro station" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p>Most of central Barcelona is flat and easy to walk, from the Gothic Quarter up Passeig de Gr&agrave;cia and down to the seafront. The metro is quick, clean and simple, and a single ticket costs &euro;2.90. If you're making a few journeys, the T-casual gives you 10 trips in zone 1 for &euro;13, and you can share it between people travelling together. Buses fill in the gaps, the cable car and funicular take the strain out of Montju&iuml;c, and trains to Sitges leave from Passeig de Gr&agrave;cia and Sants. Taxis are black and yellow and easy to flag down.</p>
+    {jake_tip("La Rambla and the busy metro lines are pickpocket hotspots. Keep your phone out of your back pocket, wear your bag across your front, and never leave your phone on the table at a pavement cafe.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Multi centre: three ways to put Barcelona together</h2>
+    <p style="margin-top:14px;">Barcelona is a brilliant start to a bigger trip around Spain. Here are three ways I'd put it together.</p>
+    <div class="grid-2-eq equal-cards" style="margin-top:22px;">
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1564818804911-58cfd9b18711?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="The old walled town of Tossa de Mar on the Costa Brava at sunset" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">City and coast: Barcelona &amp; the Costa Brava</h3>
+        <p>Around 7 to 10 nights: 3 nights in Barcelona, then a drive of around an hour and a half up the coast to the Costa Brava for coves, clear water and old towns like Tossa de Mar and Calella de Palafrugell. It works best from late May to September, and Girona airport means you can fly home from the north end.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1793013776525-dc2679c3cb34?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="The Gothic cathedral of Palma de Mallorca under a blue sky" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">City and island: Barcelona &amp; Majorca</h3>
+        <p>Around 10 nights: 3 nights in Barcelona, then a short flight of under an hour, or the overnight ferry, to <a class="body-copy" href="majorca.html">Majorca</a> for a week on the beach, with Palma's cathedral and old town to explore too. Fly into Barcelona and home from Palma, so there's no doubling back.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1751834740962-9c41fe457858?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Modern white architecture at the City of Arts and Sciences in Valencia" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">Two cities: Barcelona &amp; Valencia</h3>
+        <p>Around 6 to 7 nights: 3 or 4 nights in Barcelona, then a fast train of around 3 hours down the coast to Valencia for 3 nights of paella, the City of Arts and Sciences, the old town and the long city beach. It's a good one for spring or autumn, when both cities are warm but not too hot.</p>
+      </div>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">These are built as separate flights, trains, ferries, hotel bookings and transfers combined into one trip, not a single packaged product. Message Jake and he'll put the whole itinerary together for you. Journey times depend on the schedules for your dates.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Things to do</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1627764164847-eb86d3ed27c9?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="The Barcelona skyline lit up at dusk" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p>A few of the bookable tours worth having on your radar, from a guided visit to the Sagrada Fam&iacute;lia and a skip the line tour of Park G&uuml;ell to a half day trip to Montserrat and a sunset catamaran with tapas and drinks.</p>
+    <div style="margin-top:22px;">
+      <div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-GB" data-gyg-widget="activities" data-gyg-number-of-items="4" data-gyg-partner-id="EFDILG1" data-gyg-tour-ids="140241,419045,35793,415127"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/barcelona-l45/">GetYourGuide</a></span></div>
+      <div class="btn-row" style="margin-top:18px;">
+        <a class="btn btn-secondary" href="https://www.getyourguide.com/barcelona-l45/?partner_id=EFDILG1&amp;utm_medium=online_publisher" target="_blank" rel="sponsored noopener">See more things to do in Barcelona &rarr;</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Places to visit</h2>
+    <div class="grid-2-eq equal-cards" style="margin-top:22px;">
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1786860917013-de320018410f?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="The branching stone columns and vaulted ceiling inside the Sagrada Fam&iacute;lia" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">The Sagrada Fam&iacute;lia</h3>
+        <p>Gaud&iacute;'s great basilica, still being built more than 140 years after work started, and 2026 marked 100 years since his death. The outside is impressive, but it's the inside that stops people in their tracks, a forest of stone columns lit by coloured light from the stained glass. A basic ticket with an audio guide costs around &euro;26, about &pound;23, and you can add a tower visit.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1593368858664-a7fe556ab936?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="The mosaic serpentine bench at Park G&uuml;ell overlooking Barcelona" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">Park G&uuml;ell</h3>
+        <p>Gaud&iacute;'s hillside park, with its famous mosaic bench, gingerbread style gatehouses and the tiled dragon on the main steps. The views over the city to the sea are superb. The monumental zone needs a timed ticket of around &euro;18, about &pound;16, and it's a steep walk up from the nearest metro, so a taxi or bus is worth it on a hot day.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1589470288084-ecad61835772?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Shoppers walking through the stalls of La Boqueria market" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">The Gothic Quarter, El Born &amp; La Rambla</h3>
+        <p>The old heart of Barcelona, with the cathedral, Pla&ccedil;a Reial, hidden squares and lanes packed with bars and little shops. El Born next door has the Picasso Museum and the Santa Maria del Mar church. La Rambla runs down to the port, and the Boqueria food market halfway along is great for a wander and a snack, ideally in the morning before the crowds.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1593780242729-72b489db4d61?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="The colourful tiled roof of Gaud&iacute;'s Casa Batll&oacute;" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">Passeig de Gr&agrave;cia &amp; Casa Batll&oacute;</h3>
+        <p>Barcelona's grandest boulevard, lined with designer shops and modernista houses. Gaud&iacute;'s Casa Batll&oacute;, with its bone shaped balconies and dragon back roof, and La Pedrera a few blocks up, are both open to visit, with Casa Batll&oacute; tickets from around &euro;29, about &pound;25, and prices rising on the busiest dates.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1704468223572-b5c87ac88c9d?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="People on a busy Barcelona beach by the sea" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">Barceloneta, the beaches &amp; Montju&iuml;c</h3>
+        <p>The city beaches run for miles from Barceloneta past the Olympic Port to Bogatell and Mar Bella, with beach bars and a seafront promenade for walking or cycling. For views, take the cable car up Montju&iuml;c, the hill above the port, home to the castle, the Olympic stadium, the Joan Mir&oacute; Foundation and the National Art Museum of Catalonia.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1650964836750-d70bf63fe27e?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="The monastery of Montserrat set against jagged rock peaks" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">Montserrat</h3>
+        <p>A Benedictine monastery perched among strange, saw toothed peaks around an hour from the city, home to the Black Madonna and a famous boys' choir. Take the train from Pla&ccedil;a d'Espanya and then the rack railway or cable car up, or join a half day tour. There are walking trails with huge views if you have time to spare.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Cost of living: what things cost</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1656423521731-9665583f100c?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="A table of tapas and drinks in a Barcelona market bar" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p>Barcelona isn't the bargain it once was, and hotels and the big Gaud&iacute; sights have gone up a lot, but eating and drinking is still good value next to London. A set lunch, the men&uacute; del d&iacute;a, is often the best deal in town, and a coffee or a small beer at a neighbourhood bar costs far less than on La Rambla or by the beach. Prices below are shown in pounds, converted at a rate of around &euro;1.15 to the pound, correct at the time of writing.</p>
+    <div class="weather-table-wrap">
+      <table class="weather-table">
+        <thead>
+          <tr><th>Item</th><th>Typical price</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Single metro or bus ticket</td><td>about &pound;2.50 (&euro;2.90)</td></tr>
+          <tr><td>T-casual, 10 journeys in zone 1</td><td>about &pound;11.30 (&euro;13)</td></tr>
+          <tr><td>Aerob&uacute;s from the airport, one way</td><td>about &pound;6.75 (&euro;7.75)</td></tr>
+          <tr><td>Sagrada Fam&iacute;lia, basic ticket with audio guide</td><td>about &pound;23 (&euro;26)</td></tr>
+          <tr><td>Park G&uuml;ell, adult</td><td>about &pound;16 (&euro;18)</td></tr>
+          <tr><td>Tourist tax, four or five star hotel</td><td>about &pound;7.30 to &pound;10.50 (&euro;8.40 to &euro;12) per person, per night</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">Source: published transport fares and attraction prices, plus typical prices checked at time of writing. Attraction prices vary by date and ticket type. Pound conversion is approximate and will move around.</p>
+    {jake_tip("Barcelona eats late. Most locals have lunch around 2pm and dinner from 9pm, and many restaurants don't open for dinner before 8pm. Have a long lunch, and if you get peckish before dinner, do as the locals do and stop for a few tapas and a vermouth.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Quick practical info</h2>
+    <p style="margin-top:14px;">The essentials, at a glance.</p>
+    <div class="weather-table-wrap" style="margin-top:22px;">
+      <table class="weather-table">
+        <tbody>
+          <tr><td>Currency</td><td>Euro (EUR). Cards and phone payments are accepted almost everywhere, but carry a little cash for small bars and market stalls. Always choose to pay in euros when a card machine asks</td></tr>
+          <tr><td>Plug type</td><td>Type C and Type F, at 230V. You will need a travel adapter, as UK plugs do not fit</td></tr>
+          <tr><td>Language</td><td>Catalan and Spanish are both official, and you'll see signs and menus in Catalan first. English is widely spoken in hotels, restaurants and shops</td></tr>
+          <tr><td>Flight time from the UK</td><td>Around 2 hours from London, a little longer from the north of England and Scotland</td></tr>
+          <tr><td>Time difference</td><td>Barcelona is 1 hour ahead of the UK all year, and the clocks change on the same dates</td></tr>
+          <tr><td>Entry requirements</td><td>Spain is in the EU and the Schengen area, so UK passport holders can stay up to 90 days in any 180 day period without a visa, and the EU's Entry/Exit System applies at the border. Your passport should be less than 10 years old and valid for at least 3 months after you leave. Check the current rules on GOV.UK before you travel</td></tr>
+          <tr><td>Tourist tax</td><td>A Catalan regional rate that depends on the hotel category, plus a &euro;5 Barcelona city surcharge, per person, per night. In a four or five star hotel that comes to roughly &euro;8.40 to &euro;12 per person, per night, usually paid at the hotel. Children under 17 are exempt</td></tr>
+          <tr><td>Health</td><td>Your UK GHIC is valid in Spain for state healthcare, but it is not a replacement for proper travel insurance with medical cover, which is essential. Tap water is safe to drink, though many people prefer bottled for the taste. Check TravelHealthPro before you go</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">Requirements and travel advice change from time to time, I always check the current rules and the latest Foreign Office advice with clients before they travel.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <p style="font-size:12px; opacity:0.6;">Photos: P C, Logan Armstrong, Ansar Naib, Miguel Baixauli, Egor Myznik, Yu, Riccardo De Capitani, Marc Fanelli-Isla, chan lee, Pere Jurado, Joshua Kettle, Jeffrey Eisen, Ra&uacute;l Mermans Garc&iacute;a, Jordi Vich Navarro, Adam Young, D Jonez, Didier Provost, Jos&eacute; J&oacute;vena, Amira El Fohail, Colin + Meg and CHUTTERSNAP via Unsplash.</p>
+  </div>
+</section>
+
+<section class="theme-dark">
+  <div class="wrap" style="text-align:center;">
+    {ad_slot()}
+    <h2>Fancy Barcelona for yourself?</h2>
+    <p class="lead" style="max-width:56ch; margin:16px auto 28px;">I can build a trip around a long weekend of Gaud&iacute; and tapas, a family stay with time on the beach, a few nights by the sea in Sitges, or Barcelona paired with the Costa Brava, Majorca or Valencia, with the flights, hotels and transfers all linked up around what you're after.</p>
+    <div class="btn-row" style="justify-content:center;">
+      <a class="btn btn-primary" href="book.html">How to Book with Jake</a>
+      <a class="btn btn-secondary" href="destinations.html">More destination guides</a>
+    </div>
+  </div>
+</section>
+
+::NEWSLETTER::
+"""
+barcelona_guide_body = barcelona_guide_body.replace("::NEWSLETTER::", newsletter_section())
+
+BARCELONA_GUIDE_SCHEMA = article_and_faq_schema(
+    "Barcelona",
+    "My guide to Barcelona: flights from the UK, weather by month, which area to stay in, the hotels I can price up for you in the Gothic Quarter, Eixample, Gracia, by the beach and in Sitges, Gaudi and Montserrat, three ways to add the Costa Brava, Majorca or Valencia, real tours and what it costs.",
+    "barcelona.html",
+    "https://images.unsplash.com/photo-1759941030423-728417b4bd41?auto=format&fit=crop&w=1200&q=80",
+    faqs=[
+        ("Can you book a holiday to Barcelona for me?", "Yes. I compare prices across the flights, hotels and transfers I have access to across the suppliers I work with, to find the best fit for your dates and budget, whether that is a city break, a family trip with time on the beach, a few nights in Sitges, or Barcelona paired with the Costa Brava, Majorca or Valencia."),
+        ("How long is the flight to Barcelona from the UK?", "Around 2 hours from London. British Airways flies from Heathrow and London City, Vueling from Gatwick, Ryanair from Stansted, and easyJet and Jet2 fly from a number of other UK airports."),
+        ("How many nights do you need in Barcelona?", "Three or four nights is ideal for a first visit, enough for the Sagrada Familia, Park Guell, the Gothic Quarter, Passeig de Gracia and some time on the beach. Two or three nights works as a long weekend, and five or more lets you add Montserrat or Sitges."),
+        ("When is the best time to visit Barcelona?", "April to June and September to October are the best months for most people, with warm days and fewer crowds. July and August are hot, busy and the most expensive but best for the beach, while November to March is cooler, quieter and the best value."),
+        ("Do I need to book the Sagrada Familia in advance?", "Yes. Tickets are sold online for timed entry slots and the popular times sell out days or weeks ahead in spring and summer. A basic ticket with an audio guide costs around 26 euros, and Park Guell also needs a timed ticket, at around 18 euros."),
+        ("Is there a tourist tax in Barcelona?", "Yes. Barcelona charges a Catalan regional tourist tax that depends on the hotel category, plus a city surcharge of 5 euros, per person, per night. In a four or five star hotel that comes to roughly 8.40 to 12 euros per person, per night, usually paid at the hotel."),
+    ]
+)
+with open(os.path.join(SITE, "barcelona.html"), "w", encoding="utf-8") as f:
+    f.write(page(
+        "Barcelona | Travel Agent Jake",
+        "My guide to Barcelona: flights from the UK, weather by month, which area to stay in, the hotels I can price up for you in the Gothic Quarter, Eixample, Gracia, by the beach and in Sitges, Gaudi and Montserrat, three ways to add the Costa Brava, Majorca or Valencia, real tours and what it costs.",
+        "destinations.html",
+        barcelona_guide_body,
+        extra_schema=BARCELONA_GUIDE_SCHEMA,
+        canonical_path="barcelona.html"
+    ))
+print("barcelona.html written")
+
 
 
 
@@ -35349,6 +35662,7 @@ SITEMAP_PAGES = [
     ("seychelles.html", "0.6"),
     ("singapore.html", "0.6"),
     ("lisbon.html", "0.6"),
+    ("barcelona.html", "0.6"),
     ("travel-tips.html", "0.7"),
     ("breeze-vs-airalo-esim.html", "0.6"),
     ("christmas-markets-budapest-vienna-prague.html", "0.6"),
