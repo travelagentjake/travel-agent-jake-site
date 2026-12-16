@@ -605,6 +605,8 @@ SEO_META = {
  "Many GHIC and old EHIC cards are expiring. Where the free card works, what it does and doesn't cover, how to renew it for free and sites to avoid."),
 "gibraltar-spain-border-deal-2026.html": ("Gibraltar and Spain border changes 2026" + S,
  "The border fence between Gibraltar and Spain came down in July 2026. What it means for passport checks, EES, day trips and duty free shopping."),
+"giving-a-holiday-as-a-gift-name-change-rules.html": ("Giving a holiday as a gift: name change rules" + S,
+ "Booking a holiday as a present? Your legal right to transfer a package holiday, airline name change rules and what to check before you book."),
 "hidden-disability-travel-sunflower-lanyard.html": ("Travelling with a hidden disability" + S,
  "Which UK airports recognise the Sunflower lanyard, how to book airport and airline assistance, your rights, and tips for booking a holiday."),
 "international-driving-permit-idp-car-hire-explained.html": ("Do you need an IDP for car hire?" + S,
@@ -14136,6 +14138,14 @@ TIPS_POSTS = [
         "excerpt": "The government plans to stop airlines charging parents to sit with children under 14, but it isn't law yet. What the plan says, what BA, TUI, Jet2, easyJet and Ryanair do now, and how to make sure you sit together.",
         "image": "https://images.unsplash.com/photo-1790579985325-558e18dc6c19?auto=format&fit=crop&w=800&h=500&q=80",
         "image_alt": "Rows of blue seats inside an aircraft cabin",
+    },
+    {
+        "slug": "giving-a-holiday-as-a-gift-name-change-rules.html",
+        "meta": "Booking &amp; payments",
+        "title": "Giving a holiday as a Christmas present? How to book it so the names don't catch you out",
+        "excerpt": "Your legal right to transfer a package holiday to someone else, what easyJet, Ryanair and BA let you do with flight only tickets, and what to check before you book a holiday as a gift.",
+        "image": "https://images.unsplash.com/photo-1733256227697-f9aa1357e578?auto=format&fit=crop&w=800&h=500&q=80",
+        "image_alt": "A passport with a red ribbon bow on top",
     },
 ]
 
@@ -35572,6 +35582,143 @@ with open(os.path.join(SITE, "family-seating-fees-sit-with-children-on-flights.h
     ))
 print("family-seating-fees-sit-with-children-on-flights.html written")
 
+# ---------------- Giving a holiday as a gift ----------------
+gift_body = f"""
+<section class="theme-dark" style="padding-bottom:36px;">
+  <div class="wrap">
+    <div class="eyebrow"><a href="travel-tips.html" style="color:inherit;">&larr; Travel tips</a></div>
+    <h1>GIVING A HOLIDAY AS A CHRISTMAS PRESENT? HOW TO BOOK IT SO THE NAMES DON'T CATCH YOU OUT</h1>
+    <p class="lead" style="margin-top:18px; margin-bottom:0;">A holiday under the tree is one of the best presents you can give. It's also one of the easiest to get wrong, because a booking is tied to the names on it. If the dates don't suit, or the person you've booked can't go, what happens next depends on how you booked. Here's what the law says, what the airlines do and how to book a gift so it stays a nice surprise.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>The short version</h2>
+    <img src="https://images.unsplash.com/photo-1733256227697-f9aa1357e578?auto=format&fit=crop&w=1600&h=700&q=80" alt="A passport with a red ribbon bow on top" loading="lazy" style="border-radius:6px; margin-top:18px; margin-bottom:18px; width:100%; aspect-ratio:16/7; object-fit:cover;">
+    <div class="jake-card">
+      <p style="margin:0;"><b>A package holiday can legally be passed on to someone else.</b> UK package travel law lets you transfer the booking to another person, as long as you give the tour operator reasonable notice. Seven days or more before departure always counts as reasonable.</p>
+      <p style="margin-top:14px;"><b>You may still pay to transfer it.</b> The operator can pass on the costs it actually faces, such as an airline's name change fee, but those costs can't be unreasonable and it has to show you proof of them.</p>
+      <p style="margin-top:14px;"><b>Flight only tickets are much less flexible.</b> There's no equivalent legal right. Some airlines charge a fee per passenger, per flight to change a name, and British Airways says its tickets can't be transferred at all.</p>
+      <p style="margin-top:14px; margin-bottom:0;"><b>Get the details right before you book.</b> Full names exactly as on the passport, a passport that's valid for the trip and dates the person can actually take off work.</p>
+    </div>
+    {jake_tip("If the holiday is a surprise, quietly get a photo of the passport photo page before you book. It gives you the exact name and the expiry date in one go, and saves a name change later.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Your right to transfer a package holiday</h2>
+    <img src="https://images.unsplash.com/photo-1480717846107-87837abec1e9?auto=format&fit=crop&w=1600&h=700&q=80" alt="A wrapped present tied with a red ribbon" loading="lazy" style="border-radius:6px; margin-top:18px; margin-bottom:18px; width:100%; aspect-ratio:16/7; object-fit:cover;">
+    <p style="margin-top:14px;">If you book flights and a hotel together as a package, you're covered by the Package Travel and Linked Travel Arrangements Regulations 2018. Regulation 9 gives you the right to transfer the package to someone else, as long as they meet the conditions that apply to the booking.</p>
+    <p style="margin-top:14px;">Here's how it works in practice.</p>
+    <p style="margin-top:14px;"><b>Tell the operator in writing.</b> The law says notice has to be given on a "durable medium", which in everyday terms means something like an email or a letter, not just a phone call.</p>
+    <p style="margin-top:14px;"><b>Give them enough notice.</b> Notice given seven days or more before the holiday starts is always treated as reasonable. Leave it later than that and it isn't automatically refused, but it's no longer guaranteed.</p>
+    <p style="margin-top:14px;"><b>Expect to be told the cost.</b> The operator has to tell you about any fees or charges for the transfer and give you proof of them. Those costs mustn't be unreasonable and can't be more than the operator's own costs from making the change.</p>
+    <p style="margin-top:14px;"><b>You're both on the hook.</b> You and the person taking over the holiday are jointly responsible for paying the transfer costs, so agree between you who's covering them.</p>
+    <p style="margin-top:14px;">The catch is the flights. If the airline charges the tour operator to change a name, the operator can pass that charge on to you. So a transfer is a legal right, but it isn't always a free one.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    {ad_slot()}
+    <h2>If you only booked the flights</h2>
+    <img src="https://images.unsplash.com/photo-1586441133374-ed1cb4007a47?auto=format&fit=crop&w=1600&h=700&q=80" alt="A passport and boarding pass resting on a bag" loading="lazy" style="border-radius:6px; margin-top:18px; margin-bottom:18px; width:100%; aspect-ratio:16/7; object-fit:cover;">
+    <p style="margin-top:14px;">With a flight only booking, the airline's own terms decide what you can do. There's no legal right to pass the ticket on, and the rules vary a lot.</p>
+    <p style="margin-top:14px;"><b>British Airways</b> says its tickets are non transferable. Outside the first 24 hours after booking, you can't completely change the name of the person travelling. The new traveller needs a new booking at the current price.</p>
+    <p style="margin-top:14px;"><b>easyJet</b> lets you change the name on a booking for a fee. It's charged per passenger, per flight, so a return trip means paying it twice for each person.</p>
+    <p style="margin-top:14px;"><b>Ryanair</b> allows a full name change for a fee. Its help centre says you can do it online up to 24 hours before departure, or at the airport up to two hours before.</p>
+    <p style="margin-top:14px;">Fees change, so check the airline's current fee table before you book a flight as a gift. If there's any chance the names will change, it's usually a sign that a package, or simply waiting until the details are settled, is the better choice.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>A typo isn't the same as a name change</h2>
+    <img src="https://images.unsplash.com/photo-1763577485341-b30e30279dc7?auto=format&fit=crop&w=1600&h=700&q=80" alt="A bright modern airport terminal with large windows" loading="lazy" style="border-radius:6px; margin-top:18px; margin-bottom:18px; width:100%; aspect-ratio:16/7; object-fit:cover;">
+    <p style="margin-top:14px;">Airlines treat fixing a spelling mistake very differently from swapping one traveller for another. easyJet, for example, lets you correct up to three characters in a name for free online. Ryanair also offers free minor corrections, but with a time limit, so fix any mistake as soon as you spot it.</p>
+    <p style="margin-top:14px;">Putting "Kate" when the passport says "Katherine" is where people get caught out. That's more than a small typo, so book using the full name exactly as it appears on the passport, middle names included where the airline asks for them.</p>
+    <p style="margin-top:14px;">The government has announced plans to make free correction of simple name mistakes a legal requirement, but it isn't law yet. I've covered where that stands in my guide to <a href="family-seating-fees-sit-with-children-on-flights.html">family seating fees and name corrections</a>.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    {ad_slot()}
+    <h2>What to check before you book a holiday as a gift</h2>
+    <img src="https://images.unsplash.com/photo-1769679822494-abdc3de37967?auto=format&fit=crop&w=1600&h=700&q=80" alt="A couple sitting on a sandy beach watching the waves" loading="lazy" style="border-radius:6px; margin-top:18px; margin-bottom:18px; width:100%; aspect-ratio:16/7; object-fit:cover;">
+    <p style="margin-top:14px;"><b>The passport.</b> Check it's valid for the whole trip and for the entry rules of the country you're sending them to. A passport that looks in date can still be refused, which I explain in my guide to <a href="passport-10-year-rule-spain-greece-turkey-egypt.html">the passport 10 year rule</a>.</p>
+    <p style="margin-top:14px;"><b>The dates.</b> Annual leave, school holidays and work rotas all matter. If you're booking for a family with school age children, read up on <a href="term-time-holiday-fines-uk-parents-2026.html">term time holiday fines</a> before picking dates.</p>
+    <p style="margin-top:14px;"><b>Who's the lead passenger.</b> The lead name is the person the operator deals with. If you're paying but not travelling, ask how the booking will be set up so the travellers can still manage it.</p>
+    <p style="margin-top:14px;"><b>How you pay.</b> Paying by credit card can give you extra protection if something goes wrong. My guide to <a href="section-75-chargeback-buy-now-pay-later-holiday-protection.html">Section 75 and chargeback</a> explains how it works.</p>
+    <p style="margin-top:14px;"><b>Financial protection.</b> Make sure a package with flights comes with an ATOL certificate. Here's <a href="travel-company-goes-bust-atol-abta-protection.html">what ATOL and ABTA protection means</a> if the company goes bust.</p>
+    <p style="margin-top:14px;"><b>Travel insurance.</b> The people travelling will need their own cover, and they'll need to declare any medical conditions themselves, so let them know once the surprise is out.</p>
+    {jake_tip("Not sure about dates yet? A beautifully wrapped card with the destination on it, and the booking made together in January, can be every bit as exciting as a confirmed holiday, and it saves you paying for changes.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Quick answers</h2>
+    <div class="jake-card" style="margin-top:18px;">
+      <h3 style="font-size:16px;">Can I transfer a package holiday to someone else?</h3>
+      <p>Yes. Under the Package Travel Regulations 2018 you can transfer a package to someone who meets the conditions of the booking. You need to tell the operator in writing, and notice given seven days or more before departure always counts as reasonable.</p>
+    </div>
+    <div class="jake-card" style="margin-top:14px;">
+      <h3 style="font-size:16px;">Is it free to transfer a package holiday?</h3>
+      <p>Not always. The operator can charge you the costs it actually faces from the transfer, such as an airline's name change fee. The costs mustn't be unreasonable, and the operator has to give you proof of them.</p>
+    </div>
+    <div class="jake-card" style="margin-top:14px;">
+      <h3 style="font-size:16px;">Can I change the name on a flight ticket?</h3>
+      <p>It depends on the airline. easyJet and Ryanair allow name changes for a fee, while British Airways says its tickets are non transferable outside the first 24 hours and the new traveller needs a new booking.</p>
+    </div>
+    <div class="jake-card" style="margin-top:14px;">
+      <h3 style="font-size:16px;">What details do I need to book a holiday for someone else?</h3>
+      <p>Their full name exactly as it appears on their passport, and for many bookings their date of birth. Check their passport is valid for the trip before you book.</p>
+    </div>
+  </div>
+</section>
+
+<section class="theme-dark">
+  <div class="wrap" style="text-align:center;">
+    <h2>Booking a holiday as a present?</h2>
+    <p class="lead" style="max-width:56ch; margin:16px auto 28px;">Tell me who it's for, where you're thinking and roughly when. I'll find the right holiday, check the names and passports are right and help you keep it a surprise.</p>
+    <div class="btn-row" style="justify-content:center;">
+      <a class="btn btn-primary" href="book.html">How to Book with Jake</a>
+      <a class="btn btn-secondary" href="travel-tips.html">More travel tips</a>
+    </div>
+  </div>
+</section>
+
+::NEWSLETTER::
+"""
+gift_body = gift_body.replace("::NEWSLETTER::", newsletter_section())
+
+GIFT_SCHEMA = article_and_faq_schema(
+    "Giving a Holiday as a Christmas Present? How to Book It So the Names Don't Catch You Out",
+    "Booking a holiday as a gift? How the legal right to transfer a package holiday works, what airlines charge to change a name and what to check before you book.",
+    "giving-a-holiday-as-a-gift-name-change-rules.html",
+    "https://images.unsplash.com/photo-1733256227697-f9aa1357e578?auto=format&fit=crop&w=800&h=500&q=80",
+    faqs=[
+        ("Can I transfer a package holiday to someone else?", "Yes. Under the Package Travel Regulations 2018 you can transfer a package to someone who meets the conditions of the booking. You need to tell the operator in writing, and notice given seven days or more before departure always counts as reasonable."),
+        ("Is it free to transfer a package holiday?", "Not always. The operator can charge you the costs it actually faces from the transfer, such as an airline's name change fee. The costs mustn't be unreasonable, and the operator has to give you proof of them."),
+        ("Can I change the name on a flight ticket?", "It depends on the airline. easyJet and Ryanair allow name changes for a fee, while British Airways says its tickets are non transferable outside the first 24 hours and the new traveller needs a new booking."),
+        ("What details do I need to book a holiday for someone else?", "Their full name exactly as it appears on their passport, and for many bookings their date of birth. Check their passport is valid for the trip before you book."),
+    ]
+)
+
+with open(os.path.join(SITE, "giving-a-holiday-as-a-gift-name-change-rules.html"), "w", encoding="utf-8") as f:
+    f.write(page(
+        "Giving a Holiday as a Gift: Name Change Rules | Travel Agent Jake",
+        "Booking a holiday as a gift? How the legal right to transfer a package holiday works, what airlines charge to change a name and what to check before you book.",
+        "travel-tips.html",
+        gift_body,
+        extra_schema=GIFT_SCHEMA,
+        canonical_path="giving-a-holiday-as-a-gift-name-change-rules.html"
+    ))
+print("giving-a-holiday-as-a-gift-name-change-rules.html written")
+
 # ---------------- sitemap.xml ----------------
 SITEMAP_PAGES = [
     ("", "1.0"),
@@ -35712,6 +35859,7 @@ SITEMAP_PAGES = [
     ("section-75-chargeback-buy-now-pay-later-holiday-protection.html", "0.7"),
     ("travelling-abroad-with-medication-rules.html", "0.7"),
     ("family-seating-fees-sit-with-children-on-flights.html", "0.7"),
+    ("giving-a-holiday-as-a-gift-name-change-rules.html", "0.7"),
     ("privacy-policy.html", "0.3"),
     ("booking-conditions.html", "0.3"),
     ("club-voyages-privacy-notice.html", "0.3"),
