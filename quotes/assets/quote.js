@@ -27,6 +27,7 @@
      departDate (YYYY-MM-DD), depositTotal, partyCount   // used by the built in monthly payment calculator
      roomCount (optional, number of rooms; normally left out because the rooms come from the customer's enquiry. A hotel can also have its own roomCount when that option needs a different number of rooms)
      priceIntro, steps: [[title, text]], smallprint, prepared,
+     moreTab (optional short label for the More tab, e.g. 'Trips', when the custom sections are excursions; keep it short so the tab row fits one line on a phone), moreTabTitle (its longer screen reader label),
      flightsOnly (true for a flight only quote: no photos, no About tab, flights shown open on each option card), colName/colArea (glance table headings), hotels[].roomIcon (emoji in place of the bed),
      hideCols (optional, ['transfer'] leaves the Transfer column off the comparison table), weatherIntro (optional), noWeather (true to leave the weather section off), fullPayment (true when the holiday is paid in full at booking)
    }
@@ -1104,7 +1105,7 @@
     document.body.appendChild(bar);
     var tabs = document.createElement('div'); tabs.className = 'dtabs'; tabs.id = 'dTabs';
     var anyCruise = hotels.some(function (h) { return h.cruise; });
-    var TABS = [['stay', Q.flightsOnly ? 'Flights' : 'Package', Q.flightsOnly ? 'Your flights' : hotelOnlyAll ? 'Package: stay and tickets' : 'Package: stay and flights'], ['about', 'About', 'About this holiday'], ['extras', 'Extras', 'Extras'], ['more', 'More', 'More info'], ['pay', 'Price', 'Price and payments']];
+    var TABS = [['stay', Q.flightsOnly ? 'Flights' : 'Package', Q.flightsOnly ? 'Your flights' : hotelOnlyAll ? 'Package: stay and tickets' : 'Package: stay and flights'], ['about', 'About', 'About this holiday'], ['extras', 'Extras', 'Extras'], ['more', Q.moreTab || 'More', Q.moreTabTitle || Q.moreTab || 'More info'], ['pay', 'Price', 'Price and payments']];
     if (anyCruise) TABS.splice(1, 0, ['cruise', 'Itinerary', 'Your cruise and stay, day by day']);
     var anySki = hotels.some(function (h) { return h.ski; });
     if (anySki) TABS.splice(1, 0, ['ski', 'Ski', 'Your skiing: lift pass, hire and the ski area']);
