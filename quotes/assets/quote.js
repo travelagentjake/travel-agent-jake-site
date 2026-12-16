@@ -1223,6 +1223,7 @@
       usa: ['the USA', 'US dollar (USD)', 'Type A and B (US style), 120V', 'Right', 'English', 'usa'],
       canada: ['Canada', 'Canadian dollar (CAD)', 'Type A and B (US style), 120V', 'Right', 'English and French', 'canada'],
       uae: ['the United Arab Emirates', 'UAE dirham (AED)', 'UK style Type G, 230V', 'Right', 'Arabic, English is widely spoken', 'united-arab-emirates'],
+      oman: ['Oman', 'Omani rial (OMR), UAE dirhams are often accepted in Musandam', 'UK style Type G, 240V', 'Right', 'Arabic, English is widely spoken in hotels', 'oman'],
       thailand: ['Thailand', 'Thai baht (THB)', 'Type A, B, C and O, 230V', 'Left', 'Thai', 'thailand'],
       indonesia: ['Indonesia', 'Indonesian rupiah (IDR)', 'Type C and F, 230V', 'Left', 'Indonesian', 'indonesia'],
       singapore: ['Singapore', 'Singapore dollar (SGD)', 'UK style Type G, 230V', 'Left', 'English, Malay, Mandarin and Tamil', 'singapore'],
@@ -1267,6 +1268,7 @@
       mexico: ['Usually 6 hours behind the UK in most resort areas', 'Bottled water only', 'Around 10 to 15% in restaurants, and small tips for resort staff', '911'],
       'dominican republic': ['Usually 4 or 5 hours behind the UK', 'Bottled water only', 'Around 10% is often added, with small extra tips for staff appreciated', '911'],
       uae: ['4 hours ahead of the UK in summer and 4 hours ahead in winter, so usually 3 to 4 hours', 'Safe to drink, though bottled is common', 'Around 10 to 15% if service is not included', '999'],
+      oman: ['4 hours ahead of the UK in winter and 3 hours in the UK summer', 'Bottled water is recommended', 'Around 10% if service is not included', '9999'],
       thailand: ['6 or 7 hours ahead of the UK', 'Bottled water only', 'Not expected, but small tips are appreciated', ''],
       japan: ['8 or 9 hours ahead of the UK', 'Safe to drink', 'Not expected and can cause confusion, so do not tip', '110 police, 119 ambulance'],
       singapore: ['7 or 8 hours ahead of the UK', 'Safe to drink', 'Not expected, a 10% service charge is usually added', '999 police, 995 ambulance'],
@@ -1293,7 +1295,7 @@
       czech: ['Usually 1 hour ahead of the UK', 'Safe to drink', 'Around 10% in restaurants for good service, check the bill as some add it already', '112']
     };
     var GHIC = { bulgaria: 1, czech: 1, poland: 1, spain: 1, portugal: 1, greece: 1, cyprus: 1, malta: 1, italy: 1, france: 1, croatia: 1, netherlands: 1, belgium: 1, germany: 1, austria: 1, finland: 1, switzerland: 1, norway: 1, iceland: 1 };
-    var CF_ALIAS = { antigua: 'antigua and barbuda', barbuda: 'antigua and barbuda', 'czech republic': 'czech', czechia: 'czech', prague: 'czech', 'united states': 'usa', 'united states of america': 'usa', us: 'usa', america: 'usa', florida: 'usa', california: 'usa', 'new jersey': 'usa', 'new york': 'usa', orlando: 'usa', 'las vegas': 'usa', nevada: 'usa', hawaii: 'usa', madeira: 'portugal', azores: 'portugal', algarve: 'portugal', tenerife: 'spain', lanzarote: 'spain', fuerteventura: 'spain', 'gran canaria': 'spain', 'canary islands': 'spain', mallorca: 'spain', majorca: 'spain', menorca: 'spain', ibiza: 'spain', 'costa del sol': 'spain', crete: 'greece', rhodes: 'greece', corfu: 'greece', kos: 'greece', zante: 'greece', zakynthos: 'greece', santorini: 'greece', bali: 'indonesia', 'united arab emirates': 'uae', dubai: 'uae', 'abu dhabi': 'uae', 'the maldives': 'maldives', 'the netherlands': 'netherlands', 'the usa': 'usa', cabo: 'mexico', cancun: 'mexico' };
+    var CF_ALIAS = { antigua: 'antigua and barbuda', barbuda: 'antigua and barbuda', 'czech republic': 'czech', czechia: 'czech', prague: 'czech', 'united states': 'usa', 'united states of america': 'usa', us: 'usa', america: 'usa', florida: 'usa', california: 'usa', 'new jersey': 'usa', 'new york': 'usa', orlando: 'usa', 'las vegas': 'usa', nevada: 'usa', hawaii: 'usa', madeira: 'portugal', azores: 'portugal', algarve: 'portugal', tenerife: 'spain', lanzarote: 'spain', fuerteventura: 'spain', 'gran canaria': 'spain', 'canary islands': 'spain', mallorca: 'spain', majorca: 'spain', menorca: 'spain', ibiza: 'spain', 'costa del sol': 'spain', crete: 'greece', rhodes: 'greece', corfu: 'greece', kos: 'greece', zante: 'greece', zakynthos: 'greece', santorini: 'greece', bali: 'indonesia', 'united arab emirates': 'uae', dubai: 'uae', 'abu dhabi': 'uae', musandam: 'oman', 'zighy bay': 'oman', 'sultanate of oman': 'oman', 'the maldives': 'maldives', 'the netherlands': 'netherlands', 'the usa': 'usa', cabo: 'mexico', cancun: 'mexico' };
     function cfFor(x) {
       var raw = String((x && x.country) || '').toLowerCase().trim(), k = CF_ALIAS[raw] || raw;
       if (!CF[k]) { var a = String((x && x.area) || '').toLowerCase(); for (var n in CF_ALIAS) if (a.indexOf(n) > -1) { k = CF_ALIAS[n]; break; } }

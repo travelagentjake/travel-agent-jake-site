@@ -1808,6 +1808,17 @@
    "created": "2026-12-14",
    "departs": "2027-05-26",
    "fromPrice": 1713.92
+  },
+  {
+   "slug": "lizmcmahon-zighybay",
+   "url": "https://quotes.travelagentjake.co.uk/lizmcmahon-zighybay",
+   "customer": "Liz McMahon",
+   "enquiryId": "uacbk47wa2bf",
+   "quoteRequestId": "req_mxq2a2n9",
+   "title": "Six Senses Zighy Bay, Oman, 6 nights bed and breakfast in a Pool Villa for 2 adults, Emirates from Heathrow, Sat 11 Dec 2027, private transfers",
+   "created": "2026-12-16",
+   "departs": "2027-12-11",
+   "fromPrice": 12155
   }
  ]
 }
