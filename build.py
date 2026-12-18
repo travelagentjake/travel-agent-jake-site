@@ -605,6 +605,8 @@ SEO_META = {
  "Airlines may soon have to seat children under 14 with a parent for free, but it isn't law yet. What BA, TUI, Jet2, easyJet and Ryanair do now."),
 "flight-delay-cancellation-compensation.html": ("Flight delay compensation explained" + S,
  "How much you can claim for a delayed or cancelled flight under UK261, what extraordinary circumstances means and what to do next time it happens."),
+"foreign-office-travel-advice-change-refund-insurance.html": ("Foreign Office advice changed? Your refund rights" + S,
+ "What happens when the Foreign Office advises against travel: package holiday refund rights, flight only bookings and your travel insurance."),
 "ghic-ehic-health-card-renew-what-it-covers.html": ("GHIC and EHIC: renew and what it covers" + S,
  "Many GHIC and old EHIC cards are expiring. Where the free card works, what it does and doesn't cover, how to renew it for free and sites to avoid."),
 "gibraltar-spain-border-deal-2026.html": ("Gibraltar and Spain border changes 2026" + S,
@@ -14162,6 +14164,14 @@ TIPS_POSTS = [
         "excerpt": "Your legal right to transfer a package holiday to someone else, what easyJet, Ryanair and BA let you do with flight only tickets, and what to check before you book a holiday as a gift.",
         "image": "https://images.unsplash.com/photo-1733256227697-f9aa1357e578?auto=format&fit=crop&w=800&h=500&q=80",
         "image_alt": "A passport with a red ribbon bow on top",
+    },
+    {
+        "slug": "foreign-office-travel-advice-change-refund-insurance.html",
+        "meta": "Consumer rights",
+        "title": "The Foreign Office has changed its advice for where you're going: can you get your money back?",
+        "excerpt": "What advice against all but essential travel really means, your refund rights on a package holiday, why flight only bookings are different and how a change in advice affects your travel insurance.",
+        "image": "https://images.unsplash.com/photo-1746125047145-d6698eef563a?auto=format&fit=crop&w=800&h=500&q=80",
+        "image_alt": "An airport flight information board showing departures",
     },
 ]
 
@@ -36347,6 +36357,153 @@ with open(os.path.join(SITE, "giving-a-holiday-as-a-gift-name-change-rules.html"
     ))
 print("giving-a-holiday-as-a-gift-name-change-rules.html written")
 
+# ---------------- Foreign Office travel advice changes ----------------
+fcdo_body = f"""
+<section class="theme-dark" style="padding-bottom:36px;">
+  <div class="wrap">
+    <div class="eyebrow"><a href="travel-tips.html" style="color:inherit;">&larr; Travel tips</a></div>
+    <h1>THE FOREIGN OFFICE HAS CHANGED ITS ADVICE FOR WHERE YOU'RE GOING: CAN YOU GET YOUR MONEY BACK?</h1>
+    <p class="lead" style="margin-top:18px; margin-bottom:0;">You've booked, you're counting down, and then the news says the Foreign Office has changed its travel advice for your destination. It's one of the most common worries I hear from customers. Whether you can cancel for free, whether your insurance still works and whether you should go at all depends on exactly what the advice says and how you booked. Here's how it works.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>The short version</h2>
+    <img src="https://images.unsplash.com/photo-1746125047145-d6698eef563a?auto=format&fit=crop&w=1600&h=700&q=80" alt="An airport flight information board showing departures" loading="lazy" style="border-radius:6px; margin-top:18px; margin-bottom:18px; width:100%; aspect-ratio:16/7; object-fit:cover;">
+    <div class="jake-card">
+      <p style="margin:0;"><b>Not every change to the advice matters for refunds.</b> The big one is when the Foreign, Commonwealth and Development Office (FCDO) advises against "all travel" or "all but essential travel" to the place you're going.</p>
+      <p style="margin-top:14px;"><b>Package holidays give you the strongest rights.</b> If that advice covers your destination, you can usually cancel before you travel without paying a cancellation fee, and get a full refund within 14 days.</p>
+      <p style="margin-top:14px;"><b>Flight only and hotel only bookings are different.</b> They aren't covered by package travel law, so you're relying on the airline's or hotel's own terms, and possibly your insurance.</p>
+      <p style="margin-top:14px; margin-bottom:0;"><b>Travelling against the advice can invalidate your insurance.</b> The FCDO says so itself, so check your policy before you decide to go anyway.</p>
+    </div>
+    {jake_tip("Sign up for the FCDO's free email alerts for the country you're visiting as soon as you book. You'll hear about any change the moment it's published, not when it reaches the news.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>What the different levels of advice mean</h2>
+    <img src="https://images.unsplash.com/photo-1644267215262-cdf4479957ec?auto=format&fit=crop&w=1600&h=700&q=80" alt="A traveller standing by a large window in an airport terminal" loading="lazy" style="border-radius:6px; margin-top:18px; margin-bottom:18px; width:100%; aspect-ratio:16/7; object-fit:cover;">
+    <p style="margin-top:14px;">Every country has its own travel advice page on GOV.UK. Most of the time it's general information about safety, local laws and entry rules, and changes to those sections don't affect your booking.</p>
+    <p style="margin-top:14px;">The FCDO says it only advises against travel when it judges the risk to British nationals to be unacceptably high. It gives armed conflict, coups, civil unrest, disease outbreaks and natural disasters as examples. When it does, it uses one of two phrases.</p>
+    <p style="margin-top:14px;"><b>Advise against all but essential travel.</b> You shouldn't go unless your trip is essential. A holiday isn't essential travel.</p>
+    <p style="margin-top:14px;"><b>Advise against all travel.</b> The FCDO is advising you not to go at all.</p>
+    <p style="margin-top:14px;">Two things catch people out. First, the advice can cover a whole country or just part of it, so a warning for one region may not cover the resort you've booked. Each country page lists the affected areas in its "Warnings and insurance" section. Second, the FCDO says the advice applies however long you're there, including transiting through an airport, so it can matter even if you're only changing planes.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    {ad_slot()}
+    <h2>If you booked a package holiday</h2>
+    <img src="https://images.unsplash.com/photo-1779364815233-84ec09c6d6d5?auto=format&fit=crop&w=1600&h=700&q=80" alt="An open suitcase packed with clothes and travel essentials" loading="lazy" style="border-radius:6px; margin-top:18px; margin-bottom:18px; width:100%; aspect-ratio:16/7; object-fit:cover;">
+    <p style="margin-top:14px;">If your flights and hotel were booked together as a package, you're covered by the Package Travel and Linked Travel Arrangements Regulations 2018. Regulation 12(7) lets you end the contract before the holiday starts without paying a termination fee if "unavoidable and extraordinary circumstances" at or near your destination significantly affect the holiday, or getting there.</p>
+    <p style="margin-top:14px;">If that applies, the tour operator has to give you a full refund of everything you've paid, without undue delay and no later than 14 days after the holiday is cancelled.</p>
+    <p style="margin-top:14px;">The law doesn't mention the FCDO by name, but the Competition and Markets Authority (CMA) has said that FCDO advice against travel to your destination is strong evidence that those circumstances apply. ABTA's guidance for its members says that where the advice against all travel or all but essential travel is still in force on your departure date, it expects you to be offered either an alternative holiday or a full refund.</p>
+    <p style="margin-top:14px;">Timing matters. If the advice changes but is lifted again before you fly, the holiday can usually go ahead as normal, and cancelling yourself would mean the usual cancellation charges. So if you're travelling weeks or months away, don't rush to cancel.</p>
+    <p style="margin-top:14px;">If the holiday can still go ahead and you simply don't want to go any more, normal cancellation charges apply. You do still have the right to <a href="giving-a-holiday-as-a-gift-name-change-rules.html">transfer a package holiday to someone else</a>, which can be cheaper than cancelling.</p>
+    {jake_tip("If your operator offers you an alternative holiday, you don't have to take it. Under the package travel rules the full refund is still yours if you'd rather have the money back.", label="Worth knowing")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>If you booked flights and a hotel separately</h2>
+    <img src="https://images.unsplash.com/photo-1554123168-b400f9c806ca?auto=format&fit=crop&w=1600&h=700&q=80" alt="A person sitting alone in a bright airport waiting area" loading="lazy" style="border-radius:6px; margin-top:18px; margin-bottom:18px; width:100%; aspect-ratio:16/7; object-fit:cover;">
+    <p style="margin-top:14px;">This is where it gets harder. ABTA points out that flight only and accommodation only bookings aren't covered by the Package Travel Regulations, which may mean you aren't entitled to a refund just because the advice has changed. You're relying on each company's own terms and conditions.</p>
+    <p style="margin-top:14px;"><b>If the airline cancels the flight,</b> you're entitled to a refund or a replacement flight, as with any cancellation. My guide to <a href="flight-delay-cancellation-compensation.html">flight delay and cancellation rights</a> explains how that works.</p>
+    <p style="margin-top:14px;"><b>If the flight still operates,</b> what you get back if you choose not to fly depends on the airline's terms and the fare you bought.</p>
+    <p style="margin-top:14px;"><b>Your hotel</b> works the same way. A flexible rate can usually be cancelled for free up to a set date, but a non refundable rate may not be refunded at all.</p>
+    <p style="margin-top:14px;">Paying by card doesn't always rescue you either. ABTA notes that where there's FCDO advice against travel but no ban, a customer who cancels is unlikely to succeed with a <a href="section-75-chargeback-buy-now-pay-later-holiday-protection.html">Section 75 claim or chargeback</a> unless they cancelled in line with the provider's terms and the provider still didn't refund.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    {ad_slot()}
+    <h2>What it means for your travel insurance</h2>
+    <img src="https://images.unsplash.com/photo-1743865318654-5586c91f5d3c?auto=format&fit=crop&w=1600&h=700&q=80" alt="A woman working on a laptop at a table at home" loading="lazy" style="border-radius:6px; margin-top:18px; margin-bottom:18px; width:100%; aspect-ratio:16/7; object-fit:cover;">
+    <p style="margin-top:14px;">The FCDO's own guidance warns that your travel insurance could be invalidated if you travel against its advice. Many policies won't cover a trip to an area where the FCDO advises against all travel or all but essential travel, so if you decide to go anyway, you could be on your own if you fall ill or have an accident.</p>
+    <p style="margin-top:14px;">On the other side, some policies will pay out if you have to cancel because the advice changes after you booked. Not all do, so check the cancellation section of your policy wording, not just the summary.</p>
+    <p style="margin-top:14px;">Insurers usually expect you to try to get your money back from the airline, hotel or tour operator first. Only your insurer can decide whether to accept a claim.</p>
+    {jake_tip("Buy your travel insurance on the day you book, not the week before you go. Cancellation cover generally only protects you from things that happen after you've bought the policy, so a change in advice in between won't be covered.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>What to do if the advice changes for your holiday</h2>
+    <p style="margin-top:14px;"><b>1. Read the actual advice.</b> Go to the country page on GOV.UK and check whether the warning covers the area you're staying in and any airport you're transiting through. Headlines often make a regional warning sound like a whole country one.</p>
+    <p style="margin-top:14px;"><b>2. Don't cancel straight away.</b> If you cancel before your operator or airline does, you may lose the right to a free cancellation. Wait to hear from them unless you're close to departure.</p>
+    <p style="margin-top:14px;"><b>3. Contact whoever you booked with.</b> For a package, that's the tour operator or your travel agent. Ask what they're offering and get it in writing.</p>
+    <p style="margin-top:14px;"><b>4. Check your insurance.</b> Read the cancellation and FCDO sections of your policy and call your insurer if you're unsure.</p>
+    <p style="margin-top:14px;"><b>5. Keep a record.</b> Save emails, screenshots of the advice with the date and any offers made to you, in case you need to make a claim later.</p>
+    <p style="margin-top:14px;">Whatever happens, make sure your package comes with proper financial protection. Here's <a href="travel-company-goes-bust-atol-abta-protection.html">what ATOL and ABTA protection means</a>.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Quick answers</h2>
+    <div class="jake-card" style="margin-top:18px;">
+      <h3 style="font-size:16px;">Can I get a refund if the Foreign Office advises against travel?</h3>
+      <p>If you booked a package holiday and the FCDO advises against all travel or all but essential travel to your destination, you can usually cancel without a fee and get a full refund within 14 days. Flight only and hotel only bookings aren't covered by the same rules.</p>
+    </div>
+    <div class="jake-card" style="margin-top:14px;">
+      <h3 style="font-size:16px;">Does travelling against FCDO advice invalidate travel insurance?</h3>
+      <p>It can. The FCDO warns that travelling against its advice could invalidate your travel insurance, and many policies exclude areas where it advises against all travel or all but essential travel.</p>
+    </div>
+    <div class="jake-card" style="margin-top:14px;">
+      <h3 style="font-size:16px;">Is a holiday classed as essential travel?</h3>
+      <p>No. When the FCDO advises against all but essential travel, a holiday doesn't count as essential.</p>
+    </div>
+    <div class="jake-card" style="margin-top:14px;">
+      <h3 style="font-size:16px;">Should I cancel as soon as the advice changes?</h3>
+      <p>Usually not. If the advice is lifted before you travel, the holiday goes ahead and cancelling yourself means normal cancellation charges. Contact whoever you booked with and wait to hear what they offer.</p>
+    </div>
+  </div>
+</section>
+
+<section class="theme-dark">
+  <div class="wrap" style="text-align:center;">
+    <h2>Worried about a trip you've booked?</h2>
+    <p class="lead" style="max-width:56ch; margin:16px auto 28px;">If you booked with me, I'll keep an eye on the advice for you and sort out your options if it changes. And if you're booking something new, a package with proper protection is the safest way to do it.</p>
+    <div class="btn-row" style="justify-content:center;">
+      <a class="btn btn-primary" href="book.html">How to Book with Jake</a>
+      <a class="btn btn-secondary" href="travel-tips.html">More travel tips</a>
+    </div>
+  </div>
+</section>
+
+::NEWSLETTER::
+"""
+fcdo_body = fcdo_body.replace("::NEWSLETTER::", newsletter_section())
+
+FCDO_SCHEMA = article_and_faq_schema(
+    "The Foreign Office Has Changed Its Advice for Where You're Going: Can You Get Your Money Back?",
+    "What happens to your holiday when the Foreign Office advises against travel: package holiday refund rights, flight only bookings, travel insurance and what to do next.",
+    "foreign-office-travel-advice-change-refund-insurance.html",
+    "https://images.unsplash.com/photo-1746125047145-d6698eef563a?auto=format&fit=crop&w=800&h=500&q=80",
+    faqs=[
+        ("Can I get a refund if the Foreign Office advises against travel?", "If you booked a package holiday and the FCDO advises against all travel or all but essential travel to your destination, you can usually cancel without a fee and get a full refund within 14 days. Flight only and hotel only bookings aren't covered by the same rules."),
+        ("Does travelling against FCDO advice invalidate travel insurance?", "It can. The FCDO warns that travelling against its advice could invalidate your travel insurance, and many policies exclude areas where it advises against all travel or all but essential travel."),
+        ("Is a holiday classed as essential travel?", "No. When the FCDO advises against all but essential travel, a holiday doesn't count as essential."),
+        ("Should I cancel as soon as the advice changes?", "Usually not. If the advice is lifted before you travel, the holiday goes ahead and cancelling yourself means normal cancellation charges. Contact whoever you booked with and wait to hear what they offer."),
+    ]
+)
+
+with open(os.path.join(SITE, "foreign-office-travel-advice-change-refund-insurance.html"), "w", encoding="utf-8") as f:
+    f.write(page(
+        "Foreign Office Travel Advice Changed? Refunds and Insurance | Travel Agent Jake",
+        "What happens to your holiday when the Foreign Office advises against travel: package holiday refund rights, flight only bookings, travel insurance and what to do next.",
+        "travel-tips.html",
+        fcdo_body,
+        extra_schema=FCDO_SCHEMA,
+        canonical_path="foreign-office-travel-advice-change-refund-insurance.html"
+    ))
+print("foreign-office-travel-advice-change-refund-insurance.html written")
+
 # ---------------- sitemap.xml ----------------
 SITEMAP_PAGES = [
     ("", "1.0"),
@@ -36490,6 +36647,7 @@ SITEMAP_PAGES = [
     ("travelling-abroad-with-medication-rules.html", "0.7"),
     ("family-seating-fees-sit-with-children-on-flights.html", "0.7"),
     ("giving-a-holiday-as-a-gift-name-change-rules.html", "0.7"),
+    ("foreign-office-travel-advice-change-refund-insurance.html", "0.7"),
     ("privacy-policy.html", "0.3"),
     ("booking-conditions.html", "0.3"),
     ("club-voyages-privacy-notice.html", "0.3"),
