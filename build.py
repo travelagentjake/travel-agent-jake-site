@@ -393,6 +393,8 @@ SEO_META = {
 # Destination guides
 "abu-dhabi.html": ("Abu Dhabi holidays: where to stay" + S,
  "Saadiyat, Yas Island or the Corniche? Direct flights, weather by month, the hotels I book, easy add ons with Dubai, the Maldives or Oman, and real costs."),
+"amsterdam.html": ("Amsterdam city break guide: where to stay" + S,
+ "Canal Ring, Jordaan or the Museum Quarter? Flights and the Eurostar, weather by month, the hotels I book, adding Bruges, Brussels or Paris, and real costs."),
 "agadir.html": ("Agadir holidays: where to stay" + S,
  "Agadir holds its sunshine right through winter. Weather by month, where to stay, things to do, trips to Marrakech or the Sahara, and what it costs."),
 "albania.html": ("Albanian Riviera holiday guide" + S,
@@ -2791,6 +2793,12 @@ DESTINATION_POSTS = [
         "title": "Rome",
         "excerpt": "The Colosseum, the Vatican, the Pantheon, the Trevi Fountain and Trastevere: flights from the UK, weather by month, where to stay, the hotels I can price up for you, three ways to add Florence, the Amalfi Coast or Venice and what it costs.",
         "image": "https://images.unsplash.com/photo-1795549067135-1867aa1aa320?auto=format&fit=crop&w=1200&q=80",
+    },    {
+        "slug": "amsterdam.html",
+        "meta": "Netherlands",
+        "title": "Amsterdam",
+        "excerpt": "The canals, the Rijksmuseum, the Van Gogh Museum, the Anne Frank House and the Jordaan: flights and the Eurostar from the UK, weather by month, where to stay, the hotels I can price up for you, three ways to add Bruges, Brussels or Paris and what it costs.",
+        "image": "https://images.unsplash.com/photo-1459679749680-18eb1eb37418?auto=format&fit=crop&w=1200&q=80",
     },
 ]
 
@@ -34191,6 +34199,312 @@ with open(os.path.join(SITE, "rome.html"), "w", encoding="utf-8") as f:
     ))
 print("rome.html written")
 
+amsterdam_guide_body = f"""
+<section class="theme-dark" style="padding-bottom:36px;">
+  <div class="wrap">
+    <div class="eyebrow"><a href="destinations.html" style="color:inherit;">&larr; Destinations</a></div>
+    <h1>AMSTERDAM</h1>
+    <p class="lead" style="margin-top:18px; margin-bottom:0;">Amsterdam is the easiest proper city break there is from the UK. It's barely an hour in the air from London, or around four hours on a direct Eurostar, and once you're there the whole centre is a ring of canals, gabled houses and bridges you can walk or cycle in a morning. Add the Rijksmuseum, the Van Gogh Museum, the Anne Frank House and some of the cosiest bars in Europe and it's no wonder people keep going back. This is how I put an Amsterdam trip together, where to stay, the hotels I can price up for you, three ways to see more of the Low Countries and what it all costs.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>What Jake says about Amsterdam</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1459679749680-18eb1eb37418?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Colourful canal houses reflected in the water of an Amsterdam canal" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p>Amsterdam is the city break I suggest when someone wants maximum reward for minimum travel. You can land mid morning, drop your bags and be sat on a canal boat by lunchtime. It's small enough to feel relaxed, but there's enough in it for a weekend of world class art, a slow wander round the Jordaan and long evenings in brown cafes, the old wood panelled pubs that are as much a part of the city as the canals.</p>
+    <p style="margin-top:14px;">I compare prices across the flights, hotels and transfers I have access to across the suppliers I work with, to find the best fit for your dates and budget, whether that's a quick weekend of museums and canals, a family trip with a pool to come back to, a special occasion in a canal house hotel, or Amsterdam paired with Bruges, Brussels or Paris by train.</p>
+    {jake_tip("Book the Anne Frank House, the Van Gogh Museum and the Rijksmuseum before you fly. All three run on timed tickets, and the Anne Frank House releases its tickets online every Tuesday for the week six weeks ahead, and they go fast. There is no ticket desk on the door.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Trip length &amp; who it suits</h2>
+    <p style="margin-top:14px;">Three nights is the sweet spot for a first visit, enough for the big museums, the Anne Frank House, a canal cruise and an evening or two in the Jordaan without rushing. Two nights works as a long weekend if you pick your museums carefully. Four or five nights lets you slow down, add a day trip to the windmills at Zaanse Schans, Haarlem or, in spring, the tulips at Keukenhof.</p>
+    <p style="margin-top:14px;">It suits couples, friends, art lovers, first time city breakers and families, who usually love the canal boats, the bikes and the NEMO science museum. It's less suited to anyone wanting guaranteed sunshine, as the weather is very similar to home, and big groups looking only for a party weekend will find the city is clamping down on noisy stag and hen behaviour in the centre.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Getting there</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1556806148-ced4ea211222?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Amsterdam Centraal station with a canal boat in front" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p>The flight to Amsterdam Schiphol takes around 1 hour 15 minutes from London. KLM flies from Heathrow and from a long list of UK regional airports, including Manchester, Birmingham, Glasgow, Newcastle and Leeds Bradford, British Airways flies from Heathrow and Gatwick, and easyJet flies from Gatwick, Luton and several other UK airports. With so many regional departures, it's one of the easiest cities to fly to from wherever you live.</p>
+    <p style="margin-top:14px;">Eurostar runs direct trains from London St Pancras to Amsterdam Centraal in around four hours, stopping in Brussels and Rotterdam on the way, which drops you right in the middle of the city with no airport transfer at all. From the north of England, there's also the overnight DFDS ferry from Newcastle to IJmuiden, just outside Amsterdam. From Schiphol, trains run to Amsterdam Centraal every few minutes and take around 15 to 20 minutes, for around &euro;6, about &pound;5.</p>
+    {jake_tip("If you're near London, look at the Eurostar before you book a flight. Door to door, once you add the airport security queues and the transfer at each end, the train is often just as quick, and you can take as much luggage as you can carry.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    {ad_slot()}
+    <h2>Weather by month</h2>
+    <p style="margin-top:14px;">Amsterdam has a mild, maritime climate, very similar to the south east of England. Highs sit around 6&deg;C in winter and climb to the low 20s in July and August, with the odd hotter spell. It can rain in any month, usually in showers rather than all day downpours, and late summer and autumn are the wettest time of year. Spring is the driest season, and April in particular is a lovely time to visit.</p>
+    <div class="weather-table-wrap">
+      <table class="weather-table">
+        <thead>
+          <tr><th>Month</th><th>Average high</th><th>Rainfall</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>January</td><td>6&deg;C</td><td>67mm</td></tr>
+          <tr><td>February</td><td>7&deg;C</td><td>55mm</td></tr>
+          <tr><td>March</td><td>10&deg;C</td><td>52mm</td></tr>
+          <tr><td>April</td><td>14&deg;C</td><td>40mm</td></tr>
+          <tr><td>May</td><td>18&deg;C</td><td>54mm</td></tr>
+          <tr><td>June</td><td>20&deg;C</td><td>67mm</td></tr>
+          <tr><td>July</td><td>23&deg;C</td><td>79mm</td></tr>
+          <tr><td>August</td><td>22&deg;C</td><td>97mm</td></tr>
+          <tr><td>September</td><td>19&deg;C</td><td>84mm</td></tr>
+          <tr><td>October</td><td>15&deg;C</td><td>86mm</td></tr>
+          <tr><td>November</td><td>10&deg;C</td><td>85mm</td></tr>
+          <tr><td>December</td><td>7&deg;C</td><td>82mm</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">Approximate 1991 to 2020 averages for the Amsterdam Schiphol weather station, rounded. The city centre can feel a little warmer, and rainfall varies a lot from year to year.</p>
+    {jake_tip("Pack a light waterproof whatever the month. Showers blow in off the North Sea quickly and usually pass just as fast, so it's rarely worth cancelling plans, just duck into a brown cafe for half an hour and carry on.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Best time to visit</h2>
+    <p style="margin-top:14px;">For most people, April, May and September are the best months. April and early May bring the tulip season and King's Day on 27 April, when the whole city turns orange for a giant street party, though hotel prices jump that week. June to August has the longest days and the canals at their liveliest, with the biggest crowds and highest prices. October and November are quieter and better value, and December is lovely, with the Amsterdam Light Festival lighting up the canals from late November to mid January. January to March is the cheapest time to go, and the museums are just as good in the rain.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Where to stay</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1558082552-e8e71b4a215e?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="A raised view over the rooftops of the Amsterdam canal district in low sun" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p>The <strong>Canal Ring</strong>, the horseshoe of the Herengracht, Keizersgracht, Prinsengracht and Singel, is the classic base and the best for a first visit, as you can walk to almost everything. The <strong>Jordaan</strong>, just west of it, is the prettiest neighbourhood, full of little shops, cafes and brown bars. The <strong>Museum Quarter</strong> is smart and leafy, right by the Rijksmuseum, the Van Gogh Museum and Vondelpark. <strong>De Pijp</strong>, south of the centre, is the foodie area around the Albert Cuyp Market. The <strong>Eastern Docklands</strong> on the IJ waterfront are newer and calmer, with bigger rooms and modern hotels a short tram ride from Centraal.</p>
+    <p style="margin-top:14px;">Six real, bookable picks across the city.</p>
+    <div class="grid-2-eq equal-cards" style="margin-top:22px;">
+      <div class="jake-card">
+        <div class="accom-category">Best for luxury, Herengracht</div>
+        <img src="https://images.unsplash.com/photo-1512470876302-972faa2aa9a4?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="An Amsterdam canal lined with historic buildings at dusk" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">Waldorf Astoria Amsterdam</h3>
+        <p>Six 17th and 18th century canal palaces joined together on the Herengracht, the grandest of Amsterdam's canals, with a private garden at the back. There's a Guerlain spa with an indoor pool, and Spectrum, the hotel's fine dining restaurant, holds Michelin stars. Many rooms look straight out over the canal. My pick for a luxury city break. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best for canal house character, Prinsengracht</div>
+        <img src="https://images.unsplash.com/photo-1635354819465-84c2307f2110?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="The Westerkerk tower rising above the Prinsengracht canal in Amsterdam" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">Pulitzer Amsterdam</h3>
+        <p>A five star hotel made up of 25 restored 17th and 18th century canal houses, stretching from the Prinsengracht through to the Keizersgracht, with a maze of corridors and a lovely inner courtyard garden. Some rooms look over the canal and others over the garden. The Anne Frank House, the Westerkerk and the Jordaan are all a few minutes' walk away. My pick for a birthday, anniversary or proposal. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best for art lovers, Museum Quarter</div>
+        <img src="https://images.unsplash.com/photo-1589869571832-6db8facdad09?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="The glass wing of the Van Gogh Museum in Amsterdam at sunset" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">Conservatorium Hotel</h3>
+        <p>A five star hotel in a striking former music conservatory on Van Baerlestraat, right across the road from the Van Gogh Museum and the Stedelijk, with the Rijksmuseum a short stroll away. The Akasha spa has an 18 metre indoor lap pool, a sauna and a hammam, and the glass roofed lobby brasserie is a lovely spot for lunch. Vondelpark is around the corner for a morning run. My pick for a stylish, museum focused stay. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best for a family run hotel, Singel</div>
+        <img src="https://images.unsplash.com/photo-1534351590666-13e3e96b5017?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Boats moored along a tree lined canal with historic buildings in Amsterdam" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">Hotel Esther&eacute;a</h3>
+        <p>A four star hotel on the Singel, spread across a row of 17th century canal houses and run by the same family since the 1940s. The interiors are all chandeliers, velvet and wood panelling, and Dam Square, the Nine Streets shopping area and the Jordaan are all within a few minutes' walk. My pick for a central, characterful base that feels personal rather than corporate. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best for families and a pool, Java Island</div>
+        <img src="https://images.unsplash.com/photo-1564152387618-011e12e5035d?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="The Eye Film Museum and A'DAM Lookout tower on the IJ waterfront in Amsterdam" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">Hotel Jakarta Amsterdam</h3>
+        <p>A modern, eco minded hotel at the tip of Java Island in the Eastern Docklands, with around 200 rooms, most with a balcony over the IJ or the city. It's built around a subtropical indoor garden and has an indoor pool under a glass roof, which is a lifesaver with children on a rainy afternoon. Centraal is a short tram ride away. My pick for families, or anyone who'd rather have a bit more space. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best for foodies, De Pijp</div>
+        <img src="https://images.unsplash.com/photo-1584003564911-a7a321c84e1c?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Bicycles parked on a bridge over a canal in Amsterdam" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">Sir Albert Hotel</h3>
+        <p>A design hotel of around 90 rooms in a 19th century former diamond factory in De Pijp, with the huge windows the diamond polishers needed still flooding the rooms with light. The Albert Cuyp Market and De Pijp's restaurants and bars are on the doorstep, and the Rijksmuseum is a short walk away. My pick for couples who want to eat and drink well. I can price this one up for you.</p>
+      </div>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">Facilities and room details as published at the time of writing. Amsterdam charges a tourist tax on hotel stays, worked out as a percentage of the room price: 12.5% in 2026, rising to 16% from January 2027, paid on top of the room rate. Facilities can change or close for refurbishment, and I always check current pricing, any extra charges and availability before booking.</p>
+  </div>
+</section>
+
+{SUPPLIER_SECTION}
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Getting around</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1658077907668-9fe9a19050bb?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="A tram coming along the Overtoom between brick houses in Amsterdam" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p>Central Amsterdam is compact and best seen on foot, and you can walk from Centraal to the Rijksmuseum in around half an hour. Trams, run by GVB, cover the whole city along with buses, the metro and the free ferries across the IJ behind Centraal. In 2026 a GVB 1 hour ticket costs &euro;3.40 and a 24 hour ticket &euro;10, with passes of up to a week, and you can simply tap in and out with a contactless bank card or phone. Fares usually go up a little every January. Hiring a bike is the local way to get around, but the bike lanes are fast and busy, so only do it if you're a confident cyclist.</p>
+    {jake_tip("Watch out for the bike lanes, they're usually red tarmac, and cyclists won't slow down for you. Always look both ways before stepping off the pavement, and never stand in a bike lane to take a photo. It's the number one way visitors get a fright in Amsterdam.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Multi centre: three ways to put Amsterdam together</h2>
+    <p style="margin-top:14px;">Amsterdam sits on the high speed rail line to Brussels and Paris, so it's easy to turn a city break into a bigger trip by train. Here are three ways I'd put it together.</p>
+    <div class="grid-2-eq equal-cards" style="margin-top:22px;">
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1730138696438-f7539aa108b4?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="A canal lined with historic buildings in Bruges, Belgium" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">Two canal cities: Amsterdam &amp; Bruges</h3>
+        <p>Around 5 to 6 nights: 3 nights in Amsterdam, then a train of around three hours, changing in Brussels or Antwerp, to Bruges for 2 or 3 nights of medieval squares, chocolate shops and quiet canals. Head home on the Eurostar from Brussels, around an hour from Bruges.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1431274172761-fca41d930114?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="The Eiffel Tower rising above a park in Paris" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">Two capitals: Amsterdam &amp; Paris</h3>
+        <p>Around 6 to 7 nights: 3 nights in Amsterdam, then a direct Eurostar of around 3 hours 20 minutes to Paris for 3 or 4 nights of the Eiffel Tower, the Louvre and long lunches. Take the Eurostar out to Amsterdam and home from Paris, or fly one way and train the other.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1548092304-e0205cb0031b?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Ornate guildhall facades on the Grand Place in Brussels" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">The rail loop: Amsterdam, Bruges &amp; Brussels</h3>
+        <p>Around 7 to 8 nights: Eurostar to Amsterdam for 3 nights, the train down to Bruges for 2 nights, then on to Brussels for 2 nights of the Grand Place, Belgian beer and waffles, and the Eurostar home from Brussels in around two hours. No flights at all, and no doubling back.</p>
+      </div>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">These are built as separate flights, trains, hotel bookings and transfers combined into one trip, not a single packaged product. Message Jake and he'll put the whole itinerary together for you. Journey times depend on the schedules for your dates.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Things to do</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1529943247435-a5974e63d6e4?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Tour boats on an Amsterdam canal beside historic buildings" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p>A few of the bookable tours worth having on your radar, from a canal cruise with drinks and a day trip to the windmills at Zaanse Schans, Volendam and Marken to a food tasting tour of the Jordaan and a guided bike tour of the city's hidden corners.</p>
+    <div style="margin-top:22px;">
+      <div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-GB" data-gyg-widget="activities" data-gyg-number-of-items="4" data-gyg-partner-id="EFDILG1" data-gyg-tour-ids="396132,609,54187,46799"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/amsterdam-l36/">GetYourGuide</a></span></div>
+      <div class="btn-row" style="margin-top:18px;">
+        <a class="btn btn-secondary" href="https://www.getyourguide.com/amsterdam-l36/?partner_id=EFDILG1&amp;utm_medium=online_publisher" target="_blank" rel="sponsored noopener">See more things to do in Amsterdam &rarr;</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Places to visit</h2>
+    <div class="grid-2-eq equal-cards" style="margin-top:22px;">
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1615829358109-8187aa2a0856?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="The Rijksmuseum building in Amsterdam beside the water on a sunny day" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">The Rijksmuseum &amp; Van Gogh Museum</h3>
+        <p>The Rijksmuseum is the Netherlands' national museum, home to Rembrandt's Night Watch and Vermeer's Milkmaid. Next door on Museumplein, the Van Gogh Museum holds the world's biggest collection of his work. From January 2027 adult tickets cost &euro;26.50, about &pound;23, for the Rijksmuseum and &euro;26, about &pound;23, for the Van Gogh Museum, both with a timed start, and under 18s go free to both.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1656147198374-b8a9dae4cfc6?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="A narrow street of traditional houses in the Jordaan, Amsterdam" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">The Anne Frank House &amp; the Jordaan</h3>
+        <p>The canal house on the Prinsengracht where Anne Frank and her family hid during the Second World War is one of the most moving places you'll ever visit. Tickets are online only, around &euro;17, about &pound;15, for adults from 2027, released every Tuesday for six weeks ahead. Afterwards, wander into the Jordaan next door for its little lanes, hidden courtyards and cosy cafes.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1509376321706-625cc20b97a1?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="An Amsterdam canal bridge at night with lights and light trails" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">The Canal Ring</h3>
+        <p>The 17th century ring of canals is a UNESCO World Heritage Site and the reason Amsterdam looks the way it does. A canal cruise is the best introduction, and an evening cruise when the bridges are lit up is especially lovely. Then just walk, the stretch of the Prinsengracht and Keizersgracht around the Nine Streets is the prettiest of all.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1501591277443-e1656641d551?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Cyclists and walkers on a tree lined path in Vondelpark, Amsterdam" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">Vondelpark</h3>
+        <p>Amsterdam's best loved park, a long green stretch of lawns, ponds and cafes right next to the Museum Quarter. It's free, it's where locals go to cycle, picnic and people watch, and it's the perfect place to sit down after a morning in the museums. On a sunny day, grab a drink at one of the park's terraces and watch the city go by.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1558000143-a78f8299c40b?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Three historic windmills by the water at Zaanse Schans under a cloudy sky" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">Zaanse Schans, Volendam &amp; Marken</h3>
+        <p>The classic half day trip north of the city. Zaanse Schans is a row of working windmills and green wooden houses by the river, with cheese and clog making demonstrations, while Volendam and Marken are old fishing villages on the water. It's easiest on an organised tour, or take the train to Zaandam for Zaanse Schans on your own.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1619787110676-c0181304528d?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Rows of purple tulips in a Dutch bulb field under a blue sky" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">Keukenhof &amp; the tulip fields</h3>
+        <p>For around eight weeks each spring, Keukenhof, around 40 minutes from Amsterdam, opens its gardens of millions of tulips, daffodils and hyacinths. In 2027 it's due to open from 18 March to early May, and the bulb fields around it are usually at their most colourful from mid April. Tickets are timed and sell out on busy weekends, so book ahead.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Cost of living: what things cost</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1752401984776-edc407a13e1e?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Wheels of Dutch cheese on a market stall" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p>Amsterdam isn't a cheap city. Hotels are the biggest cost, especially at weekends and in spring and summer, and the tourist tax plus VAT adds a noticeable chunk on top of the room rate. Eating and drinking is similar to London prices, and good value if you head to De Pijp, the Jordaan or the food halls rather than the restaurants around Dam Square. Prices below are shown in pounds, converted at a rate of around &euro;1.15 to the pound, correct at the time of writing.</p>
+    <div class="weather-table-wrap">
+      <table class="weather-table">
+        <thead>
+          <tr><th>Item</th><th>Typical price</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>GVB 1 hour ticket (2026)</td><td>about &pound;3 (&euro;3.40)</td></tr>
+          <tr><td>GVB 24 hour ticket (2026)</td><td>about &pound;8.70 (&euro;10)</td></tr>
+          <tr><td>Train from Schiphol to Centraal, one way</td><td>about &pound;5 (around &euro;6)</td></tr>
+          <tr><td>Rijksmuseum, adult, from 2027</td><td>about &pound;23 (&euro;26.50)</td></tr>
+          <tr><td>Van Gogh Museum, adult, from 2027</td><td>about &pound;23 (&euro;26)</td></tr>
+          <tr><td>Anne Frank House, adult, from 2027</td><td>about &pound;15 (&euro;17)</td></tr>
+          <tr><td>Tourist tax on hotel stays</td><td>12.5% of the room price in 2026, 16% from 2027</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">Source: published transport fares and official attraction prices, checked at time of writing. Attraction prices vary by date and ticket type, and public transport fares usually rise each January. Pound conversion is approximate and will move around.</p>
+    {jake_tip("Plenty of cafes, shops and even some museums in Amsterdam are card only, so you'll barely need cash. Tipping isn't expected in the same way as at home, so rounding up or leaving 5 to 10% for good service in a restaurant is plenty.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Quick practical info</h2>
+    <p style="margin-top:14px;">The essentials, at a glance.</p>
+    <div class="weather-table-wrap" style="margin-top:22px;">
+      <table class="weather-table">
+        <tbody>
+          <tr><td>Currency</td><td>Euro (EUR). Cards and phone payments are accepted almost everywhere, and some places don't take cash at all. Always choose to pay in euros when a card machine asks</td></tr>
+          <tr><td>Plug type</td><td>Type C and Type F, at 230V. You will need a travel adapter, as UK plugs do not fit</td></tr>
+          <tr><td>Language</td><td>Dutch. English is spoken almost universally and very well, so you will have no trouble at all, though a cheery dank je wel, thank you, always goes down well</td></tr>
+          <tr><td>Travel time from the UK</td><td>Around 1 hour 15 minutes by air from London, a little longer from the north of England and Scotland, or around 4 hours on the direct Eurostar from London St Pancras</td></tr>
+          <tr><td>Time difference</td><td>Amsterdam is 1 hour ahead of the UK all year, and the clocks change on the same dates</td></tr>
+          <tr><td>Entry requirements</td><td>The Netherlands is in the EU and the Schengen area, so UK passport holders can stay up to 90 days in any 180 day period without a visa, and the EU's Entry/Exit System applies at the border, including at St Pancras for the Eurostar. Your passport should be less than 10 years old and valid for at least 3 months after you leave. Check the current rules on GOV.UK before you travel</td></tr>
+          <tr><td>Tourist tax</td><td>Charged as a percentage of the room price: 12.5% in 2026, rising to 16% from January 2027, usually added to your bill at the hotel</td></tr>
+          <tr><td>Health</td><td>Your UK GHIC is valid in the Netherlands for state healthcare, but it is not a replacement for proper travel insurance with medical cover, which is essential. Tap water is safe to drink. Check TravelHealthPro before you go</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">Requirements and travel advice change from time to time, I always check the current rules and the latest Foreign Office advice with clients before they travel.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <p style="font-size:12px; opacity:0.6;">Photos: Javier M., Joan Oger, Casper Aprikatis, Azhar J, Marcel Witte, Frans Ruiter, Adrien Olichon, Moritz Kindler, Gaurav Jain, Fons Heijnsbroek, Torben Gettermann, Anthony Delanoix, Stephanie LeBlanc, Ethan Hu, Sten Rademaker, Tom Podmore, Raphael Nogueira, Hung Tran, Michal Soukup, Stephan van de Schootbrugge and Luba Glazunova via Unsplash.</p>
+  </div>
+</section>
+
+<section class="theme-dark">
+  <div class="wrap" style="text-align:center;">
+    {ad_slot()}
+    <h2>Fancy Amsterdam for yourself?</h2>
+    <p class="lead" style="max-width:56ch; margin:16px auto 28px;">I can build a trip around a long weekend of canals and museums, a family stay with a pool to come back to, a special occasion in a canal house hotel, or Amsterdam paired with Bruges, Brussels or Paris by train, with the flights or Eurostar, hotels and transfers all linked up around what you're after.</p>
+    <div class="btn-row" style="justify-content:center;">
+      <a class="btn btn-primary" href="book.html">How to Book with Jake</a>
+      <a class="btn btn-secondary" href="destinations.html">More destination guides</a>
+    </div>
+  </div>
+</section>
+
+::NEWSLETTER::
+"""
+amsterdam_guide_body = amsterdam_guide_body.replace("::NEWSLETTER::", newsletter_section())
+
+AMSTERDAM_GUIDE_SCHEMA = article_and_faq_schema(
+    "Amsterdam",
+    "My guide to Amsterdam: flights and the Eurostar from the UK, weather by month, which area to stay in, the hotels I can price up for you on the canals, in the Museum Quarter, De Pijp and the Eastern Docklands, the Rijksmuseum, the Anne Frank House, three ways to add Bruges, Brussels or Paris, real tours and what it costs.",
+    "amsterdam.html",
+    "https://images.unsplash.com/photo-1459679749680-18eb1eb37418?auto=format&fit=crop&w=1200&q=80",
+    faqs=[
+        ("Can you book a holiday to Amsterdam for me?", "Yes. I compare prices across the flights, hotels and transfers I have access to across the suppliers I work with, to find the best fit for your dates and budget, whether that is a city break, a family trip, a special occasion, or Amsterdam paired with Bruges, Brussels or Paris by train."),
+        ("How long is the flight to Amsterdam from the UK?", "Around 1 hour 15 minutes from London. KLM flies from Heathrow and many UK regional airports, British Airways flies from Heathrow and Gatwick, and easyJet flies from Gatwick, Luton and several other UK airports. The direct Eurostar from London St Pancras takes around four hours."),
+        ("How many nights do you need in Amsterdam?", "Three nights is ideal for a first visit, enough for the Rijksmuseum, the Van Gogh Museum, the Anne Frank House, a canal cruise and the Jordaan. Two nights works as a long weekend, and four or five lets you add Zaanse Schans, Haarlem or Keukenhof in spring."),
+        ("When is the best time to visit Amsterdam?", "April, May and September are the best months for most people, with mild weather and, in spring, the tulip season. June to August is the busiest and most expensive, while October to March is quieter and better value, with the Amsterdam Light Festival running over the winter."),
+        ("Do I need to book the Anne Frank House in advance?", "Yes. Tickets are only sold online for a timed slot, and they are released every Tuesday for the week six weeks ahead. Popular times go quickly, so book as soon as your dates are released. The Rijksmuseum and Van Gogh Museum also use timed tickets."),
+        ("Is there a tourist tax in Amsterdam?", "Yes. Amsterdam charges a tourist tax as a percentage of the hotel room price. It is 12.5% in 2026 and rises to 16% from January 2027, usually added to the bill at the hotel."),
+    ]
+)
+with open(os.path.join(SITE, "amsterdam.html"), "w", encoding="utf-8") as f:
+    f.write(page(
+        "Amsterdam | Travel Agent Jake",
+        "My guide to Amsterdam: flights and the Eurostar from the UK, weather by month, which area to stay in, the hotels I can price up for you on the canals, in the Museum Quarter, De Pijp and the Eastern Docklands, the Rijksmuseum, the Anne Frank House, three ways to add Bruges, Brussels or Paris, real tours and what it costs.",
+        "destinations.html",
+        amsterdam_guide_body,
+        extra_schema=AMSTERDAM_GUIDE_SCHEMA,
+        canonical_path="amsterdam.html"
+    ))
+print("amsterdam.html written")
+
 
 
 
@@ -36125,6 +36439,7 @@ SITEMAP_PAGES = [
     ("lisbon.html", "0.6"),
     ("barcelona.html", "0.6"),
     ("rome.html", "0.6"),
+    ("amsterdam.html", "0.6"),
     ("travel-tips.html", "0.7"),
     ("breeze-vs-airalo-esim.html", "0.6"),
     ("christmas-markets-budapest-vienna-prague.html", "0.6"),
