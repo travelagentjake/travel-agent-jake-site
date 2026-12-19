@@ -789,17 +789,23 @@
     var carrier = legs[0] && legs[0].carrier ? legs[0].carrier : '';
     var tshort = (p.transfer || '').split(',')[0];
     return '<div class="pkg"><div class="pkgsum"><div class="pkgsl"><b>' + esc(p.short || p.dates || '') + '</b><span>' + esc([((p.dates || '').match(/\d+ nights?/) || [''])[0], tshort].filter(Boolean).join(' \u00b7 ')) + '</span></div>'
-      + '<button class="mbtn pb" type="button" data-tog="pkg" aria-expanded="false"><span class="m1">' + (legs.length ? 'View flights' : 'View details') + '</span><span class="m2">' + (legs.length ? 'Hide flights' : 'Hide details') + '</span></button></div>'
-      + '<div class="pkgdet"><div class="pkgfl">' + legs.map(function (l) {
-        return '<div class="pkgf"><div class="pkgtop"><span class="tg">' + esc(l.tag) + '</span><b>' + esc(l.date) + '</b></div><div class="pkgt">' + esc(l.fromCode) + ' ' + esc(l.dep) + ' &#8594; ' + esc(l.toCode) + ' ' + esc(l.arr) + '</div>'
-          + '<small>' + esc(l.from) + ' to ' + esc(l.to) + (l.dur ? ' &#183; ' + esc(l.dur) : '') + (l.carrier ? ' &#183; ' + esc(l.carrier) : '') + '</small>'
-          + (l.segments && l.segments.length ? '<ol class="pkgs">' + l.segments.map(function (g) { return g.wait ? '<li class="wait">' + esc(g.wait) + ' wait in ' + esc(g.at) + '</li>' : '<li>' + esc(g.flight || '') + ' ' + esc(g.dep) + ' ' + esc(g.from) + ' &#8594; ' + esc(g.arr) + ' ' + esc(g.to) + '</li>'; }).join('') + '</ol>' : '')
-          + '</div>';
-      }).join('') + '</div>'
+      + '<button class="mbtn pb" type="button" data-tog="pkg" aria-expanded="false"><span class="m1">' + (p.timeline && p.timeline.length ? 'View your trip' : legs.length ? 'View flights' : 'View details') + '</span><span class="m2">' + (p.timeline && p.timeline.length ? 'Hide your trip' : legs.length ? 'Hide flights' : 'Hide details') + '</span></button></div>'
+      + '<div class="pkgdet"><div class="pkgfl">' + (p.timeline && p.timeline.length ? p.timeline.map(function (s) {
+        /* package.timeline (optional): the trip in order, mixing flights and stays, e.g. [{leg:0},{stay:{tag,date,name,text}},{stay:...},{leg:1}] */
+        if (s.stay) return '<div class="pkgf"><div class="pkgtop"><span class="tg">' + esc(s.stay.tag || 'STAY') + '</span><b>' + esc(s.stay.date || '') + '</b></div><div class="pkgt">' + esc(s.stay.name || '') + '</div>' + (s.stay.text ? '<small>' + esc(s.stay.text) + '</small>' : '') + '</div>';
+        return legHtml(legs[s.leg]);
+      }).join('') : legs.map(legHtml).join('')) + '</div>'
       + (p.transfer ? '<div class="pkgr"><b>' + (p.hotelOnly ? 'Getting there' : 'Transfers') + '</b><span>' + esc(p.transfer) + '</span></div>' : '')
       + (p.note ? '<div class="pkgr"><b>Good to know</b><span>' + esc(p.note) + '</span></div>' : '')
       + (p.included && p.included.length ? '<div class="pkgr"><b>Included</b><span>' + p.included.map(esc).join(' &#183; ') + '</span></div>' : '')
       + '</div></div>';
+    function legHtml(l) {
+        if (!l) return '';
+        return '<div class="pkgf"><div class="pkgtop"><span class="tg">' + esc(l.tag) + '</span><b>' + esc(l.date) + '</b></div><div class="pkgt">' + esc(l.fromCode) + ' ' + esc(l.dep) + ' &#8594; ' + esc(l.toCode) + ' ' + esc(l.arr) + '</div>'
+          + '<small>' + esc(l.from) + ' to ' + esc(l.to) + (l.dur ? ' &#183; ' + esc(l.dur) : '') + (l.carrier ? ' &#183; ' + esc(l.carrier) : '') + '</small>'
+          + (l.segments && l.segments.length ? '<ol class="pkgs">' + l.segments.map(function (g) { return g.wait ? '<li class="wait">' + esc(g.wait) + ' wait in ' + esc(g.at) + '</li>' : '<li>' + esc(g.flight || '') + ' ' + esc(g.dep) + ' ' + esc(g.from) + ' &#8594; ' + esc(g.arr) + ' ' + esc(g.to) + '</li>'; }).join('') + '</ol>' : '')
+          + '</div>';
+    }
   }
   function renderHotels() {
     var el = document.getElementById('hotelList'); if (!el) return;
