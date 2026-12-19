@@ -29,7 +29,7 @@
      priceIntro, steps: [[title, text]], smallprint, prepared,
      moreTab (optional short label for the More tab, e.g. 'Trips', when the custom sections are excursions; keep it short so the tab row fits one line on a phone), moreTabTitle (its longer screen reader label),
      flightsOnly (true for a flight only quote: no photos, no About tab, flights shown open on each option card), colName/colArea (glance table headings), hotels[].roomIcon (emoji in place of the bed),
-     hideCols (optional, ['transfer'] leaves the Transfer column off the comparison table), weatherIntro (optional), noWeather (true to leave the weather section off), fullPayment (true when the holiday is paid in full at booking)
+     hideCols (optional, ['transfer'] leaves the Transfer column off the comparison table), weatherIntro (optional), noWeather (true to leave the weather section off), balanceWeeks (optional exception, weeks before travel the balance is due, default 14), fullPayment (true when the holiday is paid in full at booking)
    }
 */
 (function () {
@@ -121,10 +121,12 @@
     var each = Math.floor(balance / rows.length * 100) / 100;
     return { ok: true, n: rows.length, each: each, last: Math.round((balance - each * (rows.length - 1)) * 100) / 100, first: rows[0], end: rows[rows.length - 1], rows: rows, due: due };
   }
+  /* balanceWeeks: optional per quote exception, weeks before travel the balance is due (default 14) */
+  var BALW = Number(Q.balanceWeeks) > 0 ? Number(Q.balanceWeeks) : 14;
   /* step text tokens: {balanceDue} = about 14 weeks before travel, {monthlyPlan} = live summary from the calculator */
   function stepText(t) {
     var out = esc(t);
-    if (Q.departDate) { var bd = new Date(Q.departDate + 'T00:00:00'); bd.setDate(bd.getDate() - 98); out = out.replace('{balanceDue}', '<b>' + dmy(bd) + '</b>'); }
+    if (Q.departDate) { var bd = new Date(Q.departDate + 'T00:00:00'); bd.setDate(bd.getDate() - BALW * 7); out = out.replace('{balanceDue}', '<b>' + dmy(bd) + '</b>'); }
     return out.replace('{monthlyPlan}', '<b id="planLine">monthly payments</b>');
   }
   function dmy(d) { return d.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' }); }
@@ -213,7 +215,7 @@
   var hideTransfer = (Q.hideCols || []).indexOf('transfer') >= 0;
   /* hideCols: ['rating'] leaves the Tripadvisor column and the Top rated sort off, e.g. for cruise packages */
   var hideRating = (Q.hideCols || []).indexOf('rating') >= 0;
-  var fullOnly = Q.fullPayment === true || !!(Q.departDate && (Date.parse(Q.departDate) - Date.now()) < 98 * 86400000);
+  var fullOnly = Q.fullPayment === true || !!(Q.departDate && (Date.parse(Q.departDate) - Date.now()) < BALW * 7 * 86400000);
   /* monthly direct debit only offered when travel is at least 22 weeks away (grace time for customers to decide) */
   var ddOK = !fullOnly && Q.noDirectDebit !== true && !!(Q.departDate && (Date.parse(Q.departDate + 'T00:00:00') - Date.now()) >= 22 * 7 * 86400000);
   /* zeroDeposit: { until: 'YYYY-MM-DD' } offers the whole group a choice of no deposit with a monthly direct debit, or paying the deposit. Switches itself off after the until date. */
@@ -534,7 +536,7 @@
       + '<label>Mobile number<input type="tel" name="mobile" autocomplete="tel" required></label>'
       + '<label class="wide">Email address<input type="email" name="email" autocomplete="email" required></label></div>'
       + zdBox('b') + '<div id="bkPayNowWrap"><h4>How much would you like to pay today?</h4>' + (fullOnly
-        ? '<p class="bkfull" id="bkFullNote">' + (Q.fullPayment === true ? 'This holiday is paid in full at the time of booking.' : 'As you travel within 14 weeks, this holiday is paid in full at the time of booking.') + '</p><input type="hidden" name="payNow" value="full" checked>'
+        ? '<p class="bkfull" id="bkFullNote">' + (Q.fullPayment === true ? 'This holiday is paid in full at the time of booking.' : 'As you travel within ' + BALW + ' weeks, this holiday is paid in full at the time of booking.') + '</p><input type="hidden" name="payNow" value="full" checked>'
         : '<div class="bkopts" id="bkPayNow"><label class="fbopt"><input type="radio" name="payNow" value="deposit" checked><span>Just the deposit</span></label>'
         + '<label class="fbopt"><input type="radio" name="payNow" value="full"><span>The full amount</span></label>'
         + '<label class="fbopt"><input type="radio" name="payNow" value="other"><span>Another amount</span></label></div>'
@@ -550,7 +552,7 @@
       + '<label>Name of the account holder<input type="text" name="ddName" autocomplete="off"></label>'
       + '<label>Sort code<input type="text" name="ddSort" inputmode="numeric" placeholder="00-00-00" autocomplete="off"></label>'
       + '<label>Account number<input type="text" name="ddAcc" inputmode="numeric" placeholder="8 digits" autocomplete="off"></label></div>'
-      + '<p class="small" id="bkDDPlan" style="margin:6px 0 0"></p><p class="small" id="bkDDNote" hidden>The balance will be due by approximately 14 weeks before you travel.</p></div>')
+      + '<p class="small" id="bkDDPlan" style="margin:6px 0 0"></p><p class="small" id="bkDDNote" hidden>The balance will be due by approximately ' + BALW + ' weeks before you travel.</p></div>')
       + '<label class="bkagree"><input type="checkbox" id="bkAgree" required><span>I have read and agree to the <a href="https://travelagentjake.co.uk/booking-conditions.html" target="_blank" rel="noopener">booking conditions</a> on travelagentjake.co.uk, and I confirm the details above are correct.</span></label>'
       + '<input type="text" name="website" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">'
       + '<p id="bkErr" class="bkerr" hidden></p>'
@@ -897,6 +899,10 @@
       eat: ['Harbourside restaurants in Porto Petro', 'Cafes, restaurants and ice cream around Cala d\'Or marina', 'A drink at the little beach bar in Cala Mondrago'],
       feel: ['Peaceful and natural, with no big nightlife strip', 'Lovely sheltered coves with calm, clear water', 'Taxis and a local road train link Porto Petro and Cala d\'Or'],
       near: [['about 10 mins', 'Mondrago Natural Park', 'Easy walking paths through the pines to two picture perfect coves'], ['about 10 mins', 'Cala d\'Or', 'A marina town with shops, cafes and pretty little beaches'], ['about 20 mins', 'Santanyi', 'A golden stone town with a lovely Wednesday and Saturday market'], ['about 35 mins', 'Caves of Drach', 'Huge caves with an underground lake, a short concert and a boat ride']] },
+    { k: 'hurghada', m: /hurghada|aldau|al dau|aqua magic|village road|mamsha/, t: 'Hurghada, Egypt', i: 'Hurghada stretches for miles along Egypt\'s Red Sea coast, with desert mountains behind it and some of the clearest water you will find anywhere. The south end, around Village Road and the Mamsha promenade, is where the big beach hotels sit, about 10 to 20 minutes from the airport. The reefs just offshore are the big draw, and boat trips to the Giftun Islands leave every morning.',
+      eat: ['Cafes, shisha bars and restaurants along the Mamsha promenade and Village Road', 'Fresh fish and seafood at Hurghada Marina, about 15 minutes away by taxi', 'Egyptian grills, koshari and mint tea in El Dahar, the old part of town'],
+      feel: ['Warm and sunny right through the winter months', 'Most people stay in their hotel and head out for a trip or two', 'Use the hotel taxis or a tour desk for days out, and agree a taxi fare before you set off'],
+      near: [['about 15 mins', 'Hurghada Marina', 'Restaurants, cafes and boats along the waterfront, lovely in the evening'], ['about 25 mins', 'El Dahar and the old souk', 'The old town with its spice stalls, mosques and everyday Egyptian life'], ['about 45 mins by boat', 'Giftun Islands', 'White sand and coral reefs, the best snorkelling near Hurghada'], ['about 4 hours', 'Luxor', 'Karnak Temple and the Valley of the Kings, a long day out but well worth it']] },
     { k: 'montegobay', m: /montego bay|caribbean cay|royal caribbean|rose hall/, t: 'Montego Bay, Jamaica', i: 'Jamaica\'s main resort area on the north west coast, and only minutes from Sangster International Airport, so you are on the beach soon after you land. Montego Bay mixes white sand beaches and calm turquoise water with real Jamaican life, from the jerk stalls and rum bars to the famous Hip Strip, with lush green hills rising behind the coast.',
       eat: ['Jerk chicken and pork straight off the grill at the roadside jerk centres', 'Gloucester Avenue, the Hip Strip, for bars, restaurants and souvenir shops', 'Rum punch and a Red Stripe at a beach bar, with reggae playing'],
       feel: ['Warm, friendly and full of rhythm, with plenty to do on your doorstep', 'Most guests stay in their resort and take a trip or two out', 'Use licensed taxis or your resort\'s tour desk for days out'],
