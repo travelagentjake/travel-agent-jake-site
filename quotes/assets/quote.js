@@ -231,13 +231,16 @@
   function wxList() {
     if (!Q.departDate || Q.noWeather) return [];
     var seen = {}, out = [];
+    var multiMonth = hotels.some(function (y) { return y.departDate && y.departDate.slice(0, 7) !== String(Q.departDate).slice(0, 7); });
     hotels.forEach(function (x) {
       /* optional hotels[].wxPlace / wxCountry: what the weather lookup searches for, when the area name finds the wrong place */
       var wp = function (y) { return ((y.wxPlace || y.area || '') + '|' + (y.wxCountry || y.country || '')).toLowerCase(); };
       var area = (x.area || '').trim(), place = (x.wxPlace || area).trim(), country = (x.wxCountry || x.country || '').trim(); if (!place && !country) return;
-      var key = (place + '|' + country).toLowerCase(); if (seen[key]) return; seen[key] = 1;
+      /* options travelling in different months (hotels[].departDate) get a weather card per month */
+      var mo = function (y) { return Number(((y.departDate || Q.departDate) + '').slice(5, 7)); };
+      var key = (place + '|' + country).toLowerCase() + (multiMonth ? '|' + mo(x) : ''); if (seen[key]) return; seen[key] = 1;
       var lc = (x.country || country).trim();
-      out.push({ key: key, place: place, country: country, label: area ? area.replace(/^nr\s+/i, '') + (lc ? ', ' + lc : '') : (lc || place), hotels: hotels.filter(function (y) { return wp(y) === key; }).map(function (y) { return y.name; }) });
+      out.push({ key: key, place: place, country: country, month: mo(x), label: area ? area.replace(/^nr\s+/i, '') + (lc ? ', ' + lc : '') : (lc || place), hotels: hotels.filter(function (y) { return wp(y) + (multiMonth ? '|' + mo(y) : '') === key; }).map(function (y) { return y.name; }) });
     });
     return out.slice(0, 8);
   }
@@ -300,7 +303,7 @@
 
   /* weather: what each hotel's area is usually like in the month they travel, from /api/quote-weather */
   if (wxPlaces.length) {
-    h += '<section id="weather" class="alt"><div class="wrap"><h2 class="h2">The weather when you go</h2><p class="intro">' + esc(Q.weatherIntro || ('What ' + wxMonthName() + ' is usually like' + (wxPlaces.length > 1 ? ' in each area' : '') + ', based on the last three years of real weather data, with my tips on what to pack.')) + '</p>'
+    h += '<section id="weather" class="alt"><div class="wrap"><h2 class="h2">The weather when you go</h2><p class="intro">' + esc(Q.weatherIntro || ((wxPlaces.some(function (w) { return w.month && w.month !== Number(String(Q.departDate).slice(5, 7)); }) ? 'What the weather is usually like for each set of dates' : 'What ' + wxMonthName() + ' is usually like') + (Object.keys(wxPlaces.reduce(function (o, w) { o[w.place + '|' + w.country] = 1; return o; }, {})).length > 1 ? ' in each area' : '') + ', based on the last three years of real weather data, with my tips on what to pack.')) + '</p>'
       + '<div class="wx" id="wxList">' + wxPlaces.map(function (w) { return '<div class="wxc" data-wx="' + esc(w.key) + '"><div class="wxh"><b>' + esc(w.label) + '</b><span>Checking the weather…</span></div></div>'; }).join('') + '</div></div></section>';
   }
 
@@ -424,7 +427,7 @@
     el.innerHTML = '<h3>Your full holiday cost</h3>'
       + (multi ? '<label class="fbl" for="fHotel">Hotel</label><select id="fHotel" class="fsel">' + hotels.map(function (h, i) { return '<option value="' + i + '"' + (i === hIdx ? ' selected' : '') + (pkgAll && typeof removed === 'object' && removed && removed[h.id] ? ' hidden disabled' : '') + '>' + esc(h.name) + ' (' + gbp(h.total) + ')</option>'; }).join('') + '</select>' : '')
       + '<table><tbody>' + rows + '</tbody><tfoot><tr><td>Total</td><td class="n">' + fmt(Math.round(sum * 100) / 100) + '</td></tr>'
-      + (people > 1 ? '<tr class="pp"><td>' + (x.free ? 'About per paying person (' + x.free + (Number(x.free) === 1 ? ' child goes' : ' children go') + ' free)' : 'About per person') + '</td><td class="n">' + money(sum / Math.max(1, people - Number(x.free || 0))) + '</td></tr>' : '') + '</tfoot></table>'
+      + (people > 1 ? '<tr class="pp"><td>' + (x.free ? 'About per paying person (' + x.free + (Number(x.free) === 1 ? ' child goes' : ' children go') + ' free)' : 'About per person') + '</td><td class="n">' + (Q.wholePounds ? gbp(Math.ceil(sum / Math.max(1, people - Number(x.free || 0)))) : money(sum / Math.max(1, people - Number(x.free || 0)))) + '</td></tr>' : '') + '</tfoot></table>'
       + (deposit || today ? '<div class="today"><b>To pay today: ' + fmt(Math.round((deposit + today) * 100) / 100) + '</b><span>' + (fullOnly ? 'This holiday is paid in full when you book' + (today ? ', including ' + fmt(Math.round(today * 100) / 100) + ' for your airport extras' : '') + '.' : (deposit ? gbp(deposit) + ' deposit' : '') + (today ? (deposit ? ' plus ' : '') + fmt(Math.round(today * 100) / 100) + ' for your airport extras, which are paid in full when you book' : '') + '. ' + (Q.departDate ? (ddOK ? 'The rest of the holiday is the balance, spread in the calculator below.' : 'The rest of the holiday is the balance, paid before you travel.') : '')) + '</span></div>' : '')
       + (extras.some(function (e) { return fits(e, x); }) ? '<p class="small" style="margin:10px 0 0">' + (list.length ? 'Change your extras in <a href="#extras">Add extras</a>.' : 'Nothing extra added yet. Have a look at <a href="#extras">the extras for this hotel</a>.') + (multi ? '' : '') + '</p>' : '');
     var xs = document.getElementById('xSum');
@@ -696,7 +699,7 @@
     var month = Number(Q.departDate.slice(5, 7));
     wxPlaces.forEach(function (w) {
       var el = document.querySelector('[data-wx="' + w.key.replace(/"/g, '') + '"]'); if (!el) return;
-      fetch('https://travelagentjake.co.uk/api/quote-weather?place=' + encodeURIComponent(w.place) + '&country=' + encodeURIComponent(w.country) + '&month=' + month)
+      fetch('https://travelagentjake.co.uk/api/quote-weather?place=' + encodeURIComponent(w.place) + '&country=' + encodeURIComponent(w.country) + '&month=' + (w.month || month))
         .then(function (r) { return r.json(); })
         .then(function (d) {
           if (!d || !d.ok) { el.remove(); wxEmpty(); return; }
