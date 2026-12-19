@@ -674,11 +674,11 @@
       if (problems.length) { err.textContent = 'Please check: ' + problems.join(', ') + '.'; err.hidden = false; err.scrollIntoView({ behavior: 'smooth', block: 'center' }); return; }
       var list = xFor(x), ex = list.reduce(function (a, e) { var t = xTotal(e, x); return a + (t || 0); }, 0), deposit = depOf(x);
       var body = {
-        slug: Q.slug, customer: Q.customer, title: Q.title, hotel: x.name, hotelTotal: x.total, extras: list.map(function (e) { return { title: xTitle(e), total: xTotal(e, x), separate: !!e.separate }; }),
+        slug: Q.slug, customer: Q.customer, title: Q.title, hotel: x.name + (hotels.length > 1 && x.package && !x.package.auto ? ' (' + (x.optionLabel || ('Option ' + (x.match || ''))) + ')' : ''), hotelTotal: x.total, extras: list.map(function (e) { return { title: xTitle(e), total: xTotal(e, x), separate: !!e.separate }; }),
         total: Math.round((x.total + ex) * 100) / 100, deposit: deposit, payToday: Math.round(((full ? x.total + ex : isOther ? otherAmt : deposit + paidToday(x))) * 100) / 100,
         payNow: full ? 'full' : isOther ? 'other' : 'deposit', depositChoice: zeroOK ? (zeroDep ? 'zero' : 'deposit') : '', ddPlan: (wantDD && document.getElementById('bkDDPlan')) ? document.getElementById('bkDDPlan').textContent : '', payHow: (document.querySelector('input[name="payHow"]:checked') || {}).value || 'card',
         dd: wantDD ? { day: Number(g('ddDay')), name: g('ddName'), sort: g('ddSort').replace(/\D/g, ''), account: g('ddAcc').replace(/\D/g, '') } : null,
-        passengers: pax, address: g('address'), postcode: g('postcode'), mobile: g('mobile'), email: g('email'), agreed: true, website: g('website'), departDate: Q.departDate || ''
+        passengers: pax, address: g('address'), postcode: g('postcode'), mobile: g('mobile'), email: g('email'), agreed: true, website: g('website'), departDate: dOf(x) || ''
       };
       var btn = document.getElementById('bkSend'); btn.disabled = true; btn.textContent = 'Sending…';
       fetch('https://travelagentjake.co.uk/api/quote-book', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body) })
