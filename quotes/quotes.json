@@ -1885,6 +1885,17 @@
    "created": "2026-12-19",
    "departs": "2027-08-01",
    "fromPrice": 3851
+  },
+  {
+   "slug": "sarahgreece",
+   "url": "https://quotes.travelagentjake.co.uk/sarahgreece",
+   "customer": "Sarah Webb",
+   "enquiryId": "mxvl6m8knche",
+   "quoteRequestId": "req_mxvm8azh",
+   "title": "Greece beach holiday, 8 nights self catering for 3 adults, a 2 year old and an infant, May 2027 (Sun Beach Resort Rhodes with Jet2 from Birmingham, Aegean Blu Kos with easyJet from Bristol, BOS2027)",
+   "created": "2026-12-20",
+   "departs": "2027-05-08",
+   "fromPrice": 2199
   }
  ]
 }
