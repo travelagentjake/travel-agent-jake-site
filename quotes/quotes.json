@@ -1907,6 +1907,17 @@
    "created": "2026-12-20",
    "departs": "2027-08-03",
    "fromPrice": 4590
+  },
+  {
+   "slug": "billrhodes",
+   "url": "https://quotes.travelagentjake.co.uk/billrhodes",
+   "customer": "Bill Cooper",
+   "enquiryId": "mxvwjccxlz3j",
+   "quoteRequestId": "req_mxvwo4dr",
+   "title": "Rhodes adults only all inclusive, 7 nights for 2 adults from Manchester, Wed 25 Aug 2027, three options (Ananea Kalithea and Olivia Blue Sea with easyJet BOS2027, The Ixian Grand with Jet2)",
+   "created": "2026-12-20",
+   "departs": "2027-08-25",
+   "fromPrice": 2258
   }
  ]
 }
