@@ -1896,6 +1896,17 @@
    "created": "2026-12-20",
    "departs": "2027-05-07",
    "fromPrice": 1909
+  },
+  {
+   "slug": "sallyadams",
+   "url": "https://quotes.travelagentjake.co.uk/sallyadams",
+   "customer": "Sally Adams",
+   "enquiryId": "mxvi9ue4p79r",
+   "quoteRequestId": "req_mxvtpmoz",
+   "title": "Greek villa holiday with private pool, 10 nights self catering for 2 adults and 2 children (6, 9), Jet2Villas from Manchester with car hire, August 2027, four options (Villa Stratos Crete, Villa Calliope Kalamaki Peloponnese, Eleonas Samos, Villa Mandarin Platanias)",
+   "created": "2026-12-20",
+   "departs": "2027-08-03",
+   "fromPrice": 4590
   }
  ]
 }
