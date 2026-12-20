@@ -1,6 +1,17 @@
 {
  "quotes": [
   {
+   "created": "2026-12-20",
+   "customer": "Rebecca Mars",
+   "departs": "2027-07-29",
+   "enquiryId": "mxw1do595v2i",
+   "fromPrice": 3278,
+   "quoteRequestId": "req_mxw1qv62",
+   "slug": "rebeccamars",
+   "title": "First all inclusive family holiday, 10 nights for 2 adults and 1 child (8) from Gatwick, August 2027, 4 options with slides (Orka Lotus Beach and Orka Sunlife with Jet2holidays, Canvas by Mitsis Family Village and Mitsis Norida on Kos with easyJet holidays)",
+   "url": "https://quotes.travelagentjake.co.uk/rebeccamars"
+  },
+  {
    "created": "2026-12-18",
    "customer": "Krishanthi Carfrae",
    "departs": "2027-04-18",
