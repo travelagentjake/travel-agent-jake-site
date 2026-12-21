@@ -581,6 +581,8 @@ SEO_META = {
  "What you get from booking early and what you get from leaving it late. Spoiler: it's choice, not always price. Plus a worked direct debit example."),
 "breeze-vs-airalo-esim.html": ("Breeze vs Airalo eSIM compared" + S,
  "Breeze and Airalo compared on price, coverage, apps and support, so you can pick the right travel eSIM for your next trip abroad."),
+"bringing-meat-cheese-home-from-europe-uk-rules.html": ("Bringing meat and cheese home from Europe" + S,
+ "You can't bring EU cheese, ham, salami or sausage into Great Britain in your luggage. What's banned, what you can still bring and what the 2028 deal changes."),
 "budget-airline-hand-luggage-sizes.html": ("Hand luggage sizes by airline 2026" + S,
  "Ryanair, easyJet, Wizz Air, Vueling, Jet2, TUI and British Airways hand luggage sizes side by side, free and paid, and what happens if yours is too big."),
 "car-hire-excess-insurance-explained.html": ("Car hire excess insurance explained" + S,
@@ -14196,6 +14198,14 @@ TIPS_POSTS = [
         "excerpt": "What advice against all but essential travel really means, your refund rights on a package holiday, why flight only bookings are different and how a change in advice affects your travel insurance.",
         "image": "https://images.unsplash.com/photo-1746125047145-d6698eef563a?auto=format&fit=crop&w=800&h=500&q=80",
         "image_alt": "An airport flight information board showing departures",
+    },
+    {
+        "slug": "bringing-meat-cheese-home-from-europe-uk-rules.html",
+        "meta": "Customs &amp; duty free",
+        "title": "Bringing cheese, ham or sausage home from Europe? Why it could be taken off you at the border",
+        "excerpt": "Since April 2025 you can't bring EU meat or dairy into Great Britain in your luggage, even from duty free. What's banned, what you can still bring home and what the new UK and EU deal changes from 2028.",
+        "image": "https://images.unsplash.com/photo-1557109965-b9bf442aeb97?auto=format&fit=crop&w=800&h=500&q=80",
+        "image_alt": "Cheese, salami and crackers on a wooden serving board",
     },
 ]
 
@@ -37452,6 +37462,154 @@ with open(os.path.join(SITE, "foreign-office-travel-advice-change-refund-insuran
     ))
 print("foreign-office-travel-advice-change-refund-insurance.html written")
 
+# ---------------- Bringing meat and cheese home from Europe ----------------
+food_body = f"""
+<section class="theme-dark" style="padding-bottom:36px;">
+  <div class="wrap">
+    <div class="eyebrow"><a href="travel-tips.html" style="color:inherit;">&larr; Travel tips</a></div>
+    <h1>BRINGING CHEESE, HAM OR SAUSAGE HOME FROM EUROPE? WHY IT COULD BE TAKEN OFF YOU AT THE BORDER</h1>
+    <p class="lead" style="margin-top:18px; margin-bottom:0;">A wedge of cheese from a Christmas market, a pack of jam&oacute;n from the airport shop, a salami for the family. For years Brits could bring all of it home from Europe without a second thought. Not any more. Since April 2025 most meat and dairy from the EU has been banned from your luggage when you come back into Great Britain, and plenty of people still don't know. Here's what you can't bring, what you still can, and what the new UK and EU food deal will change.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>The short version</h2>
+    <img src="https://images.unsplash.com/photo-1557109965-b9bf442aeb97?auto=format&fit=crop&w=1600&h=700&q=80" alt="Cheese, salami and crackers on a wooden serving board" loading="lazy" style="border-radius:6px; margin-top:18px; margin-bottom:18px; width:100%; aspect-ratio:16/7; object-fit:cover;">
+    <div class="jake-card">
+      <p style="margin:0;"><b>You can't bring EU beef, pork, lamb, goat or venison products, or any dairy, into Great Britain for personal use.</b> That includes cheese, butter, yoghurt, milk, ham, salami, chorizo and sausages.</p>
+      <p style="margin-top:14px;"><b>It doesn't matter how it's packed or where you bought it.</b> The government says the ban applies whether the food is packed or bought at duty free.</p>
+      <p style="margin-top:14px;"><b>Some food is still fine.</b> Bread, cakes, biscuits, chocolate, sweets and pasta are allowed, and so are fish, eggs and honey from the EU.</p>
+      <p style="margin-top:14px; margin-bottom:0;"><b>A new UK and EU deal should change this, but not yet.</b> The two sides aim to apply it from 1 March 2028. Until then, the ban stays.</p>
+    </div>
+    {jake_tip("If you've bought cheese or ham as a present, eat it while you're away or give it to someone there. It's a lot nicer than watching it go in the bin at the airport.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Why the ban came in</h2>
+    <img src="https://images.unsplash.com/photo-1733816042364-4422d1aacad5?auto=format&fit=crop&w=1600&h=700&q=80" alt="People walking around a Christmas market" loading="lazy" style="border-radius:6px; margin-top:18px; margin-bottom:18px; width:100%; aspect-ratio:16/7; object-fit:cover;">
+    <p style="margin-top:14px;">It's all about foot and mouth disease. After outbreaks in Europe in early 2025, the UK government stopped travellers bringing meat and dairy from the animals that can catch it (cattle, sheep, goats, pigs and deer) into Great Britain. It started with a handful of countries, then on 12 April 2025 it was extended to every EU country.</p>
+    <p style="margin-top:14px;">The rule also covers food from Switzerland, Norway, Iceland, Liechtenstein, the Faroe Islands and Greenland. The government has said the restrictions stay in place until personal imports of these foods no longer pose a significant risk. Foot and mouth was found in Cyprus and Greece in early 2026, and the ban is still in place.</p>
+    <p style="margin-top:14px;">It catches people out most at this time of year. Christmas markets in Germany, Austria and Prague are full of sausage and cheese stalls, and plenty of people head to the Alps or Spain over the festive break and come home with a bag of local food.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    {ad_slot()}
+    <h2>What you can't bring home</h2>
+    <img src="https://images.unsplash.com/photo-1503386589194-d04f066078c9?auto=format&fit=crop&w=1600&h=700&q=80" alt="Cured hams hanging in a market in Madrid" loading="lazy" style="border-radius:6px; margin-top:18px; margin-bottom:18px; width:100%; aspect-ratio:16/7; object-fit:cover;">
+    <p style="margin-top:14px;">If you're arriving in England, Scotland or Wales from the EU, these all have to stay behind:</p>
+    <p style="margin-top:14px;"><b>Cheese, milk, butter, yoghurt and cream,</b> including the nicely wrapped cheese from the shop at the airport.</p>
+    <p style="margin-top:14px;"><b>Cured and raw meat</b> from pigs, cows, sheep, goats and deer. That means jam&oacute;n, prosciutto, salami, chorizo, saucisson and fresh sausages.</p>
+    <p style="margin-top:14px;"><b>Sandwiches with meat or dairy in them.</b> A ham and cheese baguette for the flight home counts, so finish it before you land.</p>
+    <p style="margin-top:14px;">The government is clear that packaging and where you bought it make no difference. A vacuum packed ham from a duty free shop is treated the same as a slice from a market stall.</p>
+    {jake_tip("Spanish airports are full of shops selling vacuum packed jam&oacute;n and manchego, and nobody at the till is going to warn you. If you're flying home to Great Britain, don't buy it.", label="Worth knowing")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>What you can still bring</h2>
+    <img src="https://images.unsplash.com/photo-1548741487-18d363dc4469?auto=format&fit=crop&w=1600&h=700&q=80" alt="An open box of assorted chocolates" loading="lazy" style="border-radius:6px; margin-top:18px; margin-bottom:18px; width:100%; aspect-ratio:16/7; object-fit:cover;">
+    <p style="margin-top:14px;">The good news is that most of the treats people actually bring home are fine. The government lists these as still allowed:</p>
+    <p style="margin-top:14px;"><b>Chocolate, sweets, bread, cakes, biscuits and pasta.</b> Belgian chocolates, Austrian Christmas biscuits and German gingerbread are all fine.</p>
+    <p style="margin-top:14px;"><b>Fish, eggs and honey</b> from the EU.</p>
+    <p style="margin-top:14px;"><b>Infant milk, baby food and special food you need for medical reasons,</b> up to 2kg per person. It needs to be branded and unopened unless you're using it, and it mustn't need to be kept in the fridge before it's opened.</p>
+    <p style="margin-top:14px;">Wine, beer and spirits are a separate matter, covered by your duty free allowance. My guide to <a href="duty-free-allowance-changes-2026.html">what you can bring home duty free</a> explains the current limits.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    {ad_slot()}
+    <h2>What happens if you're caught</h2>
+    <img src="https://images.unsplash.com/photo-1569512850669-7baa648e82d8?auto=format&fit=crop&w=1600&h=700&q=80" alt="A silver suitcase on an airport baggage carousel" loading="lazy" style="border-radius:6px; margin-top:18px; margin-bottom:18px; width:100%; aspect-ratio:16/7; object-fit:cover;">
+    <p style="margin-top:14px;">If Border Force or port health officers find banned meat or dairy in your bag, you'll have to hand it over or it will be seized and destroyed. In serious cases, the government says you could be fined up to &pound;5,000 in England, and you can be prosecuted anywhere in Great Britain.</p>
+    <p style="margin-top:14px;">If you've picked something up and aren't sure, use the red channel or tell an officer. Handing it over is a lot better than being found with it.</p>
+    <p style="margin-top:14px;">The rules don't apply if you're travelling to Great Britain from Northern Ireland, Jersey, Guernsey or the Isle of Man.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Taking British food to Europe? That's banned too</h2>
+    <p style="margin-top:14px;">It works the other way as well. Since Brexit, the EU hasn't let travellers from the UK bring meat, milk or products made from them into the EU in their luggage, apart from small exceptions such as infant milk and medical foods. So the bacon, sausages and cheddar for your Christmas in a French ski chalet or a Spanish villa shouldn't go in the suitcase either. Plan to buy them when you get there.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>The new UK and EU food deal: what changes and when</h2>
+    <p style="margin-top:14px;">On 20 November 2026 the UK and the EU finished negotiating a sanitary and phytosanitary agreement, or SPS deal, which covers food and animal health rules. Both sides say they aim to apply it from 1 March 2028.</p>
+    <p style="margin-top:14px;">The government has said that under the deal the current ban on personal imports of red meat and dairy from the EU will be removed, except from areas with a disease outbreak. The full detail of what holidaymakers can carry in their luggage, in both directions, still hasn't been published.</p>
+    <p style="margin-top:14px;">So for now, nothing has changed. If you're travelling this Christmas, at Easter or next summer, the ban still applies. I'll update this guide when the rules for travellers are confirmed.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Quick answers</h2>
+    <div class="jake-card" style="margin-top:18px;">
+      <h3 style="font-size:16px;">Can I bring cheese back from Europe to the UK?</h3>
+      <p>Not into Great Britain. Since April 2025 you can't bring cheese, or any other dairy, from the EU into England, Scotland or Wales for personal use, even if it's packed or bought at duty free.</p>
+    </div>
+    <div class="jake-card" style="margin-top:14px;">
+      <h3 style="font-size:16px;">Can I bring ham or salami back from Spain or Italy?</h3>
+      <p>No. Cured and raw pork, beef, lamb, goat and venison products from the EU are banned from your luggage when you arrive in Great Britain, including vacuum packed jam&oacute;n from airport shops.</p>
+    </div>
+    <div class="jake-card" style="margin-top:14px;">
+      <h3 style="font-size:16px;">Can I bring chocolate back from Europe?</h3>
+      <p>Yes. Chocolate, sweets, bread, cakes, biscuits and pasta are still allowed, along with fish, eggs and honey from the EU.</p>
+    </div>
+    <div class="jake-card" style="margin-top:14px;">
+      <h3 style="font-size:16px;">When will the meat and cheese ban end?</h3>
+      <p>The UK and EU aim to apply their new food deal from 1 March 2028, and the government has said it will remove the ban on personal imports of red meat and dairy. Until it applies, the ban stays in place.</p>
+    </div>
+  </div>
+</section>
+
+<section class="theme-dark">
+  <div class="wrap" style="text-align:center;">
+    <h2>Planning a trip to Europe?</h2>
+    <p class="lead" style="max-width:56ch; margin:16px auto 28px;">Whether it's a Christmas market break, a ski week or a summer in Spain, I can put it together for you and make sure you know the rules before you go. Just bring an appetite and eat the cheese while you're there.</p>
+    <div class="btn-row" style="justify-content:center;">
+      <a class="btn btn-primary" href="book.html">How to Book with Jake</a>
+      <a class="btn btn-secondary" href="travel-tips.html">More travel tips</a>
+    </div>
+  </div>
+</section>
+
+::NEWSLETTER::
+"""
+food_body = food_body.replace("::NEWSLETTER::", newsletter_section())
+
+FOOD_SCHEMA = article_and_faq_schema(
+    "Bringing Cheese, Ham or Sausage Home From Europe? Why It Could Be Taken Off You at the Border",
+    "You can't bring EU cheese, ham, salami or sausage into Great Britain in your luggage. What's banned, what you can still bring home and what the new UK and EU deal changes from 2028.",
+    "bringing-meat-cheese-home-from-europe-uk-rules.html",
+    "https://images.unsplash.com/photo-1557109965-b9bf442aeb97?auto=format&fit=crop&w=800&h=500&q=80",
+    faqs=[
+        ("Can I bring cheese back from Europe to the UK?", "Not into Great Britain. Since April 2025 you can't bring cheese, or any other dairy, from the EU into England, Scotland or Wales for personal use, even if it's packed or bought at duty free."),
+        ("Can I bring ham or salami back from Spain or Italy?", "No. Cured and raw pork, beef, lamb, goat and venison products from the EU are banned from your luggage when you arrive in Great Britain, including vacuum packed jamon from airport shops."),
+        ("Can I bring chocolate back from Europe?", "Yes. Chocolate, sweets, bread, cakes, biscuits and pasta are still allowed, along with fish, eggs and honey from the EU."),
+        ("When will the meat and cheese ban end?", "The UK and EU aim to apply their new food deal from 1 March 2028, and the government has said it will remove the ban on personal imports of red meat and dairy. Until it applies, the ban stays in place."),
+    ]
+)
+
+with open(os.path.join(SITE, "bringing-meat-cheese-home-from-europe-uk-rules.html"), "w", encoding="utf-8") as f:
+    f.write(page(
+        "Bringing Meat and Cheese Home From Europe: UK Rules | Travel Agent Jake",
+        "You can't bring EU cheese, ham, salami or sausage into Great Britain in your luggage. What's banned, what you can still bring home and what the new UK and EU deal changes from 2028.",
+        "travel-tips.html",
+        food_body,
+        extra_schema=FOOD_SCHEMA,
+        canonical_path="bringing-meat-cheese-home-from-europe-uk-rules.html"
+    ))
+print("bringing-meat-cheese-home-from-europe-uk-rules.html written")
+
 # ---------------- sitemap.xml ----------------
 SITEMAP_PAGES = [
     ("", "1.0"),
@@ -37599,6 +37757,7 @@ SITEMAP_PAGES = [
     ("family-seating-fees-sit-with-children-on-flights.html", "0.7"),
     ("giving-a-holiday-as-a-gift-name-change-rules.html", "0.7"),
     ("foreign-office-travel-advice-change-refund-insurance.html", "0.7"),
+    ("bringing-meat-cheese-home-from-europe-uk-rules.html", "0.7"),
     ("privacy-policy.html", "0.3"),
     ("booking-conditions.html", "0.3"),
     ("club-voyages-privacy-notice.html", "0.3"),
