@@ -1335,7 +1335,7 @@
     function skiHtml(x) {
       var k = x.ski; if (!k) return '';
       var inc = function (o) { return o && o.included === false ? 'Optional' : 'Included in your price'; };
-      var h = '<div class="agb skib"><h3>Your snowboard package</h3>'
+      var h = '<div class="agb skib"><h3>' + esc(k.packTitle || 'Your snowboard package') + '</h3>'
         + czTiles([['🏔️', 'Resort', k.resort], ['⛰️', 'Altitude', k.altitude], ['🗺️', 'Ski area', k.area], ['🎿', 'Pistes', k.pistes], ['🚡', 'Lifts', k.lifts], ['🏂', 'Getting to the slopes', k.slopes]]);
       var items = [];
       if (k.liftPass) items.push('<li><b>Lift pass:</b> ' + esc(k.liftPass.name) + (k.liftPass.days ? ', ' + esc(k.liftPass.days) : '') + '. ' + inc(k.liftPass) + '</li>');

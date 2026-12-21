@@ -1,6 +1,17 @@
 {
  "quotes": [
   {
+   "created": "2026-12-21",
+   "customer": "Shelley Ramsey",
+   "departs": "2028-02-27",
+   "enquiryId": "mxx06azj0e32",
+   "fromPrice": 5573.03,
+   "quoteRequestId": "req_mxx0fwky",
+   "slug": "shelleyramsey",
+   "title": "Family ski week, 7 nights half board for 2 adults and 2 children (12, 9) with lift passes, hire and kids lessons included, Sun 27 Feb 2028, Crystal (Hotel Petit Palais Cervinia from Manchester, Sport Hotel Soldeu from Newcastle, Hotel du Col Sestriere from Manchester)",
+   "url": "https://quotes.travelagentjake.co.uk/shelleyramsey"
+  },
+  {
    "created": "2026-12-20",
    "customer": "Kallie's friend",
    "departs": "2027-04-23",
