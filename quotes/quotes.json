@@ -1,6 +1,17 @@
 {
  "quotes": [
   {
+   "slug": "jocole",
+   "url": "https://quotes.travelagentjake.co.uk/jocole",
+   "customer": "Jo Cole",
+   "enquiryId": "mxxbvqvmbjt0",
+   "quoteRequestId": "req_mxxecgln",
+   "title": "Abu Dhabi Easter family holiday, 9 nights for 2 adults and 2 children (9, 5), direct Etihad from Manchester, Fri 26 Mar to Mon 5 Apr 2027, Gold Medal, 2 half board (Al Raha Beach, Pulse Yas World) and 2 all inclusive (Fairmont Bab Al Bahr, Rixos Marina)",
+   "created": "2026-12-21",
+   "departs": "2027-03-26",
+   "fromPrice": 7221.31
+  },
+  {
    "created": "2026-12-21",
    "customer": "Shelley Ramsey",
    "departs": "2028-02-27",
