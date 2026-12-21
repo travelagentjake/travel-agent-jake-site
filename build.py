@@ -555,6 +555,8 @@ SEO_META = {
  "Bodrum town, Gumbet, Turgutreis, Yalikavak or Torba? Weather by month, the hotels I book, things to do and what a week in Bodrum costs."),
 "turkey-dalaman.html": ("Dalaman holidays: Marmaris to Fethiye" + S,
  "Marmaris, Icmeler, Fethiye, Oludeniz, Dalyan or Gocek? Weather by month, the hotels I book and what a week near Dalaman costs."),
+"vienna.html": ("Vienna city break guide: where to stay" + S,
+ "Flights from the UK, the airport during the rail works, weather by month, the hotels I book, adding Salzburg or Budapest, and real costs."),
 "vietnam.html": ("Vietnam holiday guide" + S,
  "Weather by month in the north, centre and south, the hotels I book from Hanoi to Phu Quoc, three ways to tour it and what Vietnam costs."),
 "zante.html": ("Zante holidays: where to stay" + S,
@@ -2817,6 +2819,12 @@ DESTINATION_POSTS = [
         "title": "Budapest",
         "excerpt": "The Parliament, Buda Castle, the Fisherman's Bastion, the thermal baths and the ruin bars: flights from the UK, weather by month, where to stay, the hotels I can price up for you, three ways to add Vienna or Prague and what it costs.",
         "image": "https://images.unsplash.com/photo-1555958493-1380d49ac1ef?auto=format&fit=crop&w=1200&q=80",
+    },    {
+        "slug": "vienna.html",
+        "meta": "Austria",
+        "title": "Vienna",
+        "excerpt": "Sch\u00f6nbrunn Palace, the Hofburg, the Belvedere, the coffee houses and the Christmas markets: flights from the UK, weather by month, where to stay, the hotels I can price up for you, three ways to add Salzburg, Budapest or Prague and what it costs.",
+        "image": "https://images.unsplash.com/photo-1519923041107-e4dc8d9193da?auto=format&fit=crop&w=1200&q=80",
     },
 ]
 
@@ -35146,6 +35154,314 @@ with open(os.path.join(SITE, "budapest.html"), "w", encoding="utf-8") as f:
 print("budapest.html written")
 
 
+vienna_guide_body = f"""
+<section class="theme-dark" style="padding-bottom:36px;">
+  <div class="wrap">
+    <div class="eyebrow"><a href="destinations.html" style="color:inherit;">&larr; Destinations</a></div>
+    <h1>VIENNA</h1>
+    <p class="lead" style="margin-top:18px; margin-bottom:0;">Vienna is the grand old capital of the Habsburgs, all palaces, coffee houses and concert halls, wrapped around a compact old town you can walk end to end in half an hour. Add Sch&ouml;nbrunn Palace, Klimt's The Kiss at the Belvedere, the Lipizzaner horses at the Spanish Riding School, a slice of Sachertorte and some of the best Christmas markets in Europe, and it's a city break that feels a little bit special. This is how I put a Vienna trip together, where to stay, the hotels I can price up for you, three ways to add Salzburg, Budapest or Prague, and what it all costs.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>What Jake says about Vienna</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1519923041107-e4dc8d9193da?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="The Vienna skyline at sunset with the City Hall towers" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p>Vienna is the city I suggest when someone wants a city break that feels elegant rather than hectic. It's clean, safe, easy to get around, and the old town inside the Ring is so compact that most of the big sights are a short walk apart. My advice is to slow down and do it the Viennese way. Have a long breakfast in a proper coffee house, see one palace properly rather than three in a rush, and book at least one evening of music, whether that's a concert in the Golden Hall or a standing place at the State Opera.</p>
+    <p style="margin-top:14px;">I compare prices across the flights, hotels and transfers I have access to across the suppliers I work with, to find the best fit for your dates and budget, whether that's a long weekend for two, a Christmas market break, a birthday or anniversary in one of the grand hotels on the Ring, or Vienna paired with Salzburg, Budapest or Prague.</p>
+    {jake_tip("Book Sch&ouml;nbrunn Palace on a timed ticket before you go and aim for the first slot of the morning. The palace is the busiest sight in Austria, and by late morning the state rooms can feel packed. The gardens are free, so you can wander those afterwards at your own pace.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Trip length &amp; who it suits</h2>
+    <p style="margin-top:14px;">Three nights is the sweet spot for a first visit, enough for Sch&ouml;nbrunn, the Hofburg, the Belvedere, St Stephen's Cathedral, a concert and plenty of coffee and cake at a relaxed pace. Two nights works for a long weekend if you pick your highlights. Four or five nights gives you time for a day out in the Wachau Valley on the Danube, a slower look at the museums, or a few nights in Salzburg or Budapest.</p>
+    <p style="margin-top:14px;">It suits couples, culture lovers, music fans, food lovers with a sweet tooth, first time city breakers and families with children of any age, as it's safe, spotless and has plenty of parks, the zoo at Sch&ouml;nbrunn and the Prater funfair. It's less suited to anyone after a big nightlife scene or a cheap break, as Vienna is one of the pricier cities in Central Europe.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Getting there</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1593182440709-4b7b56482c55?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="An aircraft wing above the clouds seen from a plane window" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p>The flight to Vienna takes around 2 hours 20 minutes from London. British Airways and Austrian Airlines fly from Heathrow, Ryanair flies from Stansted, and easyJet has flown from Gatwick. Jet2 flies from Manchester, Birmingham and Leeds Bradford on selected dates, with extra flights around the Christmas markets. Everything lands at Vienna International Airport, around 18 kilometres south east of the centre.</p>
+    <p style="margin-top:14px;">Getting into town is a little different at the moment. Vienna's main S-Bahn line through the city is closed for rebuilding from late summer 2026 until the end of October 2027, so the City Airport Train is running as a non-stop premium coach to Wien Mitte instead, at &euro;14.90, about &pound;13, for a full price single. The Vienna Airport Lines bus to Schwedenplatz takes around 22 minutes and costs &euro;11, about &pound;9.60, and fast intercity trains still run from the airport to the main station, Wien Hauptbahnhof, in around 15 minutes. A taxi or private transfer takes around 25 to 40 minutes depending on traffic.</p>
+    {jake_tip("With the airport rail link disrupted until October 2027, a private transfer is the least hassle option, especially after an evening flight or with children and cases. I can add one to your booking so someone is waiting for you in arrivals.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    {ad_slot()}
+    <h2>Weather by month</h2>
+    <p style="margin-top:14px;">Vienna has proper seasons. Summers are warm to hot, with highs in the mid 20s in June, July and August and the odd heatwave into the 30s. Winters are cold and often grey, with highs of only a few degrees in December and January and the chance of snow. Spring and autumn are mild and lovely for walking. Rainfall is moderate, with early summer seeing the most, often as short thunderstorms.</p>
+    <div class="weather-table-wrap">
+      <table class="weather-table">
+        <thead>
+          <tr><th>Month</th><th>Average high</th><th>Rainfall</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>January</td><td>4&deg;C</td><td>31mm</td></tr>
+          <tr><td>February</td><td>7&deg;C</td><td>32mm</td></tr>
+          <tr><td>March</td><td>11&deg;C</td><td>35mm</td></tr>
+          <tr><td>April</td><td>17&deg;C</td><td>43mm</td></tr>
+          <tr><td>May</td><td>21&deg;C</td><td>62mm</td></tr>
+          <tr><td>June</td><td>25&deg;C</td><td>72mm</td></tr>
+          <tr><td>July</td><td>26&deg;C</td><td>68mm</td></tr>
+          <tr><td>August</td><td>26&deg;C</td><td>61mm</td></tr>
+          <tr><td>September</td><td>21&deg;C</td><td>42mm</td></tr>
+          <tr><td>October</td><td>14&deg;C</td><td>37mm</td></tr>
+          <tr><td>November</td><td>9&deg;C</td><td>46mm</td></tr>
+          <tr><td>December</td><td>4&deg;C</td><td>36mm</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">Approximate long term averages for Vienna, rounded. Temperatures are 1991 to 2020 averages for the Hohe Warte weather station from GeoSphere Austria, the Austrian weather service. Summers have been getting hotter, and rainfall varies a lot from year to year.</p>
+    {jake_tip("Pack a proper coat and comfortable shoes from November to March. Vienna's cold is usually dry and crisp rather than wet, but you'll be walking a lot, and the coffee houses are the perfect place to warm up between sights.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Best time to visit</h2>
+    <p style="margin-top:14px;">For most people, April to June and September to October are the best months, with comfortable temperatures for walking, the palace gardens looking their best and outdoor tables at the cafes and wine taverns. July and August are warm and busy, and the State Opera takes its summer break, so check what's on if music is a big part of your trip. From mid November to Christmas, Vienna's Christmas markets are some of the best in Europe, with the big one in front of the City Hall and the Sch&ouml;nbrunn market running into early January, and I've written a separate guide to <a href="christmas-markets-budapest-vienna-prague.html">the Christmas markets in Budapest, Vienna and Prague</a>. January to March is the quietest and best value time to go, and the ball season brings a real touch of glamour to the city.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Where to stay</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1646491311728-f4a676e5f17d?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="A view over the rooftops of Vienna from a high viewpoint" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p>Most visitors are best off staying in or close to the <strong>1st district</strong>, the old town inside the Ringstrasse, where St Stephen's Cathedral, the Hofburg, the State Opera and the smart shopping streets are all within walking distance. It's the most expensive area, but you'll barely need public transport. The <strong>7th district</strong>, around the MuseumsQuartier and Spittelberg, is a little more relaxed and creative, with independent shops, bars and restaurants. The <strong>3rd district</strong>, around the Belvedere and the Stadtpark, is calmer and handy for both the main station and the airport transport at Wien Mitte. The <strong>4th district</strong>, Wieden, near the Naschmarkt and Karlsplatz, is great for food lovers.</p>
+    <p style="margin-top:14px;">Six real, bookable picks across the city.</p>
+    <div class="grid-2-eq equal-cards" style="margin-top:22px;">
+      <div class="jake-card">
+        <div class="accom-category">Best for luxury, opposite the State Opera</div>
+        <img src="https://images.unsplash.com/photo-1704587544650-6d098c9a8fb5?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="A busy street in central Vienna at night with a grand building behind" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">Hotel Sacher Wien</h3>
+        <p>Vienna's most famous hotel, on Philharmonikerstrasse directly opposite the State Opera, and the home of the original Sachertorte. There are around 150 rooms and suites, many filled with antiques and oil paintings, the famous Caf&eacute; Sacher downstairs and a boutique spa with a sauna, steam room and gym. My pick for a once in a lifetime stay or a big anniversary. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best for a spa and pool, the old town</div>
+        <img src="https://images.unsplash.com/photo-1697570550188-cac3c7d109a0?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="The tall Gothic spire of a cathedral in Vienna against the sky" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">Park Hyatt Vienna</h3>
+        <p>A five star hotel of around 140 rooms and suites in a grand former bank headquarters on Am Hof square, in the heart of the 1st district. The Arany Spa sits in the old vault and has a 15 metre indoor pool, and the restaurant and bar are in the former cashier's hall. The Graben, the Hofburg and St Stephen's Cathedral are all a short walk away. My pick for couples who want a city stay with a proper pool. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best for a rooftop bar, the MuseumsQuartier</div>
+        <img src="https://images.unsplash.com/photo-1544038314-3a8986f60123?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="An old style Viennese shopfront near Karlsplatz" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">25hours Hotel beim MuseumsQuartier</h3>
+        <p>A fun, design led hotel of around 217 rooms on Lerchenfelder Strasse in the 7th district, with a circus theme, a sauna and gym, and the Dachboden bar on the top floor, whose terrace looks out over the city skyline. The MuseumsQuartier, the Spittelberg lanes and the Ring are all on your doorstep. My pick for couples and friends who want somewhere stylish with a bit of personality. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best for trains and views, the Belvedere</div>
+        <img src="https://images.unsplash.com/photo-1567597435927-80055c207c1c?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="The Belvedere Palace and its fountain in Vienna" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">Andaz Vienna Am Belvedere</h3>
+        <p>A modern five star hotel of around 300 rooms in the new Quartier Belvedere, under 1 kilometre from Wien Hauptbahnhof, the main station, and a short walk from the Belvedere Palace. The Aurora bar on the 16th floor is one of the best rooftop bars in the city. It's ideal if you're carrying on by train to Salzburg, Budapest or Prague. My pick for multi centre trips and anyone who loves a view. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best for families, the Stadtpark</div>
+        <img src="https://images.unsplash.com/photo-1613912310319-210c8aea3e03?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="A red and white Vienna tram on a city street" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">Hilton Vienna Park</h3>
+        <p>A big, well run hotel of around 660 rooms overlooking the Stadtpark, right next to Wien Mitte, where the airport coaches and several metro lines stop. It has family connecting rooms that sleep four, and the park, with its gold statue of Johann Strauss, is right outside for children to let off steam. The old town is a 10 minute walk away. My pick for families and anyone who wants an easy airport run. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best for value and a spa, Rennweg</div>
+        <img src="https://images.unsplash.com/photo-1603460217649-decbe0624f54?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="The white facade of the Belvedere Palace in Vienna" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">Hotel Savoyen Vienna</h3>
+        <p>A four star superior hotel of around 300 rooms on Rennweg in the 3rd district, a few minutes' walk from the Belvedere and with a tram stop close by for the old town. There are family rooms and a spa with a sauna, steam room and gym, with massages available at an extra charge. My pick for good value in a calm area, for couples and families alike. I can price this one up for you.</p>
+      </div>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">Facilities and room details as published at the time of writing. Since July 2026, Vienna has charged a local tax of 5% of the room price, worked out before VAT and breakfast, and it's due to rise to 8% from July 2027. It's usually added to your bill at the hotel. Facilities can change or close for refurbishment, and I always check current pricing, any extra charges and availability before booking.</p>
+  </div>
+</section>
+
+{SUPPLIER_SECTION}
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Getting around</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1765318224463-84f29fe48f3d?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="A red tram passing the Vienna State Opera" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p>Vienna's public transport is excellent, with five U-Bahn metro lines, a big tram network and buses, all run by Wiener Linien. Trams 1 and 2 run around much of the Ringstrasse, past the Opera, the Hofburg, the Parliament and the City Hall, which makes for a cheap sightseeing ride. From January 2026, a single ticket costs &euro;3.20, about &pound;2.80, or &euro;3 if you buy it in the app, and a 24 hour ticket costs &euro;10.20, about &pound;8.90, or &euro;9.70 digitally. The 48 and 72 hour tickets were scrapped in 2026, so for longer stays a 7 day ticket is often the better buy. The old town itself is best explored on foot.</p>
+    {jake_tip("Buy your tickets in the WienMobil app, as they're cheaper than the paper ones, and if you do buy a paper ticket, validate it in the stamping machine before you travel. There are no barriers, but inspectors do check and fines are issued on the spot.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Multi centre: three ways to put Vienna together</h2>
+    <p style="margin-top:14px;">Vienna sits at the heart of Central Europe's rail network, with fast trains west to Salzburg and east to Budapest, and Prague a few hours north, so it's simple to turn a city break into a bigger trip. Here are three ways I'd put it together.</p>
+    <div class="grid-2-eq equal-cards" style="margin-top:22px;">
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1625745184488-3b6ad541e4fa?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="The Hohensalzburg Fortress above the city of Salzburg" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">Imperial Austria: Vienna &amp; Salzburg</h3>
+        <p>Around 5 to 6 nights: 3 nights in Vienna for the palaces, the museums and the music, then the fast Railjet train west to Salzburg, which takes around 2 hours 20 to 2 hours 30 minutes, for 2 or 3 nights of Mozart's birthplace, the fortress and the old town, with the lakes and mountains on the doorstep.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1616432902940-b7a1acbc60b3?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="The Hungarian Parliament on the banks of the Danube in Budapest" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">Two Danube capitals: Vienna &amp; Budapest</h3>
+        <p>Around 5 to 6 nights: 2 or 3 nights in Vienna, then a direct train of around 2 hours 40 minutes to Budapest for 3 nights of the castle, the thermal baths and an evening on the river. Fly into Vienna and home from Budapest so there's no doubling back. More in my <a href="budapest.html">Budapest guide</a>.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1600623471616-8c1966c91ff6?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="The Charles Bridge and Prague Castle at golden hour" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">Coffee houses to old towns: Vienna &amp; Prague</h3>
+        <p>Around 6 nights: 3 nights in Vienna, then the train north to Prague, which takes around 4 hours, for 3 nights of the Charles Bridge, the Old Town Square and the castle before flying home. It's especially lovely in late November and December, when both cities have their Christmas markets on. More in my <a href="prague.html">Prague guide</a>.</p>
+      </div>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">These are built as separate flights, trains, hotel bookings and transfers combined into one trip, not a single packaged product. Message Jake and he'll put the whole itinerary together for you. Journey times depend on the schedules for your dates.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Things to do</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1622540633251-f2fbb6646969?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="People walking in the gardens in front of Sch&ouml;nbrunn Palace in Vienna" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p>A few of the bookable tours worth having on your radar, from a skip the line guided tour of Sch&ouml;nbrunn Palace and a look behind the scenes at the Spanish Riding School to a Mozart concert in the Golden Hall of the Musikverein and a day out in the Wachau Valley with wine tasting.</p>
+    <div style="margin-top:22px;">
+      <div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-GB" data-gyg-widget="activities" data-gyg-number-of-items="4" data-gyg-partner-id="EFDILG1" data-gyg-tour-ids="397843,120375,613,18371"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/vienna-l7/">GetYourGuide</a></span></div>
+      <div class="btn-row" style="margin-top:18px;">
+        <a class="btn btn-secondary" href="https://www.getyourguide.com/vienna-l7/?partner_id=EFDILG1&amp;utm_medium=online_publisher" target="_blank" rel="sponsored noopener">See more things to do in Vienna &rarr;</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Places to visit</h2>
+    <div class="grid-2-eq equal-cards" style="margin-top:22px;">
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1615232867241-ebf770bc68b5?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Sch&ouml;nbrunn Palace and its gardens in Vienna in summer" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">Sch&ouml;nbrunn Palace</h3>
+        <p>The Habsburgs' summer palace, with more than 1,400 rooms and huge baroque gardens leading up to the Gloriette, which has one of the best views over the city. The shorter state rooms tour covers 22 rooms and was around &euro;28, about &pound;24, for an adult in 2026, with a longer palace ticket also available. The gardens are free, and the world's oldest zoo is in the grounds too.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1653384889067-7376de3b167d?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="A grand white building with a green dome in central Vienna" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">The Hofburg &amp; the Spanish Riding School</h3>
+        <p>The vast imperial palace in the old town was the Habsburgs' winter home for centuries. The Imperial Apartments, the Sisi Museum and the Silver Collection are covered by one ticket, around &euro;20, about &pound;17.40, for an adult. Next door, the Spanish Riding School's white Lipizzaner horses perform in a baroque riding hall, and the morning exercise sessions and guided tours are a cheaper way to see them than a full performance.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1573599852326-2d4da0bbe613?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="The Upper Belvedere palace in Vienna on a sunny day" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">The Belvedere</h3>
+        <p>Two baroque palaces facing each other across terraced gardens. The Upper Belvedere is home to the world's largest collection of Gustav Klimt's paintings, including The Kiss, and an adult ticket is &euro;23, about &pound;20, on timed entry. Under 19s go free. The gardens between the two palaces are free to walk through and lovely in spring.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1636218685970-e7a147d9e925?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="The front of St Stephen's Cathedral in Vienna" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">St Stephen's Cathedral</h3>
+        <p>The Gothic heart of the city, with its patterned tiled roof and soaring south tower. You can climb the 343 steps of the South Tower for one of the best views over the old town, or take the lift up the North Tower to see the huge Pummerin bell. The streets around it, the Graben and K&auml;rntner Strasse, are the city's grand shopping streets.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1580910863380-ba56b443be86?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="The Wiener Riesenrad giant Ferris wheel in the Prater" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">The Prater &amp; the Giant Ferris Wheel</h3>
+        <p>A huge park on the edge of the centre, with a traditional funfair at one end and long tree lined avenues for walking and cycling. The star is the Wiener Riesenrad, the giant Ferris wheel from 1897, with its old wooden gondolas. A standard adult ride is &euro;14.50, about &pound;12.60, and children aged 3 to 14 pay &euro;6.50. Go around sunset for the views.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1480413258216-ff003d179d65?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="People walking through the Christmas market in front of Vienna City Hall" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">The Christmas markets</h3>
+        <p>From mid November, Vienna has more than a dozen Christmas markets. The biggest is in front of the City Hall on Rathausplatz, with over 100 stalls and an ice rink. The market in front of Sch&ouml;nbrunn Palace is the most elegant and runs into early January, and the little Spittelberg market in the cobbled lanes of the 7th district is my favourite for crafts and a quieter mulled wine.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Cost of living: what things cost</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1627394728092-d080498ae85d?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="A slice of chocolate cake on a white plate" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p>Vienna is one of the pricier cities in Central Europe, noticeably more than Budapest or Prague, and closer to what you'd pay in a big Western European city. Hotels in the 1st district are the biggest cost, particularly over the Christmas markets and the ball season. Public transport is good value, and a lunchtime set menu, the Mittagsmen&uuml;, at a traditional restaurant is one of the best value meals in the city. Prices below are shown in pounds, converted at a rate of around &euro;1.15 to the pound, correct at the time of writing.</p>
+    <div class="weather-table-wrap">
+      <table class="weather-table">
+        <thead>
+          <tr><th>Item</th><th>Typical price</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Single public transport ticket, paper (2026)</td><td>about &pound;2.80 (&euro;3.20)</td></tr>
+          <tr><td>24 hour public transport ticket, paper (2026)</td><td>about &pound;8.90 (&euro;10.20)</td></tr>
+          <tr><td>City Airport Train coach to Wien Mitte, single</td><td>about &pound;13 (&euro;14.90)</td></tr>
+          <tr><td>Sch&ouml;nbrunn Palace state rooms tour, adult (2026)</td><td>about &pound;24 (&euro;28)</td></tr>
+          <tr><td>Upper Belvedere, adult</td><td>about &pound;20 (&euro;23)</td></tr>
+          <tr><td>Sisi Museum &amp; Imperial Apartments, adult</td><td>about &pound;17.40 (&euro;20)</td></tr>
+          <tr><td>Giant Ferris Wheel, adult</td><td>about &pound;12.60 (&euro;14.50)</td></tr>
+          <tr><td>Local tax on hotels</td><td>5% of the room price, before VAT and breakfast</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">Source: published transport fares and official attraction prices, checked at time of writing. Attraction prices vary by season and ticket type, and Wiener Linien fares are changing again from January 2027. Pound conversion is approximate and will move around.</p>
+    {jake_tip("Austria uses the euro and cards are accepted almost everywhere, but carry a few coins for market stalls and the odd small cafe. When a card machine offers to charge you in pounds, always choose euros. In restaurants, service isn't usually added, and rounding up or leaving around 5 to 10% is normal, usually by telling the waiter the total you want to pay.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Quick practical info</h2>
+    <p style="margin-top:14px;">The essentials, at a glance.</p>
+    <div class="weather-table-wrap" style="margin-top:22px;">
+      <table class="weather-table">
+        <tbody>
+          <tr><td>Currency</td><td>Euro (EUR). Cards and phone payments are accepted almost everywhere, though it's handy to carry a little cash for markets. Always choose to pay in euros when a card machine asks</td></tr>
+          <tr><td>Plug type</td><td>Type C and Type F, at 230V. You will need a travel adapter, as UK plugs do not fit</td></tr>
+          <tr><td>Language</td><td>German. English is widely spoken in hotels, restaurants and at the main sights, and a gr&uuml;&szlig; Gott, hello, and a danke, thank you, always go down well</td></tr>
+          <tr><td>Travel time from the UK</td><td>Around 2 hours 20 minutes by air from London, a little longer from the north of England and Scotland</td></tr>
+          <tr><td>Time difference</td><td>Vienna is 1 hour ahead of the UK all year, and the clocks change on the same dates</td></tr>
+          <tr><td>Entry requirements</td><td>Austria is in the EU and the Schengen area, so UK passport holders can stay up to 90 days in any 180 day period without a visa, and the EU's Entry/Exit System applies at the border. Your passport should be less than 10 years old and valid for at least 3 months after you leave. Check the current rules on GOV.UK before you travel</td></tr>
+          <tr><td>Local tax</td><td>5% of the room price, worked out before VAT and breakfast, usually added to your bill at the hotel, and due to rise to 8% from July 2027</td></tr>
+          <tr><td>Health</td><td>Your UK GHIC is valid in Austria for state healthcare, but it is not a replacement for proper travel insurance with medical cover, which is essential. Tap water is safe to drink and comes from Alpine springs. Check TravelHealthPro before you go</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">Requirements and travel advice change from time to time, I always check the current rules and the latest Foreign Office advice with clients before they travel.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <p style="font-size:12px; opacity:0.6;">Photos: Jacek Dylag, Johny Goerend, Carrie Borden, Simon Kessler, nader saremi, Quentin Schulz, Sami Ullah, Jason Mavrommatis, Andreas, Abdullah Habib, Free Walking Tour Salzburg, Ervin Lukacs, William Zhang, Johannes M&auml;ndle, E. Diop, Leonhard Niederwimmer, Leyre, David Vives, Marie Rouilly, Alisa Anton and Luke Wang via Unsplash.</p>
+  </div>
+</section>
+
+<section class="theme-dark">
+  <div class="wrap" style="text-align:center;">
+    {ad_slot()}
+    <h2>Fancy Vienna for yourself?</h2>
+    <p class="lead" style="max-width:56ch; margin:16px auto 28px;">I can build a trip around a long weekend for two, a Christmas market break, a stay in one of the grand hotels on the Ring, or Vienna paired with Salzburg, Budapest or Prague, with flights, trains, hotels and transfers all linked up around what you're after.</p>
+    <div class="btn-row" style="justify-content:center;">
+      <a class="btn btn-primary" href="book.html">How to Book with Jake</a>
+      <a class="btn btn-secondary" href="destinations.html">More destination guides</a>
+    </div>
+  </div>
+</section>
+
+::NEWSLETTER::
+"""
+vienna_guide_body = vienna_guide_body.replace("::NEWSLETTER::", newsletter_section())
+
+VIENNA_GUIDE_SCHEMA = article_and_faq_schema(
+    "Vienna",
+    "My guide to Vienna: flights from the UK, getting in from the airport during the 2026 to 2027 rail works, weather by month, where to stay, the hotels I can price up for you by the State Opera, Am Hof, the MuseumsQuartier and the Belvedere, Sch\u00f6nbrunn, the Hofburg and the Christmas markets, three ways to add Salzburg, Budapest or Prague, real tours and what it costs.",
+    "vienna.html",
+    "https://images.unsplash.com/photo-1519923041107-e4dc8d9193da?auto=format&fit=crop&w=1200&q=80",
+    faqs=[
+        ("Can you book a holiday to Vienna for me?", "Yes. I compare prices across the flights, hotels and transfers I have access to across the suppliers I work with, to find the best fit for your dates and budget, whether that is a long weekend, a Christmas market break, a stay in one of the grand hotels on the Ring, or Vienna paired with Salzburg, Budapest or Prague."),
+        ("How long is the flight to Vienna from the UK?", "Around 2 hours 20 minutes from London. British Airways and Austrian Airlines fly from Heathrow, Ryanair from Stansted, and Jet2 flies from Manchester, Birmingham and Leeds Bradford on selected dates."),
+        ("How do I get from Vienna airport to the city centre in 2026 and 2027?", "While Vienna's main S-Bahn line is closed for rebuilding, from late summer 2026 to the end of October 2027, the City Airport Train runs as a non-stop premium coach to Wien Mitte, at 14.90 euros for a full price single. The Vienna Airport Lines bus to Schwedenplatz takes around 22 minutes for 11 euros, and fast intercity trains still run to Wien Hauptbahnhof in around 15 minutes. A private transfer is the least hassle option."),
+        ("How many nights do you need in Vienna?", "Three nights is ideal for a first visit, enough for Schonbrunn, the Hofburg, the Belvedere, St Stephen's Cathedral and a concert. Two nights works as a long weekend, and four or five lets you add a Wachau Valley day trip or a few nights in Salzburg or Budapest."),
+        ("Where is the best area to stay in Vienna?", "Most visitors are best off in or close to the 1st district, the old town inside the Ringstrasse, where most of the big sights are within walking distance. The 7th district around the MuseumsQuartier is more relaxed and creative, and the 3rd district near the Belvedere is calmer and handy for the main station."),
+        ("How much is the tourist tax in Vienna?", "Since 1 July 2026, Vienna's local tax has been 5% of the room price, worked out before VAT and breakfast, and it is due to rise to 8% from 1 July 2027. It is usually added to your bill at the hotel."),
+    ]
+)
+with open(os.path.join(SITE, "vienna.html"), "w", encoding="utf-8") as f:
+    f.write(page(
+        "Vienna | Travel Agent Jake",
+        "My guide to Vienna: flights from the UK, getting in from the airport during the 2026 to 2027 rail works, weather by month, where to stay, the hotels I can price up for you by the State Opera, Am Hof, the MuseumsQuartier and the Belvedere, Sch\u00f6nbrunn, the Hofburg and the Christmas markets, three ways to add Salzburg, Budapest or Prague, real tours and what it costs.",
+        "destinations.html",
+        vienna_guide_body,
+        extra_schema=VIENNA_GUIDE_SCHEMA,
+        canonical_path="vienna.html"
+    ))
+print("vienna.html written")
+
+
 
 
 
@@ -37231,6 +37547,7 @@ SITEMAP_PAGES = [
     ("amsterdam.html", "0.6"),
     ("paris.html", "0.6"),
     ("budapest.html", "0.6"),
+    ("vienna.html", "0.6"),
     ("travel-tips.html", "0.7"),
     ("breeze-vs-airalo-esim.html", "0.6"),
     ("christmas-markets-budapest-vienna-prague.html", "0.6"),
