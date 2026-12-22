@@ -555,6 +555,8 @@ SEO_META = {
  "Bodrum town, Gumbet, Turgutreis, Yalikavak or Torba? Weather by month, the hotels I book, things to do and what a week in Bodrum costs."),
 "turkey-dalaman.html": ("Dalaman holidays: Marmaris to Fethiye" + S,
  "Marmaris, Icmeler, Fethiye, Oludeniz, Dalyan or Gocek? Weather by month, the hotels I book and what a week near Dalaman costs."),
+"venice.html": ("Venice city break guide: where to stay" + S,
+ "Flights from the UK, the airport boat, weather by month, the hotels I book, the 2027 access fee, adding Florence or Lake Garda, and real costs."),
 "vienna.html": ("Vienna city break guide: where to stay" + S,
  "Flights from the UK, the airport during the rail works, weather by month, the hotels I book, adding Salzburg or Budapest, and real costs."),
 "vietnam.html": ("Vietnam holiday guide" + S,
@@ -2827,6 +2829,12 @@ DESTINATION_POSTS = [
         "title": "Vienna",
         "excerpt": "Sch\u00f6nbrunn Palace, the Hofburg, the Belvedere, the coffee houses and the Christmas markets: flights from the UK, weather by month, where to stay, the hotels I can price up for you, three ways to add Salzburg, Budapest or Prague and what it costs.",
         "image": "https://images.unsplash.com/photo-1519923041107-e4dc8d9193da?auto=format&fit=crop&w=1200&q=80",
+    },    {
+        "slug": "venice.html",
+        "meta": "Italy",
+        "title": "Venice",
+        "excerpt": "St Mark's Basilica, the Doge's Palace, the Rialto, the Grand Canal, Murano and Burano: flights from the UK, weather by month, where to stay, the hotels I can price up for you, three ways to add Florence and Rome, Lake Garda or the Dolomites and what it costs.",
+        "image": "https://images.unsplash.com/photo-1634548082207-671d952e93d1?auto=format&fit=crop&w=1200&q=80",
     },
 ]
 
@@ -35471,6 +35479,318 @@ with open(os.path.join(SITE, "vienna.html"), "w", encoding="utf-8") as f:
     ))
 print("vienna.html written")
 
+venice_guide_body = f"""
+<section class="theme-dark" style="padding-bottom:36px;">
+  <div class="wrap">
+    <div class="eyebrow"><a href="destinations.html" style="color:inherit;">&larr; Destinations</a></div>
+    <h1>VENICE</h1>
+    <p class="lead" style="margin-top:18px; margin-bottom:0;">Venice is a city built on water, with no cars, no scooters and more than 400 bridges, where the main street is a canal and your airport transfer can be a boat. Add the golden mosaics of St Mark's Basilica, the Doge's Palace, the Rialto Bridge, the painted houses of Burano and an evening of wine and cicchetti in a tiny backstreet bar, and there's nowhere else like it. This is how I put a Venice trip together, where to stay, the hotels I can price up for you, three ways to add Florence and Rome, Lake Garda or the Dolomites, and what it all costs.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>What Jake says about Venice</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1634548082207-671d952e93d1?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="The Grand Canal in Venice with Santa Maria della Salute in the distance" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p>Venice gets a reputation for being crowded and expensive, and around St Mark's Square in the middle of a summer's day, it can be both. My advice is simple. Stay on the islands rather than on the mainland, and stay at least two nights. The day trippers head home in the late afternoon, and the city you're left with in the evening and first thing in the morning is a completely different place, quiet, beautiful and very easy to fall in love with.</p>
+    <p style="margin-top:14px;">I compare prices across the flights, hotels and transfers I have access to across the suppliers I work with, to find the best fit for your dates and budget, whether that's a long weekend for two, a honeymoon or big anniversary on the Grand Canal, a family trip with a pool, or Venice paired with Florence and Rome, Lake Garda or the Dolomites.</p>
+    {jake_tip("Think about your luggage before you choose your hotel. There are no cars in Venice, so you'll be carrying your cases over bridges from the nearest boat stop. I always check how many bridges sit between the stop and the hotel door, and if you've got big cases, a private water taxi can be worth every penny.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Trip length &amp; who it suits</h2>
+    <p style="margin-top:14px;">Three nights is the sweet spot for a first visit, enough for St Mark's Basilica, the Doge's Palace, the Rialto, a gondola ride, a half day on Murano and Burano and plenty of time to get happily lost. Two nights works for a long weekend if you pick your highlights. Four or five nights lets you slow right down and see the quieter corners of Cannaregio, Castello and Dorsoduro, or head for the beach on the Lido in summer.</p>
+    <p style="margin-top:14px;">It suits couples most of all, along with honeymooners, art and history lovers, food lovers and anyone celebrating something special. Older children tend to love the boats and the bridges. It's harder work with a pushchair, or if you find steps difficult, because almost every route involves a bridge, so tell me at the start and I'll look for a hotel close to a boat stop on a flatter route. It isn't one for big nightlife or a cheap break.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Getting there</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1633022615090-71cdeae08943?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="An aeroplane wing over the snow capped Alps" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p>The flight to Venice takes around 2 hours 10 to 2 hours 20 minutes from London, often with a lovely view of the Alps on the way. British Airways flies from Heathrow, easyJet flies from Gatwick, Bristol and Manchester, with Edinburgh on selected dates, and Jet2 flies from Birmingham and Manchester on selected dates. Ryanair flies from several UK airports, including Stansted. Routes and dates change each season, so I always check what's running for yours.</p>
+    <p style="margin-top:14px;">Most flights land at Venice Marco Polo, on the edge of the lagoon. The Alilaguna airport boat costs &euro;18, about &pound;15.70, each way and takes around an hour to the Rialto on the Orange line, or nearer an hour and a half to San Marco on the Blue line. The express bus to Piazzale Roma, the last stop for road traffic, takes around 20 to 25 minutes and costs &euro;10 to &euro;12, about &pound;8.70 to &pound;10.40, and from there you walk or take a water bus. A private water taxi takes around 30 to 40 minutes and usually costs somewhere from &euro;140 to &euro;180, about &pound;122 to &pound;157, for the whole boat to a central address.</p>
+    <p style="margin-top:14px;">Some Ryanair flights use Treviso airport instead, which is further away on the mainland. The bus from there to Piazzale Roma takes around 40 minutes and costs about &euro;14, or &pound;12.20.</p>
+    {jake_tip("Check which airport your flight uses before you book, as Marco Polo and Treviso can both be sold as Venice. If you're landing late at night, tell me, because the boats and buses thin out and I'd rather have a transfer waiting for you than leave you to work it out in the dark.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    {ad_slot()}
+    <h2>Weather by month</h2>
+    <p style="margin-top:14px;">Venice has hot, humid summers, with average highs in the high 20s in July and August, and cold, damp winters, with highs of around 7 to 9 degrees from December to February and a fair bit of fog. Spring and early autumn are mild and the most comfortable for walking. Autumn is the wettest time of year, and it's also the main season for acqua alta, the high tides that can flood the lowest parts of the city.</p>
+    <div class="weather-table-wrap">
+      <table class="weather-table">
+        <thead>
+          <tr><th>Month</th><th>Average high</th><th>Rainfall</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>January</td><td>7&deg;C</td><td>64mm</td></tr>
+          <tr><td>February</td><td>9&deg;C</td><td>66mm</td></tr>
+          <tr><td>March</td><td>13&deg;C</td><td>72mm</td></tr>
+          <tr><td>April</td><td>17&deg;C</td><td>89mm</td></tr>
+          <tr><td>May</td><td>21&deg;C</td><td>95mm</td></tr>
+          <tr><td>June</td><td>26&deg;C</td><td>78mm</td></tr>
+          <tr><td>July</td><td>28&deg;C</td><td>67mm</td></tr>
+          <tr><td>August</td><td>28&deg;C</td><td>84mm</td></tr>
+          <tr><td>September</td><td>23&deg;C</td><td>126mm</td></tr>
+          <tr><td>October</td><td>18&deg;C</td><td>126mm</td></tr>
+          <tr><td>November</td><td>13&deg;C</td><td>134mm</td></tr>
+          <tr><td>December</td><td>8&deg;C</td><td>80mm</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">Approximate long term averages for Venice from Climate-Data.org, rounded. Rainfall figures in particular vary between sources and from year to year.</p>
+    {jake_tip("Don't let the word acqua alta put you off an autumn or winter trip. The MOSE flood barrier is now raised when a very high tide is forecast, which has made serious flooding much rarer. St Mark's Square is one of the lowest points in the city so it can still get wet, but it usually passes in a few hours. Waterproof shoes are a good idea from October to March.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Best time to visit</h2>
+    <p style="margin-top:14px;">For most people, April to early June and mid September to October are the best months, with comfortable temperatures and long enough days to enjoy the canals. July and August are the hottest, busiest and most humid. November to January, away from Christmas and New Year, is the quietest and best value time to go, and Venice in the winter mist is very atmospheric. The Venice Carnival, with its masks and costumes, runs from 23 January to 9 February 2027, and hotel prices jump for it. The Architecture Biennale runs from 8 May to 21 November 2027, which adds to demand for rooms too.</p>
+    <p style="margin-top:14px;">On 72 days between 26 March and 15 August 2027, day visitors to the historic centre have to pay an access fee between 8.30am and 4.30pm. It's &euro;5, about &pound;4.30, if you pay at least 10 days ahead, or &euro;10, about &pound;8.70, after that. If you're staying overnight in Venice you don't pay it, but you do still need an exemption, so check with your hotel or on the city's official access fee website before you travel.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Where to stay</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1659207802388-5e5d648989bb?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="A view over Venice and the lagoon from the top of St Mark's Campanile" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p>Venice is split into six districts, called sestieri. <strong>San Marco</strong> is the heart of it all, with the big sights on your doorstep, the highest prices and the most people. <strong>Dorsoduro</strong>, across the Accademia Bridge, is arty and relaxed, with the Peggy Guggenheim Collection, the Accademia gallery and good bars around Campo Santa Margherita. <strong>Cannaregio</strong> is more local, with long canals lined with wine bars, and it's handy for the station. <strong>Castello</strong> is quiet once you get past the waterfront, and <strong>San Polo and Santa Croce</strong> cover the Rialto market and the streets towards Piazzale Roma. <strong>Giudecca</strong> and the private islands give you space and pools, with a boat ride into the centre.</p>
+    <p style="margin-top:14px;">Hotels in Mestre, on the mainland, are cheaper, and trains and buses run across the bridge, but you miss the early mornings and evenings that make Venice special. I'd only suggest it if budget is the priority.</p>
+    <p style="margin-top:14px;">Six real, bookable picks across the city.</p>
+    <div class="grid-2-eq equal-cards" style="margin-top:22px;">
+      <div class="jake-card">
+        <div class="accom-category">Best for luxury, the waterfront by St Mark's</div>
+        <img src="https://images.unsplash.com/photo-1544520037-d2eb51f6a9f9?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Gondolas moored on the Riva degli Schiavoni waterfront in Venice" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">Danieli, Venezia, A Four Seasons Hotel</h3>
+        <p>Venice's grand old waterfront hotel, on the Riva degli Schiavoni just a few steps from St Mark's Square. It reopened as a Four Seasons in July 2026 after a major restoration, with 120 rooms and suites in the first phase and more due in 2027 when the last of its buildings is finished. The rooftop Terrazza Danieli restaurant looks out over the lagoon to San Giorgio Maggiore. My pick for a honeymoon or a once in a lifetime stay. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best for a garden and some peace, Cannaregio</div>
+        <img src="https://images.unsplash.com/photo-1519730870542-6fcb06050e78?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="A stone bridge over a canal in Venice" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">NH Collection Venezia Grand Hotel Palazzo dei Dogi</h3>
+        <p>A 17th century palace with 64 rooms and suites in a quiet, residential part of Cannaregio, with something very rare in Venice, a 2,000 square metre private garden running down to the lagoon. The Madonna dell'Orto boat stop is around two minutes' walk away, and there's a bookable shuttle boat to the St Mark's area at set times. My pick for couples who want calm at the end of the day. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best for a rooftop pool, Giudecca</div>
+        <img src="https://images.unsplash.com/photo-1595000253720-23419f7a0eb3?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="San Giorgio Maggiore across the water in Venice" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">Hilton Molino Stucky Venice</h3>
+        <p>A huge restored flour mill on the island of Giudecca, with 379 rooms and suites, a rooftop pool that's open from around mid May to September, and the Skyline rooftop bar with views right across the city. The hotel's own shuttle boat runs to St Mark's and Zattere, at &euro;18, about &pound;15.70, per person for your stay. My pick for summer trips and anyone who likes the space and facilities of a big hotel. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best for families in summer, a private island</div>
+        <img src="https://images.unsplash.com/photo-1562846900-49c2aed3cf4d?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="The island of San Giorgio Maggiore in the Venice lagoon" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">JW Marriott Venice Resort &amp; Spa</h3>
+        <p>A five star resort on its own island, Isola delle Rose, with 266 rooms, gardens, a family pool, a rooftop pool and a big spa. A complimentary shuttle boat links it with the St Mark's area. It's seasonal, closed over the winter and due to reopen in spring 2027. My pick for families, or for anyone who wants a resort stay with Venice across the water. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best for St Mark's, four star</div>
+        <img src="https://images.unsplash.com/photo-1591290800687-3f0998a3426c?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Cafe tables and chairs in St Mark's Square in Venice" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">Hotel Saturnia &amp; International</h3>
+        <p>A traditional four star hotel on Calle Larga XXII Marzo, around five minutes' walk from St Mark's Square, with just under 90 rooms, a rooftop terrace, a courtyard for summer breakfasts and its own restaurant, La Caravella. The family rooms sleep up to four, which is hard to find this close to the square. My pick for a first visit when you want to walk everywhere. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best for easy arrivals, near the station</div>
+        <img src="https://images.unsplash.com/photo-1566467217431-59ada4166e7f?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="A boat on the Grand Canal by the church of San Simeone Piccolo in Venice" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">Hotel Carlton on the Grand Canal</h3>
+        <p>A four star hotel of around 145 rooms on the Grand Canal in Santa Croce, about five minutes' walk from Santa Lucia train station and close to Piazzale Roma for the airport bus. Rooms are in a classic Venetian style, and some look over the Grand Canal. There's a rooftop terrace too, though it's seasonal. My pick for multi centre trips by train and for keeping the luggage carrying to a minimum. I can price this one up for you.</p>
+      </div>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">Facilities and room details as published at the time of writing. Venice charges a nightly tourist tax per person, for up to five nights, paid at the hotel. In 2026 it was up to &euro;5, about &pound;4.30, and the city has announced it will rise to as much as &euro;9.50, about &pound;8.30, at the top hotels from spring 2027. Facilities can change or close for refurbishment, and I always check current pricing, any extra charges and availability before booking.</p>
+  </div>
+</section>
+
+{SUPPLIER_SECTION}
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Getting around</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1523723001464-3bf9791eeed5?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="A vaporetto water bus on the Grand Canal in Venice" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p>You'll walk most places, as the city is smaller than it looks and getting lost is half the fun. For longer hops, the vaporetto water buses run up and down the Grand Canal and out to the islands. A single ticket costs &euro;9.50, about &pound;8.30, and lasts 75 minutes, so if you'll use the boats more than a couple of times a day, a pass is better value. A 24 hour pass is &euro;25, about &pound;21.70, 48 hours is &euro;35, about &pound;30.40, and 72 hours is &euro;45, about &pound;39.10. The standard passes don't include the airport.</p>
+    <p style="margin-top:14px;">Line 1 is the slow boat along the whole length of the Grand Canal, and it's one of the best value sightseeing trips in the city. To cross the Grand Canal between bridges, look for a traghetto, a plain, shared gondola that rows you across for around &euro;2, about &pound;1.70.</p>
+    {jake_tip("Ride Line 1 from Piazzale Roma to San Marco early in the morning or after dinner, when it's much quieter, and try to get a seat outside. Validate your ticket at the machine before you get on every time, as inspectors do check.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Multi centre: three ways to put Venice together</h2>
+    <p style="margin-top:14px;">Venice has fast trains to Florence, Rome and Verona right from the edge of the Grand Canal, and the mountains are only a couple of hours north, so it's one of the easiest cities in Italy to build a bigger trip around. Here are three ways I'd do it.</p>
+    <div class="grid-2-eq equal-cards" style="margin-top:22px;">
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1585595751864-6e56dbd53658?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Florence Cathedral and the city skyline" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">The classic trio: Venice, Florence &amp; Rome</h3>
+        <p>Around 9 to 10 nights: 3 nights in Venice, then a direct fast train of a little over 2 hours to Florence for 3 nights of Renaissance art and Tuscan food, then around an hour and a half on to Rome for 3 or 4 nights of the Colosseum and the Vatican. Fly into Venice and home from Rome, so there's no doubling back. More in my <a href="rome.html">Rome guide</a>.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1556992676-f9313b17a1ee?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="The Scaligero Castle and waterfront in Sirmione on Lake Garda" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">Canals &amp; lake: Venice &amp; Lake Garda</h3>
+        <p>Around 9 to 10 nights: 2 or 3 nights in Venice, then around an hour and a quarter to an hour and a half by the faster trains to Peschiera for 7 nights by the lake, with ferries between the towns and Verona close by. You can fly into Venice and home from Verona. It works best from late April to early October. More in my <a href="lake-garda.html">Lake Garda guide</a>.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1730422206439-cba909ebb3a3?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="A village beneath the mountains in the Dolomites" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">City &amp; mountains: Venice &amp; the Dolomites</h3>
+        <p>Around 7 nights: 3 nights in Venice, then a direct coach or private transfer of around 2 to 3 hours up to Cortina d'Ampezzo for 4 nights in the mountains. In summer it's hiking, cable cars and mountain huts, and in winter it's skiing. It's a real change of scene, and you fly in and out of Venice.</p>
+      </div>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">These are built as separate flights, trains, hotel bookings and transfers combined into one trip, not a single packaged product. Message Jake and he'll put the whole itinerary together for you. Journey times depend on the schedules for your dates.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Things to do</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1535825400335-401dbaeea8d2?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="A gondolier steering a gondola along a canal in Venice" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p>A few of the bookable tours worth having on your radar, from a guided tour of the Doge's Palace and St Mark's and a gondola ride on the Grand Canal to a boat trip to Murano and Burano with a glass factory visit and a small group food tour with wine and spritz.</p>
+    <div style="margin-top:22px;">
+      <div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-GB" data-gyg-widget="activities" data-gyg-number-of-items="4" data-gyg-partner-id="EFDILG1" data-gyg-tour-ids="56650,221382,415014,9449"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/venice-l35/">GetYourGuide</a></span></div>
+      <div class="btn-row" style="margin-top:18px;">
+        <a class="btn btn-secondary" href="https://www.getyourguide.com/venice-l35/?partner_id=EFDILG1&amp;utm_medium=online_publisher" target="_blank" rel="sponsored noopener">See more things to do in Venice &rarr;</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Places to visit</h2>
+    <div class="grid-2-eq equal-cards" style="margin-top:22px;">
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1591019890426-35f0f6255517?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="The front of St Mark's Basilica in Venice under a blue sky" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">St Mark's Basilica &amp; the Campanile</h3>
+        <p>Venice's great cathedral, covered inside with golden mosaics. Basic entry on a booked time slot was &euro;10, about &pound;8.70, in 2026, or &euro;30, about &pound;26, for the full ticket with the Pala d'Oro altarpiece, the museum and the terrace over the square. Shoulders and knees need to be covered. The Campanile, the bell tower opposite, was &euro;15, about &pound;13, for one of the best views in the city.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1551278744-ff43597bf4c2?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="The Doge's Palace and the Campanile in Venice" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">The Doge's Palace</h3>
+        <p>The pink and white Gothic palace where Venice was ruled for centuries, with vast painted halls, the old prisons and the walk across the Bridge of Sighs. The St Mark's Square Museums ticket covers it, along with the Correr Museum, and was &euro;35, about &pound;30.40, in 2026, or &euro;30, about &pound;26, if you booked at least 30 days ahead.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1613808001729-679e046f7c66?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="The Rialto Bridge over the Grand Canal in Venice" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">The Rialto Bridge &amp; market</h3>
+        <p>The oldest and most famous bridge across the Grand Canal, lined with little shops. Go early, before the crowds, then walk over to the Rialto market on the San Polo side, where locals buy their fish, fruit and vegetables in the morning. The lanes around it are full of bacari, the small wine bars that serve cicchetti, Venice's answer to tapas.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1497801070587-c20425a26098?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Brightly coloured houses along a canal on the island of Burano" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">Burano</h3>
+        <p>A fishing island in the northern lagoon where every house is painted a different bright colour. It's known for its lace, its seafood and being one of the prettiest places in Italy to take a photo. It takes around 45 minutes by vaporetto, so go early or stay into the late afternoon once the tour groups have gone.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1635184549996-8e482768acea?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="A glassblower shaping a small glass horse" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">Murano</h3>
+        <p>The home of Venetian glassmaking since the 13th century, and a short vaporetto ride from the north side of the city. You can watch a glassblowing demonstration, visit the Glass Museum and pick up something handmade. It pairs well with Burano for a half day or full day on the lagoon.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1572371411414-419e350fe148?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="The domed basilica of Santa Maria della Salute in Venice" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">Dorsoduro &amp; the Salute</h3>
+        <p>The domed church of Santa Maria della Salute guards the entrance to the Grand Canal, and it's free to go into the main church. Around it are the Peggy Guggenheim Collection of modern art and the Accademia gallery of Venetian masters. Finish with a walk along the sunny Zattere waterfront and a gelato.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Cost of living: what things cost</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1750701261255-87da8f30b3ce?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="A bright orange spritz served with small snacks" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p>Venice is one of the most expensive cities in Italy, mostly because everything has to arrive by boat. Hotels are the biggest cost, especially from spring to autumn and during Carnival. Eating and drinking doesn't have to be, as long as you step away from St Mark's Square. A plate of cicchetti and a glass of wine standing at the bar in Cannaregio or San Polo is one of the best value meals in the city. Prices below are shown in pounds, converted at a rate of around &euro;1.15 to the pound, correct at the time of writing.</p>
+    <div class="weather-table-wrap">
+      <table class="weather-table">
+        <thead>
+          <tr><th>Item</th><th>Typical price</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Single vaporetto ticket, 75 minutes</td><td>about &pound;8.30 (&euro;9.50)</td></tr>
+          <tr><td>72 hour vaporetto pass</td><td>about &pound;39.10 (&euro;45)</td></tr>
+          <tr><td>Alilaguna airport boat, single</td><td>about &pound;15.70 (&euro;18)</td></tr>
+          <tr><td>Gondola, 30 minutes in the day, per boat for up to five</td><td>about &pound;78 (&euro;90)</td></tr>
+          <tr><td>Gondola, 35 minutes from 7pm, per boat for up to five</td><td>about &pound;96 (&euro;110)</td></tr>
+          <tr><td>Doge's Palace and St Mark's Square Museums, adult (2026)</td><td>about &pound;30.40 (&euro;35), less if booked 30 days ahead</td></tr>
+          <tr><td>St Mark's Basilica, basic entry (2026)</td><td>about &pound;8.70 (&euro;10)</td></tr>
+          <tr><td>Day visitor access fee, selected dates in 2027</td><td>about &pound;4.30 (&euro;5) or &pound;8.70 (&euro;10)</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">Source: published transport fares, the city's set gondola rates and attraction prices, checked at time of writing. 2027 fares and ticket prices may be different. Pound conversion is approximate and will move around.</p>
+    {jake_tip("Gondola prices are set by the city and they're per boat, not per person, so sharing with family or friends brings the cost right down. Agree the price and the length of the ride before you step in, and ask for the small back canals rather than just the Grand Canal. In restaurants, look for the coperto, a small cover charge per person, and check whether service is included before you tip.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Quick practical info</h2>
+    <p style="margin-top:14px;">The essentials, at a glance.</p>
+    <div class="weather-table-wrap" style="margin-top:22px;">
+      <table class="weather-table">
+        <tbody>
+          <tr><td>Currency</td><td>Euro (EUR). Cards are widely accepted, though it's handy to carry a little cash for traghetti, small bars and market stalls. Always choose to pay in euros when a card machine asks</td></tr>
+          <tr><td>Plug type</td><td>Type C, F and L, at 230V. You will need a travel adapter, as UK plugs do not fit</td></tr>
+          <tr><td>Language</td><td>Italian. English is widely spoken in hotels, restaurants and at the main sights, and a buongiorno and a grazie always go down well</td></tr>
+          <tr><td>Travel time from the UK</td><td>Around 2 hours 10 to 2 hours 20 minutes by air from London, a little longer from the north of England and Scotland</td></tr>
+          <tr><td>Time difference</td><td>Venice is 1 hour ahead of the UK all year, and the clocks change on the same dates</td></tr>
+          <tr><td>Entry requirements</td><td>Italy is in the EU and the Schengen area, so UK passport holders can stay up to 90 days in any 180 day period without a visa, and the EU's Entry/Exit System applies at the border. Your passport should be less than 10 years old and valid for at least 3 months after you leave. Check the current rules on GOV.UK before you travel</td></tr>
+          <tr><td>Tourist tax</td><td>Charged per person, per night, for up to five nights, and paid at the hotel. Up to &euro;5, about &pound;4.30, in 2026, and due to rise to as much as &euro;9.50, about &pound;8.30, from spring 2027</td></tr>
+          <tr><td>Access fee</td><td>For day visitors on 72 dates from 26 March to 15 August 2027. Overnight guests in Venice don't pay but do need an exemption</td></tr>
+          <tr><td>Health</td><td>Your UK GHIC is valid in Italy for state healthcare, but it is not a replacement for proper travel insurance with medical cover, which is essential. Tap water is safe to drink, and there are free drinking fountains around the city. Check TravelHealthPro before you go</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">Requirements and travel advice change from time to time, I always check the current rules and the latest Foreign Office advice with clients before they travel.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <p style="font-size:12px; opacity:0.6;">Photos: Alessio Bachetti, Devam Jhabak, Eric Barrett, Florin Gorgan, Ricardo Gomez Angel, Alessandro Cavestro, Vlad Hilitanu, Lukas Krasa, Faria Anzum, Henri Picot, Nicola Pavan, Julia Solonina, Deiziane Silva, Alessandro Ranica, Marika Sartori, Daniele Barison, Claudio Schwarz, Nathan Riley, Dan Hadar and Thibault Lam Tran via Unsplash.</p>
+  </div>
+</section>
+
+<section class="theme-dark">
+  <div class="wrap" style="text-align:center;">
+    {ad_slot()}
+    <h2>Fancy Venice for yourself?</h2>
+    <p class="lead" style="max-width:56ch; margin:16px auto 28px;">I can build a trip around a long weekend for two, a honeymoon on the waterfront, a family stay with a pool, or Venice paired with Florence and Rome, Lake Garda or the Dolomites, with flights, trains, hotels and transfers all linked up around what you're after.</p>
+    <div class="btn-row" style="justify-content:center;">
+      <a class="btn btn-primary" href="book.html">How to Book with Jake</a>
+      <a class="btn btn-secondary" href="destinations.html">More destination guides</a>
+    </div>
+  </div>
+</section>
+
+::NEWSLETTER::
+"""
+venice_guide_body = venice_guide_body.replace("::NEWSLETTER::", newsletter_section())
+
+VENICE_GUIDE_SCHEMA = article_and_faq_schema(
+    "Venice",
+    "My guide to Venice: flights from the UK, getting in from the airport by boat, weather by month, where to stay, the hotels I can price up for you by St Mark's, in Cannaregio and on the lagoon islands, the Doge's Palace, the Rialto, Murano and Burano, the 2027 access fee, three ways to add Florence and Rome, Lake Garda or the Dolomites, real tours and what it costs.",
+    "venice.html",
+    "https://images.unsplash.com/photo-1634548082207-671d952e93d1?auto=format&fit=crop&w=1200&q=80",
+    faqs=[
+        ("Can you book a holiday to Venice for me?", "Yes. I compare prices across the flights, hotels and transfers I have access to across the suppliers I work with, to find the best fit for your dates and budget, whether that is a long weekend, a honeymoon, a family stay with a pool, or Venice paired with Florence and Rome, Lake Garda or the Dolomites."),
+        ("How long is the flight to Venice from the UK?", "Around 2 hours 10 to 2 hours 20 minutes from London. British Airways flies from Heathrow, easyJet from Gatwick, Bristol and Manchester, Ryanair from several airports including Stansted, and Jet2 from Birmingham and Manchester on selected dates."),
+        ("How do I get from Venice Marco Polo airport to the city?", "The Alilaguna airport boat costs 18 euros each way and takes around an hour to the Rialto. The express bus to Piazzale Roma takes around 20 to 25 minutes for 10 to 12 euros, and from there you walk or take a water bus. A private water taxi takes around 30 to 40 minutes and is the easiest option with luggage."),
+        ("How many nights do you need in Venice?", "Three nights is ideal for a first visit, enough for St Mark's Basilica, the Doge's Palace, the Rialto and a half day on Murano and Burano. Two nights works as a long weekend, and staying overnight means you see the city once the day trippers have gone."),
+        ("Do I have to pay the Venice access fee if I'm staying in a hotel?", "No. The access fee is for day visitors, on 72 dates between 26 March and 15 August 2027. Overnight guests staying in Venice don't pay it, but they do need an exemption, so check with your hotel or on the city's official access fee website before you travel. You will pay the separate nightly tourist tax at your hotel."),
+        ("How much does a gondola ride cost in Venice?", "The city sets the rate at 90 euros for 30 minutes in the day and 110 euros for 35 minutes from 7pm. That is per gondola, not per person, and each one takes up to five people."),
+    ]
+)
+with open(os.path.join(SITE, "venice.html"), "w", encoding="utf-8") as f:
+    f.write(page(
+        "Venice | Travel Agent Jake",
+        "My guide to Venice: flights from the UK, getting in from the airport by boat, weather by month, where to stay, the hotels I can price up for you by St Mark's, in Cannaregio and on the lagoon islands, the Doge's Palace, the Rialto, Murano and Burano, the 2027 access fee, three ways to add Florence and Rome, Lake Garda or the Dolomites, real tours and what it costs.",
+        "destinations.html",
+        venice_guide_body,
+        extra_schema=VENICE_GUIDE_SCHEMA,
+        canonical_path="venice.html"
+    ))
+print("venice.html written")
+
 
 
 
@@ -37706,6 +38026,7 @@ SITEMAP_PAGES = [
     ("paris.html", "0.6"),
     ("budapest.html", "0.6"),
     ("vienna.html", "0.6"),
+    ("venice.html", "0.6"),
     ("travel-tips.html", "0.7"),
     ("breeze-vs-airalo-esim.html", "0.6"),
     ("christmas-markets-budapest-vienna-prague.html", "0.6"),
