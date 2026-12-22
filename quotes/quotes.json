@@ -1973,6 +1973,17 @@
    "created": "2026-12-22",
    "departs": "2027-09-07",
    "fromPrice": 1820.7
+  },
+  {
+   "slug": "niamhcoughlan",
+   "url": "https://quotes.travelagentjake.co.uk/niamhcoughlan",
+   "customer": "Niamh Coughlan",
+   "enquiryId": "mxytu4ci1e55",
+   "quoteRequestId": "req_mxyvreag",
+   "title": "Winter sun all inclusive, 14 nights for 2 adults and 2 children (6, 9) from Gatwick, Gran Canaria Sun 31 Jan 2027 (LIVVO Valle Taurito, Abora Interclub Atlantic, easyJet) or Cape Verde Mon 1 Feb 2027 (Riu Touareg, TUI)",
+   "created": "2026-12-22",
+   "departs": "2027-01-31",
+   "fromPrice": 3454.5
   }
  ]
 }
