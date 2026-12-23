@@ -405,6 +405,8 @@ SEO_META = {
  "How Antarctica cruises work from the UK: getting to Ushuaia, when to sail, the voyages I book, what you'll see and what a trip costs."),
 "antigua.html": ("Antigua holidays: where to stay" + S,
  "Which coast to stay on, direct flights from the UK, weather by month and the hotels I book, from adults only hideaways to family all inclusives."),
+"athens.html": ("Athens city break guide: where to stay" + S,
+ "Flights from the UK, the airport metro, weather by month, the hotels I book, Acropolis tickets, adding Santorini or Hydra, and real costs."),
 "australia.html": ("Australia and Sydney holiday guide" + S,
  "Getting to Sydney, the best time to go, where to stay, and how to add Cairns, Melbourne or Uluru. Plus what a trip to Australia costs from the UK."),
 "bali.html": ("Bali holidays: where to stay" + S,
@@ -2835,6 +2837,13 @@ DESTINATION_POSTS = [
         "title": "Venice",
         "excerpt": "St Mark's Basilica, the Doge's Palace, the Rialto, the Grand Canal, Murano and Burano: flights from the UK, weather by month, where to stay, the hotels I can price up for you, three ways to add Florence and Rome, Lake Garda or the Dolomites and what it costs.",
         "image": "https://images.unsplash.com/photo-1634548082207-671d952e93d1?auto=format&fit=crop&w=1200&q=80",
+    },
+    {
+        "slug": "athens.html",
+        "meta": "Greece",
+        "title": "Athens",
+        "excerpt": "The Acropolis, Plaka, the Ancient Agora, rooftop evenings and sunset at Cape Sounion: flights from the UK, weather by month, where to stay, the hotels I can price up for you, three ways to add Santorini, Naxos or Hydra and what it costs.",
+        "image": "https://images.unsplash.com/photo-1603565816030-6b389eeb23cb?auto=format&fit=crop&w=1200&q=80",
     },
 ]
 
@@ -35791,6 +35800,318 @@ with open(os.path.join(SITE, "venice.html"), "w", encoding="utf-8") as f:
     ))
 print("venice.html written")
 
+athens_guide_body = f"""
+<section class="theme-dark" style="padding-bottom:36px;">
+  <div class="wrap">
+    <div class="eyebrow"><a href="destinations.html" style="color:inherit;">&larr; Destinations</a></div>
+    <h1>ATHENS</h1>
+    <p class="lead" style="margin-top:18px; margin-bottom:0;">Athens is a city where you can have breakfast under a 2,500 year old temple, spend the afternoon on a beach and finish the day with cocktails on a rooftop while the Parthenon lights up in front of you. Add the lanes of Plaka, brilliant food at sensible prices and a port full of ferries to the islands, and it deserves far more than one rushed night on the way to somewhere else. This is how I put an Athens trip together, where to stay, the hotels I can price up for you, three ways to add Santorini, Naxos or Hydra, and what it all costs.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>What Jake says about Athens</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1603565816030-6b389eeb23cb?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="The Acropolis of Athens at golden hour" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p>A lot of people treat Athens as a stopover on the way to the islands, and I think that's a mistake. My advice is to give it at least two full days. See the Acropolis first thing in the morning, slow down over a long lunch, then head back out in the evening when the heat drops and the whole city seems to be eating outside.</p>
+    <p style="margin-top:14px;">I compare prices across the flights, hotels and transfers I have access to across the suppliers I work with, to find the best fit for your dates and budget, whether that's a long weekend, a family trip with a pool, a beach stay on the Athens Riviera, or a few nights in the city before Santorini, Naxos or Hydra.</p>
+    {jake_tip("If you're paying extra for an Acropolis view, check exactly what you're booking. Plenty of hotels have the view from the roof terrace but only from some of the rooms. If waking up to it matters to you, tell me and I'll price the right room type. If it doesn't, book a standard room and enjoy the same view from the roof with a drink.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Trip length &amp; who it suits</h2>
+    <p style="margin-top:14px;">Three nights is ideal for a first visit, enough for the Acropolis and its museum, Plaka, the Ancient Agora, a rooftop evening and a sunset trip to Cape Sounion. Two nights works well at the start or end of an island holiday. With four or five nights you can add a day cruise, a day by the sea or a trip out to Delphi.</p>
+    <p style="margin-top:14px;">It suits couples, groups of friends, history lovers and food lovers, and it's a great one for children who are into Greek myths. It's a proper working city, so expect traffic, graffiti and some scruffy streets alongside the beautiful ones. There are a lot of hills, steps and slippery marble too, so if you find walking difficult, tell me at the start and I'll look for a hotel in a flatter spot close to the sights.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Getting there</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1572336995417-e7b278b35c7a?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="A blue sea dotted with islands, seen from above" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p>The flight to Athens takes around 3 hours 35 to 3 hours 45 minutes from London, and a little longer from further north. British Airways and Aegean fly from Heathrow. easyJet flies from Gatwick, Luton, Manchester, Bristol and Edinburgh, Ryanair flies from Stansted, and Jet2 flies from Birmingham in season. Routes and dates change each season, so I always check what's running for yours.</p>
+    <p style="margin-top:14px;">The airport is to the east of the city, and getting in is easy. Metro Line 3 runs straight to Syntagma and Monastiraki in around 40 minutes, at &euro;9, about &pound;7.60, one way or &euro;16, about &pound;13.40, return. The X95 express bus to Syntagma runs day and night, costs &euro;5.50, about &pound;4.60, and takes around an hour or more depending on traffic. Official yellow taxis charge a flat fare to the centre of &euro;40, about &pound;33.60, from 5am to midnight, or &euro;55, about &pound;46.20, overnight. That's per taxi, not per person.</p>
+    {jake_tip("Airport journeys need the special airport ticket. The normal city ticket and the standard day passes don't cover that part of the metro. If there are three or four of you with cases, the flat fare taxi often works out at a similar price to the train, and it takes you to the door.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    {ad_slot()}
+    <h2>Weather by month</h2>
+    <p style="margin-top:14px;">Athens has long, hot, dry summers and mild winters. July and August average highs are in the low 30s, and heatwaves can push it well above that. Spring and autumn are warm and mostly dry, and winter days are often bright, with highs of around 12 to 14 degrees and the most rain from October to February.</p>
+    <div class="weather-table-wrap">
+      <table class="weather-table">
+        <thead>
+          <tr><th>Month</th><th>Average high</th><th>Rainfall</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>January</td><td>12&deg;C</td><td>63mm</td></tr>
+          <tr><td>February</td><td>13&deg;C</td><td>54mm</td></tr>
+          <tr><td>March</td><td>15&deg;C</td><td>50mm</td></tr>
+          <tr><td>April</td><td>19&deg;C</td><td>31mm</td></tr>
+          <tr><td>May</td><td>24&deg;C</td><td>23mm</td></tr>
+          <tr><td>June</td><td>29&deg;C</td><td>12mm</td></tr>
+          <tr><td>July</td><td>32&deg;C</td><td>6mm</td></tr>
+          <tr><td>August</td><td>31&deg;C</td><td>6mm</td></tr>
+          <tr><td>September</td><td>28&deg;C</td><td>13mm</td></tr>
+          <tr><td>October</td><td>22&deg;C</td><td>55mm</td></tr>
+          <tr><td>November</td><td>18&deg;C</td><td>64mm</td></tr>
+          <tr><td>December</td><td>14&deg;C</td><td>80mm</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">Approximate long term averages for Athens from Weather2Travel. Figures vary between sources and from year to year.</p>
+    {jake_tip("In a heatwave, the Acropolis and other ancient sites can close for the hottest part of the afternoon, usually from around midday or 1pm until 5pm, and it's often announced at short notice. If you're going in July or August, book the first entry slot of the day. It's cooler, it's quieter and you're far less likely to be caught out.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Best time to visit</h2>
+    <p style="margin-top:14px;">April to early June and mid September to October are the best months for most people, warm enough for dinner outside without the fierce heat. July and August work if you've got a pool or you're heading to the coast, but plan your sightseeing for early morning and evening. November to March is the quietest time and usually the best value for hotels, although rooftop pools and some rooftop restaurants close for the season.</p>
+    <p style="margin-top:14px;">Greek Orthodox Easter falls on Sunday 2 May 2027, five weeks after Easter in the UK. It's a special time to be in Greece, with candlelit church services and big family meals, but some sites and shops close or change their hours, and ferries get busy as people head home to the islands.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Where to stay</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1636589034541-c46fe8f2c3ac?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="A view over Athens to the Parthenon on the Acropolis" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p><strong>Plaka</strong> is the old town below the Acropolis, all pretty lanes, tavernas and little shops, and it's the easiest base for a first visit. <strong>Syntagma</strong> is the central square, with grand hotels, the best transport links and the direct airport metro. <strong>Monastiraki and Psyrri</strong> are lively, with the flea market, street food and bars, so they suit you if you like a late night. <strong>Koukaki and Makrygianni</strong>, south of the Acropolis, are a bit calmer and close to the Acropolis Museum. <strong>Kolonaki</strong> is the smart shopping district under Lycabettus Hill.</p>
+    <p style="margin-top:14px;">If you want the sea, the <strong>Athens Riviera</strong> runs down the coast through Glyfada and Vouliagmeni. You get beaches and big resort hotels, but you'll need a taxi or a longer tram or bus ride for the sights.</p>
+    <p style="margin-top:14px;">Six real, bookable picks across the city.</p>
+    <div class="grid-2-eq equal-cards" style="margin-top:22px;">
+      <div class="jake-card">
+        <div class="accom-category">Best for luxury, Syntagma Square</div>
+        <img src="https://images.unsplash.com/photo-1771882977655-20ae882f04b1?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="A grand building with columns on Syntagma Square in Athens" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">Hotel Grande Bretagne, a Luxury Collection Hotel</h3>
+        <p>The grand old hotel of Athens, right on Syntagma Square, with 320 rooms and suites. The rooftop restaurant looks across to the Acropolis, Lycabettus Hill and the Parliament, and there's a seasonal outdoor pool on the roof. Its spa has been closed for a refurbishment that's due to finish in early 2027, so I'd check that before you book if the spa matters to you. My pick for a honeymoon or a big birthday. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best for location, Plaka</div>
+        <img src="https://images.unsplash.com/photo-1602769247692-126fdf1f1da6?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="A street in the Plaka district of Athens with a Greek flag" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">Electra Palace Athens</h3>
+        <p>A five star hotel in a neoclassical building in the middle of Plaka, so you can walk to almost everything. There's a seasonal rooftop pool with Acropolis views, plus an indoor pool that's useful outside summer. Some rooms and suites have a balcony facing the Acropolis. My pick for a first visit when you want old Athens on the doorstep. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best for the Acropolis, four star</div>
+        <img src="https://images.unsplash.com/photo-1599423216962-0aaeb9888f07?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="The Parthenon on the Acropolis, seen from Filopappou Hill" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">Herodion Hotel</h3>
+        <p>A four star hotel with 90 rooms on the south side of the Acropolis, around five minutes' walk from the Acropolis Museum. The rooftop has a seasonal restaurant and hot tubs looking up at the Parthenon, with a charge for the hot tubs. My pick for being first through the gate in the morning. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best for families and pools, Syngrou Avenue</div>
+        <img src="https://images.unsplash.com/photo-1609506019040-d2089dfa72ac?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="The rooftops of Athens at golden hour" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">Grand Hyatt Athens</h3>
+        <p>A big, modern five star hotel with 548 rooms on Syngrou Avenue. There's a choice of pools, including on the roof with Acropolis views, family rooms and connecting rooms, and a spa. It's on a busy road and it's a short taxi ride to Syntagma rather than a stroll, so it works best for people who want pool time as well as sightseeing. My pick for families in summer. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best for the beach, the Athens Riviera</div>
+        <img src="https://images.unsplash.com/photo-1619316147539-2bc677fa3c56?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="The Temple of Poseidon at Cape Sounion, on the coast south of Athens" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">Four Seasons Astir Palace Hotel Athens</h3>
+        <p>A luxury resort with 303 rooms on its own pine covered peninsula in Vouliagmeni, around 30 minutes from the centre. Guests have three private beaches, along with pools and a big spa. Some facilities are seasonal, so I'd check what's open for winter dates. My pick for splitting your time between the city and the sea. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best for value with a rooftop pool, Metaxourgeio</div>
+        <img src="https://images.unsplash.com/photo-1583656696771-2afded31a36c?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Monastiraki Square in Athens with the Acropolis behind" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:18px;">Zeus Wyndham Grand Athens</h3>
+        <p>A five star hotel with 276 rooms and suites on Karaiskaki Square, right by Metaxourgeio metro station. The rooftop pool has views of the city and the Acropolis and usually opens from mid April to mid October, and there's a rooftop restaurant and bar. The area is more lived in than pretty, but you're a couple of metro stops from the centre. My pick for getting five star facilities without paying Syntagma prices. I can price this one up for you.</p>
+      </div>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">Facilities and room details as published at the time of writing. Greece charges a climate resilience fee per room, per night, paid at the hotel. From April to October it's &euro;15, about &pound;12.60, at five star hotels, &euro;10, about &pound;8.40, at four star and &euro;5, about &pound;4.20, at three star, and it's lower from November to March. Facilities can change or close for refurbishment, and I always check current pricing, any extra charges and availability before booking.</p>
+  </div>
+</section>
+
+{SUPPLIER_SECTION}
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Getting around</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1635614227396-08d6bd031fe1?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="A train passing below the Acropolis in Athens" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p>The centre is compact, and you can walk between the Acropolis, Plaka, the Ancient Agora, Monastiraki and Syntagma. A long pedestrian street runs around the foot of the Acropolis, which makes it one of the nicest walks in the city.</p>
+    <p style="margin-top:14px;">For longer trips the metro is quick, clean and cheap. A single ticket is &euro;1.20, about &pound;1, and lasts 90 minutes across the metro, buses and trams. A 24 hour ticket is &euro;4.10, about &pound;3.40. You can also tap a contactless card at the gates, with a daily cap of the same amount. For ferries to the islands, Lines 1 and 3 both run to Piraeus, the main port.</p>
+    {jake_tip("Wear shoes with proper grip. The marble on the Acropolis and in the lanes around it has been polished by millions of feet and it's slippery even when it's dry. On busy metro lines, and at Monastiraki in particular, keep your phone and wallet zipped away.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Multi centre: three ways to put Athens together</h2>
+    <p style="margin-top:14px;">Athens is the gateway to the Greek islands, with flights and ferries heading out all day in summer, so it's one of the easiest cities in Europe to turn into a bigger trip. Here are three ways I'd do it.</p>
+    <div class="grid-2-eq equal-cards" style="margin-top:22px;">
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1610199507498-3543d1559cd6?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="White buildings on the cliffs of Santorini above the sea" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">The classic pair: Athens &amp; Santorini</h3>
+        <p>Around 7 nights: 3 nights in Athens, then a flight of around 45 to 55 minutes to Santorini for 4 nights on the caldera. You can go by ferry instead, at around 4 and a half to 6 hours on the fast boats or up to 8 hours on the big conventional ones. Fly home direct from Santorini in season, so there's no doubling back. More in my <a href="santorini.html">Santorini guide</a>.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1587121831591-051d8897d19a?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="The Portara, the ancient temple doorway on the island of Naxos" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">City &amp; beaches: Athens &amp; Naxos</h3>
+        <p>Around 9 to 10 nights: 3 nights in Athens, then a ferry from Piraeus of around 3 and a half to 5 and a half hours to Naxos for 6 or 7 nights. It has long sandy beaches, a pretty old town and mountain villages, and it's better for families than Santorini. You can add a couple of nights in Santorini at the end, as the ferry between the two takes around 1 to 3 hours.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1787753775906-77d03f214523?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="White houses with terracotta roofs on the hillside above Hydra harbour" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">The easy one: Athens &amp; Hydra</h3>
+        <p>Around 5 to 6 nights: 3 nights in Athens, then a ferry of around 1 to 2 hours from Piraeus to Hydra for 2 or 3 nights. There are no cars on the island, just boats, donkeys and your own two feet, with a beautiful harbour and swimming off the rocks. It's my pick if you want a taste of the islands without a long journey, and you fly in and out of Athens.</p>
+      </div>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">These are built as separate flights, ferries, hotel bookings and transfers combined into one trip, not a single packaged product. Message Jake and he'll put the whole itinerary together for you. Ferry times depend on the operator, the season and the weather, so I always leave a sensible gap before your flight home.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Things to do</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1520283451192-c3b05d7db25b?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="The Temple of Poseidon at Cape Sounion above the sea" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p>A few of the bookable tours worth having on your radar, from a guided tour of the Acropolis, the Parthenon and the Acropolis Museum and a sunset trip to the Temple of Poseidon at Cape Sounion to a food tour through the city and a day cruise to Hydra, Poros and Aegina with lunch.</p>
+    <div style="margin-top:22px;">
+      <div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-GB" data-gyg-widget="activities" data-gyg-number-of-items="4" data-gyg-partner-id="EFDILG1" data-gyg-tour-ids="181448,212919,28591,75201"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/athens-l91/">GetYourGuide</a></span></div>
+      <div class="btn-row" style="margin-top:18px;">
+        <a class="btn btn-secondary" href="https://www.getyourguide.com/athens-l91/?partner_id=EFDILG1&amp;utm_medium=online_publisher" target="_blank" rel="sponsored noopener">See more things to do in Athens &rarr;</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Places to visit</h2>
+    <div class="grid-2-eq equal-cards" style="margin-top:22px;">
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1555993539-1732b0258235?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="The Parthenon on the Acropolis in Athens" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">The Acropolis &amp; the Parthenon</h3>
+        <p>The rocky hill at the heart of the city, topped by the Parthenon, the Erechtheion and the little Temple of Athena Nike. Tickets are for a timed slot and were &euro;30, about &pound;25.20, in 2026. It opens at 8am, closing at 5pm in winter and later in summer. Book ahead, take water and allow around two hours.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1697455621587-1011833b931c?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="The Porch of the Caryatids on the Erechtheion in Athens" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">The Acropolis Museum</h3>
+        <p>A bright, modern museum at the foot of the hill, built over the remains of an ancient neighbourhood you can see through the glass floors. It holds the sculptures from the Acropolis, including five of the original Caryatids, the carved women from the Erechtheion. Tickets were &euro;20, about &pound;16.80, in 2026. It's a good place to be in the hottest part of the day.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1603787598212-5d54120ec6ef?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Cafe tables along a narrow street" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">Plaka &amp; Anafiotika</h3>
+        <p>The oldest part of the city, with neoclassical houses, small churches and tavernas on the steps. Climb a little higher to find Anafiotika, a cluster of tiny whitewashed houses built in the 19th century by workers from the island of Anafi. It feels like a Greek island village that's been dropped under the Acropolis, and it's free to wander.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1697455621605-751452417ce3?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="An ancient temple with columns among the trees in Athens" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">The Ancient Agora</h3>
+        <p>The marketplace and meeting place of ancient Athens, where Socrates used to argue with anyone who'd listen. The Temple of Hephaestus is one of the best preserved Greek temples anywhere, and there's a small museum in the rebuilt Stoa of Attalos. Tickets were &euro;20, about &pound;16.80, in 2026. It's greener and quieter than the Acropolis.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1639159524830-562dcd089876?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="The Panathenaic Stadium in Athens from above" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">The Panathenaic Stadium</h3>
+        <p>A huge stadium built entirely of marble, which hosted the first modern Olympic Games in 1896. You can climb the stands and get your photo on the winners' podium. Entry is &euro;12, about &pound;10.10, with an audio guide included, and you buy tickets at the gate.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1734378131334-eb1ae8cc36aa?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="A view over Athens with a hill rising above the city" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">Lycabettus Hill</h3>
+        <p>The highest point in the centre, with a view over the whole city to the Acropolis and the sea. You can walk up for free, or take the funicular from Kolonaki at &euro;13, about &pound;10.90, return. Go for sunset, and get there early for a good spot.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Cost of living: what things cost</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1573126161855-f9633aa8a9f0?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="A plate of souvlaki with chips and salad" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p>Athens is good value for a capital city, especially for food. Souvlaki wrapped in pita is one of the best cheap lunches in Europe, and a taverna dinner with wine costs a lot less than it would in Rome or Paris. The ancient sites are where it adds up, as each one now has its own ticket and prices have risen. Prices below are shown in pounds, converted at a rate of around &euro;1.19 to the pound, correct at the time of writing.</p>
+    <div class="weather-table-wrap">
+      <table class="weather-table">
+        <thead>
+          <tr><th>Item</th><th>Typical price</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Souvlaki or gyros in pita, away from the tourist spots</td><td>about &pound;2.50 to &pound;3.80 (&euro;3 to &euro;4.50)</td></tr>
+          <tr><td>Iced coffee, a freddo cappuccino</td><td>about &pound;2.50 to &pound;4.60 (&euro;3 to &euro;5.50)</td></tr>
+          <tr><td>Taverna dinner with wine, per person</td><td>about &pound;12.60 to &pound;21 (&euro;15 to &euro;25)</td></tr>
+          <tr><td>Single metro, bus or tram ticket, 90 minutes</td><td>about &pound;1 (&euro;1.20)</td></tr>
+          <tr><td>Airport metro, single</td><td>about &pound;7.60 (&euro;9)</td></tr>
+          <tr><td>Airport taxi to the centre, daytime flat fare</td><td>about &pound;33.60 (&euro;40)</td></tr>
+          <tr><td>Acropolis, adult (2026)</td><td>about &pound;25.20 (&euro;30)</td></tr>
+          <tr><td>Acropolis Museum, adult (2026)</td><td>about &pound;16.80 (&euro;20)</td></tr>
+          <tr><td>National Archaeological Museum, adult (2026)</td><td>about &pound;16.80 (&euro;20)</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">Source: published transport fares, attraction prices and current price guides, checked at time of writing. 2027 fares and ticket prices may be different. Pound conversion is approximate and will move around.</p>
+    {jake_tip("The old combined ticket for the Acropolis and the other ancient sites has gone, so ignore any older guides that tell you to buy it. Pick the two or three sites you really want to see and book those. If you're visiting between November and March, many state run sites are free on the first and third Sunday of the month, though you still need a timed ticket for the Acropolis.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Quick practical info</h2>
+    <p style="margin-top:14px;">The essentials, at a glance.</p>
+    <div class="weather-table-wrap" style="margin-top:22px;">
+      <table class="weather-table">
+        <tbody>
+          <tr><td>Currency</td><td>Euro (EUR). Cards are widely accepted, though it's handy to carry a little cash for kiosks, markets and small tavernas. Always choose to pay in euros when a card machine asks</td></tr>
+          <tr><td>Plug type</td><td>Type C and F, at 230V. You will need a travel adapter, as UK plugs do not fit</td></tr>
+          <tr><td>Language</td><td>Greek. English is widely spoken in hotels, restaurants and at the main sights, and an efcharisto, thank you, always goes down well</td></tr>
+          <tr><td>Travel time from the UK</td><td>Around 3 hours 35 to 3 hours 45 minutes by air from London, a little longer from the north of England and Scotland</td></tr>
+          <tr><td>Time difference</td><td>Athens is 2 hours ahead of the UK all year, and the clocks change on the same dates</td></tr>
+          <tr><td>Entry requirements</td><td>Greece is in the EU and the Schengen area, so UK passport holders can stay up to 90 days in any 180 day period without a visa. Your passport should be less than 10 years old and valid for at least 3 months after you leave. The EU's Entry/Exit System is in place. Greece said in April 2026 that it wouldn't take fingerprints and photos from UK travellers, but reports since then have been mixed, so allow extra time at the border and check GOV.UK before you travel</td></tr>
+          <tr><td>Climate fee</td><td>Charged per room, per night and paid at the hotel. From April to October it's &euro;15, about &pound;12.60, at five star, &euro;10, about &pound;8.40, at four star and &euro;5, about &pound;4.20, at three star, and lower in winter</td></tr>
+          <tr><td>Toilets</td><td>In many places you put toilet paper in the bin rather than flushing it, as the older pipes can't cope. Look for the sign</td></tr>
+          <tr><td>Health</td><td>Your UK GHIC is valid in Greece for state healthcare, but it is not a replacement for proper travel insurance with medical cover, which is essential. Tap water in Athens is safe to drink. Check TravelHealthPro before you go</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">Requirements and travel advice change from time to time, I always check the current rules and the latest Foreign Office advice with clients before they travel.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <p style="font-size:12px; opacity:0.6;">Photos: Constantinos Kollias, Alex Voulgaris, Rafael Hoyos Weht, Sotirios T. Kokkinos, Despina Galani, Dimitris Kiriakakis, Mauricio Mu&ntilde;oz, David Tip, Nick Night, Jennvmy_, Nathan Van de Graaf, Alberto Domingo Carreiro, Cristina Gottardi, Spencer Davis, Dawid Tkocz, Florian Giorgio, Dmitry Limonov, Matthew Ye and Joshua Kettle via Unsplash.</p>
+  </div>
+</section>
+
+<section class="theme-dark">
+  <div class="wrap" style="text-align:center;">
+    {ad_slot()}
+    <h2>Fancy Athens for yourself?</h2>
+    <p class="lead" style="max-width:56ch; margin:16px auto 28px;">I can build a trip around a long weekend, a family stay with a pool, a few days on the Athens Riviera, or Athens paired with Santorini, Naxos or Hydra, with flights, ferries, hotels and transfers all linked up around what you're after.</p>
+    <div class="btn-row" style="justify-content:center;">
+      <a class="btn btn-primary" href="book.html">How to Book with Jake</a>
+      <a class="btn btn-secondary" href="destinations.html">More destination guides</a>
+    </div>
+  </div>
+</section>
+
+::NEWSLETTER::
+"""
+athens_guide_body = athens_guide_body.replace("::NEWSLETTER::", newsletter_section())
+
+ATHENS_GUIDE_SCHEMA = article_and_faq_schema(
+    "Athens",
+    "My guide to Athens: flights from the UK, getting in from the airport, weather by month, where to stay, the hotels I can price up for you in Plaka, Syntagma and on the Athens Riviera, the Acropolis, the Ancient Agora and Cape Sounion, three ways to add Santorini, Naxos or Hydra, real tours and what it costs.",
+    "athens.html",
+    "https://images.unsplash.com/photo-1603565816030-6b389eeb23cb?auto=format&fit=crop&w=1200&q=80",
+    faqs=[
+        ("Can you book a holiday to Athens for me?", "Yes. I compare prices across the flights, hotels and transfers I have access to across the suppliers I work with, to find the best fit for your dates and budget, whether that is a long weekend, a family stay with a pool, a beach stay on the Athens Riviera, or Athens paired with Santorini, Naxos or Hydra."),
+        ("How long is the flight to Athens from the UK?", "Around 3 hours 35 to 3 hours 45 minutes from London. British Airways and Aegean fly from Heathrow, easyJet from Gatwick, Luton, Manchester, Bristol and Edinburgh, Ryanair from Stansted, and Jet2 from Birmingham in season."),
+        ("How do I get from Athens airport to the city centre?", "Metro Line 3 takes around 40 minutes to Syntagma and Monastiraki and costs 9 euros one way or 16 euros return. The X95 bus runs day and night for 5.50 euros. Official taxis charge a flat 40 euros to the centre from 5am to midnight, or 55 euros overnight."),
+        ("How many nights do you need in Athens?", "Three nights is ideal for a first visit, enough for the Acropolis and its museum, Plaka, the Ancient Agora and a sunset trip to Cape Sounion. Two nights works well at the start or end of an island holiday."),
+        ("Do you need to book Acropolis tickets in advance?", "Yes, I would. Tickets are for a timed slot and cost 30 euros in 2026. In summer, book the first slot of the day, as the site can close in the afternoon during a heatwave."),
+        ("Can you combine Athens with a Greek island?", "Yes, very easily. Santorini is around 45 to 55 minutes by air, Naxos is around 3 and a half to 5 and a half hours by ferry, and Hydra is around 1 to 2 hours by ferry from Piraeus."),
+    ]
+)
+with open(os.path.join(SITE, "athens.html"), "w", encoding="utf-8") as f:
+    f.write(page(
+        "Athens | Travel Agent Jake",
+        "My guide to Athens: flights from the UK, getting in from the airport, weather by month, where to stay, the hotels I can price up for you in Plaka, Syntagma and on the Athens Riviera, the Acropolis, the Ancient Agora and Cape Sounion, three ways to add Santorini, Naxos or Hydra, real tours and what it costs.",
+        "destinations.html",
+        athens_guide_body,
+        extra_schema=ATHENS_GUIDE_SCHEMA,
+        canonical_path="athens.html"
+    ))
+print("athens.html written")
+
 
 
 
@@ -38027,6 +38348,7 @@ SITEMAP_PAGES = [
     ("budapest.html", "0.6"),
     ("vienna.html", "0.6"),
     ("venice.html", "0.6"),
+    ("athens.html", "0.6"),
     ("travel-tips.html", "0.7"),
     ("breeze-vs-airalo-esim.html", "0.6"),
     ("christmas-markets-budapest-vienna-prague.html", "0.6"),
