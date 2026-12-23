@@ -659,6 +659,8 @@ SEO_META = {
  "How term time holiday fines work in England under the National Framework, how Wales, Scotland and Northern Ireland differ, and whether it's worth the risk."),
 "thailand-entry-rules-2026.html": ("Thailand entry rules 2026" + S,
  "Thailand has cut visa free stays to 30 days and the digital arrival card is still required. What's changed and how to avoid sites charging for a free form."),
+"uk-tourist-tax-2027-visitor-levy-scotland-wales.html": ("UK tourist tax 2027: who charges" + S,
+ "Glasgow, Aberdeen, Cardiff, Stirling and West Dunbartonshire start charging overnight visitors in 2027. The rates, the booking dates and who can claim back."),
 "tourist-tax-europe-2026.html": ("Tourist tax in Europe 2026" + S,
  "Barcelona has doubled its tourist tax, Amsterdam has gone up and Edinburgh has a new levy. What UK holidaymakers pay across Europe in 2026."),
 "travel-company-goes-bust-atol-abta-protection.html": ("Travel company gone bust? ATOL and ABTA" + S,
@@ -14223,6 +14225,14 @@ TIPS_POSTS = [
         "excerpt": "Since April 2025 you can't bring EU meat or dairy into Great Britain in your luggage, even from duty free. What's banned, what you can still bring home and what the new UK and EU deal changes from 2028.",
         "image": "https://images.unsplash.com/photo-1557109965-b9bf442aeb97?auto=format&fit=crop&w=800&h=500&q=80",
         "image_alt": "Cheese, salami and crackers on a wooden serving board",
+    },
+    {
+        "slug": "uk-tourist-tax-2027-visitor-levy-scotland-wales.html",
+        "meta": "UK breaks",
+        "title": "Tourist tax is spreading across the UK in 2027: where you'll pay and how much",
+        "excerpt": "Glasgow, Aberdeen, Cardiff, Stirling and West Dunbartonshire all start charging overnight visitors in 2027. What each one costs, the booking dates that decide if you pay, and who can claim it back.",
+        "image": "https://images.unsplash.com/photo-1571494146906-86de15d3817b?auto=format&fit=crop&w=800&h=500&q=80",
+        "image_alt": "The River Clyde and city skyline in Glasgow",
     },
 ]
 
@@ -38251,6 +38261,175 @@ with open(os.path.join(SITE, "bringing-meat-cheese-home-from-europe-uk-rules.htm
     ))
 print("bringing-meat-cheese-home-from-europe-uk-rules.html written")
 
+# ---------------- UK tourist tax 2027 ----------------
+uklevy_body = f"""
+<section class="theme-dark" style="padding-bottom:36px;">
+  <div class="wrap">
+    <div class="eyebrow"><a href="travel-tips.html" style="color:inherit;">&larr; Travel tips</a></div>
+    <h1>TOURIST TAX IS SPREADING ACROSS THE UK IN 2027: WHERE YOU'LL PAY AND HOW MUCH</h1>
+    <p class="lead" style="margin-top:18px; margin-bottom:0;">We're used to paying tourist tax in Spain or Italy. Next year you'll be paying it for a weekend in Glasgow or Cardiff too. Edinburgh started in July 2026 and five more places join it during 2027, each with its own rate and its own rules. Here's what they charge, why the date you booked matters and who can get the money back.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>The short version</h2>
+    <img src="https://images.unsplash.com/photo-1571494146906-86de15d3817b?auto=format&fit=crop&w=1600&h=700&q=80" alt="The River Clyde and city skyline in Glasgow" loading="lazy" style="border-radius:6px; margin-top:18px; margin-bottom:18px; width:100%; aspect-ratio:16/7; object-fit:cover;">
+    <div class="jake-card">
+      <p style="margin:0;"><b>Glasgow is next, on 25 January 2027.</b> It's 5% of the cost of your accommodation, for every night you stay.</p>
+      <p style="margin-top:14px;"><b>Aberdeen and Cardiff both start on 1 April 2027.</b> Aberdeen is charging 7%. Cardiff is charging &pound;1.30 per person per night.</p>
+      <p style="margin-top:14px;"><b>Stirling starts on 14 June and West Dunbartonshire on 1 July.</b> They're charging 3% and 5%.</p>
+      <p style="margin-top:14px; margin-bottom:0;"><b>You pay it even if you live in the UK.</b> It's a charge on paid overnight stays, so it covers hotels, B&amp;Bs, hostels and holiday lets.</p>
+    </div>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Every UK visitor levy for 2027, side by side</h2>
+    <p style="margin-top:14px;">The last column is the one people miss. If you booked before that date, the levy doesn't apply to your original booking, even if you're staying after it starts.</p>
+    <div class="weather-table-wrap" style="margin-top:18px;">
+      <table class="weather-table">
+        <thead><tr><th>Where</th><th>What you pay</th><th>Stays from</th><th>Bookings made from</th></tr></thead>
+        <tbody>
+          <tr><td>Edinburgh</td><td>5%, first 5 nights only</td><td>Already running</td><td>1 October 2025</td></tr>
+          <tr><td>Glasgow</td><td>5%, every night</td><td>25 January 2027</td><td>1 April 2026</td></tr>
+          <tr><td>Aberdeen</td><td>7%, every night</td><td>1 April 2027</td><td>1 October 2026</td></tr>
+          <tr><td>Cardiff</td><td>&pound;1.30 per person per night</td><td>1 April 2027</td><td>28 September 2026</td></tr>
+          <tr><td>Stirling</td><td>3%, refund after 7 nights</td><td>14 June 2027</td><td>1 January 2027</td></tr>
+          <tr><td>West Dunbartonshire</td><td>5%</td><td>1 July 2027</td><td>1 October 2026</td></tr>
+        </tbody>
+      </table>
+    </div>
+    {jake_tip("Thinking about Stirling, Callander or the Trossachs for next summer? Book by 31 December 2026 and the 3% won't apply to your stay. It's a small saving, so only do it if you've already settled on the trip.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    {ad_slot()}
+    <h2>What it adds to a real booking</h2>
+    <img src="https://images.unsplash.com/photo-1797328352799-32634897e4da?auto=format&fit=crop&w=1600&h=700&q=80" alt="Reception desks in a modern hotel lobby" loading="lazy" style="border-radius:6px; margin-top:18px; margin-bottom:18px; width:100%; aspect-ratio:16/7; object-fit:cover;">
+    <p style="margin-top:14px;">The Scottish levies are worked out on the room only, before VAT. Breakfast, parking and dinner don't count. If the hotel is VAT registered, VAT then goes on top of the levy, so in practice you pay roughly the headline percentage of the room price you see.</p>
+    <p style="margin-top:14px;">Take a room at &pound;120 a night including VAT, for three nights. The levy, with its VAT, adds about &pound;18 in Glasgow or Edinburgh, about &pound;25 in Aberdeen and about &pound;11 in Stirling.</p>
+    <p style="margin-top:14px;">Cardiff works differently because it's a flat amount per person. Two adults for three nights pay &pound;7.80, or &pound;9.36 if the hotel adds VAT. Children pay the &pound;1.30 as well in a hotel. In hostels and on campsites the rate drops to 75p and under 18s don't pay.</p>
+    <p style="margin-top:14px;">The levy should be in the total price you're shown when you book. If you book direct with a small B&amp;B or a holiday let, ask whether it's included so you're not caught out when you arrive.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Scotland: five councils, five sets of rules</h2>
+    <img src="https://images.unsplash.com/photo-1600114654525-1f3cbd5fece2?auto=format&fit=crop&w=1600&h=700&q=80" alt="Stirling Castle seen from above, overlooking the town" loading="lazy" style="border-radius:6px; margin-top:18px; margin-bottom:18px; width:100%; aspect-ratio:16/7; object-fit:cover;">
+    <p style="margin-top:14px;"><b>Edinburgh</b> stops charging after five nights in a row, so a week there costs the same in levy as five nights.</p>
+    <p style="margin-top:14px;"><b>Glasgow</b> has no limit on the number of nights. The booking date is 1 April 2026, so most trips booked in the last few months will include it.</p>
+    <p style="margin-top:14px;"><b>Aberdeen</b> has the highest rate approved in Scotland so far at 7%, and it covers the full length of your stay.</p>
+    <p style="margin-top:14px;"><b>Stirling</b> covers the whole council area, including Callander and much of the Trossachs. If you book more than seven nights in one go, you can claim back the levy on the nights after the seventh. Stirling residents can claim it back too.</p>
+    <p style="margin-top:14px;"><b>West Dunbartonshire</b> includes Balloch, at the southern end of Loch Lomond, where lots of people stay.</p>
+    <img src="https://images.unsplash.com/photo-1776695799247-b15851a1aa2d?auto=format&fit=crop&w=1600&h=700&q=80" alt="Loch Lomond from the air with mountains behind" loading="lazy" style="border-radius:6px; margin-top:18px; margin-bottom:18px; width:100%; aspect-ratio:16/7; object-fit:cover;">
+    {jake_tip("Loch Lomond is split between three councils. Balloch is in West Dunbartonshire, the eastern shore is in Stirling and Luss is in Argyll and Bute, so two hotels on the same loch can have different charges. Check which council your hotel is in.", label="Worth knowing")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Wales: only Cardiff for now</h2>
+    <img src="https://images.unsplash.com/photo-1631125315683-b50db62a94ff?auto=format&fit=crop&w=1600&h=700&q=80" alt="The Pierhead Building and big wheel at Cardiff Bay" loading="lazy" style="border-radius:6px; margin-top:18px; margin-bottom:18px; width:100%; aspect-ratio:16/7; object-fit:cover;">
+    <p style="margin-top:14px;">Every council in Wales can choose to bring in a levy, but Cardiff is the only one that has confirmed a start date. Its charge begins on 1 April 2027, so the Six Nations in February and March falls before it.</p>
+    <p style="margin-top:14px;">If you booked before 28 September 2026, the levy doesn't apply to your stay. Be careful about changing that booking, though. If you add nights, the levy is due on the extra ones, and if you move your dates it's due on the new stay.</p>
+    <p style="margin-top:14px;">Heading to Tenby, Snowdonia or the Gower? There's no levy in any of those places in 2027.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    {ad_slot()}
+    <h2>Who can claim it back</h2>
+    <p style="margin-top:14px;">In Scotland, people who get certain disability benefits don't have to bear the cost. The list includes Personal Independence Payment, Disability Living Allowance, Attendance Allowance and Adult Disability Payment. You normally pay the levy with your booking and then claim it back from the council once you've stayed.</p>
+    <p style="margin-top:14px;">Keep your accommodation invoice, with your name on it, and your benefit award letter. Don't leave it too long either. Glasgow asks for claims within a calendar month of your stay.</p>
+    <p style="margin-top:14px;">If you cancel and don't stay, any levy you've paid in advance should come back to you, even on a rate that's otherwise non-refundable.</p>
+    <p style="margin-top:14px;">Cardiff's exemptions are different, and the Welsh Revenue Authority has said more guidance on visitor refunds will come before April 2027.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>What about England?</h2>
+    <img src="https://images.unsplash.com/photo-1515586838455-8f8f940d6853?auto=format&fit=crop&w=1600&h=700&q=80" alt="Rooftops and buildings in Manchester city centre" loading="lazy" style="border-radius:6px; margin-top:18px; margin-bottom:18px; width:100%; aspect-ratio:16/7; object-fit:cover;">
+    <p style="margin-top:14px;">There's no council or mayor's tourist tax in England yet. The Visitor Levy (England) Bill would let mayors charge a percentage of your accommodation cost. MPs backed it at second reading on 16 November 2026, but it still has to get through the rest of Parliament. The government has talked about local plans being ready by March 2028, so don't expect London or York to start charging in 2027.</p>
+    <p style="margin-top:14px;">Manchester and Liverpool do have small charges already, set up by the hotels themselves. In Manchester it's &pound;1 per room per night plus VAT, and in Liverpool it's &pound;2. They only apply at certain city centre hotels.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>More are coming in 2028</h2>
+    <p style="margin-top:14px;">Two more Scottish councils voted for a levy this month. Perth and Kinross has agreed &pound;4 a night from June 2028, and Argyll and Bute has agreed &pound;5 a night from July 2028. Highland Council, which covers Inverness, Loch Ness and Skye, has been consulting on one too, but I haven't seen a final decision yet.</p>
+    <p style="margin-top:14px;">Going abroad instead? My guide to <a href="tourist-tax-europe-2026.html">tourist tax in Europe</a> covers what you'll pay in Spain, Italy, Greece and beyond.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Quick answers</h2>
+    <div class="jake-card" style="margin-top:18px;">
+      <h3 style="font-size:16px;">Which UK cities have a tourist tax in 2027?</h3>
+      <p>Edinburgh already charges 5%. Glasgow starts on 25 January 2027 at 5%, Aberdeen on 1 April 2027 at 7% and Cardiff on 1 April 2027 at &pound;1.30 per person per night. Stirling follows on 14 June 2027 at 3% and West Dunbartonshire on 1 July 2027 at 5%.</p>
+    </div>
+    <div class="jake-card" style="margin-top:14px;">
+      <h3 style="font-size:16px;">Do I pay the Glasgow visitor levy if I've already booked?</h3>
+      <p>Only if you booked on or after 1 April 2026 for a stay from 25 January 2027. If you booked before 1 April 2026, the levy doesn't apply to that booking.</p>
+    </div>
+    <div class="jake-card" style="margin-top:14px;">
+      <h3 style="font-size:16px;">Do UK residents pay the visitor levy?</h3>
+      <p>Yes. The levies apply to anyone paying for overnight accommodation, wherever they live, and that includes people from Scotland and Wales. Some councils let their own residents claim it back, and Stirling is one of them.</p>
+    </div>
+    <div class="jake-card" style="margin-top:14px;">
+      <h3 style="font-size:16px;">Is there a tourist tax in London?</h3>
+      <p>Not yet. The Visitor Levy (England) Bill would let mayors bring one in, but it's still going through Parliament and isn't law.</p>
+    </div>
+  </div>
+</section>
+
+<section class="theme-dark">
+  <div class="wrap" style="text-align:center;">
+    <h2>Planning a UK break or a trip abroad?</h2>
+    <p class="lead" style="max-width:56ch; margin:16px auto 28px;">Tell me where you fancy and what you want to spend. I'll find you the right place and tell you about any local charges before you book.</p>
+    <div class="btn-row" style="justify-content:center;">
+      <a class="btn btn-primary" href="book.html">How to Book with Jake</a>
+      <a class="btn btn-secondary" href="travel-tips.html">More travel tips</a>
+    </div>
+  </div>
+</section>
+
+::NEWSLETTER::
+"""
+uklevy_body = uklevy_body.replace("::NEWSLETTER::", newsletter_section())
+
+UKLEVY_SCHEMA = article_and_faq_schema(
+    "Tourist Tax Is Spreading Across the UK in 2027: Where You'll Pay and How Much",
+    "Glasgow, Aberdeen, Cardiff, Stirling and West Dunbartonshire all start charging overnight visitors in 2027. What each one costs, the booking dates that decide if you pay, and who can claim it back.",
+    "uk-tourist-tax-2027-visitor-levy-scotland-wales.html",
+    "https://images.unsplash.com/photo-1571494146906-86de15d3817b?auto=format&fit=crop&w=800&h=500&q=80",
+    faqs=[
+        ("Which UK cities have a tourist tax in 2027?", "Edinburgh already charges 5%. Glasgow starts on 25 January 2027 at 5%, Aberdeen on 1 April 2027 at 7% and Cardiff on 1 April 2027 at £1.30 per person per night. Stirling follows on 14 June 2027 at 3% and West Dunbartonshire on 1 July 2027 at 5%."),
+        ("Do I pay the Glasgow visitor levy if I've already booked?", "Only if you booked on or after 1 April 2026 for a stay from 25 January 2027. If you booked before 1 April 2026, the levy doesn't apply to that booking."),
+        ("Do UK residents pay the visitor levy?", "Yes. The levies apply to anyone paying for overnight accommodation, wherever they live, and that includes people from Scotland and Wales. Some councils let their own residents claim it back, and Stirling is one of them."),
+        ("Is there a tourist tax in London?", "Not yet. The Visitor Levy (England) Bill would let mayors bring one in, but it's still going through Parliament and isn't law."),
+    ]
+)
+
+with open(os.path.join(SITE, "uk-tourist-tax-2027-visitor-levy-scotland-wales.html"), "w", encoding="utf-8") as f:
+    f.write(page(
+        "UK Tourist Tax 2027: Glasgow, Cardiff, Aberdeen and More | Travel Agent Jake",
+        "Glasgow, Aberdeen, Cardiff, Stirling and West Dunbartonshire all start charging overnight visitors in 2027. What each one costs, the booking dates that decide if you pay, and who can claim it back.",
+        "travel-tips.html",
+        uklevy_body,
+        extra_schema=UKLEVY_SCHEMA,
+        canonical_path="uk-tourist-tax-2027-visitor-levy-scotland-wales.html"
+    ))
+print("uk-tourist-tax-2027-visitor-levy-scotland-wales.html written")
+
 # ---------------- sitemap.xml ----------------
 SITEMAP_PAGES = [
     ("", "1.0"),
@@ -38401,6 +38580,7 @@ SITEMAP_PAGES = [
     ("giving-a-holiday-as-a-gift-name-change-rules.html", "0.7"),
     ("foreign-office-travel-advice-change-refund-insurance.html", "0.7"),
     ("bringing-meat-cheese-home-from-europe-uk-rules.html", "0.7"),
+    ("uk-tourist-tax-2027-visitor-levy-scotland-wales.html", "0.7"),
     ("privacy-policy.html", "0.3"),
     ("booking-conditions.html", "0.3"),
     ("club-voyages-privacy-notice.html", "0.3"),
