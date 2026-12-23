@@ -1953,17 +1953,6 @@
    "fromPrice": 4590
   },
   {
-   "slug": "billrhodes",
-   "url": "https://quotes.travelagentjake.co.uk/billrhodes",
-   "customer": "Bill Cooper",
-   "enquiryId": "mxvwjccxlz3j",
-   "quoteRequestId": "req_mxvwo4dr",
-   "title": "Rhodes adults only all inclusive, 7 nights for 2 adults from Manchester, Wed 25 Aug 2027, Ananea Kalithea, easyJet BOS2027 with private taxis and Manchester meet and greet parking",
-   "created": "2026-12-20",
-   "departs": "2027-08-25",
-   "fromPrice": 2548
-  },
-  {
    "slug": "lyndalafford",
    "url": "https://quotes.travelagentjake.co.uk/lyndalafford",
    "customer": "Lynda Lafford",
@@ -1995,6 +1984,17 @@
    "created": "2026-12-23",
    "departs": "2027-06-15",
    "fromPrice": 3977
+  },
+  {
+   "slug": "billcrete",
+   "url": "https://quotes.travelagentjake.co.uk/billcrete",
+   "customer": "Bill Cooper",
+   "enquiryId": "mxvwjccxlz3j",
+   "quoteRequestId": "req_mxvwo4dr",
+   "title": "Crete adults only all inclusive, 7 nights for 2 adults from Manchester, Wed 25 Aug 2027, easyJet BOS2027 with private taxis and Manchester meet and greet parking, three options (Ariadne Beach Agios Nikolaos, Palmera Beach Hersonissos, Aulus Elounda)",
+   "created": "2026-12-23",
+   "departs": "2027-08-25",
+   "fromPrice": 2954
   }
  ]
 }
