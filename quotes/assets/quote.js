@@ -15,6 +15,9 @@
      Extras only show with a real live price. No price means it is left off the page. Extras never link out to other sellers.
      dates: [{ id, label, total, pp, note, current (bool) }], datesIntro   // other dates with their prices, editable from the dashboard
      hotels[].upgrade: { title, text, perks, options: [{ name, price, extra (extras id, adds it from the card) }], note, button (label: keeps the box closed behind a button on the card) }
+     hotels[].roomChoice: { title, intro, note, base: { name, text, facts: [], imgs: [[url, caption]] }, options: [{ extra (extras id, price comes from there), name, text, facts, imgs }] }
+       gives the option its own Rooms tab where the customer picks a room upgrade. Give those extras the same group (one at a time) and roomTab: true so they are left off the Extras tab
+     wholePounds: true shows every amount in whole pounds, rounded up (per person prices and monthly payments included)
      extras may also have group: extras in the same group are either or (one villa upgrade at a time)
      extras may also have qty: { max, label } for items bought one at a time (bags): price is per item and the customer picks how many
      touristTax: { amount, note }   // default tourist tax for every hotel; a hotel's own tax/taxNote wins. Required on every quote (CMA).
@@ -118,7 +121,7 @@
     var rows = [], i = 0, d = work(base);
     while (d < due) { rows.push(d); i++; d = work(clamp(base.getFullYear(), base.getMonth() + i, prefDay)); }
     if (!rows.length) return { ok: false };
-    var each = Math.floor(balance / rows.length * 100) / 100;
+    var each = Q.wholePounds ? Math.ceil(balance / rows.length) : Math.floor(balance / rows.length * 100) / 100;
     return { ok: true, n: rows.length, each: each, last: Math.round((balance - each * (rows.length - 1)) * 100) / 100, first: rows[0], end: rows[rows.length - 1], rows: rows, due: due };
   }
   /* balanceWeeks: optional per quote exception, weeks before travel the balance is due (default 14) */
@@ -130,7 +133,7 @@
     return out.replace('{monthlyPlan}', '<b id="planLine">monthly payments</b>');
   }
   function dmy(d) { return d.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' }); }
-  function money(n) { return '\u00a3' + Number(n).toLocaleString('en-GB', { minimumFractionDigits: 2, maximumFractionDigits: 2 }); }
+  function money(n) { if (Q.wholePounds) return gbp(Math.ceil(Math.round(Number(n) * 100) / 100)); return '\u00a3' + Number(n).toLocaleString('en-GB', { minimumFractionDigits: 2, maximumFractionDigits: 2 }); }
   function dots(r) { var s = ''; for (var i = 1; i <= 5; i++) s += '<i class="' + (r >= i ? '' : (r >= i - 0.5 ? 'h' : 'e')) + '"></i>'; return '<span class="dots" aria-hidden="true">' + s + '</span>'; }
   var who = Q.whatsappName || Q.customer;
   var party = Q.partyLabel || 'everyone';
@@ -373,7 +376,7 @@
       + '<div class="acar xcar"><button class="arr l" type="button" data-xdir="-1" aria-label="Previous">&#8249;</button><button class="arr r" type="button" data-xdir="1" aria-label="Next">&#8250;</button><div class="areas" id="xTrack">'
       + extras.map(function (e) {
           var hs = (e.hotels || []).map(hotelName).filter(Boolean);
-          return '<label class="xcard"><input type="checkbox" data-x="' + esc(e.id) + '"' + (sel[e.id] ? ' checked' : '') + '><span class="xbody"><span class="xcat">' + esc(e.cat || 'Extras') + '</span><b>' + esc(e.title) + '</b>'
+          return '<label class="xcard' + (e.roomTab ? ' xroom' : '') + '"><input type="checkbox" data-x="' + esc(e.id) + '"' + (sel[e.id] ? ' checked' : '') + '><span class="xbody"><span class="xcat">' + esc(e.cat || 'Extras') + '</span><b>' + esc(e.title) + '</b>'
             + (e.text ? '<span class="xt">' + esc(e.text) + '</span>' : '')
             + (hs.length && multi ? '<span class="xh">With ' + esc(hs.join(' or ')) + '</span>' : '')
             + '<span class="xp" data-xp="' + esc(e.id) + '">' + xPriceLine(e) + '</span>'
@@ -1124,6 +1127,8 @@
     if (anyCruise) TABS.splice(1, 0, ['cruise', 'Itinerary', 'Your cruise and stay, day by day']);
     var anySki = hotels.some(function (h) { return h.ski; });
     if (anySki) TABS.splice(1, 0, ['ski', 'Ski', 'Your skiing: lift pass, hire and the ski area']);
+    var anyRooms = hotels.some(function (h) { return h.roomChoice; });
+    if (anyRooms) { TABS.splice(TABS.map(function (t) { return t[0]; }).indexOf('about'), 0, ['rooms', 'Rooms', 'Rooms and upgrades']); tabs.classList.add('hasrooms'); }
     tabs.innerHTML = TABS.map(function (t) { return '<button type="button" data-dt="' + t[0] + '" aria-label="' + t[2] + '">' + t[1] + '</button>'; }).join('');
     var KNOWN = ['compare', 'hotels', 'trip', 'weather', 'todo', 'extras', 'next'];
     Array.prototype.forEach.call(document.querySelectorAll('#app > section'), function (s) { if (KNOWN.indexOf(s.id) < 0 && !s.querySelector('.custom .ag')) s.classList.add('xsec'); });
@@ -1202,6 +1207,46 @@
       skiP = document.createElement('div'); skiP.id = 'skiP'; skiP.className = 'cruisep custom';
       skiP.innerHTML = hotels.map(function (x) { return x.ski ? '<div class="czw" data-sk="' + esc(x.id) + '">' + skiHtml(x) + '</div>' : ''; }).join('');
       hs.parentNode.insertBefore(skiP, hs.nextSibling);
+    }
+    /* rooms tab built from hotels[].roomChoice: the room in the price, then each upgrade with photos, an overview and a button that ticks its extra */
+    var roomsP = null;
+    function roomExtra(id) { return extras.filter(function (e) { return e.id === id; })[0]; }
+    function roomsHtml(x) {
+      var rc = x.roomChoice, opts = (rc.options || []).filter(function (o) { return roomExtra(o.extra); });
+      var card = function (o, e) {
+        return '<div class="czb rmc" data-rmc="' + esc(e ? e.id : '') + '"><span class="czpill">' + (e ? 'Upgrade' : 'Included in your price') + '</span><h3>' + esc(o.name) + '</h3>'
+          + '<p class="czs">' + (e ? fmt(xTotal(e, x)) + ' extra' + (e.unit ? ' ' + esc(e.unit) : '') : 'No extra to pay') + '</p>' + czStrip(o.imgs)
+          + '<p>' + esc(o.text) + '</p>' + (o.facts && o.facts.length ? '<div class="feat">' + o.facts.map(function (f) { return '<span>' + esc(f) + '</span>'; }).join('') + '</div>' : '')
+          + '<div class="rmf"><span class="rmt">Holiday total with this room <b>' + fmt(Math.round((x.total + (e ? xTotal(e, x) : 0)) * 100) / 100) + '</b></span><button type="button" class="btn btn-y rmb" data-rmpick="' + esc(e ? e.id : '') + '" data-rmh="' + esc(x.id) + '" aria-pressed="false">Choose this room</button></div></div>';
+      };
+      return '<div class="rmi"><h2 class="h2">' + esc(rc.title || 'Choose your room') + '</h2>' + (rc.intro ? '<p class="intro">' + esc(rc.intro) + '</p>' : '') + '</div>'
+        + (rc.base ? card(rc.base, null) : '') + opts.map(function (o) { return card(o, roomExtra(o.extra)); }).join('') + (rc.note ? '<p class="small">' + esc(rc.note) + '</p>' : '');
+    }
+    function roomsSync() {
+      if (!roomsP) return;
+      hotels.forEach(function (x) {
+        if (!x.roomChoice) return;
+        var cur = ''; (x.roomChoice.options || []).forEach(function (o) { if (sel[o.extra]) cur = o.extra; });
+        Array.prototype.forEach.call(roomsP.querySelectorAll('[data-rmh="' + x.id + '"]'), function (b) {
+          var on = b.dataset.rmpick === cur; b.setAttribute('aria-pressed', String(on)); b.textContent = on ? 'Your room' : 'Choose this room';
+          b.closest('.rmc').classList.toggle('on', on);
+        });
+      });
+    }
+    if (anyRooms) {
+      roomsP = document.createElement('div'); roomsP.id = 'roomsP'; roomsP.className = 'cruisep custom';
+      roomsP.innerHTML = hotels.map(function (x) { return x.roomChoice ? '<div class="czw" data-rm-hotel="' + esc(x.id) + '">' + roomsHtml(x) + '</div>' : ''; }).join('');
+      hs.parentNode.insertBefore(roomsP, hs.nextSibling);
+      roomsP.addEventListener('click', function (e) {
+        var b = e.target.closest('[data-rmpick]'); if (!b) return;
+        var x = hotels.filter(function (h) { return h.id === b.dataset.rmh; })[0], want = b.dataset.rmpick;
+        x.roomChoice.options.forEach(function (o) {
+          var c = document.querySelector('[data-x="' + o.extra + '"]'); if (!c || c.checked === (o.extra === want)) return;
+          c.checked = o.extra === want; c.dispatchEvent(new Event('change', { bubbles: true }));
+        });
+        roomsSync();
+      });
+      document.addEventListener('taj-calc', roomsSync); roomsSync();
     }
     function has(id) { var s = document.getElementById(id); return !!s && !s.hidden; }
 
@@ -1385,8 +1430,9 @@
         /* custom sections can belong to some options only (sections[].hotels): show them only on those options */
         Array.prototype.forEach.call(document.querySelectorAll('#app > section[data-hotels]'), function (sx) { sx.hidden = (' ' + sx.getAttribute('data-hotels') + ' ').indexOf(' ' + x.id + ' ') < 0; });
         var moreNow = hasMore && Array.prototype.some.call(document.querySelectorAll('.xsec'), function (s) { return !s.hidden; });
-        var avail = { stay: true, cruise: !!x.cruise, ski: !!x.ski, about: !Q.flightsOnly, extras: has('extras'), more: moreNow, pay: true };
+        var avail = { stay: true, rooms: !!x.roomChoice, cruise: !!x.cruise, ski: !!x.ski, about: !Q.flightsOnly, extras: has('extras'), more: moreNow, pay: true };
         if (skiP) Array.prototype.forEach.call(skiP.children, function (sk) { sk.hidden = sk.getAttribute('data-sk') !== x.id; });
+        if (roomsP) Array.prototype.forEach.call(roomsP.children, function (rm) { rm.hidden = rm.getAttribute('data-rm-hotel') !== x.id; });
         if (cruiseP) Array.prototype.forEach.call(cruiseP.children, function (cz) { cz.hidden = cz.getAttribute('data-cz') !== x.id; });
         Array.prototype.forEach.call(document.querySelectorAll('#todo .areacard[data-hotels]'), function (c) { c.hidden = (' ' + c.getAttribute('data-hotels') + ' ').indexOf(' ' + x.id + ' ') < 0; });
         if (typeof evenTodo === 'function') evenTodo();
