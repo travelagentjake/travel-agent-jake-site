@@ -1984,6 +1984,17 @@
    "created": "2026-12-22",
    "departs": "2027-01-31",
    "fromPrice": 3454.5
+  },
+  {
+   "slug": "jemimahkuteesa",
+   "url": "https://quotes.travelagentjake.co.uk/jemimahkuteesa",
+   "customer": "Jemimah Kuteesa",
+   "enquiryId": "mxyors9i4qwk",
+   "quoteRequestId": "req_mxyvse24",
+   "title": "Club Marvy Turkey, 7 nights all inclusive for 3 adults from London Gatwick, Tue 15 June 2027, two rooms (Premium Comfort Double and Comfort Bungalow), easyJet BOS2027",
+   "created": "2026-12-23",
+   "departs": "2027-06-15",
+   "fromPrice": 3827
   }
  ]
 }
