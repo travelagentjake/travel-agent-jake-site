@@ -451,6 +451,8 @@ SEO_META = {
  "Weather by month, which area of Dubai to stay in, things to do, adding Abu Dhabi or Ras Al Khaimah, and what a Dubai holiday costs."),
 "egypt-red-sea.html": ("Egypt Red Sea holidays: where to stay" + S,
  "Hurghada, El Gouna, Makadi Bay, Soma Bay or Sharm El Sheikh? Weather by month, the hotels I book, things to do and what Egypt costs."),
+"florence.html": ("Florence city break guide: where to stay" + S,
+ "Fly to Florence or Pisa? Weather by month, the hotels I book, Uffizi and David tickets, adding Rome, Venice or the Tuscan hills, and real costs."),
 "fuerteventura.html": ("Fuerteventura holidays: where to stay" + S,
  "Corralejo, Caleta de Fuste, Costa Calma or Jandia? Weather by month, the hotels I book, things to do and what Fuerteventura costs."),
 "galapagos.html": ("Galapagos Islands holiday guide" + S,
@@ -2846,6 +2848,13 @@ DESTINATION_POSTS = [
         "title": "Athens",
         "excerpt": "The Acropolis, Plaka, the Ancient Agora, rooftop evenings and sunset at Cape Sounion: flights from the UK, weather by month, where to stay, the hotels I can price up for you, three ways to add Santorini, Naxos or Hydra and what it costs.",
         "image": "https://images.unsplash.com/photo-1603565816030-6b389eeb23cb?auto=format&fit=crop&w=1200&q=80",
+    },
+    {
+        "slug": "florence.html",
+        "meta": "Italy",
+        "title": "Florence",
+        "excerpt": "The Duomo, the Uffizi, Michelangelo's David, the Ponte Vecchio and Oltrarno: flights from the UK to Florence and Pisa, weather by month, where to stay, the hotels I can price up for you, three ways to add Rome, Venice or the Tuscan countryside and what it costs.",
+        "image": "https://images.unsplash.com/photo-1541370976299-4d24ebbc9077?auto=format&fit=crop&w=1200&q=80",
     },
 ]
 
@@ -36122,6 +36131,308 @@ with open(os.path.join(SITE, "athens.html"), "w", encoding="utf-8") as f:
     ))
 print("athens.html written")
 
+florence_guide_body = f"""
+<section class="theme-dark" style="padding-bottom:36px;">
+  <div class="wrap">
+    <div class="eyebrow"><a href="destinations.html" style="color:inherit;">&larr; Destinations</a></div>
+    <h1>FLORENCE</h1>
+    <p class="lead" style="margin-top:18px; margin-bottom:0;">Florence packs Michelangelo's David, Botticelli's Venus and one of the most famous domes in the world into a centre you can walk across in about half an hour. Then there's the food, the leather workshops across the river and the Tuscan hills starting almost at the edge of town. This is how I put a Florence trip together, where to stay, the hotels I can price up for you, three ways to add Rome, Venice or the Tuscan countryside, and what it all costs.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>What Jake says about Florence</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1541370976299-4d24ebbc9077?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Florence Cathedral's dome and the city skyline" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p>The mistake people make with Florence is trying to see every gallery in two days. By the third room of Madonnas you're only thinking about lunch. My advice is one big sight in the morning, booked ahead, then a long lunch and an afternoon wandering over the river in Oltrarno. You'll remember far more of it.</p>
+    <p style="margin-top:14px;">I compare prices across the flights, hotels and transfers I have access to across the suppliers I work with, to find the best fit for your dates and budget, whether that's a long weekend, a family trip with a pool, a honeymoon, or a few nights in Florence before Rome, Venice or a villa in the hills.</p>
+    {jake_tip("Don't rule out flying to Pisa. There are more UK flights, they're often cheaper, and you can be in the middle of Florence in around an hour and a half by train. I'll price both airports for you, with the train fares included, so you're comparing the real cost.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Trip length &amp; who it suits</h2>
+    <p style="margin-top:14px;">Three nights is ideal for a first visit, enough for the cathedral, the Uffizi, the David, Oltrarno and a sunset from Piazzale Michelangelo. Two nights works as part of a longer Italian trip. With four or five nights you can add a day in Siena and Chianti, or a trip to Pisa and Lucca.</p>
+    <p style="margin-top:14px;">It suits couples, art lovers, food lovers and anyone on a first tour of Italy. Children do well here if you keep the galleries short and the gelato frequent. The centre is mostly flat, but the paving is uneven, summers are very hot and climbing the cathedral dome means 463 steps with no lift. If walking is difficult, tell me at the start and I'll look for a hotel close to the sights.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Getting there</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1633022615090-71cdeae08943?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="An aeroplane wing over the snow capped Alps" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p>Florence has its own small airport, around 2 hours 10 to 2 hours 25 minutes from London. British Airways flies direct from London, with a seasonal route from Edinburgh, and Vueling flies from Gatwick. The other option is Pisa, with a much wider choice. easyJet, Ryanair, Jet2 and British Airways all fly there from different UK airports, including London, Manchester, Birmingham, Bristol, Leeds Bradford, Edinburgh and Glasgow, and many of those routes only run from spring to autumn. Routes and dates change each season, so I always check what's running for yours.</p>
+    <p style="margin-top:14px;">From Florence airport, the T2 tram takes around 20 minutes to Santa Maria Novella, the main station, and costs &euro;2, about &pound;1.70. Official taxis charge a flat fare to the historic centre of around &euro;28, about &pound;23.50, in the daytime, a little more on Sundays, holidays and at night, with small extras for airport pick ups and luggage.</p>
+    <p style="margin-top:14px;">From Pisa airport, take the PisaMover shuttle for five minutes to Pisa Centrale, then a train to Florence. It comes to around &euro;16.30, about &pound;13.70, each way and takes around 70 to 90 minutes in total.</p>
+    {jake_tip("Florence airport has a short runway with hills close by, and strong winds can send flights to Pisa or Bologna instead. It's not a reason to avoid it, but I wouldn't book a tight connection or a must see museum slot for the afternoon you land.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    {ad_slot()}
+    <h2>Weather by month</h2>
+    <p style="margin-top:14px;">Florence sits in a bowl of hills, so it gets hotter in summer and colder in winter than you might expect. July and August average highs are around 30 degrees and heatwaves push well past that. Spring and early autumn are warm and comfortable. November is the wettest month.</p>
+    <div class="weather-table-wrap">
+      <table class="weather-table">
+        <thead>
+          <tr><th>Month</th><th>Average high</th><th>Rainfall</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>January</td><td>9&deg;C</td><td>69mm</td></tr>
+          <tr><td>February</td><td>11&deg;C</td><td>67mm</td></tr>
+          <tr><td>March</td><td>14&deg;C</td><td>71mm</td></tr>
+          <tr><td>April</td><td>18&deg;C</td><td>69mm</td></tr>
+          <tr><td>May</td><td>23&deg;C</td><td>67mm</td></tr>
+          <tr><td>June</td><td>26&deg;C</td><td>51mm</td></tr>
+          <tr><td>July</td><td>30&deg;C</td><td>35mm</td></tr>
+          <tr><td>August</td><td>29&deg;C</td><td>60mm</td></tr>
+          <tr><td>September</td><td>26&deg;C</td><td>73mm</td></tr>
+          <tr><td>October</td><td>20&deg;C</td><td>77mm</td></tr>
+          <tr><td>November</td><td>14&deg;C</td><td>114mm</td></tr>
+          <tr><td>December</td><td>10&deg;C</td><td>76mm</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">Approximate long term averages for Florence from Weather2Travel. Figures vary between sources and from year to year.</p>
+    {jake_tip("If July or August is your only option, book a hotel with a pool or make sure the room has proper air conditioning, then do your sightseeing before 11am and after 5pm. The galleries are a good place to hide from the heat in between.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Best time to visit</h2>
+    <p style="margin-top:14px;">April, May, late September and October are my favourite months, warm enough to eat outside without the worst of the heat. They're also the busiest, so book the big museums well ahead. November to February is much quieter, with better hotel prices, shorter queues and the best chance of having a gallery room to yourself. Pack a coat and an umbrella.</p>
+    <p style="margin-top:14px;">Easter Sunday is 28 March 2027, when Florence holds the Scoppio del Carro, a cart full of fireworks set off in front of the cathedral. 24 June is the feast of San Giovanni, the city's patron saint, with fireworks in the evening. Both are great fun, and rooms go early.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Where to stay</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1585595751864-6e56dbd53658?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Florence Cathedral and the city skyline" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p>The <strong>Duomo and Piazza della Repubblica</strong> area puts you in the middle of everything, and it's the easiest base for a short first visit. <strong>Santa Maria Novella</strong> is by the main station and the tram, so it's handy for day trips and early trains. <strong>Santa Croce</strong> is lively in the evening, with lots of bars and restaurants. <strong>San Lorenzo and San Marco</strong> are close to the David and the food market, and often better value.</p>
+    <p style="margin-top:14px;"><strong>Oltrarno</strong>, across the river, has the artisan workshops, the Pitti Palace and some of the best evenings in the city. If you want space, gardens and a view, look up at <strong>Fiesole</strong> in the hills, though you'll need a bus or taxi to get in and out.</p>
+    <p style="margin-top:14px;">Six real, bookable picks across the city.</p>
+    <div class="grid-2-eq equal-cards" style="margin-top:22px;">
+      <div class="jake-card">
+        <div class="accom-category">Best for luxury and gardens, Borgo Pinti</div>
+        <h3 style="font-size:18px;">Four Seasons Hotel Firenze</h3>
+        <p>A five star hotel with 121 rooms and suites in a Renaissance palace, set in its own huge private garden. There's an outdoor pool and a spa, which makes it feel like a country retreat inside the city. You'll have a bit of a walk to the main sights. My pick for a honeymoon or a big birthday. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best for location, Piazza della Repubblica</div>
+        <h3 style="font-size:18px;">Hotel Savoy, a Rocco Forte Hotel</h3>
+        <p>A five star hotel with 80 rooms and suites on Piazza della Repubblica, a few minutes' walk from the cathedral. You can drop your bags and be looking up at the dome within minutes. My pick for a short, special first visit. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best for river views, Oltrarno</div>
+        <h3 style="font-size:18px;">Hotel Lungarno</h3>
+        <p>A five star hotel right on the Arno, less than 100 metres from the Ponte Vecchio, with a collection of 20th century art on the walls. Only some rooms face the river, so tell me if the view matters and I'll price the right one. My pick for couples. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best for a rooftop pool, Santa Maria Novella</div>
+        <h3 style="font-size:18px;">Grand Hotel Minerva</h3>
+        <p>A hotel with 97 rooms on Piazza Santa Maria Novella, a short walk from the station and the cathedral. The rooftop has a pool, usually open from April to October, which is a rare thing in the centre of Florence. My pick for combining Florence with Rome or Venice by train. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best for value and families, Lavagnini</div>
+        <h3 style="font-size:18px;">The Social Hub Florence Lavagnini</h3>
+        <p>A big, modern hotel north of the station with a rooftop pool, a gym, a restaurant and plenty of shared space. Room types include triples and family rooms, which are hard to find in the old centre. The pool closes from November to March. My pick for families and groups of friends. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best for the hills, Fiesole</div>
+        <h3 style="font-size:18px;">Villa San Michele, a Belmond Hotel</h3>
+        <p>A former convent in the hills above the city, with 39 rooms and suites and wonderful views down over Florence. It reopened in April 2026 after an 18 month renovation. It's a seasonal hotel, so I'd check the opening dates for your trip. My pick for a special stay when you'd rather look at the city than be in it. I can price this one up for you.</p>
+      </div>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">Facilities and room details as published at the time of writing. Florence charges a tourist tax per person, per night, for up to seven nights, paid at the hotel. In 2026 it was up to around &euro;8, about &pound;6.70, at five star hotels, and it could change for 2027. Facilities can change or close for refurbishment, and I always check current pricing, any extra charges and availability before booking.</p>
+  </div>
+</section>
+
+{SUPPLIER_SECTION}
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Getting around</h2>
+    <p style="margin-top:14px;">You'll walk almost everywhere. It takes around ten minutes from the cathedral to the Ponte Vecchio, and much of the centre is closed to general traffic. Two tram lines link the station with the airport and the suburbs, and small electric buses run through the old streets. A single ticket is &euro;2, about &pound;1.70, and lasts 90 minutes.</p>
+    <p style="margin-top:14px;">For day trips, trains to Pisa take around an hour. For Siena I'd take the fast bus, around 75 minutes, as it drops you closer to the old town than the train does.</p>
+    {jake_tip("Don't hire a car for the city. The centre is a limited traffic zone, called the ZTL, with cameras that fine you automatically, and the letter turns up months later with an admin charge from the hire company on top. If you want to drive in Tuscany, collect the car on the day you leave Florence.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Multi centre: three ways to put Florence together</h2>
+    <p style="margin-top:14px;">Florence is halfway down Italy's fast train line, so it's one of the easiest cities to build a bigger trip around. Here are three ways I'd do it.</p>
+    <div class="grid-2-eq equal-cards" style="margin-top:22px;">
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1552832230-c0197dd311b5?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="The Colosseum in Rome in the early morning" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">Two cities: Florence &amp; Rome</h3>
+        <p>Around 6 to 7 nights: 3 nights in Florence, then a fast train of around an hour and a half to Rome for 3 or 4 nights of the Colosseum, the Vatican and very good pasta. Fly into Florence or Pisa and home from Rome, so there's no doubling back. More in my <a href="rome.html">Rome guide</a>.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1514890547357-a9ee288728e0?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="The Grand Canal in Venice with the dome of Santa Maria della Salute" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">Art &amp; canals: Florence &amp; Venice</h3>
+        <p>Around 5 to 6 nights: 3 nights in Florence, then a direct fast train of a little over 2 hours to Venice for 2 or 3 nights. It's a great pairing for an anniversary, and you can add Rome at the start for the classic trio. More in my <a href="venice.html">Venice guide</a>.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1562601579-599dec564e06?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="A shelf of wine bottles" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">Slow Tuscany: Florence &amp; the countryside</h3>
+        <p>Around 7 to 10 nights: 3 nights in Florence, then pick up a hire car and head into Chianti or towards Siena for 4 to 7 nights at a country hotel or villa with a pool. Think hill towns, vineyard lunches and not much of a plan. It's my pick for summer and for families who want a proper rest after the sightseeing.</p>
+      </div>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">These are built as separate flights, trains, car hire, hotel bookings and transfers combined into one trip, not a single packaged product. Message Jake and he'll put the whole itinerary together for you. Train times depend on the service and the day, so I always leave a sensible gap before your flight home.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Things to do</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1476362174823-3a23f4aa6d76?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="The dome of Florence Cathedral above the city rooftops" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p>A few of the bookable tours worth having on your radar, from a small group tour of the Uffizi and a guided visit to Michelangelo's David to a day out in Pisa, Siena and San Gimignano with lunch, and a pasta making class with wine.</p>
+    <div style="margin-top:22px;">
+      <div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-GB" data-gyg-widget="activities" data-gyg-number-of-items="4" data-gyg-partner-id="EFDILG1" data-gyg-tour-ids="221817,631237,44592,552524"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/florence-l32/">GetYourGuide</a></span></div>
+      <div class="btn-row" style="margin-top:18px;">
+        <a class="btn btn-secondary" href="https://www.getyourguide.com/florence-l32/?partner_id=EFDILG1&amp;utm_medium=online_publisher" target="_blank" rel="sponsored noopener">See more things to do in Florence &rarr;</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Places to visit</h2>
+    <div class="grid-2-eq equal-cards" style="margin-top:22px;">
+      <div class="jake-card">
+        <h3 style="font-size:17px;">The Duomo &amp; Brunelleschi's dome</h3>
+        <p>The cathedral itself is free to enter, though the queue can be long. The dome climb is 463 steps, with a timed slot you have to book ahead. The Brunelleschi Pass, at &euro;30, about &pound;25.20, in 2026, covers the dome, bell tower, baptistery, museum and crypt over three days.</p>
+      </div>
+      <div class="jake-card">
+        <h3 style="font-size:17px;">The Uffizi Gallery</h3>
+        <p>Botticelli's Birth of Venus, Leonardo, Raphael and Caravaggio, all in one building beside the river. From 1 January 2027 a full ticket is &euro;30, about &pound;25.20, booked ahead or &euro;26, about &pound;21.80, on the day. It's closed on Mondays. Book the first slot of the morning if you can.</p>
+      </div>
+      <div class="jake-card">
+        <h3 style="font-size:17px;">Michelangelo's David at the Accademia</h3>
+        <p>You've seen the photos, and he's still much bigger than you expect, at over five metres tall. The gallery is small, so an hour is plenty. Budget around &euro;24 to &euro;27, about &pound;20.20 to &pound;22.70, to book ahead. Prices are changing in 2027 and it's closed on Mondays.</p>
+      </div>
+      <div class="jake-card">
+        <h3 style="font-size:17px;">Ponte Vecchio</h3>
+        <p>The old bridge across the Arno, lined with tiny jewellery shops that hang out over the water. It's packed in the middle of the day, so go early in the morning or late in the evening. The best view of it is from the next bridge along, Ponte Santa Trinita.</p>
+      </div>
+      <div class="jake-card">
+        <h3 style="font-size:17px;">Oltrarno &amp; the Pitti Palace</h3>
+        <p>The other side of the river is where you'll find leather workers, bookbinders and frame makers still at their benches, along with the vast Pitti Palace. Behind it are the Boboli Gardens. Finish with an aperitivo on Piazza Santo Spirito.</p>
+      </div>
+      <div class="jake-card">
+        <h3 style="font-size:17px;">Piazzale Michelangelo</h3>
+        <p>The big terrace above the river with the view of Florence you've seen on every postcard. It's free, and it's busiest at sunset. Walk up through the rose garden if you've got the legs, or take the bus or a taxi. Carry on a little higher to San Miniato al Monte for a quieter version.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Cost of living: what things cost</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1762922425310-cf31b9befba0?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Two pizzas with a glass of red wine" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p>Florence isn't cheap, and hotels are the biggest cost from April to October. Food is where you can save. A sandwich and a glass of wine standing at a counter is a proper Florentine lunch, and the trattorias in Oltrarno and around San Lorenzo are usually better value than anything facing the cathedral. Museum tickets add up quickly, so choose the ones you really want. Prices below are shown in pounds, converted at a rate of around &euro;1.19 to the pound, correct at the time of writing.</p>
+    <div class="weather-table-wrap">
+      <table class="weather-table">
+        <thead>
+          <tr><th>Item</th><th>Typical price</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Espresso, standing at the bar</td><td>about &pound;0.90 to &pound;1.30 (&euro;1.10 to &euro;1.50)</td></tr>
+          <tr><td>Lampredotto or another filled sandwich</td><td>about &pound;3.40 to &pound;8.40 (&euro;4 to &euro;10)</td></tr>
+          <tr><td>Trattoria lunch with house wine, per person</td><td>about &pound;13.40 to &pound;18.50 (&euro;16 to &euro;22)</td></tr>
+          <tr><td>Trattoria dinner with wine, per person</td><td>about &pound;21 to &pound;33.60 (&euro;25 to &euro;40)</td></tr>
+          <tr><td>Bistecca alla Fiorentina, per kilo</td><td>about &pound;33.60 to &pound;54.60 (&euro;40 to &euro;65)</td></tr>
+          <tr><td>Single tram or bus ticket, 90 minutes</td><td>about &pound;1.70 (&euro;2)</td></tr>
+          <tr><td>Airport taxi to the centre, daytime flat fare</td><td>about &pound;23.50 (&euro;28)</td></tr>
+          <tr><td>Uffizi, adult, booked ahead (2027)</td><td>about &pound;25.20 (&euro;30)</td></tr>
+          <tr><td>Brunelleschi Pass with the dome climb, adult (2026)</td><td>about &pound;25.20 (&euro;30)</td></tr>
+          <tr><td>Palazzo Vecchio museum, adult (2026)</td><td>about &pound;15.10 (&euro;18)</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">Source: published transport fares, attraction prices and current price guides, checked at time of writing. Fares and ticket prices may change during 2027. Pound conversion is approximate and will move around.</p>
+    {jake_tip("Bistecca alla Fiorentina, the famous T bone steak, is priced by weight and usually starts at around a kilo, so it's meant for sharing. Ask what your piece weighs before it goes on the grill, and expect it rare. If you like your steak well done, order something else.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Quick practical info</h2>
+    <p style="margin-top:14px;">The essentials, at a glance.</p>
+    <div class="weather-table-wrap" style="margin-top:22px;">
+      <table class="weather-table">
+        <tbody>
+          <tr><td>Currency</td><td>Euro (EUR). Cards are widely accepted, though it's handy to carry a little cash for small bars and market stalls. Always choose to pay in euros when a card machine asks</td></tr>
+          <tr><td>Plug type</td><td>Type C, F and L, at 230V. You will need a travel adapter, as UK plugs do not fit</td></tr>
+          <tr><td>Language</td><td>Italian. English is widely spoken in hotels, restaurants and at the main sights, and a buongiorno as you walk in always goes down well</td></tr>
+          <tr><td>Travel time from the UK</td><td>Around 2 hours 10 to 2 hours 25 minutes by air from London to Florence, or around 2 hours 15 to 2 hours 45 minutes to Pisa from other UK airports</td></tr>
+          <tr><td>Time difference</td><td>Florence is 1 hour ahead of the UK all year, and the clocks change on the same dates</td></tr>
+          <tr><td>Entry requirements</td><td>Italy is in the EU and the Schengen area, so UK passport holders can stay up to 90 days in any 180 day period without a visa, and the EU's Entry/Exit System applies at the border. Your passport should be less than 10 years old and valid for at least 3 months after you leave. Check the current rules on GOV.UK before you travel</td></tr>
+          <tr><td>Tourist tax</td><td>Charged per person, per night, for up to seven nights, and paid at the hotel. In 2026 it was up to around &euro;8, about &pound;6.70, at five star hotels and less at lower star ratings. It could change for 2027</td></tr>
+          <tr><td>Museum days</td><td>The Uffizi and the Accademia both close on Mondays, so plan your booked tickets around that. Tickets are often issued in your name, so carry photo ID</td></tr>
+          <tr><td>Church dress code</td><td>Cover your shoulders and knees for the cathedral and other churches. A light scarf in your bag does the job</td></tr>
+          <tr><td>Health</td><td>Your UK GHIC is valid in Italy for state healthcare, but it is not a replacement for proper travel insurance with medical cover, which is essential. Tap water is safe to drink. Check TravelHealthPro before you go</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">Requirements and travel advice change from time to time, I always check the current rules and the latest Foreign Office advice with clients before they travel.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <p style="font-size:12px; opacity:0.6;">Photos via Unsplash.</p>
+  </div>
+</section>
+
+<section class="theme-dark">
+  <div class="wrap" style="text-align:center;">
+    {ad_slot()}
+    <h2>Fancy Florence for yourself?</h2>
+    <p class="lead" style="max-width:56ch; margin:16px auto 28px;">I can build a trip around a long weekend of art and good food, a family stay with a rooftop pool, a honeymoon on the river, or Florence paired with Rome, Venice or the Tuscan countryside, with flights, trains, hotels and transfers all linked up around what you're after.</p>
+    <div class="btn-row" style="justify-content:center;">
+      <a class="btn btn-primary" href="book.html">How to Book with Jake</a>
+      <a class="btn btn-secondary" href="destinations.html">More destination guides</a>
+    </div>
+  </div>
+</section>
+
+::NEWSLETTER::
+"""
+florence_guide_body = florence_guide_body.replace("::NEWSLETTER::", newsletter_section())
+
+FLORENCE_GUIDE_SCHEMA = article_and_faq_schema(
+    "Florence",
+    "My guide to Florence: flights from the UK to Florence and Pisa, weather by month, where to stay, the hotels I can price up for you by the Duomo, in Oltrarno and up in Fiesole, the Uffizi, Michelangelo's David and the Ponte Vecchio, three ways to add Rome, Venice or the Tuscan countryside, real tours and what it costs.",
+    "florence.html",
+    "https://images.unsplash.com/photo-1541370976299-4d24ebbc9077?auto=format&fit=crop&w=1200&q=80",
+    faqs=[
+        ("Can you book a holiday to Florence for me?", "Yes. I compare prices across the flights, hotels and transfers I have access to across the suppliers I work with, to find the best fit for your dates and budget, whether that is a long weekend, a family stay with a pool, a honeymoon, or Florence paired with Rome, Venice or the Tuscan countryside."),
+        ("Should I fly to Florence or Pisa?", "Florence airport is closest, around 20 minutes from the centre by tram, but has fewer UK flights. Pisa has far more choice, and the shuttle and train to Florence take around 70 to 90 minutes in total and cost around 16.30 euros each way. I price both so you can compare the full cost."),
+        ("How long is the flight to Florence from the UK?", "Around 2 hours 10 to 2 hours 25 minutes from London. British Airways flies from London, with a seasonal route from Edinburgh, and Vueling flies from Gatwick."),
+        ("How many nights do you need in Florence?", "Three nights is ideal for a first visit, enough for the cathedral, the Uffizi, Michelangelo's David, Oltrarno and a sunset at Piazzale Michelangelo. Add a night or two for Siena, Chianti, Pisa or Lucca."),
+        ("Do you need to book the Uffizi and the David in advance?", "Yes, I would, especially from spring to autumn. Both use timed tickets and both close on Mondays. A full Uffizi ticket booked ahead costs 30 euros from January 2027."),
+        ("Can you combine Florence with Rome or Venice?", "Yes, very easily. Rome is around an hour and a half away by fast train and Venice is a little over 2 hours, so you can fly into one city and home from another."),
+    ]
+)
+with open(os.path.join(SITE, "florence.html"), "w", encoding="utf-8") as f:
+    f.write(page(
+        "Florence | Travel Agent Jake",
+        "My guide to Florence: flights from the UK to Florence and Pisa, weather by month, where to stay, the hotels I can price up for you by the Duomo, in Oltrarno and up in Fiesole, the Uffizi, Michelangelo's David and the Ponte Vecchio, three ways to add Rome, Venice or the Tuscan countryside, real tours and what it costs.",
+        "destinations.html",
+        florence_guide_body,
+        extra_schema=FLORENCE_GUIDE_SCHEMA,
+        canonical_path="florence.html"
+    ))
+print("florence.html written")
+
 
 
 
@@ -38528,6 +38839,7 @@ SITEMAP_PAGES = [
     ("vienna.html", "0.6"),
     ("venice.html", "0.6"),
     ("athens.html", "0.6"),
+    ("florence.html", "0.6"),
     ("travel-tips.html", "0.7"),
     ("breeze-vs-airalo-esim.html", "0.6"),
     ("christmas-markets-budapest-vienna-prague.html", "0.6"),
