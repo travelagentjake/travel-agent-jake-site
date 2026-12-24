@@ -2017,6 +2017,17 @@
    "created": "2026-12-24",
    "departs": "2027-08-10",
    "fromPrice": 11231
+  },
+  {
+   "slug": "sabinalatif-superior",
+   "url": "https://quotes.travelagentjake.co.uk/sabinalatif-superior",
+   "customer": "Sabina Latif",
+   "enquiryId": "my1mapg9mif9",
+   "quoteRequestId": null,
+   "title": "Turkey all inclusive, 7 nights for 5 adults and 6 children from Birmingham, Tue 10 Aug 2027, three Superior rooms (4, 4 and 3), Ramada Resort Lara",
+   "created": "2026-12-24",
+   "departs": "2027-08-10",
+   "fromPrice": 10120
   }
  ]
 }
