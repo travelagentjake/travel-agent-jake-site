@@ -625,6 +625,8 @@ SEO_META = {
  "The border fence between Gibraltar and Spain came down in July 2026. What it means for passport checks, EES, day trips and duty free shopping."),
 "giving-a-holiday-as-a-gift-name-change-rules.html": ("Giving a holiday as a gift: name change rules" + S,
  "Booking a holiday as a present? Your legal right to transfer a package holiday, airline name change rules and what to check before you book."),
+"holiday-prices-hidden-fees-resort-fees-total-price-rules.html": ("Hidden holiday fees: UK price rules" + S,
+ "Compulsory resort fees and local taxes should be in the holiday price you're shown. How to spot missing fees and when you don't have to pay them."),
 "hidden-disability-travel-sunflower-lanyard.html": ("Travelling with a hidden disability" + S,
  "Which UK airports recognise the Sunflower lanyard, how to book airport and airline assistance, your rights, and tips for booking a holiday."),
 "international-driving-permit-idp-car-hire-explained.html": ("Do you need an IDP for car hire?" + S,
@@ -14233,6 +14235,14 @@ TIPS_POSTS = [
         "excerpt": "Glasgow, Aberdeen, Cardiff, Stirling and West Dunbartonshire all start charging overnight visitors in 2027. What each one costs, the booking dates that decide if you pay, and who can claim it back.",
         "image": "https://images.unsplash.com/photo-1571494146906-86de15d3817b?auto=format&fit=crop&w=800&h=500&q=80",
         "image_alt": "The River Clyde and city skyline in Glasgow",
+    },
+    {
+        "slug": "holiday-prices-hidden-fees-resort-fees-total-price-rules.html",
+        "meta": "Consumer rights",
+        "title": "January holiday sales: the price you see should include resort fees and tourist tax",
+        "excerpt": "UK rules say compulsory resort fees and local taxes belong in the holiday price you're shown. How to spot a price with bits missing, and when you don't have to pay the extra.",
+        "image": "https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&w=800&h=500&q=80",
+        "image_alt": "Sun loungers beside a resort pool",
     },
 ]
 
@@ -38430,6 +38440,156 @@ with open(os.path.join(SITE, "uk-tourist-tax-2027-visitor-levy-scotland-wales.ht
     ))
 print("uk-tourist-tax-2027-visitor-levy-scotland-wales.html written")
 
+# ---------------- Holiday prices and hidden fees ----------------
+hiddenfees_body = f"""
+<section class="theme-dark" style="padding-bottom:36px;">
+  <div class="wrap">
+    <div class="eyebrow"><a href="travel-tips.html" style="color:inherit;">&larr; Travel tips</a></div>
+    <h1>JANUARY HOLIDAY SALES: THE PRICE YOU SEE SHOULD INCLUDE RESORT FEES AND TOURIST TAX</h1>
+    <p class="lead" style="margin-top:18px; margin-bottom:0;">January is when a lot of us book our summer holiday, and every advert has a big "from" price on it. If there's a compulsory resort fee or tourist tax on that holiday, UK rules say it should already be in the figure you're looking at. Not every company does it yet, so here's how to check.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>The short version</h2>
+    <img src="https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&w=1600&h=700&q=80" alt="Sun loungers beside a resort pool" loading="lazy" style="border-radius:6px; margin-top:18px; margin-bottom:18px; width:100%; aspect-ratio:16/7; object-fit:cover;">
+    <div class="jake-card">
+      <p style="margin:0;"><b>Compulsory charges belong in the price from the start.</b> That covers booking fees, resort fees and local taxes, wherever they can reasonably be worked out.</p>
+      <p style="margin-top:14px;">It still counts if you pay the charge at the hotel, in euros or dollars.</p>
+      <p style="margin-top:14px; margin-bottom:0;">If you book a package and nobody tells you about a compulsory extra cost beforehand, the law says you don't have to bear it.</p>
+    </div>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>What the rules say</h2>
+    <p style="margin-top:14px;">The Digital Markets, Competition and Consumers Act 2024 bans drip pricing. That's when you're shown one price and compulsory charges get added as you click through.</p>
+    <p style="margin-top:14px;">The Competition and Markets Authority (CMA) published its final guidance on this in November 2025. It says taxes and compulsory local charges such as resort fees can normally be worked out, and where they can, they must be in the total price. That includes "from" prices and example prices, like a week for two adults.</p>
+    <p style="margin-top:14px;">If you'll pay part of the total at the hotel, the company should show you how much you pay now and how much you pay locally, as well as the overall total. When a charge really can't be worked out in advance, you should be told how it's calculated, just as clearly as the price itself. The CMA doesn't think a link to another page or a drop down box is a reliable way to do that.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    {ad_slot()}
+    <h2>How much a missing fee can add</h2>
+    <img src="https://images.unsplash.com/photo-1596838132746-b9ded2acf54f?auto=format&fit=crop&w=1600&h=700&q=80" alt="A busy Las Vegas street at night" loading="lazy" style="border-radius:6px; margin-top:18px; margin-bottom:18px; width:100%; aspect-ratio:16/7; object-fit:cover;">
+    <p style="margin-top:14px;">The CMA gives an example in its guidance. A hotel advertises a room at &pound;100 a night, but there's a compulsory resort fee of &pound;20 per person per night and a &pound;100 cleaning fee. For two people staying five nights, that &pound;500 room costs &pound;800, so &pound;800 is the price you should see.</p>
+    <p style="margin-top:14px;">Las Vegas is where I'd look hardest. Lots of the big Strip hotels charge a resort fee of about $50 a night plus room tax, which works out at roughly &pound;45 a night. Over five nights that's more than &pound;220 per room.</p>
+    <p style="margin-top:14px;">Greece is a smaller one. A four star hotel charges &euro;10 per room per night from April to October, so a week adds &euro;70, or about &pound;59. My guide to <a href="tourist-tax-europe-2026.html">tourist tax in Europe</a> has the rates for other countries.</p>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">Converted at roughly &pound;1 to &euro;1.19 and $1.27, the rates in late December 2026. Hotel fees and exchange rates change, so check before you book.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Holiday companies are being investigated</h2>
+    <p style="margin-top:14px;">The CMA is looking at how some well known names show their prices. In August 2026 it opened a case into Virgin Atlantic, looking at whether resort fees and local taxes are in the upfront price of its package holidays. In November it opened cases into Secret Escapes and Caledonian Travel.</p>
+    <p style="margin-top:14px;">All three cases were still open when I wrote this. The CMA hasn't decided that any of them broke the law, and it says nobody should assume they did.</p>
+    <p style="margin-top:14px;">It can fine a company up to 10% of its global turnover and order refunds. The AA's driving schools found that out in 2026, with a &pound;4.2 million fine and more than &pound;760,000 to pay back to learner drivers over drip pricing.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>How to check a sale price before you pay</h2>
+    <img src="https://images.unsplash.com/photo-1522199755839-a2bacb67c546?auto=format&fit=crop&w=1600&h=700&q=80" alt="A laptop open on a table, used for comparing and booking holidays online" loading="lazy" style="border-radius:6px; margin-top:18px; margin-bottom:18px; width:100%; aspect-ratio:16/7; object-fit:cover;">
+    <ul class="numbered-list" style="margin-top:28px;">
+      <li><span class="num">1</span><span><b>Put your real details in.</b> A "from" price is usually per person, for two adults sharing on one date. Search with your own dates, airport and children's ages, then look at the total for everyone.</span></li>
+      <li><span class="num">2</span><span><b>Compare the first price with the last one.</b> Screenshot the price you start with. If it has gone up by the payment page, find out exactly what was added.</span></li>
+      <li><span class="num">3</span><span><b>Search the page for "payable locally".</b> Try "resort fee" and "city tax" too. Those charges are often in the hotel description or the small print at the bottom.</span></li>
+      <li><span class="num">4</span><span><b>Take off anything you didn't choose.</b> Companies aren't allowed to pre-tick paid extras for you.</span></li>
+      <li><span class="num">5</span><span><b>Ask one question in writing.</b> "Is there anything compulsory I'll have to pay at the hotel, and how much is it?" Keep the reply.</span></li>
+    </ul>
+    {jake_tip("When you compare two companies, check they've both included the same things. The dearer one might just be the one that has added the resort fee, and you'd pay it at the hotel with the other one anyway.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>What doesn't have to be in the price</h2>
+    <p style="margin-top:14px;">Optional extras can be charged separately. Choosing your seat, adding a hold bag, upgrading your room or paying for a transfer you could do without are all your choice, so they can sit outside the headline price.</p>
+    <p style="margin-top:14px;">That's why a cheap holiday can still climb once you've added what you need. Price it with your bags and transfers in before you decide it's a bargain. My <a href="budget-airline-hand-luggage-sizes.html">hand luggage guide</a> shows what each airline lets you take for free.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    {ad_slot()}
+    <h2>Been asked for a fee nobody mentioned?</h2>
+    <img src="https://images.unsplash.com/photo-1797328352799-32634897e4da?auto=format&fit=crop&w=1600&h=700&q=80" alt="Reception desks in a modern hotel lobby" loading="lazy" style="border-radius:6px; margin-top:18px; margin-bottom:18px; width:100%; aspect-ratio:16/7; object-fit:cover;">
+    <p style="margin-top:14px;"><b>If you booked a package,</b> you have strong protection. Under the Package Travel Regulations you must be told the total price, including taxes and extra charges, before you book. If a cost can't be worked out in advance, you must be told what type of cost it is. If you weren't told, you don't have to bear it.</p>
+    <p style="margin-top:14px;">The hotel may not know or care about UK law, and you don't want to spend your first evening arguing at reception. Ring the company you booked with and ask it to sort it out. If you end up paying, get an itemised receipt and claim the money back from that company when you're home.</p>
+    <p style="margin-top:14px;">Check your confirmation first, though. If the charge is listed there or was shown while you were booking, you'll have to pay it.</p>
+    <p style="margin-top:14px;"><b>If you booked the hotel on its own,</b> the package rules don't cover you. Complain to the website or hotel that took your booking, and send your screenshots of the price you were shown.</p>
+    <p style="margin-top:14px;">You can also report a misleading price to the Citizens Advice consumer helpline on 0808 223 1133. It passes reports to Trading Standards, but Trading Standards won't get your money back for you. In Scotland, call Advice Direct Scotland on 0808 164 6000.</p>
+    {jake_tip("Save the hotel page as a PDF on the day you book. Web pages change, and it's much easier to argue about a fee when you can show what the page said.", label="Worth doing")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Quick answers</h2>
+    <div class="jake-card" style="margin-top:18px;">
+      <h3 style="font-size:16px;">Do UK holiday prices have to include resort fees?</h3>
+      <p>Yes, if the fee is compulsory and can reasonably be worked out. The Competition and Markets Authority says it should be in the total price, even if you pay it at the hotel in another currency.</p>
+    </div>
+    <div class="jake-card" style="margin-top:14px;">
+      <h3 style="font-size:16px;">Does tourist tax have to be included in a holiday price?</h3>
+      <p>Yes, where it can reasonably be worked out. The Competition and Markets Authority treats local taxes as part of the total price. You may still hand the money over at the hotel, and the company should show you how much that will be.</p>
+    </div>
+    <div class="jake-card" style="margin-top:14px;">
+      <h3 style="font-size:16px;">Can I refuse to pay a resort fee I wasn't told about?</h3>
+      <p>On a package holiday, the law says you don't have to bear extra compulsory costs you weren't told about before you booked. If the hotel insists, pay it, get a receipt and claim it back from the company you booked with.</p>
+    </div>
+    <div class="jake-card" style="margin-top:14px;">
+      <h3 style="font-size:16px;">Who do I report hidden holiday fees to?</h3>
+      <p>Call the Citizens Advice consumer helpline on 0808 223 1133. It can pass your report to Trading Standards. In Scotland, call Advice Direct Scotland on 0808 164 6000.</p>
+    </div>
+  </div>
+</section>
+
+<section class="theme-dark">
+  <div class="wrap" style="text-align:center;">
+    <h2>Seen a sale price you're not sure about?</h2>
+    <p class="lead" style="max-width:56ch; margin:16px auto 28px;">Send it to me with your dates and who's going. I'll check what's in the price and tell you about any local charges before you book.</p>
+    <div class="btn-row" style="justify-content:center;">
+      <a class="btn btn-primary" href="book.html">How to Book with Jake</a>
+      <a class="btn btn-secondary" href="travel-tips.html">More travel tips</a>
+    </div>
+  </div>
+</section>
+
+::NEWSLETTER::
+"""
+hiddenfees_body = hiddenfees_body.replace("::NEWSLETTER::", newsletter_section())
+
+HIDDENFEES_SCHEMA = article_and_faq_schema(
+    "January Holiday Sales: The Price You See Should Include Resort Fees and Tourist Tax",
+    "UK rules say compulsory resort fees and local taxes belong in the holiday price you're shown. How to spot a price with bits missing, and when you don't have to pay the extra.",
+    "holiday-prices-hidden-fees-resort-fees-total-price-rules.html",
+    "https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&w=800&h=500&q=80",
+    faqs=[
+        ("Do UK holiday prices have to include resort fees?", "Yes, if the fee is compulsory and can reasonably be worked out. The Competition and Markets Authority says it should be in the total price, even if you pay it at the hotel in another currency."),
+        ("Does tourist tax have to be included in a holiday price?", "Yes, where it can reasonably be worked out. The Competition and Markets Authority treats local taxes as part of the total price. You may still hand the money over at the hotel, and the company should show you how much that will be."),
+        ("Can I refuse to pay a resort fee I wasn't told about?", "On a package holiday, the law says you don't have to bear extra compulsory costs you weren't told about before you booked. If the hotel insists, pay it, get a receipt and claim it back from the company you booked with."),
+        ("Who do I report hidden holiday fees to?", "Call the Citizens Advice consumer helpline on 0808 223 1133. It can pass your report to Trading Standards. In Scotland, call Advice Direct Scotland on 0808 164 6000."),
+    ]
+)
+
+with open(os.path.join(SITE, "holiday-prices-hidden-fees-resort-fees-total-price-rules.html"), "w", encoding="utf-8") as f:
+    f.write(page(
+        "Hidden Holiday Fees: Resort Fees and Tourist Tax Rules | Travel Agent Jake",
+        "UK rules say compulsory resort fees and local taxes belong in the holiday price you're shown. How to spot a price with bits missing, and when you don't have to pay the extra.",
+        "travel-tips.html",
+        hiddenfees_body,
+        extra_schema=HIDDENFEES_SCHEMA,
+        canonical_path="holiday-prices-hidden-fees-resort-fees-total-price-rules.html"
+    ))
+print("holiday-prices-hidden-fees-resort-fees-total-price-rules.html written")
+
 # ---------------- sitemap.xml ----------------
 SITEMAP_PAGES = [
     ("", "1.0"),
@@ -38581,6 +38741,7 @@ SITEMAP_PAGES = [
     ("foreign-office-travel-advice-change-refund-insurance.html", "0.7"),
     ("bringing-meat-cheese-home-from-europe-uk-rules.html", "0.7"),
     ("uk-tourist-tax-2027-visitor-levy-scotland-wales.html", "0.7"),
+    ("holiday-prices-hidden-fees-resort-fees-total-price-rules.html", "0.7"),
     ("privacy-policy.html", "0.3"),
     ("booking-conditions.html", "0.3"),
     ("club-voyages-privacy-notice.html", "0.3"),
