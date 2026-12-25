@@ -87,7 +87,10 @@ export default async (req) => {
   const departDate = /^\d{4}-\d{2}-\d{2}$/.test(clean(b.departDate, 10)) ? clean(b.departDate, 10) : "";
 
   const boards = (Array.isArray(b.boards) ? b.boards : []).map((a) => clean(a, 40)).filter(Boolean).slice(0, 10);
-  if (!pre && !clean(b.budget, 80)) return json({ error: "Please tell me your budget for the whole holiday, even roughly, so I can find the right options." }, 400);
+  // Budget must be a plain amount in pounds, never words. Saved as e.g. "£4,000".
+  const budgetText = clean(b.budget, 80);
+  const budgetNum = /^£?\s*\d[\d,\s]*(\.\d{1,2})?$/.test(budgetText) ? Math.floor(Number(budgetText.replace(/[£,\s]/g, ""))) : 0;
+  if (!pre && (budgetNum < 100 || budgetNum > 999999)) return json({ error: "Please enter your total budget for the whole holiday in pounds, using numbers only, for example 4,000." }, 400);
   if (pre) {
     if (!clean(b.month, 30)) return json({ error: "Please choose the month you would like to depart." }, 400);
     if (!/^2028-(0[1-9]|10)-\d{2}$/.test(departDate)) return json({ error: "Please choose a preferred departure date between 1 January and 31 October 2028." }, 400);
@@ -114,7 +117,7 @@ export default async (req) => {
     accommodation: clean(b.accommodation, 40),
     stars: clean(b.stars, 30),
     board: pre ? boards.join(", ") : clean(b.board, 40),
-    budget: clean(b.budget, 80),
+    budget: pre ? budgetText : `£${budgetNum.toLocaleString("en-GB")}`,
     whenBook: clean(b.whenBook, 40),
     notes: clean(b.notes, 2000),
     source: clean(b.source, 60),
