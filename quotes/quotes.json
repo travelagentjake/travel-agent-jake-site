@@ -2039,6 +2039,17 @@
    "created": "2026-12-24",
    "departs": "2027-08-18",
    "fromPrice": 6156
+  },
+  {
+   "slug": "beckylarkin",
+   "url": "https://quotes.travelagentjake.co.uk/beckylarkin",
+   "customer": "Becky Larkin",
+   "enquiryId": "my31smrtcmz5",
+   "quoteRequestId": "req_my44pd3d",
+   "title": "Zante, 7 nights bed and breakfast for 2 adults from Glasgow, Sat 29 May 2027 (Maistrali, The Senses Tsilivi, Venus)",
+   "created": "2026-12-26",
+   "departs": "2027-05-29",
+   "fromPrice": 1141
   }
  ]
 }
