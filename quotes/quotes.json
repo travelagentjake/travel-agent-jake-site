@@ -2050,6 +2050,17 @@
    "created": "2026-12-26",
    "departs": "2027-05-29",
    "fromPrice": 1141
+  },
+  {
+   "slug": "jamespleavin",
+   "url": "https://quotes.travelagentjake.co.uk/jamespleavin",
+   "customer": "James Pleavin",
+   "enquiryId": "my3aovvit7a6",
+   "quoteRequestId": "req_my44lq18",
+   "title": "Las Vegas, 2 adults from Manchester, 7 nights from Tue 13 Jul 2027 (Flamingo or New York New York) or 6 nights from Tue 10 Aug 2027 (Excalibur)",
+   "created": "2026-12-26",
+   "departs": "2027-07-13",
+   "fromPrice": 2287
   }
  ]
 }
