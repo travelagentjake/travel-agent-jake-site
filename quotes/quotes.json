@@ -2061,6 +2061,17 @@
    "created": "2026-12-26",
    "departs": "2027-07-13",
    "fromPrice": 2287
+  },
+  {
+   "slug": "fernhart",
+   "url": "https://quotes.travelagentjake.co.uk/fernhart",
+   "customer": "Fern Hart",
+   "enquiryId": "wlolx4sq6p6b",
+   "quoteRequestId": "req_my4a6pgo",
+   "title": "Villa holiday, 7 nights for 4 adults and 2 children from Liverpool, March 2027 (Villa Zen Balaia Albufeira, Villa Dos Hermanas Nerja, Villa Cerrinho Albufeira)",
+   "created": "2026-12-26",
+   "departs": "2027-03-09",
+   "fromPrice": 2080
   }
  ]
 }
