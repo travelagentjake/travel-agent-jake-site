@@ -2127,6 +2127,17 @@
    "created": "2026-12-27",
    "departs": "2027-07-30",
    "fromPrice": 3713
+  },
+  {
+   "slug": "jackward",
+   "url": "https://quotes.travelagentjake.co.uk/jackward",
+   "customer": "Jack Ward",
+   "enquiryId": "my5rzlsg7lx2",
+   "quoteRequestId": "req_my5slht7",
+   "title": "Egypt, 7 nights all inclusive for 2 adults from Manchester or Liverpool, 25 or 28 Jan 2027 (Sensatori Coral Sea, Makadi Spa, Rixos Radamis)",
+   "created": "2026-12-27",
+   "departs": "2027-01-25",
+   "fromPrice": 1618
   }
  ]
 }
