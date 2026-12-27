@@ -2094,6 +2094,17 @@
    "created": "2026-12-26",
    "departs": "2027-03-31",
    "fromPrice": 7890
+  },
+  {
+   "slug": "denisecunningham",
+   "url": "https://quotes.travelagentjake.co.uk/denisecunningham",
+   "customer": "Denise Cunningham",
+   "enquiryId": "my4zyrns4cw8",
+   "quoteRequestId": "req_my5kbr2i",
+   "title": "Avanti International Resort Orlando, 14 nights room only for 4 adults in 2 rooms, direct from Manchester Thu 16 Sep 2027 or Edinburgh Sat 18 Sep 2027",
+   "created": "2026-12-27",
+   "departs": "2027-09-16",
+   "fromPrice": 4844
   }
  ]
 }
