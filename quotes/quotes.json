@@ -2105,6 +2105,17 @@
    "created": "2026-12-27",
    "departs": "2027-09-16",
    "fromPrice": 5003
+  },
+  {
+   "slug": "nicolaelemnaru",
+   "url": "https://quotes.travelagentjake.co.uk/nicolaelemnaru",
+   "customer": "Nicolae Lemnaru",
+   "enquiryId": "my4tlhsowzqj",
+   "quoteRequestId": "req_my5le8pq",
+   "title": "Madrid city break, 5 nights for 2 adults from London Luton, Thu 15 July 2027 (Hotel Emperador) or Sun 18 July 2027 (Hotel Santo Domingo, Pestana Collection Plaza Mayor)",
+   "created": "2026-12-27",
+   "departs": "2027-07-15",
+   "fromPrice": 929
   }
  ]
 }
