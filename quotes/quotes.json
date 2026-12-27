@@ -2149,6 +2149,17 @@
    "created": "2026-12-27",
    "departs": "2027-04-09",
    "fromPrice": 2702
+  },
+  {
+   "slug": "declanvegasla",
+   "url": "https://quotes.travelagentjake.co.uk/declanvegasla",
+   "customer": "Declan",
+   "enquiryId": "mubs0dlhv0ts",
+   "quoteRequestId": "req_my5tv157",
+   "title": "Las Vegas and Los Angeles, 15 nights for 2 adults from Glasgow, Fri 23 Jul 2027 (The Moment, Hollywood Roosevelt, Westgate, Paris Las Vegas, with and without convertible)",
+   "created": "2026-12-27",
+   "departs": "2027-07-23",
+   "fromPrice": 3314
   }
  ]
 }
