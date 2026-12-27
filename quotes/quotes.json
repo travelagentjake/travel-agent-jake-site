@@ -2138,6 +2138,17 @@
    "created": "2026-12-27",
    "departs": "2027-01-25",
    "fromPrice": 1618
+  },
+  {
+   "slug": "kosainahmed",
+   "url": "https://quotes.travelagentjake.co.uk/kosainahmed",
+   "customer": "Kosain Ahmed",
+   "enquiryId": "my5szbypktcy",
+   "quoteRequestId": "req_my5tsk33",
+   "title": "Bali or Langkawi, 7 nights bed and breakfast for 2 adults from London Heathrow, 12 or 9 April 2027 (Nusa Dua Beach Hotel, The Anvaya, Berjaya Langkawi, The Westin Langkawi)",
+   "created": "2026-12-27",
+   "departs": "2027-04-09",
+   "fromPrice": 2702
   }
  ]
 }
