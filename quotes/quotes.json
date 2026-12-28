@@ -2182,6 +2182,17 @@
    "created": "2026-12-28",
    "departs": "2028-07-03",
    "fromPrice": 1724
+  },
+  {
+   "slug": "dominicmcgee",
+   "url": "https://quotes.travelagentjake.co.uk/dominicmcgee",
+   "customer": "Dominic McGee",
+   "enquiryId": "my7gajkviq2f",
+   "quoteRequestId": "req_my7gpbsp",
+   "title": "Tenerife or Kos, 5 nights for 2 adults from Manchester, Mon 7 June 2027 (Hotel AF Valle Orotava, Hovima Jardin Caleta, Poseidon Hotel)",
+   "created": "2026-12-28",
+   "departs": "2027-06-07",
+   "fromPrice": 998
   }
  ]
 }
