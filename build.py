@@ -635,6 +635,8 @@ SEO_META = {
  "Compulsory resort fees and local taxes should be in the holiday price you're shown. How to spot missing fees and when you don't have to pay them."),
 "hidden-disability-travel-sunflower-lanyard.html": ("Travelling with a hidden disability" + S,
  "Which UK airports recognise the Sunflower lanyard, how to book airport and airline assistance, your rights, and tips for booking a holiday."),
+"low-deposit-holidays-what-you-owe-if-you-cancel.html": ("Low deposit holidays: cancelling" + S,
+ "A low deposit can turn into a much bigger bill if you cancel. What TUI and Jet2holidays charge, and what to check before you book your holiday."),
 "international-driving-permit-idp-car-hire-explained.html": ("Do you need an IDP for car hire?" + S,
  "Spain, France, Portugal and Greece accept a UK licence on its own, but Turkey and the USA are different. Where you need an IDP and the scam to avoid."),
 "lgbtq-friendly-holidays.html": ("LGBTQIA+ friendly holidays: where to go" + S,
@@ -14270,6 +14272,14 @@ TIPS_POSTS = [
         "excerpt": "UK rules say compulsory resort fees and local taxes belong in the holiday price you're shown. How to spot a price with bits missing, and when you don't have to pay the extra.",
         "image": "https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&w=800&h=500&q=80",
         "image_alt": "Sun loungers beside a resort pool",
+    },
+    {
+        "slug": "low-deposit-holidays-what-you-owe-if-you-cancel.html",
+        "meta": "Booking &amp; payments",
+        "title": "Low deposit holidays: what you could owe if you cancel",
+        "excerpt": "A £60 deposit doesn't always mean £60 is all you can lose. How low deposits work, what TUI and Jet2holidays charge if you cancel, and what to check before you book.",
+        "image": "https://images.unsplash.com/photo-1736322817916-abdc83fd0161?auto=format&fit=crop&w=800&h=500&q=80",
+        "image_alt": "Rows of sunbeds on a wide sandy beach",
     },
 ]
 
@@ -39523,6 +39533,166 @@ with open(os.path.join(SITE, "holiday-prices-hidden-fees-resort-fees-total-price
     ))
 print("holiday-prices-hidden-fees-resort-fees-total-price-rules.html written")
 
+# ---------------- Low deposit holidays ----------------
+lowdeposit_body = f"""
+<section class="theme-dark" style="padding-bottom:36px;">
+  <div class="wrap">
+    <div class="eyebrow"><a href="travel-tips.html" style="color:inherit;">&larr; Travel tips</a></div>
+    <h1>LOW DEPOSIT HOLIDAYS: WHAT YOU COULD OWE IF YOU CANCEL</h1>
+    <p class="lead" style="margin-top:18px; margin-bottom:0;">Low deposits are a great way to get your summer holiday booked in January without a big bill straight after Christmas. The catch is what happens if you change your mind. With some companies you'd lose the &pound;60 you paid. With others you'd have to pay the rest of a much bigger deposit first.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>The short version</h2>
+    <img src="https://images.unsplash.com/photo-1736322817916-abdc83fd0161?auto=format&fit=crop&w=1600&h=700&q=80" alt="Rows of sunbeds on a wide sandy beach" loading="lazy" style="border-radius:6px; margin-top:18px; margin-bottom:18px; width:100%; aspect-ratio:16/7; object-fit:cover;">
+    <div class="jake-card">
+      <p style="margin:0;"><b>A low deposit is often just the first part of a full one.</b> If you cancel, you may have to pay the rest.</p>
+      <p style="margin-top:14px;">Look for the words "full deposit" in the booking conditions before you pay. That's the figure you're really committing to.</p>
+      <p style="margin-top:14px; margin-bottom:0;">Buy your travel insurance the day you book, so you're covered if you have to cancel because of something like illness.</p>
+    </div>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>How a low deposit works</h2>
+    <p style="margin-top:14px;">There are two types, and the adverts can look exactly the same.</p>
+    <p style="margin-top:14px;">The first is a small deposit and nothing more until your balance is due. Cancel early and that small deposit is what you lose.</p>
+    <p style="margin-top:14px;">The second is a bigger deposit split into stages. You pay a bit today and the rest of the deposit a few weeks later. Cancel before you've paid that second part and you'll usually still owe it. ABTA's advice on low deposits says the same: you'll normally have to pay the full deposit, and then you lose it.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    {ad_slot()}
+    <h2>What TUI and Jet2holidays do</h2>
+    <img src="https://images.unsplash.com/photo-1733503747506-773e56e4078f?auto=format&fit=crop&w=1600&h=700&q=80" alt="A person sitting with a laptop and a credit card, paying for something online" loading="lazy" style="border-radius:6px; margin-top:18px; margin-bottom:18px; width:100%; aspect-ratio:16/7; object-fit:cover;">
+    <p style="margin-top:14px;"><b>TUI</b> uses the second type. Its deals page lists low deposits from &pound;60 per person for holidays between 1 May and 31 October 2027. The full deposit is &pound;200 per person for short and mid haul, or &pound;250 for long haul, and TUI says the full amount on your confirmation has to be paid if you cancel.</p>
+    <p style="margin-top:14px;">So say four of you book a week in Spain at &pound;60 each. You've paid &pound;240. If you cancel a fortnight later, the full deposit is &pound;800, which means finding another &pound;560 for a holiday you're not going on.</p>
+    <p style="margin-top:14px;"><b>Jet2holidays</b> uses the first type. Its deposit is &pound;60 per person, and its terms say you lose your deposit if you cancel 70 days or more before you go. For the same family of four that's the &pound;240 they've already paid, plus any insurance, amendment fees or deposits on extras they'd added.</p>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">Checked in late December 2026. Deposit offers change often and vary by travel date, so go by the terms on your own booking.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>The closer you get, the more it costs</h2>
+    <img src="https://images.unsplash.com/photo-1435527173128-983b87201f4d?auto=format&fit=crop&w=1600&h=700&q=80" alt="An open monthly planner on a wooden desk" loading="lazy" style="border-radius:6px; margin-top:18px; margin-bottom:18px; width:100%; aspect-ratio:16/7; object-fit:cover;">
+    <p style="margin-top:14px;">The deposit is only the cost of cancelling early. After that, most companies charge a percentage of the whole holiday, and it climbs quickly. This is the Jet2holidays scale:</p>
+    <div class="jake-card" style="margin-top:18px;">
+      <p style="margin:0;"><b>70 days or more before you go:</b> your deposit</p>
+      <p style="margin-top:10px;"><b>69 to 57 days:</b> 30% of the holiday price</p>
+      <p style="margin-top:10px;"><b>56 to 43 days:</b> 50%</p>
+      <p style="margin-top:10px;"><b>42 to 29 days:</b> 70%</p>
+      <p style="margin-top:10px;"><b>28 to 15 days:</b> 90%</p>
+      <p style="margin-top:10px; margin-bottom:0;"><b>14 days or less:</b> 100%</p>
+    </div>
+    <p style="margin-top:14px;">On a &pound;3,000 holiday, cancelling 71 days before you go could cost you the deposit. Three days later it's &pound;900. If you think you might not be able to go, decide before your balance is due.</p>
+    <p style="margin-top:14px;">Other companies use different dates and percentages, and some parts of a holiday can't be refunded at all. On the Beach, for example, says its flights are non refundable from the moment you book.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Six things to check before you pay</h2>
+    <ul class="numbered-list" style="margin-top:28px;">
+      <li><span class="num">1</span><span><b>Find the full deposit.</b> Search the booking conditions for "full deposit" and "low deposit". If there's a bigger figure, multiply it by everyone on the booking.</span></li>
+      <li><span class="num">2</span><span><b>Get the date the next payment is due.</b> It could be a few weeks after you book, a long time before the final balance.</span></li>
+      <li><span class="num">3</span><span><b>Check when the balance is due.</b> Jet2holidays asks for it 10 weeks before you go and TUI's low deposit terms say 12. Put it in your phone with a reminder a fortnight before.</span></li>
+      <li><span class="num">4</span><span><b>Read the cancellation table.</b> Look at what it costs to cancel on the day after your balance is due, because that's usually where it jumps.</span></li>
+      <li><span class="num">5</span><span><b>Ask what can't be refunded.</b> Flights, some hotels and extras such as transfers or theme park tickets can have their own rules.</span></li>
+      <li><span class="num">6</span><span><b>Sort your insurance the same day.</b> Lots of policies cover cancellation from the day you buy them, so waiting until the week before you fly leaves you uncovered for months.</span></li>
+    </ul>
+    {jake_tip("Ask this before you hand over any money: \"If I cancel next week, what's the total I'll have paid you?\" Get the answer in an email. It's the quickest way to find out which type of deposit you're being offered.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    {ad_slot()}
+    <h2>If you do need to cancel</h2>
+    <img src="https://images.unsplash.com/photo-1758519291442-6a34815b0ae3?auto=format&fit=crop&w=1600&h=700&q=80" alt="A man checking his phone while holding a payment card" loading="lazy" style="border-radius:6px; margin-top:18px; margin-bottom:18px; width:100%; aspect-ratio:16/7; object-fit:cover;">
+    <p style="margin-top:14px;"><b>Don't just stop paying.</b> It feels like the easy way out, but missing a payment breaks your contract. The company can cancel the booking and apply its charges anyway. There's no cooling off period for holidays either.</p>
+    <p style="margin-top:14px;"><b>Ask about changing it first.</b> Moving your dates may cost less than cancelling. On a package holiday you can also pass your place to somebody else if they meet the conditions, as long as you give reasonable notice. Seven days before you go always counts as reasonable. You'll have to cover the costs of the change, and my guide to <a href="giving-a-holiday-as-a-gift-name-change-rules.html">name change rules</a> explains how that works.</p>
+    <p style="margin-top:14px;"><b>Ask how the charge was worked out.</b> If you booked a package, the law says a cancellation fee has to be appropriate and justifiable, and the company must give you a justification for the amount if you ask. Any refund you're due should reach you within 14 days of cancelling.</p>
+    <p style="margin-top:14px;">The Competition and Markets Authority says a charge should be in proportion to what the business is losing. If the fee looks far too high, complain in writing. If that doesn't work and the company is an ABTA member, you can take the complaint to ABTA.</p>
+    <p style="margin-top:14px;"><b>Check whether you owe anything at all.</b> You can cancel a package without a fee if something serious and unavoidable is happening at your destination and it significantly affects your holiday. I've covered that in my guide to <a href="foreign-office-travel-advice-change-refund-insurance.html">Foreign Office advice changes</a>.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>What insurance will and won't cover</h2>
+    <img src="https://images.unsplash.com/photo-1721840432289-d0041522103d?auto=format&fit=crop&w=1600&h=700&q=80" alt="Family walking along the beach at sunset" loading="lazy" style="border-radius:6px; margin-top:18px; margin-bottom:18px; width:100%; aspect-ratio:16/7; object-fit:cover;">
+    <p style="margin-top:14px;">If you have to cancel because you're ill, a policy can pay back the cancellation charges. Many policies cover redundancy too. Check that the cancellation limit is enough for your share of the full holiday price, because that's what you could lose in the last couple of weeks.</p>
+    <p style="margin-top:14px;">Changing your mind usually isn't covered. An insurer can also turn down a claim over a medical condition you didn't tell it about. There's normally an excess as well, so on a &pound;60 deposit there may be nothing left to claim.</p>
+    {jake_tip("I still like low deposits. They let you lock in the flights and hotel you want and spread the cost. Just book as if you're committing to the full deposit, because you might be.", label="My view")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Quick answers</h2>
+    <div class="jake-card" style="margin-top:18px;">
+      <h3 style="font-size:16px;">If I cancel a low deposit holiday, do I have to pay the full deposit?</h3>
+      <p>Often, yes. Lots of companies let you pay the deposit in stages, and the rest of it is due if you cancel. Your booking conditions and confirmation will say how much.</p>
+    </div>
+    <div class="jake-card" style="margin-top:14px;">
+      <h3 style="font-size:16px;">Is there a cooling off period when I book a holiday?</h3>
+      <p>No. ABTA says there's no cooling off period for travel, so the company's cancellation terms apply from the moment you book.</p>
+    </div>
+    <div class="jake-card" style="margin-top:14px;">
+      <h3 style="font-size:16px;">Can I just stop paying if I don't want to go?</h3>
+      <p>No. Missing a payment breaks your contract. The company can cancel the holiday and apply its cancellation charges, so cancel it properly instead.</p>
+    </div>
+    <div class="jake-card" style="margin-top:14px;">
+      <h3 style="font-size:16px;">Will travel insurance pay my deposit back?</h3>
+      <p>It can, if you had the policy in place and you cancel for a reason it covers, such as illness. Changing your mind usually isn't covered, and any excess comes off the payout.</p>
+    </div>
+  </div>
+</section>
+
+<section class="theme-dark">
+  <div class="wrap" style="text-align:center;">
+    <h2>Want to know what you'd be signing up to?</h2>
+    <p class="lead" style="max-width:56ch; margin:16px auto 28px;">Tell me where you'd like to go and when. I'll find you the right holiday and tell you the deposit, the payment dates and what it costs to cancel before you book.</p>
+    <div class="btn-row" style="justify-content:center;">
+      <a class="btn btn-primary" href="book.html">How to Book with Jake</a>
+      <a class="btn btn-secondary" href="travel-tips.html">More travel tips</a>
+    </div>
+  </div>
+</section>
+
+::NEWSLETTER::
+"""
+lowdeposit_body = lowdeposit_body.replace("::NEWSLETTER::", newsletter_section())
+
+LOWDEPOSIT_SCHEMA = article_and_faq_schema(
+    "Low Deposit Holidays: What You Could Owe If You Cancel",
+    "A £60 deposit doesn't always mean £60 is all you can lose. How low deposits work, what TUI and Jet2holidays charge if you cancel, and what to check before you book.",
+    "low-deposit-holidays-what-you-owe-if-you-cancel.html",
+    "https://images.unsplash.com/photo-1736322817916-abdc83fd0161?auto=format&fit=crop&w=800&h=500&q=80",
+    faqs=[
+        ('If I cancel a low deposit holiday, do I have to pay the full deposit?', 'Often, yes. Lots of companies let you pay the deposit in stages, and the rest of it is due if you cancel. Your booking conditions and confirmation will say how much.'),
+        ('Is there a cooling off period when I book a holiday?', "No. ABTA says there's no cooling off period for travel, so the company's cancellation terms apply from the moment you book."),
+        ("Can I just stop paying if I don't want to go?", 'No. Missing a payment breaks your contract. The company can cancel the holiday and apply its cancellation charges, so cancel it properly instead.'),
+        ('Will travel insurance pay my deposit back?', "It can, if you had the policy in place and you cancel for a reason it covers, such as illness. Changing your mind usually isn't covered, and any excess comes off the payout."),
+    ]
+)
+
+with open(os.path.join(SITE, "low-deposit-holidays-what-you-owe-if-you-cancel.html"), "w", encoding="utf-8") as f:
+    f.write(page(
+        "Low Deposit Holidays: What You Owe If You Cancel | Travel Agent Jake",
+        "A £60 deposit doesn't always mean £60 is all you can lose. How low deposits work, what TUI and Jet2holidays charge if you cancel, and what to check before you book.",
+        "travel-tips.html",
+        lowdeposit_body,
+        extra_schema=LOWDEPOSIT_SCHEMA,
+        canonical_path="low-deposit-holidays-what-you-owe-if-you-cancel.html"
+    ))
+print("low-deposit-holidays-what-you-owe-if-you-cancel.html written")
+
 # ---------------- sitemap.xml ----------------
 SITEMAP_PAGES = [
     ("", "1.0"),
@@ -39678,6 +39848,7 @@ SITEMAP_PAGES = [
     ("bringing-meat-cheese-home-from-europe-uk-rules.html", "0.7"),
     ("uk-tourist-tax-2027-visitor-levy-scotland-wales.html", "0.7"),
     ("holiday-prices-hidden-fees-resort-fees-total-price-rules.html", "0.7"),
+    ("low-deposit-holidays-what-you-owe-if-you-cancel.html", "0.7"),
     ("privacy-policy.html", "0.3"),
     ("booking-conditions.html", "0.3"),
     ("club-voyages-privacy-notice.html", "0.3"),
