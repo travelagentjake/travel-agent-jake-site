@@ -479,6 +479,8 @@ SEO_META = {
  "Diani or Bamburi beach? Weather by month, three ways to add a safari, the hotels I book and what a Kenya beach and safari trip costs."),
 "kos.html": ("Kos holidays: where to stay" + S,
  "From Kos Town boutiques to Kardamena family resorts, the hotels I book, flights, weather by month, island hopping and what Kos costs."),
+ "phuket.html": ("Phuket holidays: which beach to pick" + S,
+  "Patong, Karon, Bang Tao or Nai Harn? Direct winter flights, weather by month, the Phuket hotels I book, Phi Phi trips, adding Bangkok or Krabi, and costs."),
  "krakow.html": ("Krakow city break guide: where to stay" + S,
   "Old Town, Wawel or Kazimierz? Flights from the UK, weather by month, the hotels I book, the salt mine, Auschwitz-Birkenau, adding Zakopane or Prague, and costs."),
 "lake-garda.html": ("Lake Garda holidays: where to stay" + S,
@@ -2877,6 +2879,13 @@ DESTINATION_POSTS = [
         "title": "Krakow",
         "excerpt": "The main square, Wawel Castle, Kazimierz and the Wieliczka Salt Mine: flights from the UK, weather by month, where to stay, the hotels I can price up for you, visiting Auschwitz-Birkenau, three ways to add Zakopane, Prague or Vienna and what it costs.",
         "image": "https://images.unsplash.com/photo-1699791915109-c227726d2457?auto=format&fit=crop&w=1200&q=80",
+    },
+    {
+        "slug": "phuket.html",
+        "meta": "Thailand",
+        "title": "Phuket, Thailand",
+        "excerpt": "Patong, Karon, Bang Tao, Nai Harn and the Old Town: direct winter flights from the UK, weather by month, which beach to pick, the hotels I can price up for you, Phi Phi and Phang Nga Bay, three ways to add Bangkok, Krabi or Singapore and what it costs.",
+        "image": "https://images.unsplash.com/photo-1770198305661-3ac5f7a23b2d?auto=format&fit=crop&w=1200&q=80",
     },
 ]
 
@@ -37074,6 +37083,309 @@ with open(os.path.join(SITE, "krakow.html"), "w", encoding="utf-8") as f:
     ))
 print("krakow.html written")
 
+phuket_guide_body = f"""
+<section class="theme-dark" style="padding-bottom:36px;">
+  <div class="wrap">
+    <div class="eyebrow"><a href="destinations.html" style="color:inherit;">&larr; Destinations</a></div>
+    <h1>PHUKET</h1>
+    <p class="lead" style="margin-top:18px; margin-bottom:0;">Phuket is Thailand's biggest island and the easiest place to start with Thai beaches. You get long sandy bays, hotels for every budget, a colourful old town and boat trips to some of the best known islands in Asia. This is how I put a Phuket trip together, which beach to pick, the hotels I can price up for you, three ways to add Bangkok, Krabi or Singapore, and what it all costs.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>What Jake says about Phuket</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1770198305661-3ac5f7a23b2d?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Longtail boats in clear turquoise water off Phuket" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p style="margin-top:14px;">With Phuket, the beach you pick matters as much as the hotel. Patong is loud and busy, Bang Tao is polished and spread out, and Nai Harn in the south feels like a different island. Get that bit right and the rest falls into place.</p>
+    <p style="margin-top:14px;">I compare prices across the flights, hotels and transfers I have access to across the suppliers I work with, to find the best fit for your dates and budget, whether that's a family fortnight, a honeymoon in a pool villa, or a week on the beach after a few days in Bangkok.</p>
+    <p style="margin-top:14px;">This guide is all about the island itself. If you're still weighing up different parts of the country, start with my <a href="thailand.html">Thailand guide</a>.</p>
+    {jake_tip("Tell me what you want to be able to walk to. If the answer is bars, shops and lots of restaurants, look at Patong or Karon. If it's just your sun lounger and the sea, look at Nai Harn, Kata Noi or Bang Tao.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Trip length &amp; who it suits</h2>
+    <p style="margin-top:14px;">Ten nights is the shortest I'd go for from the UK, as the flight and the time difference take a day or two out of you at each end. Two weeks is ideal. It gives you time for a couple of boat trips, a day in the Old Town and plenty of doing nothing, or a few nights somewhere else first.</p>
+    <p style="margin-top:14px;">It suits couples, honeymooners, families and groups of friends, because the beaches are all so different. It's less suited to a quick week away, or to anyone who wants a completely undeveloped island. Parts of Phuket are very built up, and the main roads get busy.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Getting there</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1437846972679-9e6e537be46e?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="A view of an aeroplane wing from a window seat above the clouds" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p style="margin-top:14px;">In winter you can fly direct. Virgin Atlantic started flights from Heathrow in October 2026, three times a week until late March 2027, and Norse Atlantic scheduled winter flights from Gatwick from December 2026. There are winter charter flights from the UK too. Allow around 12 to 13 hours in the air.</p>
+    <p style="margin-top:14px;">For the rest of the year you'll change planes on the way, usually in the Gulf, elsewhere in Asia or in Bangkok, which is around 1 hour 20 minutes from Phuket by air. I check both options, as a good connection from your local airport can beat a long drive to London.</p>
+    <p style="margin-top:14px;">The airport is in the north of the island. A taxi to Patong is around 700 to 800 baht, about &pound;16 to &pound;18.50, and Kata, Karon and the south cost more. The Phuket Smart Bus runs down the west coast from the airport for a flat 100 baht, about &pound;2.30, but it can take well over an hour. I can add a private transfer to your booking.</p>
+    {jake_tip("Look at the arrival time as well as the price. After a long overnight flight, landing in the morning with a room that isn't ready until 3pm is hard work, especially with children. Ask me about booking the night before or an early check in.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    {ad_slot()}
+    <h2>Weather by month</h2>
+    <p style="margin-top:14px;">It's hot all year, so rain and sea conditions are what change. The drier season runs from around December to March. The wetter one runs from about May to October, often with heavy bursts and sunshine in between. February averages only around 24mm of rain, against roughly 350mm in September.</p>
+    <div class="weather-table-wrap">
+      <table class="weather-table">
+        <thead>
+          <tr><th>Month</th><th>Average high</th><th>Sea temperature</th><th>What to expect</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>January</td><td>32&deg;C</td><td>28&deg;C</td><td>Dry, sunny and busy</td></tr>
+          <tr><td>February</td><td>33&deg;C</td><td>28&deg;C</td><td>Usually the driest month</td></tr>
+          <tr><td>March</td><td>33&deg;C</td><td>29&deg;C</td><td>Hot, mostly dry</td></tr>
+          <tr><td>April</td><td>33&deg;C</td><td>30&deg;C</td><td>Very hot, with storms starting to build</td></tr>
+          <tr><td>May</td><td>32&deg;C</td><td>30&deg;C</td><td>The wet season begins</td></tr>
+          <tr><td>June</td><td>31&deg;C</td><td>29&deg;C</td><td>Showers, rougher sea on the west coast</td></tr>
+          <tr><td>July</td><td>31&deg;C</td><td>29&deg;C</td><td>Showers with sunny spells</td></tr>
+          <tr><td>August</td><td>31&deg;C</td><td>29&deg;C</td><td>Wet at times, rough sea</td></tr>
+          <tr><td>September</td><td>30&deg;C</td><td>29&deg;C</td><td>Usually the wettest month</td></tr>
+          <tr><td>October</td><td>30&deg;C</td><td>29&deg;C</td><td>Still very wet, easing late on</td></tr>
+          <tr><td>November</td><td>30&deg;C</td><td>28&deg;C</td><td>Improving, some showers</td></tr>
+          <tr><td>December</td><td>31&deg;C</td><td>28&deg;C</td><td>Drier and sunnier, very busy at Christmas</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">Approximate long term averages for Phuket and the Andaman coast. Figures vary between weather stations and from year to year, and some records put the hottest months a degree or two higher.</p>
+    {jake_tip("In the wetter months, take the red flags on the beach seriously. The west coast gets strong rip currents and people drown every year. If there's a red flag, stay out and use the hotel pool, even if the water looks calm.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Best time to visit</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1706010651369-8083d3a153f6?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Parasailing over the sea at sunset off Phuket" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p style="margin-top:14px;">December to March is the best bet for sunshine and calm sea, and it's when the direct flights run. It's also the most expensive time, with Christmas and New Year the priciest of all, so book those dates as early as you can. November can be a good compromise if you don't mind the odd shower.</p>
+    <p style="margin-top:14px;">May to October is much cheaper and quieter, and plenty of people have a lovely time. Just go in knowing that it will rain, the sea can be rough and some boat trips will be cancelled. Maya Bay, the famous beach near Phi Phi, also normally closes from 1 August to 30 September every year so nature can recover.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Where to stay</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1673627114771-514e373895cf?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Boats lined up on a quiet beach in Phuket" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p style="margin-top:14px;"><strong>Patong</strong> is the busiest resort, with the biggest choice of restaurants and shops and the nightlife of Bangla Road. <strong>Karon</strong> and <strong>Kata</strong>, just south, are calmer and good for families. <strong>Kata Noi</strong> is a small, quieter bay next door.</p>
+    <p style="margin-top:14px;"><strong>Bang Tao</strong>, in the north west, is a long beach with big resorts, golf and smart restaurants around Laguna. <strong>Nai Harn</strong> and <strong>Rawai</strong>, at the southern tip, are more laid back. <strong>Phuket Old Town</strong> isn't on a beach, but it's lovely for a night or two of food and old streets.</p>
+    <p style="margin-top:14px;">Six real, bookable picks across the island.</p>
+    <div class="grid-2-eq equal-cards" style="margin-top:22px;">
+      <div class="jake-card">
+        <div class="accom-category">Best for a quiet beach, Nai Harn</div>
+        <h3 style="font-size:18px;">The Nai Harn</h3>
+        <p>A five star hotel with 120 rooms and suites above Nai Harn Beach, which is about a minute's walk away. It's part of The Leading Hotels of the World. My pick for couples who want a proper beach hotel away from the crowds. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best for a honeymoon, Bang Tao</div>
+        <h3 style="font-size:18px;">Banyan Tree Phuket</h3>
+        <p>A resort made up of villas with their own private pools, inside the Laguna estate. The villas are set around the lagoon and not right on the sand, so go for this one for the privacy and the spa. My pick for a honeymoon or a big anniversary. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best for families, Karon</div>
+        <h3 style="font-size:18px;">Centara Grand Beach Resort Phuket</h3>
+        <p>A big beach resort at Karon with 262 rooms, suites and villas, and a pool area that feels like a small water park, with slides and a lazy river. My pick if the children will want to be in the water all day. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best for families near the action, Patong</div>
+        <h3 style="font-size:18px;">Holiday Inn Resort Phuket</h3>
+        <p>A large resort with 398 rooms, six pools and a free kids' club, around five minutes' walk from Patong Beach. There are kids' suites too. Some pools are only for guests in certain rooms, so I'd check that first. My pick for older children who want shops and food nearby. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best for adults only, Kata Noi</div>
+        <h3 style="font-size:18px;">The Shore at Katathani</h3>
+        <p>An adults only hotel of pool villas on the hillside above Kata Noi Beach. Each villa has its own infinity pool. My pick for a special trip without the children, though I'd ask about the hill and steps if anyone finds walking difficult. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best for character, Old Town</div>
+        <h3 style="font-size:18px;">Casa Blanca Boutique Hotel</h3>
+        <p>A small white colonial style hotel with 17 rooms and an outdoor pool, a stroll from the old streets. It's three star and simple, and it makes a good value first or last night. My pick for food lovers. I can price this one up for you.</p>
+      </div>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">Facilities and room details as published at the time of writing. Facilities can change or close for refurbishment, and I always check current pricing, any extra charges and availability before booking.</p>
+  </div>
+</section>
+
+{SUPPLIER_SECTION}
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Getting around</h2>
+    <p style="margin-top:14px;">Phuket is bigger than people expect, and driving from the airport to the south can take well over an hour. Ride apps such as Grab and Bolt show you the price before you get in, which makes life easier. Tuk-tuks are fun for a short hop, but agree the fare first.</p>
+    <p style="margin-top:14px;">The Smart Bus links the airport with Patong, Karon, Kata and Rawai. It's 100 baht a ride, about &pound;2.30, or 299 baht, about &pound;6.90, for a day pass. A second route runs between Patong and Phuket Town for 50 baht, about &pound;1.15.</p>
+    {jake_tip("Please think twice about hiring a scooter. The roads are hilly and busy, and accidents are common. If you don't hold a motorcycle licence and the right international permit, your travel insurance is unlikely to pay out.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Multi centre: three ways to put Phuket together</h2>
+    <p style="margin-top:14px;">Phuket has good flight and boat links, so it's an easy one to pair up. Here are three ways I'd do it.</p>
+    <div class="grid-2-eq equal-cards" style="margin-top:22px;">
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1613672803979-a6edfc5a179b?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Wat Arun temple on the Chao Phraya river in Bangkok" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">City &amp; beach: Bangkok &amp; Phuket</h3>
+        <p>Around 12 to 14 nights: 3 or 4 nights in Bangkok for the temples, markets and food, then a flight of around 1 hour 20 minutes to Phuket for a week or more on the beach. It's my pick for a first trip to Thailand. More in my <a href="thailand.html">Thailand guide</a>.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1773489347098-423767290139?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Quiet limestone coastline along Thailand's Andaman coast" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">Two beaches: Phuket &amp; Krabi</h3>
+        <p>Around 12 to 14 nights: a week in Phuket, then 5 or more nights in Krabi, with its limestone cliffs and the beaches at Railay, which you can only reach by boat. Allow around 3 hours by road, or go by sea in season. You could stop for a night or two on Phi Phi, which is 1 to 2 hours by boat from Phuket.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1712430653440-f1e82043d469?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="The Singapore skyline at sunset seen from high above Marina Bay" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">Two countries: Singapore &amp; Phuket</h3>
+        <p>Around 12 to 14 nights: 3 nights in Singapore for the skyline, gardens and street food, then a direct flight of around 2 hours to Phuket. It works well if you'd like to break up the journey. More in my <a href="singapore.html">Singapore guide</a>.</p>
+      </div>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">These are built as separate flights, hotel bookings and transfers combined into one trip, not a single packaged product. Message Jake and he'll put the whole itinerary together for you. Boat times depend on the season and the sea, so I always leave a sensible gap before your flight home.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Things to do</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1786511830423-5b3c112dd74e?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Longtail boat anchored in turquoise water near Koh Phi Phi, Thailand" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p style="margin-top:14px;">A few of the bookable tours worth having on your radar, from a speedboat day around Phi Phi and James Bond Island and a big boat trip with canoeing in Phang Nga Bay, to a hands off elephant sanctuary and a morning food tour of Phuket Old Town. National park fees are often extra, so check what's included.</p>
+    <div style="margin-top:22px;">
+      <div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-GB" data-gyg-widget="activities" data-gyg-number-of-items="4" data-gyg-partner-id="EFDILG1" data-gyg-tour-ids="141483,518745,806130,177807"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/phuket-l32123/">GetYourGuide</a></span></div>
+      <div class="btn-row" style="margin-top:18px;">
+        <a class="btn btn-secondary" href="https://www.getyourguide.com/phuket-l32123/?partner_id=EFDILG1&amp;utm_medium=online_publisher" target="_blank" rel="sponsored noopener">See more things to do in Phuket &rarr;</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Places to visit</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1769946153826-4012ecc7541f?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="A rickshaw parked on a colourful old street in Phuket Old Town" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <div class="grid-2-eq equal-cards" style="margin-top:22px;">
+      <div class="jake-card">
+        <h3 style="font-size:17px;">Phuket Old Town</h3>
+        <p>Painted shophouses, cafes, street art and some of the best food on the island. Go on a Sunday if you can, when the Lard Yai walking street market takes over Thalang Road from around 4pm to 10pm.</p>
+      </div>
+      <div class="jake-card">
+        <h3 style="font-size:17px;">The Big Buddha</h3>
+        <p>The huge white marble Buddha on the hill above Chalong and Kata, with big views over the south. It reopened in March 2026 after closing in 2024 following a landslide. It's free, and you'll need to cover your shoulders and knees.</p>
+      </div>
+      <div class="jake-card">
+        <h3 style="font-size:17px;">Wat Chalong</h3>
+        <p>The island's best known temple, with bright, detailed buildings and a peaceful feel early in the day. Entry is free and donations are welcome. It's an easy one to combine with the Big Buddha, and the same dress rules apply.</p>
+      </div>
+      <div class="jake-card">
+        <h3 style="font-size:17px;">Phang Nga Bay</h3>
+        <p>Tall limestone islands rising straight out of green water, including the one everyone calls James Bond Island. The best trips take you into the sea caves by canoe. It's more sheltered than the west coast.</p>
+      </div>
+      <div class="jake-card">
+        <h3 style="font-size:17px;">The Phi Phi Islands &amp; Maya Bay</h3>
+        <p>The day trip most people have in mind when they book Phuket. At Maya Bay you can paddle but not swim, and a national park fee of around 400 baht, about &pound;9.20, applies. It normally closes in August and September.</p>
+      </div>
+      <div class="jake-card">
+        <h3 style="font-size:17px;">An ethical elephant sanctuary</h3>
+        <p>Look for a hands off sanctuary, where you watch the elephants being elephants, with no riding, shows or bathing. It costs more than the old style camps and it's a far better thing to support.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Cost of living: what things cost</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1619149769183-01fc5bccc153?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Thai baht banknote" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p style="margin-top:14px;">Phuket is one of the pricier parts of Thailand, but eating out is still good value next to home. Beach clubs, hotel restaurants and Bangla Road cost a lot more than a local place a few streets back. Prices below are shown in pounds, converted at a rate of around 43.5 baht to the pound, correct at the time of writing.</p>
+    <div class="weather-table-wrap">
+      <table class="weather-table">
+        <thead>
+          <tr><th>Item</th><th>Typical price</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Meal in a local restaurant, per person</td><td>about &pound;2.30 to &pound;4.60 (100 to 200 baht)</td></tr>
+          <tr><td>Mid range dinner for two, before drinks</td><td>around &pound;36 (1,570 baht)</td></tr>
+          <tr><td>Local beer in a bar</td><td>about &pound;1.60 to &pound;2.75 (70 to 120 baht)</td></tr>
+          <tr><td>Cappuccino</td><td>about &pound;1.85 to &pound;2.75 (80 to 120 baht)</td></tr>
+          <tr><td>Smart Bus, single</td><td>about &pound;2.30 (100 baht)</td></tr>
+          <tr><td>Smart Bus day pass</td><td>about &pound;6.90 (299 baht)</td></tr>
+          <tr><td>Taxi, airport to Patong</td><td>about &pound;16 to &pound;18.50 (700 to 800 baht)</td></tr>
+          <tr><td>Boat to Phi Phi, one way</td><td>about &pound;11.50 to &pound;25 (500 to 1,100 baht)</td></tr>
+          <tr><td>Maya Bay national park fee, adult</td><td>around &pound;9.20 (400 baht)</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">Source: published fares and current price guides, checked at time of writing. Prices vary a lot by area and season. Pound conversion is approximate and will move around.</p>
+    {jake_tip("Take some cash out in one go, as Thai cash machines usually add a fixed fee each time you use a foreign card. If the machine offers to charge you in pounds, say no and choose baht.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Quick practical info</h2>
+    <p style="margin-top:14px;">The essentials, at a glance.</p>
+    <div class="weather-table-wrap" style="margin-top:22px;">
+      <table class="weather-table">
+        <tbody>
+          <tr><td>Currency</td><td>Thai baht (THB). Cards are widely accepted in hotels and bigger restaurants, but you'll need cash for markets, small places and some taxis</td></tr>
+          <tr><td>Plug type</td><td>Mostly type A, B, C and O, at around 230V. Take a travel adapter, as UK plugs do not fit</td></tr>
+          <tr><td>Language</td><td>Thai. English is widely spoken in hotels, restaurants and tourist areas</td></tr>
+          <tr><td>Travel time from the UK</td><td>Around 12 to 13 hours direct in winter, longer with a change</td></tr>
+          <tr><td>Time difference</td><td>7 hours ahead of the UK in winter, 6 hours ahead in summer</td></tr>
+          <tr><td>Entry requirements</td><td>UK passport holders can stay up to 30 days without a visa for tourism, cut from 60 days in September 2026. Everyone must fill in the free Thailand Digital Arrival Card (TDAC) online in the 3 days before arriving. Your passport should have at least 6 months left on it. There is more in my <a href="thailand-entry-rules-2026.html">Thailand entry rules guide</a>, and check GOV.UK before you travel</td></tr>
+          <tr><td>Vaping</td><td>Vapes and e-cigarettes are illegal in Thailand, including for tourists. You can be fined or arrested, so leave them at home</td></tr>
+          <tr><td>Buying alcohol</td><td>Shops can sell alcohol from 11am to midnight, and the old afternoon ban has gone. The legal age is 20, and sales can stop on some Buddhist holy days and around elections</td></tr>
+          <tr><td>Health</td><td>The UK GHIC does not work in Thailand and private hospitals are expensive, so good travel insurance with medical cover is essential. Check it covers any boat trips or watersports you have planned, and see TravelHealthPro for vaccine advice</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">Requirements and travel advice change from time to time, I always check the current rules and the latest Foreign Office advice with clients before they travel.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <p style="font-size:12px; opacity:0.6;">Photos via Unsplash.</p>
+  </div>
+</section>
+
+<section class="theme-dark">
+  <div class="wrap" style="text-align:center;">
+    {ad_slot()}
+    <h2>Fancy Phuket for yourself?</h2>
+    <p class="lead" style="max-width:56ch; margin:16px auto 28px;">I can build a trip around a family fortnight, a honeymoon in a pool villa, a winter escape on a direct flight, or Phuket paired with Bangkok, Krabi or Singapore, with flights, hotels and transfers all linked up around what you're after.</p>
+    <div class="btn-row" style="justify-content:center;">
+      <a class="btn btn-primary" href="book.html">How to Book with Jake</a>
+      <a class="btn btn-secondary" href="destinations.html">More destination guides</a>
+    </div>
+  </div>
+</section>
+
+::NEWSLETTER::
+"""
+phuket_guide_body = phuket_guide_body.replace("::NEWSLETTER::", newsletter_section())
+
+PHUKET_GUIDE_SCHEMA = article_and_faq_schema(
+    "Phuket",
+    "My guide to Phuket: direct winter flights from the UK, getting in from the airport, weather by month, which beach to pick, the hotels I can price up for you in Patong, Karon, Kata Noi, Bang Tao, Nai Harn and the Old Town, Phi Phi and Phang Nga Bay, three ways to add Bangkok, Krabi or Singapore, real tours and what it costs.",
+    "phuket.html",
+    "https://images.unsplash.com/photo-1770198305661-3ac5f7a23b2d?auto=format&fit=crop&w=1200&q=80",
+    faqs=[
+        ("Can you book a holiday to Phuket for me?", "Yes. I compare prices across the flights, hotels and transfers I have access to across the suppliers I work with, to find the best fit for your dates and budget, whether that is a family fortnight, a honeymoon, or Phuket paired with Bangkok, Krabi or Singapore."),
+        ("Are there direct flights from the UK to Phuket?", "Yes, in winter. Virgin Atlantic flies from Heathrow three times a week until late March 2027, Norse Atlantic scheduled winter flights from Gatwick from December 2026, and there are winter charter flights. The flight takes around 12 to 13 hours. For the rest of the year you change planes on the way."),
+        ("Which part of Phuket is best to stay in?", "Patong for nightlife and choice, Karon and Kata for families, Bang Tao for big smart resorts, and Kata Noi or Nai Harn for a quieter beach. Phuket Old Town is good for a night or two of food and history."),
+        ("When is the best time to visit Phuket?", "December to March has the best mix of sunshine and calm sea. May to October is cheaper but wetter, with rough sea at times on the west coast, and September is usually the wettest month."),
+        ("Do UK travellers need a visa for Phuket?", "Not for a holiday of up to 30 days. You do need to fill in the free Thailand Digital Arrival Card online in the 3 days before you arrive, and your passport should have at least 6 months left on it. Check GOV.UK before you travel."),
+        ("Can you visit Maya Bay from Phuket?", "Yes, on a boat trip to the Phi Phi Islands. You can paddle but not swim, a national park fee applies, and the bay normally closes from 1 August to 30 September each year."),
+    ]
+)
+with open(os.path.join(SITE, "phuket.html"), "w", encoding="utf-8") as f:
+    f.write(page(
+        "Phuket | Travel Agent Jake",
+        "My guide to Phuket: direct winter flights from the UK, getting in from the airport, weather by month, which beach to pick, the hotels I can price up for you in Patong, Karon, Kata Noi, Bang Tao, Nai Harn and the Old Town, Phi Phi and Phang Nga Bay, three ways to add Bangkok, Krabi or Singapore, real tours and what it costs.",
+        "destinations.html",
+        phuket_guide_body,
+        extra_schema=PHUKET_GUIDE_SCHEMA,
+        canonical_path="phuket.html"
+    ))
+print("phuket.html written")
+
 
 
 
@@ -39794,6 +40106,7 @@ SITEMAP_PAGES = [
     ("florence.html", "0.6"),
     ("porto.html", "0.6"),
     ("krakow.html", "0.6"),
+    ("phuket.html", "0.6"),
     ("travel-tips.html", "0.7"),
     ("breeze-vs-airalo-esim.html", "0.6"),
     ("christmas-markets-budapest-vienna-prague.html", "0.6"),
