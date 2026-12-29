@@ -2204,6 +2204,17 @@
    "created": "2026-12-29",
    "departs": "2027-05-26",
    "fromPrice": 2234
+  },
+  {
+   "slug": "lisabeazley",
+   "url": "https://quotes.travelagentjake.co.uk/lisabeazley",
+   "customer": "Lisa Beazley",
+   "enquiryId": "my76cqwda3o2",
+   "quoteRequestId": "req_my780wzo",
+   "title": "Dubai, 14 nights bed and breakfast for 1 adult from Gatwick, Sun 19 December 2027 (Sofitel Dubai The Palm)",
+   "created": "2026-12-29",
+   "departs": "2027-12-19",
+   "fromPrice": 6715
   }
  ]
 }
