@@ -33,6 +33,7 @@
      moreTab (optional short label for the More tab, e.g. 'Trips', when the custom sections are excursions; keep it short so the tab row fits one line on a phone), moreTabTitle (its longer screen reader label),
      flightsOnly (true for a flight only quote: no photos, no About tab, flights shown open on each option card), colName/colArea (glance table headings), hotels[].roomIcon (emoji in place of the bed),
      hideCols (optional, ['transfer'] leaves the Transfer column off the comparison table), weatherIntro (optional), noWeather (true to leave the weather section off), balanceWeeks (optional exception, weeks before travel the balance is due, default 14), fullPayment (true when the holiday is paid in full at booking)
+     keepPaymentTerms (true leaves the deposit wording as written once travel is inside the full payment window, for customers who have already booked or have their own agreed balance date)
    }
 */
 (function () {
@@ -219,6 +220,19 @@
   /* hideCols: ['rating'] leaves the Tripadvisor column and the Top rated sort off, e.g. for cruise packages */
   var hideRating = (Q.hideCols || []).indexOf('rating') >= 0;
   var fullOnly = Q.fullPayment === true || !!(Q.departDate && (Date.parse(Q.departDate) - Date.now()) < BALW * 7 * 86400000);
+  /* inside the full payment window: the deposit wording on the card, price page and steps switches to paid in full, so nothing contradicts the booking form */
+  var payFull = Q.fullPayment === true || (fullOnly && Q.keepPaymentTerms !== true), autoFull = payFull && Q.fullPayment !== true;
+  if (autoFull) {
+    var depWords = /deposit|\bbalance\b|locks? everything in/i;
+    hotels.forEach(function (x) { if (!/paid in full/i.test(x.deposit || '')) x.deposit = 'Paid in full when you book'; });
+    if (Q.priceIntro && !/paid in full/i.test(Q.priceIntro)) Q.priceIntro = Q.priceIntro.replace(/([.!?])\s+/g, '$1\n').split('\n').filter(function (s) { return !depWords.test(s); }).concat('It is paid in full when you book.').join(' ');
+    var swapped = false;
+    Q.steps = (Q.steps || []).reduce(function (a, s) {
+      if (!depWords.test(s[0] + ' ' + s[1])) a.push(s);
+      else if (!swapped) { swapped = true; a.push(['Pay to book it', 'As your travel date is close, this holiday is paid in full when you book. There are no booking fees from me.']); }
+      return a;
+    }, []);
+  }
   /* monthly direct debit only offered when travel is at least 22 weeks away (grace time for customers to decide) */
   var ddOK = !fullOnly && Q.noDirectDebit !== true && !!(Q.departDate && (Date.parse(Q.departDate + 'T00:00:00') - Date.now()) >= 22 * 7 * 86400000);
   /* zeroDeposit: { until: 'YYYY-MM-DD' } offers the whole group a choice of no deposit with a monthly direct debit, or paying the deposit. Switches itself off after the until date. */
@@ -433,7 +447,7 @@
       + (multi ? '<label class="fbl" for="fHotel">Hotel</label><select id="fHotel" class="fsel">' + hotels.map(function (h, i) { return '<option value="' + i + '"' + (i === hIdx ? ' selected' : '') + (pkgAll && typeof removed === 'object' && removed && removed[h.id] ? ' hidden disabled' : '') + '>' + esc(h.name) + ' (' + gbp(h.total) + ')</option>'; }).join('') + '</select>' : '')
       + '<table><tbody>' + rows + '</tbody><tfoot><tr><td>Total</td><td class="n">' + fmt(Math.round(sum * 100) / 100) + '</td></tr>'
       + (people > 1 ? '<tr class="pp"><td>' + (x.free ? 'About per paying person (' + x.free + (Number(x.free) === 1 ? ' child goes' : ' children go') + ' free)' : 'About per person') + '</td><td class="n">' + (Q.wholePounds ? gbp(Math.ceil(sum / Math.max(1, people - Number(x.free || 0)))) : money(sum / Math.max(1, people - Number(x.free || 0)))) + '</td></tr>' : '') + '</tfoot></table>'
-      + (deposit || today ? '<div class="today"><b>To pay today: ' + fmt(Math.round((Q.fullPayment === true ? x.total + inBooking(x) + today : deposit + today) * 100) / 100) + '</b><span>' + (fullOnly ? 'This holiday is paid in full when you book' + (today ? ', including ' + fmt(Math.round(today * 100) / 100) + ' for your airport extras' : '') + '.' : (deposit ? gbp(deposit) + ' deposit' : '') + (today ? (deposit ? ' plus ' : '') + fmt(Math.round(today * 100) / 100) + ' for your airport extras, which are paid in full when you book' : '') + '. ' + (Q.departDate ? (ddOK ? 'The rest of the holiday is the balance, spread in the calculator below.' : 'The rest of the holiday is the balance, paid before you travel.') : '')) + '</span></div>' : '')
+      + (deposit || today ? '<div class="today"><b>To pay today: ' + fmt(Math.round((payFull ? x.total + inBooking(x) + today : deposit + today) * 100) / 100) + '</b><span>' + (fullOnly ? 'This holiday is paid in full when you book' + (today ? ', including ' + fmt(Math.round(today * 100) / 100) + ' for your airport extras' : '') + '.' : (deposit ? gbp(deposit) + ' deposit' : '') + (today ? (deposit ? ' plus ' : '') + fmt(Math.round(today * 100) / 100) + ' for your airport extras, which are paid in full when you book' : '') + '. ' + (Q.departDate ? (ddOK ? 'The rest of the holiday is the balance, spread in the calculator below.' : 'The rest of the holiday is the balance, paid before you travel.') : '')) + '</span></div>' : '')
       + (extras.some(function (e) { return fits(e, x); }) ? '<p class="small" style="margin:10px 0 0">' + (list.length ? 'Change your extras in <a href="#extras">Add extras</a>.' : 'Nothing extra added yet. Have a look at <a href="#extras">the extras for this hotel</a>.') + (multi ? '' : '') + '</p>' : '');
     var xs = document.getElementById('xSum');
     /* only show extras that go with the hotel picked */
