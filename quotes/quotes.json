@@ -2193,6 +2193,17 @@
    "created": "2026-12-28",
    "departs": "2027-06-07",
    "fromPrice": 998
+  },
+  {
+   "slug": "sanashaukat",
+   "url": "https://quotes.travelagentjake.co.uk/sanashaukat",
+   "customer": "Sana Shaukat",
+   "enquiryId": "my8mfg0c8cab",
+   "quoteRequestId": "req_my8mgmyn",
+   "title": "Agadir, 7 nights all inclusive for 2 adults and 2 children (7, 5) from Manchester, Wed 26 May 2027 (Valeria Jardins d'Agadir, Iberostar Waves Founty Beach, RIU Tikida Dunas)",
+   "created": "2026-12-29",
+   "departs": "2027-05-26",
+   "fromPrice": 2234
   }
  ]
 }
