@@ -2237,6 +2237,17 @@
    "created": "2026-12-30",
    "departs": "2027-11-01",
    "fromPrice": 827
+  },
+  {
+   "slug": "natashahyslop",
+   "url": "https://quotes.travelagentjake.co.uk/natashahyslop",
+   "customer": "Natasha Hyslop",
+   "enquiryId": "mya3d4we0qo0",
+   "quoteRequestId": "req_mya50tua",
+   "title": "Belek, Turkey, 7 nights all inclusive for 3 adults from Newcastle, Wed 16 June 2027 (Xanadu Resort, Cornelia Diamond, Voyage Belek)",
+   "created": "2026-12-30",
+   "departs": "2027-06-16",
+   "fromPrice": 4014
   }
  ]
 }
