@@ -872,3 +872,7 @@ html.a11y-hc .btn-y,html.a11y-hc .btn{border:2px solid #000}
 @media (min-width:901px){.deck .hotel.tstopc .hotel-grid{min-height:calc(100vh - 62px - 84px - 30px)}.tstop img{width:130px;height:96px}.tstop b{font-size:21px}.tstop .tst>span{font-size:15px}.tstop small{font-size:14px}.tgo,.tstopc .tgo{font-size:14.5px}.tdates{font-size:15px}.deck .hotel.tstopc .story{font-size:15.5px}.tinc p,.tinc ul{font-size:15.5px}}
 html.a11y-hc .tstop{border-color:#000!important}
 .deck .tripg .h2,.deck .tripg .intro{padding-right:44px}
+.pcp{margin:6px 0 12px;font-size:14px}.pcg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:20px}
+.pcc{border:2px solid var(--line);border-radius:16px;background:var(--panel);padding:14px 16px}.pcc h4{margin:0;color:var(--blue);font-size:15.5px}.pcc b{display:block;font-family:'Archivo Black',sans-serif;font-size:19px;color:var(--blue);margin:4px 0}.pcc p{margin:0;font-size:13.5px;line-height:1.4}
+.calc h3.pch{font-size:17px;margin-bottom:8px}
+@media (max-width:560px){.pcg{grid-template-columns:1fr}}
