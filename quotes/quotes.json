@@ -2226,6 +2226,17 @@
    "created": "2026-12-30",
    "departs": "2027-06-24",
    "fromPrice": 2500
+  },
+  {
+   "slug": "lauraosburn",
+   "url": "https://quotes.travelagentjake.co.uk/lauraosburn",
+   "customer": "Laura Osburn",
+   "enquiryId": "mya3i5qhozbu",
+   "quoteRequestId": "req_mya4j81s",
+   "title": "Morocco, 4 nights all inclusive for 2 adults, 4 options (Marrakech 24 Oct or 1 Nov, Agadir 14 Nov 2027) from Edinburgh or Glasgow",
+   "created": "2026-12-30",
+   "departs": "2027-11-01",
+   "fromPrice": 827
   }
  ]
 }
