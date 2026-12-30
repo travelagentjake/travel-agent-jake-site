@@ -845,3 +845,30 @@ html.a11y-hc .btn-y,html.a11y-hc .btn{border:2px solid #000}
 .rmb{flex:none;white-space:nowrap}.rmc.on .rmb{background:var(--blue,#004AAD);color:#fff}
 .xcard.xroom{display:none!important}
 @media (max-width:900px){.dtabs.hasrooms{gap:3px}.dtabs.hasrooms button{font-size:11.5px;padding:8px 3px}.rmb{padding:10px 14px;font-size:14px}}
+
+/* multi stop trips: one page per stop, shared price (Q.trip) */
+.dtabs[hidden]{display:none!important}
+.tline{display:grid;gap:8px;margin:14px 0}
+.tgo{display:flex;gap:10px;align-items:flex-start;padding:4px 10px;font-size:13.5px;line-height:1.35}
+.tgo .tgi{flex:none;width:26px;font-size:18px;line-height:1.2;text-align:center}
+.tgo b{display:block;color:var(--blue);font-weight:800}.tgo div>span{color:var(--muted)}
+.tstop{display:flex;align-items:center;gap:14px;border:2px solid var(--line);border-radius:18px;background:#fff;padding:8px;text-decoration:none;color:var(--ink)}
+.tstop img{flex:none;width:92px;height:84px;object-fit:cover;border-radius:12px}
+.tstop .tst{flex:1;min-width:0;display:grid;gap:1px;line-height:1.3}
+.tstop em{justify-self:start;font-style:normal;font-weight:800;font-size:11.5px;background:var(--yellow);color:var(--blue);border-radius:999px;padding:2px 9px;margin-bottom:2px}
+.tstop b{font-family:'Archivo Black',sans-serif;font-size:17px;color:var(--blue)}
+.tstop .tst>span{font-size:13.5px;font-weight:600}.tstop small{font-size:12.5px;color:var(--muted)}
+.tstop>i{flex:none;font-style:normal;font-size:28px;color:var(--blue);padding-right:8px}
+.tinc{background:var(--panel);border-radius:18px;padding:16px 18px;margin-top:14px}
+.tinc h3{font-size:18px;color:var(--blue)}.tinc h4{margin:12px 0 2px;color:var(--blue);font-size:15px}
+.tinc p{margin:6px 0 0;font-size:14px}.tinc ul{margin:6px 0 0;padding-left:18px;font-size:14px}.tinc li{margin:3px 0}
+.deck .tripg .intro{margin:4px 0 0}
+.deck .tripg .price{padding:14px 18px}
+.deck[data-v=final] #next .tfees{display:none}
+.tdates{font-weight:700;font-size:13.5px;color:var(--muted)}
+.deck .hotel.tstopc .story{display:block;-webkit-line-clamp:unset;margin:0}
+.tstopc .tgos{display:grid;gap:4px;background:var(--panel);border-radius:14px;padding:6px 2px}
+.tstopc .tgo{font-size:12.5px;padding:2px 10px}
+@media (min-width:901px){.deck .hotel.tstopc .hotel-grid{min-height:calc(100vh - 62px - 84px - 30px)}.tstop img{width:130px;height:96px}.tstop b{font-size:21px}.tstop .tst>span{font-size:15px}.tstop small{font-size:14px}.tgo,.tstopc .tgo{font-size:14.5px}.tdates{font-size:15px}.deck .hotel.tstopc .story{font-size:15.5px}.tinc p,.tinc ul{font-size:15.5px}}
+html.a11y-hc .tstop{border-color:#000!important}
+.deck .tripg .h2,.deck .tripg .intro{padding-right:44px}
