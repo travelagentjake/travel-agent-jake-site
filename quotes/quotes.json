@@ -2270,6 +2270,17 @@
    "created": "2026-12-30",
    "departs": "2027-06-26",
    "fromPrice": 22455
+  },
+  {
+   "slug": "balkhela",
+   "url": "https://quotes.travelagentjake.co.uk/balkhela",
+   "customer": "Bal Khela",
+   "enquiryId": "myakvylpyst1",
+   "quoteRequestId": "req_myakygtc",
+   "title": "Cape Verde (Sal), 5 nights for 7 adults and 1 child from London Gatwick, Fri 30 July 2027 (Hotel Dunas de Sal, Hotel Odjo d'Agua, Melia Dunas)",
+   "created": "2026-12-30",
+   "departs": "2027-07-30",
+   "fromPrice": 6682
   }
  ]
 }
