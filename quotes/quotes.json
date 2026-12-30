@@ -2259,6 +2259,17 @@
    "created": "2026-12-30",
    "departs": "2027-09-16",
    "fromPrice": 4700
+  },
+  {
+   "slug": "mandiwilliams",
+   "url": "https://quotes.travelagentjake.co.uk/mandiwilliams",
+   "customer": "Mandi Williams",
+   "enquiryId": "ytokp93u62vz",
+   "quoteRequestId": "req_mya76331",
+   "title": "Canada, 14 nights room only for 4 adults from London Heathrow, Sat 26 June 2027 (Niagara Falls, Toronto, Quebec City, Montreal), private cars and business class trains, Canadian Affair",
+   "created": "2026-12-30",
+   "departs": "2027-06-26",
+   "fromPrice": 21760
   }
  ]
 }
