@@ -37,7 +37,9 @@
        hotels then holds one card per stop, in order, with no prices: { id, name, place (short, for the buttons), nights ('Nights 1 to 2'), dates, area, country, rooms, board, imgs, story, about, feats, resort,
        arrive: [[icon, title, text]] (how they get to this stop), leave: [[icon, title, text]] (last stop only), fees: [lines], wxDate (YYYY-MM-DD, for the weather month), package: { dates, hotelOnly: true } }
        areas[].hotels puts each thing to do on its own stop. Pages: welcome, trip at a glance, one page per stop, price, decide
-     payChoice (true): shows paying the balance by its due date and spreading it by monthly direct debit as two equal choices, with neither ticked on the booking form
+     balance payment: every quote shows paying the balance by its due date and spreading it by monthly direct debit as two equal choices, with neither ticked on the booking form.
+       The one exception is a zero deposit (zeroDeposit below), which always needs the monthly direct debit. payChoice: false turns the choice off.
+     balanceDue (YYYY-MM-DD, also hotels[].balanceDue): the exact balance date when the supplier sets one, instead of balanceWeeks before travel
      keepPaymentTerms (true leaves the deposit wording as written once travel is inside the full payment window, for customers who have already booked or have their own agreed balance date)
    }
 */
@@ -156,9 +158,15 @@
     TRIP = tv;
     hotels.forEach(function (h) { ['total', 'pp', 'depositAmt', 'deposit', 'tax', 'taxNote', 'taxLabel', 'taxWhere'].forEach(function (k) { if (TRIP[k] != null) h[k] = TRIP[k]; }); });
   }
-  /* payChoice: the two ways to pay the balance, shown side by side so nobody thinks direct debit is the only way */
-  function payDue() { var d = new Date(Q.departDate + 'T00:00:00'); d.setDate(d.getDate() - BALW * 7); return dmy(d); }
-  function payLine(each) { return 'Pay the balance by ' + payDue() + ', <a href="#calc" class="monthly">or spread it at about ' + money(each) + ' a month</a>'; }
+  /* the two ways to pay the balance, always side by side so nobody thinks direct debit is the only way (a zero deposit is the exception, it needs the direct debit) */
+  var PC = Q.payChoice !== false;
+  function payDue(x) {
+    var fixed = (x && x.balanceDue) || Q.balanceDue; if (fixed) return dmy(new Date(fixed + 'T00:00:00'));
+    var d = new Date(dOf(x) + 'T00:00:00'); d.setDate(d.getDate() - BALW * 7); return 'around ' + dmy(d);
+  }
+  /* a zero deposit always needs the monthly direct debit, whether it is picked from the zeroDeposit choice or is the only deposit on the option */
+  function ddReq(x) { return (zeroDep && zFits(x)) || (depOf(x) === 0 && /\u00a30 deposit/.test((x && x.deposit) || '')); }
+  function payLine(x, each) { if (ddReq(x)) return '<a href="#calc" class="monthly">then about ' + money(each) + ' a month</a>'; return 'Balance by ' + payDue(x) + ', <a href="#calc" class="monthly">or spread it at about ' + money(each) + ' a month</a>'; }
   function bName(x) { return TRIP ? TRIP.name : x.name; }
   function travelRows(list) { return (list || []).map(function (t) { return '<div class="tgo"><span class="tgi" aria-hidden="true">' + esc(t[0]) + '</span><div><b>' + esc(t[1]) + '</b><span>' + esc(t[2]) + '</span></div></div>'; }).join(''); }
   var anySlides = hotels.some(function (h) { return h.slides; });
@@ -318,7 +326,7 @@
       + hotels.map(function (x) {
         return travelRows(x.arrive) + '<a class="tstop" href="#h-' + esc(x.id) + '"><img src="' + esc(img(x.imgs[0], 400)) + '" alt="' + esc(x.name) + '"><span class="tst"><em>' + esc(x.nights) + '</em><b>' + esc(x.place || x.area) + '</b><span>' + esc(x.name) + '</span><small>' + esc(x.dates) + '</small></span><i aria-hidden="true">&#8250;</i></a>' + travelRows(x.leave);
       }).join('') + '</div>'
-      + '<div class="price"><div><small>TOTAL FOR ' + esc(party.toUpperCase()) + '</small><div class="big">' + gbp(TRIP.total) + '</div></div><div class="r">' + gbp(TRIP.pp) + ' per person<br>' + esc(TRIP.deposit || '') + (ddOK && tmp.ok ? '<br>' + (Q.payChoice ? payLine(tmp.each) : '<a href="#calc" class="monthly">then about ' + money(tmp.each) + ' a month</a>') : '') + '</div>' + (taxText(hotels[0]) ? '<p class="tax">' + esc(taxText(hotels[0])) + '</p>' : '') + '</div>'
+      + '<div class="price"><div><small>TOTAL FOR ' + esc(party.toUpperCase()) + '</small><div class="big">' + gbp(TRIP.total) + '</div></div><div class="r">' + gbp(TRIP.pp) + ' per person<br>' + esc(TRIP.deposit || '') + (ddOK && tmp.ok ? '<br>' + (PC ? payLine(hotels[0], tmp.each) : '<a href="#calc" class="monthly">then about ' + money(tmp.each) + ' a month</a>') : '') + '</div>' + (taxText(hotels[0]) ? '<p class="tax">' + esc(taxText(hotels[0])) + '</p>' : '') + '</div>'
       + (TRIP.included && TRIP.included.length ? '<div class="tinc"><h3>Included in your price</h3><ul>' + TRIP.included.map(function (i) { return '<li>' + esc(i) + '</li>'; }).join('') + '</ul></div>' : '')
       + (TRIP.note ? '<div class="tinc"><h3>Good to know</h3><p>' + esc(TRIP.note) + '</p></div>' : '') + '</div></section>';
   }
@@ -437,7 +445,7 @@
     + '<div class="pay">' + (Q.steps || []).filter(function (s) { return ddOK || String(s[1]).indexOf('{monthlyPlan}') < 0; }).map(function (s, i) { return '<div class="step"><div class="sn">' + (i + 1) + '</div><h3>' + esc(s[0]) + '</h3><p>' + stepText(s[1]) + '</p></div>'; }).join('') + '</div>'
     + '<p style="margin:22px 0 0;display:flex;gap:10px;flex-wrap:wrap"><a class="btn btn-y" href="#feedback" data-pick="book">I want to book</a><a class="btn btn-o" href="#feedback" data-pick="question">I have a question</a></p>'
     + (hotels.length ? '<div class="full" id="fullCost"></div>' : '')
-    + (ddOK && hotels.length ? '<div class="calc" id="calc">' + zdBox('c') + (Q.payChoice ? '<h3>Two ways to pay the balance</h3><p class="pcp">It costs the same either way, so pick whichever suits you.</p><div class="pcg"><div class="pcc"><h4>Pay it by the due date</h4><b id="pcBal"></b><p>Due by ' + payDue() + '. Pay it all in one go, or pay bits off whenever you like before then.</p></div><div class="pcc"><h4>Spread it monthly</h4><b id="pcDD"></b><p>Set amounts by direct debit on a day you choose.</p></div></div><h3 class="pch">If you would like to spread it</h3>' : '<h3>Your monthly payments</h3>') + '<p class="intro" style="margin:4px 0 16px">Pick a hotel and the day of the month that suits you, and see how the balance could be spread by direct debit.</p>'
+    + (ddOK && hotels.length ? '<div class="calc" id="calc">' + zdBox('c') + (PC ? '<div id="pcTwo"><h3>Two ways to pay the balance</h3><p class="pcp">It costs the same either way, so pick whichever suits you.</p><div class="pcg"><div class="pcc"><h4>Pay it by the due date</h4><b id="pcBal"></b><p>Due by <span id="pcDue"></span>. Pay it all in one go, or pay bits off whenever you like before then.</p></div><div class="pcc"><h4>Spread it monthly</h4><b id="pcDD"></b><p>Set amounts by direct debit on a day you choose.</p></div></div><h3 class="pch">If you would like to spread it</h3></div><div id="pcZero" hidden><h3>Paying with a \u00a30 deposit</h3><p class="pcp">The \u00a30 deposit is only available with a monthly direct debit, so the balance is spread like this.' + (zeroOK ? ' If you would rather pay the balance another way, choose the deposit above.' : '') + '</p></div>' : '<h3>Your monthly payments</h3>') + '<p class="intro" style="margin:4px 0 16px">Pick a hotel and the day of the month that suits you, and see how the balance could be spread by direct debit.</p>'
       + '<div class="calcgrid">' + (multi ? '<div><label class="fbl" for="cHotel">Hotel</label><select id="cHotel">' + hotels.map(function (x, i) { return '<option value="' + i + '">' + esc(x.name) + ' (' + gbp(x.total) + ')</option>'; }).join('') + '</select></div>' : '')
       + '<div><label class="fbl" for="cDay">Payment day each month</label><select id="cDay">' + Array.apply(null, Array(28)).map(function (_, i) { var d = i + 1; return '<option value="' + d + '"' + (d === 1 ? ' selected' : '') + '>' + d + ordinal(d) + '</option>'; }).join('') + '</select></div></div>'
       + '<div id="cOut"></div></div>' : '')
@@ -481,7 +489,7 @@
       + (multi ? '<label class="fbl" for="fHotel">Hotel</label><select id="fHotel" class="fsel">' + hotels.map(function (h, i) { return '<option value="' + i + '"' + (i === hIdx ? ' selected' : '') + (pkgAll && typeof removed === 'object' && removed && removed[h.id] ? ' hidden disabled' : '') + '>' + esc(h.name) + ' (' + gbp(h.total) + ')</option>'; }).join('') + '</select>' : '')
       + '<table><tbody>' + rows + '</tbody><tfoot><tr><td>Total</td><td class="n">' + fmt(Math.round(sum * 100) / 100) + '</td></tr>'
       + (people > 1 ? '<tr class="pp"><td>' + (x.free ? 'About per paying person (' + x.free + (Number(x.free) === 1 ? ' child goes' : ' children go') + ' free)' : 'About per person') + '</td><td class="n">' + (Q.wholePounds ? gbp(Math.ceil(sum / Math.max(1, people - Number(x.free || 0)))) : money(sum / Math.max(1, people - Number(x.free || 0)))) + '</td></tr>' : '') + '</tfoot></table>'
-      + (deposit || today ? '<div class="today"><b>To pay today: ' + fmt(Math.round((payFull ? x.total + inBooking(x) + today : deposit + today) * 100) / 100) + '</b><span>' + (fullOnly ? 'This holiday is paid in full when you book' + (today ? ', including ' + fmt(Math.round(today * 100) / 100) + ' for your airport extras' : '') + '.' : (deposit ? gbp(deposit) + ' deposit' : '') + (today ? (deposit ? ' plus ' : '') + fmt(Math.round(today * 100) / 100) + ' for your airport extras, which are paid in full when you book' : '') + '. ' + (Q.departDate ? (ddOK && Q.payChoice ? 'You can then pay the balance by ' + payDue() + ' or spread it monthly, whichever suits you.' : ddOK ? 'The rest of the holiday is the balance, spread in the calculator below.' : 'The rest of the holiday is the balance, paid before you travel.') : '')) + '</span></div>' : '')
+      + (deposit || today ? '<div class="today"><b>To pay today: ' + fmt(Math.round((payFull ? x.total + inBooking(x) + today : deposit + today) * 100) / 100) + '</b><span>' + (fullOnly ? 'This holiday is paid in full when you book' + (today ? ', including ' + fmt(Math.round(today * 100) / 100) + ' for your airport extras' : '') + '.' : (deposit ? gbp(deposit) + ' deposit' : '') + (today ? (deposit ? ' plus ' : '') + fmt(Math.round(today * 100) / 100) + ' for your airport extras, which are paid in full when you book' : '') + '. ' + (Q.departDate ? (ddOK && PC ? 'You can then pay the balance by ' + payDue(x) + ' or spread it monthly, whichever suits you.' : ddOK ? 'The rest of the holiday is the balance, spread in the calculator below.' : 'The rest of the holiday is the balance, paid before you travel.') : '')) + '</span></div>' : '')
       + (extras.some(function (e) { return fits(e, x); }) ? '<p class="small" style="margin:10px 0 0">' + (list.length ? 'Change your extras in <a href="#extras">Add extras</a>.' : 'Nothing extra added yet. Have a look at <a href="#extras">the extras for this hotel</a>.') + (multi ? '' : '') + '</p>' : '');
     var xs = document.getElementById('xSum');
     /* only show extras that go with the hotel picked */
@@ -503,7 +511,8 @@
     var p = ddPlan(bal, dOf(x), day);
     if (!p.ok) { out.innerHTML = '<p class="intro">Your holiday is too close for monthly payments, but I can send you a secure payment link instead.</p>'; return; }
     var pl = document.getElementById('planLine'); if (pl) pl.textContent = (multi ? 'for ' + x.name + ', ' : '') + p.n + ' monthly payments of ' + money(p.each) + ' with the final payment on ' + dmy(p.end);
-    var pcb = document.getElementById('pcBal'), pcd = document.getElementById('pcDD'); if (pcb) pcb.textContent = money(bal); if (pcd) pcd.textContent = 'about ' + money(p.each) + ' a month';
+    var pcb = document.getElementById('pcBal'), pcz = ddReq(x);
+    if (pcb) { pcb.textContent = money(bal); document.getElementById('pcDD').textContent = 'about ' + money(p.each) + ' a month'; document.getElementById('pcDue').textContent = payDue(x); document.getElementById('pcTwo').hidden = pcz; document.getElementById('pcZero').hidden = !pcz; }
     out.innerHTML = '<div class="tiles">'
       + '<div class="tile"><small>Paid today</small><b>' + fmt(Math.round((deposit + paidToday(x)) * 100) / 100) + '</b>' + (paidToday(x) ? '<span>' + gbp(deposit) + ' deposit plus ' + fmt(Math.round(paidToday(x) * 100) / 100) + ' airport extras</span>' : '') + '</div>'
       + '<div class="tile hi"><small>Then each month</small><b>' + money(p.each) + '</b>' + (people > 1 ? '<span>about ' + money(p.each / people) + ' per person</span>' : '') + '</div>'
@@ -599,13 +608,14 @@
       + '<label class="fbopt"><input type="radio" name="payHow" value="credit"><span>Credit card</span></label></div>'
       + '<p class="small" style="margin:8px 0 0">Either way I text you a secure payment link, so nothing is paid on this page.</p></div>'
       + (fullOnly ? '' : '<div id="bkDD"><h4>The rest of the balance</h4>'
-      + '<div class="bkopts"><label class="fbopt"><input type="checkbox" id="bkWantDD"' + (ddOK && !Q.payChoice ? ' checked' : '') + '><span>' + (Q.payChoice ? 'Spread it with a monthly direct debit' : 'Set up a monthly direct debit') + '</span></label><label class="fbopt"><input type="checkbox" id="bkPayGo"><span>' + (Q.payChoice ? 'Pay it by the due date, ' + payDue() : 'I will pay as I go') + '</span></label></div>'
+      + '<div class="bkopts"><label class="fbopt"><input type="checkbox" id="bkWantDD"' + (ddOK && !PC ? ' checked' : '') + '><span>' + (PC ? 'Spread it with a monthly direct debit' : 'Set up a monthly direct debit') + '</span></label><label class="fbopt"><input type="checkbox" id="bkPayGo"><span id="bkPayGoL">' + (PC ? 'Pay it by the due date, ' + payDue(hotels[0]) : 'I will pay as I go') + '</span></label></div>'
       + '<div id="bkDDFields" class="paxg" style="margin-top:12px">'
       + '<label>Day of the month it comes out<select name="ddDay">' + Array.apply(null, Array(28)).map(function (_, i) { var d = i + 1; return '<option value="' + d + '">' + d + ordinal(d) + '</option>'; }).join('') + '</select></label>'
       + '<label>Name of the account holder<input type="text" name="ddName" autocomplete="off"></label>'
       + '<label>Sort code<input type="text" name="ddSort" inputmode="numeric" placeholder="00-00-00" autocomplete="off"></label>'
       + '<label>Account number<input type="text" name="ddAcc" inputmode="numeric" placeholder="8 digits" autocomplete="off"></label></div>'
-      + '<p class="small" id="bkDDPlan" style="margin:6px 0 0"></p><p class="small" id="bkDDNote" hidden>' + (Q.payChoice ? 'You can pay it all in one go, or pay bits off whenever you like before then.' : 'The balance will be due by approximately ' + BALW + ' weeks before you travel.') + '</p></div>')
+      + (PC && ddOK ? '<p class="small" id="bkZdNote" hidden>The \u00a30 deposit is only available with a monthly direct debit.' + (zeroOK ? ' To pay the balance another way, choose the deposit instead.' : '') + '</p>' : '')
+      + '<p class="small" id="bkDDPlan" style="margin:6px 0 0"></p><p class="small" id="bkDDNote" hidden>' + (PC && ddOK ? 'You can pay it all in one go, or pay bits off whenever you like before then.' : 'The balance will be due by approximately ' + BALW + ' weeks before you travel.') + '</p></div>')
       + '<label class="bkagree"><input type="checkbox" id="bkAgree" required><span>I have read and agree to the <a href="https://travelagentjake.co.uk/booking-conditions.html" target="_blank" rel="noopener">booking conditions</a> on travelagentjake.co.uk, and I confirm the details above are correct.</span></label>'
       + '<input type="text" name="website" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">'
       + '<p id="bkErr" class="bkerr" hidden></p>'
@@ -620,7 +630,7 @@
     function bkHotel() { return hs ? hotels[Number(hs.value)] || hotels[0] : hotels[0]; }
     function sum() {
       syncRooms();
-      var zd = zeroDep && zFits(bkHotel()); zShow('b', bkHotel());
+      var zd = PC && ddOK ? ddReq(bkHotel()) : zeroDep && zFits(bkHotel()); zShow('b', bkHotel());
       var x = bkHotel(), list = xFor(x), ex = list.reduce(function (a, e) { var t = xTotal(e, x); return a + (t || 0); }, 0);
       var total = x.total + ex, today = paidToday(x), deposit = depOf(x), dep = deposit + today;
       var pn = (document.querySelector('input[name="payNow"]:checked') || {}).value, full = fullOnly || pn === 'full', other = !full && pn === 'other';
@@ -652,6 +662,13 @@
       var dd = document.getElementById('bkDD'); if (dd) dd.hidden = full;
       var zpw = document.getElementById('bkPayNowWrap'), zhw = document.getElementById('bkHowWrap'), zpg = document.getElementById('bkPayGo');
       if (zpw) zpw.hidden = zd; if (zhw) zhw.hidden = zd && !today; if (zpg) zpg.closest('label').style.display = zd ? 'none' : '';
+      if (PC && ddOK) {
+        var pgl = document.getElementById('bkPayGoL'); if (pgl) pgl.textContent = 'Pay it by the due date, ' + payDue(x);
+        /* zero deposit needs the direct debit; going back to the deposit leaves the choice open again */
+        if (!zd && f.dataset.zd === '1') { var zw2 = document.getElementById('bkWantDD'); if (zw2) zw2.checked = false; }
+        f.dataset.zd = zd ? '1' : '';
+        var zn = document.getElementById('bkZdNote'); if (zn) zn.hidden = !zd;
+      }
       if (zd) { var zwd = document.getElementById('bkWantDD'); if (zwd) zwd.checked = true; if (zpg) zpg.checked = false; }
       var ddp = document.getElementById('bkDDPlan'); if (ddp) { var dday = Number((f.querySelector('[name=ddDay]') || {}).value) || 1, pl2 = Q.departDate ? ddPlan(Math.max(0, total - dep), dOf(x), dday) : { ok: false }; ddp.textContent = pl2.ok ? 'Your balance of ' + fmt(Math.round((total - dep) * 100) / 100) + ' is ' + pl2.n + ' monthly payments of ' + money(pl2.each) + ', from ' + dmy(pl2.first) + ', with the final payment on ' + dmy(pl2.end) + '.' : ''; }
       var w = document.getElementById('bkWantDD'), ff = document.getElementById('bkDDFields'), pg = document.getElementById('bkPayGo'), nt = document.getElementById('bkDDNote'); if (w && ff) { ff.hidden = !w.checked; if (ddp) ddp.hidden = !w.checked; } if (pg && nt) nt.hidden = !pg.checked;
@@ -720,7 +737,7 @@
       if (!g('address') || !g('postcode')) problems.push('your home address and postcode');
       if (!/^\+?[\d\s]{10,15}$/.test(g('mobile'))) problems.push('a mobile number');
       if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(g('email'))) problems.push('a valid email address');
-      if (ddOK && !full && document.getElementById('bkWantDD') && !wantDD && !document.getElementById('bkPayGo').checked) problems.push('how you would like to pay the balance ' + (Q.payChoice ? '(by the due date or monthly direct debit)' : '(monthly direct debit or pay as you go)'));
+      if (ddOK && !full && document.getElementById('bkWantDD') && !wantDD && !document.getElementById('bkPayGo').checked) problems.push('how you would like to pay the balance ' + (PC ? '(by the due date or monthly direct debit)' : '(monthly direct debit or pay as you go)'));
       if (wantDD) {
         if (!g('ddName')) problems.push('the name on the bank account');
         if (!/^\d{6}$/.test(g('ddSort').replace(/\D/g, ''))) problems.push('a 6 digit sort code');
@@ -890,7 +907,7 @@
         + '<p class="why">' + esc(x.why) + '</p>' + ((x.story || (base && base.story)) ? '<p class="story">' + esc(x.story || base.story) + '</p>' : '') + (x.package && !Q.flightsOnly ? '<button class="mbtn" type="button" data-tog="more" aria-expanded="false"><span class="m1">About the resort</span><span class="m2">About the resort</span></button>' : '')
         + '<div class="feat">' + (x.feats || []).map(function (f) { return '<span>' + esc(f) + '</span>'; }).join('') + (x.transfer ? '<span>Transfer ' + mins(x.transfer) + '</span>' : '') + '</div>'
         + (x.rooms ? '<p class="rooms"><b>Your rooms:</b> ' + esc(x.rooms) + (x.board ? ', ' + esc(x.board) : '') + '</p>' : '')
-        + '<div class="price"><div><small>TOTAL FOR ' + esc(party.toUpperCase()) + '</small><div class="big">' + gbp(x.total) + '</div></div><div class="r">' + (x.pp ? gbp(x.pp) + (x.free ? ' per paying person<br><span class="freec">' + x.free + ' free child place' + (Number(x.free) === 1 ? '' : 's') + ' included</span><br>' : ' per person<br>') : '') + (zFits(x) ? '\u00a30 deposit with a monthly direct debit, or ' + gbp(Number(x.depositAmt != null ? x.depositAmt : Q.depositTotal || 0)) + ' deposit' : esc(x.deposit || '')) + (function () { if (!Q.departDate) return ''; var mp = ddPlan(Math.max(0, x.total - depOf(x)), dOf(x), 1); return (ddOK && mp.ok) ? '<br>' + (Q.payChoice ? payLine(mp.each) : '<a href="#calc" class="monthly">then about ' + money(mp.each) + ' a month</a>') : ''; })() + '</div>' + (taxText(x) ? '<p class="tax">' + esc(taxText(x)) + '</p>' : '') + '</div>'
+        + '<div class="price"><div><small>TOTAL FOR ' + esc(party.toUpperCase()) + '</small><div class="big">' + gbp(x.total) + '</div></div><div class="r">' + (x.pp ? gbp(x.pp) + (x.free ? ' per paying person<br><span class="freec">' + x.free + ' free child place' + (Number(x.free) === 1 ? '' : 's') + ' included</span><br>' : ' per person<br>') : '') + (zFits(x) ? (PC ? '\u00a30 deposit if you pay by monthly direct debit' : '\u00a30 deposit with a monthly direct debit, or ' + gbp(Number(x.depositAmt != null ? x.depositAmt : Q.depositTotal || 0)) + ' deposit') : esc(x.deposit || '')) + (function () { if (!Q.departDate) return ''; if (PC && zFits(x)) { var z0 = ddPlan(x.total, dOf(x), 1), zd = Number(x.depositAmt != null ? x.depositAmt : Q.depositTotal || 0); return (z0.ok ? ', <a href="#calc" class="monthly">about ' + money(z0.each) + ' a month</a>' : '') + (zd ? '<br>Or ' + gbp(zd) + ' deposit, then the balance by ' + payDue(x) + ' or monthly' : ''); } var mp = ddPlan(Math.max(0, x.total - depOf(x)), dOf(x), 1); return (ddOK && mp.ok) ? '<br>' + (PC ? payLine(x, mp.each) : '<a href="#calc" class="monthly">then about ' + money(mp.each) + ' a month</a>') : ''; })() + '</div>' + (taxText(x) ? '<p class="tax">' + esc(taxText(x)) + '</p>' : '') + '</div>'
         /* optional in-card upgrade, e.g. a resort's deluxe collection: { title, text, perks: [], options: [{ name, price }], note } */
         /* upgrade.button (optional): the upgrade box stays closed behind a button on the card. option.extra links an option to an extras id so it can be added straight from the card */
         + (x.upgrade && x.upgrade.options && x.upgrade.options.length && x.upgrade.button ? '<button class="btn btn-upg" type="button" data-upg="' + esc(x.id) + '" aria-expanded="false">' + esc(x.upgrade.button) + ' <span class="upgc" aria-hidden="true">&#9662;</span></button>' : '')
@@ -1620,7 +1637,7 @@
       if (/^#h-/.test(h)) { e.preventDefault(); var id = h.slice(3), k = -1; A().forEach(function (r, i) { if (r.id === 'h-' + id) k = i; }); if (k >= 0) go(k + 2, 1); }
       else if (h === '#extras') { e.preventDefault(); if (view >= 2 && view <= N + 1) setTab('extras'); }
       else if (TRIP && (h === '#fullCost' || h === '#calc')) { e.preventDefault(); go(N + 2, 1); }
-      else if (h === '#fullCost') { e.preventDefault(); if (view >= 2 && view <= N + 1) setTab('pay'); }
+      else if (h === '#fullCost' || h === '#calc') { e.preventDefault(); if (view >= 2 && view <= N + 1) setTab('pay'); }
       else if (h === '#feedback') { e.preventDefault(); go(LAST, 1); }
     }, true);
     document.addEventListener('keydown', function (e) { if (/INPUT|TEXTAREA|SELECT/.test((e.target || {}).tagName || '')) return; if (e.key === 'ArrowRight') go(view + 1); else if (e.key === 'ArrowLeft') go(view - 1); });
