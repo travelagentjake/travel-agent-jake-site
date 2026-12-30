@@ -397,6 +397,8 @@ SEO_META = {
  "Canal Ring, Jordaan or the Museum Quarter? Flights and the Eurostar, weather by month, the hotels I book, adding Bruges, Brussels or Paris, and real costs."),
 "agadir.html": ("Agadir holidays: where to stay" + S,
  "Agadir holds its sunshine right through winter. Weather by month, where to stay, things to do, trips to Marrakech or the Sahara, and what it costs."),
+"airport-bag-drop-closing-times-uk-airlines.html": ("Bag drop closing times by airline" + S,
+ "Ryanair's bag drop closes 60 minutes before departure, up from 40. The cut-offs for easyJet, Jet2, TUI, British Airways and Wizz Air, and what to do if you're late."),
 "albania.html": ("Albanian Riviera holiday guide" + S,
  "How to get to the Albanian Riviera from the UK, weather by month, where to stay, things to do, combining it with Corfu or Tirana, and what it costs."),
 "algarve.html": ("Algarve holidays: where to stay" + S,
@@ -14298,6 +14300,14 @@ TIPS_POSTS = [
         "excerpt": "A £60 deposit doesn't always mean £60 is all you can lose. How low deposits work, what TUI and Jet2holidays charge if you cancel, and what to check before you book.",
         "image": "https://images.unsplash.com/photo-1736322817916-abdc83fd0161?auto=format&fit=crop&w=800&h=500&q=80",
         "image_alt": "Rows of sunbeds on a wide sandy beach",
+    },
+    {
+        "slug": "airport-bag-drop-closing-times-uk-airlines.html",
+        "meta": "Airports &amp; flights",
+        "title": "Ryanair's bag drop now closes an hour before you fly: how the other airlines compare",
+        "excerpt": "Ryanair's bag drop closes 60 minutes before departure, up from 40. The cut-offs for easyJet, Jet2, TUI, British Airways and Wizz Air, and what to do if you're late.",
+        "image": "https://images.unsplash.com/photo-1762818106013-74323d5fcc80?auto=format&fit=crop&w=800&h=500&q=80",
+        "image_alt": "Airport check-in counters with self-service screens",
     },
 ]
 
@@ -40318,6 +40328,172 @@ with open(os.path.join(SITE, "low-deposit-holidays-what-you-owe-if-you-cancel.ht
     ))
 print("low-deposit-holidays-what-you-owe-if-you-cancel.html written")
 
+# ---------------- Bag drop closing times ----------------
+bagdrop_body = f"""
+<section class="theme-dark" style="padding-bottom:36px;">
+  <div class="wrap">
+    <div class="eyebrow"><a href="travel-tips.html" style="color:inherit;">&larr; Travel tips</a></div>
+    <h1>RYANAIR'S BAG DROP NOW CLOSES AN HOUR BEFORE YOU FLY</h1>
+    <p class="lead" style="margin-top:18px; margin-bottom:0;">If you haven't flown with Ryanair since the summer, you've got 20 minutes less to hand over your suitcase than you're used to. The new cut-off started on 10 November 2026. Every airline sets its own, so here's how they compare and what happens if you turn up late.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>The short version</h2>
+    <img src="https://images.unsplash.com/photo-1762818106013-74323d5fcc80?auto=format&fit=crop&w=1600&h=700&q=80" alt="Airport check-in counters with self-service screens" loading="lazy" style="border-radius:6px; margin-top:18px; margin-bottom:18px; width:100%; aspect-ratio:16/7; object-fit:cover;">
+    <div class="jake-card">
+      <p style="margin:0;"><b>Ryanair's bag drop and airport check-in close 60 minutes before departure.</b> It used to be 40.</p>
+      <p style="margin-top:14px;">Jet2 closes at 40 minutes, TUI at 45, and easyJet at up to 60 depending on the airport.</p>
+      <p style="margin-top:14px; margin-bottom:0;">Aim to have your bag handed over well before the cut-off. You still have security to get through, and the gate can close 30 minutes before you fly.</p>
+    </div>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>What Ryanair has changed</h2>
+    <p style="margin-top:14px;">Since Tuesday 10 November 2026, Ryanair's check-in desks and bag drops have closed 60 minutes before the scheduled departure time at all of its airports. Ryanair says this gives people more time to get through security and passport control, and that a small number were missing flights because of the queues.</p>
+    <p style="margin-top:14px;">It affects about 20% of its passengers, the ones checking in a bag. If you've checked in online and only have hand luggage, you can go straight to security as before. Online check-in still closes two hours before departure.</p>
+    <p style="margin-top:14px;">Ryanair's desks usually open two hours before departure. So you've got about an hour to drop your bag, and getting to the airport four hours early won't help unless your airport has a bag drop that's open sooner.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    {ad_slot()}
+    <h2>When each airline's bag drop closes</h2>
+    <img src="https://images.unsplash.com/photo-1721826054295-6daf6326d748?auto=format&fit=crop&w=1600&h=700&q=80" alt="Luggage carts lined up at an airport check-in area" loading="lazy" style="border-radius:6px; margin-top:18px; margin-bottom:18px; width:100%; aspect-ratio:16/7; object-fit:cover;">
+    <p style="margin-top:14px;">These are the airlines' standard times, counted back from the scheduled departure:</p>
+    <div class="jake-card" style="margin-top:18px;">
+      <p style="margin:0 0 10px;"><b>Ryanair:</b> 60 minutes</p>
+      <p style="margin:0 0 10px;"><b>easyJet:</b> up to 60 minutes, depending on the airport. It's 60 at Gatwick</p>
+      <p style="margin:0 0 10px;"><b>TUI:</b> 45 minutes</p>
+      <p style="margin:0 0 10px;"><b>Jet2:</b> 40 minutes</p>
+      <p style="margin:0 0 10px;"><b>British Airways from Heathrow and Gatwick:</b> 45 minutes for short haul, 60 for long haul</p>
+      <p style="margin:0;"><b>Wizz Air:</b> 40 minutes as standard, but earlier at some airports</p>
+    </div>
+    <p style="margin-top:14px;">Say your flight is at 10am. Your bag needs to be dropped by 9am with Ryanair, 9.15am with TUI and 9.20am with Jet2. Those are the last possible minutes, and you need to have reached the front of the queue by then.</p>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">Checked in late December 2026. Times can differ by airport and flight, so go by your booking confirmation, boarding pass or the airline's app.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>The gate has its own deadline</h2>
+    <img src="https://images.unsplash.com/photo-1746129700182-bef672132578?auto=format&fit=crop&w=1600&h=700&q=80" alt="An airport terminal at sunset with an aircraft parked at the gate" loading="lazy" style="border-radius:6px; margin-top:18px; margin-bottom:18px; width:100%; aspect-ratio:16/7; object-fit:cover;">
+    <p style="margin-top:14px;">Dropping your bag on time doesn't mean you've made the flight. Ryanair, easyJet and Wizz Air all give 30 minutes before departure as the time their gates close. Jet2's terms say you must be at the gate at least 30 minutes before too.</p>
+    <p style="margin-top:14px;">With Jet2 that means somebody who drops their bag at the last minute has 10 minutes to clear security and find the gate. At a busy airport in the school holidays that isn't going to happen.</p>
+    <p style="margin-top:14px;">British Airways adds another one. At Heathrow and Gatwick you need to be through security at least 35 minutes before departure.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Be extra careful on the way home</h2>
+    <p style="margin-top:14px;">Flying back from Spain, Greece or anywhere else in the Schengen area, you'll usually have passport control to get through after you've dropped your bag. The new EU border checks have made that slower at some airports. In December, airline and airport groups wrote to the European Commission warning about long queues and missed flights.</p>
+    <p style="margin-top:14px;">So don't stop for a long lunch once your case has gone. Get through security and passport control first, then find something to eat near your gate. My guide to <a href="ees-etias-explained.html">EES and ETIAS</a> explains what happens at the border.</p>
+    <p style="margin-top:14px;">If you're on a package with a coach transfer, the company sets your pick up time. If you've booked your own taxi or you're returning a hire car, work back from the bag drop time and leave plenty of slack.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Five things to do before you fly</h2>
+    <ul class="numbered-list" style="margin-top:28px;">
+      <li><span class="num">1</span><span><b>Find out who you're flying with.</b> You can book a package with one company and fly with another. The airline's cut-off is the one that counts.</span></li>
+      <li><span class="num">2</span><span><b>Check in online at home.</b> With Ryanair you need to do it more than two hours before departure, or you'll be charged to check in at the airport.</span></li>
+      <li><span class="num">3</span><span><b>Put the bag drop time in your phone.</b> Set it as the deadline and forget about the departure time.</span></li>
+      <li><span class="num">4</span><span><b>See if you can drop your bags the night before.</b> Jet2 and TUI both do this at some UK airports for morning flights. It's brilliant if you're staying at an airport hotel.</span></li>
+      <li><span class="num">5</span><span><b>Ignore a delay until you've dropped your bag.</b> Ryanair says its deadline stays tied to the original departure time unless it tells you otherwise.</span></li>
+    </ul>
+    {jake_tip("I'd aim to be in the bag drop queue when it opens. If you're stuck in a long line and your cut-off is getting close, don't wait quietly. Find a member of staff and tell them your flight time.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    {ad_slot()}
+    <h2>What to do if you miss it</h2>
+    <img src="https://images.unsplash.com/photo-1786852448829-fc4277e70a5d?auto=format&fit=crop&w=1600&h=700&q=80" alt="Traveller looking up at an airport flight information board" loading="lazy" style="border-radius:6px; margin-top:18px; margin-bottom:18px; width:100%; aspect-ratio:16/7; object-fit:cover;">
+    <p style="margin-top:14px;">Go to the airline's desk straight away, even if you know you're too late. What you can do next depends on the airline, and with some of them it depends on how quickly you get there.</p>
+    <p style="margin-top:14px;">easyJet has a rescue fee, listed at &pound;110 per person, to move you to another flight. You have to be at the airport within two hours of your original departure time to use it. Ryanair lists a missed departure fee of &pound;100 per person. Either way you'll need a later flight with seats left on it.</p>
+    <p style="margin-top:14px;">Ask about your flight home as well. Some airlines can cancel the return if you don't use the outbound, so get them to confirm in writing that it's still booked before you pay for a new flight out. If you're on a package, ring the company you booked with too, so your hotel and transfer aren't cancelled.</p>
+    <p style="margin-top:14px;">If you don't travel at all, ask for the tax back. easyJet's terms, for example, say you can claim a refund of the government tax on a flight you didn't take. My guide to <a href="air-passenger-duty-rising-april-2027.html">Air Passenger Duty</a> covers what that tax is.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Will your insurance cover it?</h2>
+    <img src="https://images.unsplash.com/photo-1698760000085-1b0af6df057e?auto=format&fit=crop&w=1600&h=700&q=80" alt="Traveller passing through an airport security checkpoint" loading="lazy" style="border-radius:6px; margin-top:18px; margin-bottom:18px; width:100%; aspect-ratio:16/7; object-fit:cover;">
+    <p style="margin-top:14px;">Don't rely on it. The Financial Ombudsman Service says most travel insurance policies don't cover you for missing a flight because of long security queues.</p>
+    <p style="margin-top:14px;">Missed departure cover is usually for things like your train being cancelled or your car breaking down on the way. Even then, the insurer will look at whether you left enough time to get there. Keep your train tickets, breakdown report or parking receipt, because you may need to prove when you set off and when you arrived.</p>
+    {jake_tip("I think Ryanair's change is a good one. An extra 20 minutes in the terminal costs you a coffee. Missing the flight could cost a family of four hundreds of pounds.", label="My view")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Quick answers</h2>
+    <div class="jake-card" style="margin-top:18px;">
+      <h3 style="font-size:16px;">What time does Ryanair bag drop close?</h3>
+      <p>60 minutes before the scheduled departure time, at every airport Ryanair flies from. It was 40 minutes until 10 November 2026.</p>
+    </div>
+    <div class="jake-card" style="margin-top:14px;">
+      <h3 style="font-size:16px;">Does the Ryanair change affect me if I only have hand luggage?</h3>
+      <p>No, as long as you've checked in online. You can go straight to security, but you still need to be at the gate before it closes, 30 minutes before departure.</p>
+    </div>
+    <div class="jake-card" style="margin-top:14px;">
+      <h3 style="font-size:16px;">If my flight is delayed, does bag drop stay open longer?</h3>
+      <p>Don't count on it. Ryanair says its deadline is based on the original departure time unless it tells you otherwise, so turn up as if the flight is on time.</p>
+    </div>
+    <div class="jake-card" style="margin-top:14px;">
+      <h3 style="font-size:16px;">Will travel insurance pay out if I miss my flight because of security queues?</h3>
+      <p>Usually not. The Financial Ombudsman Service says most policies don't cover missed departures caused by long security queues.</p>
+    </div>
+  </div>
+</section>
+
+<section class="theme-dark">
+  <div class="wrap" style="text-align:center;">
+    <h2>Want flight times that work for you?</h2>
+    <p class="lead" style="max-width:56ch; margin:16px auto 28px;">Tell me where you'd like to go and which airport suits you. I'll find you the right holiday, and I'll check the flight times so you're not setting off at 2am unless you want to.</p>
+    <div class="btn-row" style="justify-content:center;">
+      <a class="btn btn-primary" href="book.html">How to Book with Jake</a>
+      <a class="btn btn-secondary" href="travel-tips.html">More travel tips</a>
+    </div>
+  </div>
+</section>
+
+::NEWSLETTER::
+"""
+bagdrop_body = bagdrop_body.replace("::NEWSLETTER::", newsletter_section())
+
+BAGDROP_SCHEMA = article_and_faq_schema(
+    "Ryanair's Bag Drop Now Closes an Hour Before You Fly: How the Other Airlines Compare",
+    "Ryanair's bag drop closes 60 minutes before departure, up from 40. The cut-offs for easyJet, Jet2, TUI, British Airways and Wizz Air, and what to do if you're late.",
+    "airport-bag-drop-closing-times-uk-airlines.html",
+    "https://images.unsplash.com/photo-1762818106013-74323d5fcc80?auto=format&fit=crop&w=800&h=500&q=80",
+    faqs=[
+        ('What time does Ryanair bag drop close?', '60 minutes before the scheduled departure time, at every airport Ryanair flies from. It was 40 minutes until 10 November 2026.'),
+        ('Does the Ryanair change affect me if I only have hand luggage?', "No, as long as you've checked in online. You can go straight to security, but you still need to be at the gate before it closes, 30 minutes before departure."),
+        ('If my flight is delayed, does bag drop stay open longer?', "Don't count on it. Ryanair says its deadline is based on the original departure time unless it tells you otherwise, so turn up as if the flight is on time."),
+        ('Will travel insurance pay out if I miss my flight because of security queues?', "Usually not. The Financial Ombudsman Service says most policies don't cover missed departures caused by long security queues."),
+    ]
+)
+
+with open(os.path.join(SITE, "airport-bag-drop-closing-times-uk-airlines.html"), "w", encoding="utf-8") as f:
+    f.write(page(
+        "Airport Bag Drop Closing Times by Airline | Travel Agent Jake",
+        "Ryanair's bag drop closes 60 minutes before departure, up from 40. The cut-offs for easyJet, Jet2, TUI, British Airways and Wizz Air, and what to do if you're late.",
+        "travel-tips.html",
+        bagdrop_body,
+        extra_schema=BAGDROP_SCHEMA,
+        canonical_path="airport-bag-drop-closing-times-uk-airlines.html"
+    ))
+print("airport-bag-drop-closing-times-uk-airlines.html written")
+
 # ---------------- sitemap.xml ----------------
 SITEMAP_PAGES = [
     ("", "1.0"),
@@ -40476,6 +40652,7 @@ SITEMAP_PAGES = [
     ("uk-tourist-tax-2027-visitor-levy-scotland-wales.html", "0.7"),
     ("holiday-prices-hidden-fees-resort-fees-total-price-rules.html", "0.7"),
     ("low-deposit-holidays-what-you-owe-if-you-cancel.html", "0.7"),
+    ("airport-bag-drop-closing-times-uk-airlines.html", "0.7"),
     ("privacy-policy.html", "0.3"),
     ("booking-conditions.html", "0.3"),
     ("club-voyages-privacy-notice.html", "0.3"),
