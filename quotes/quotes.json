@@ -2281,6 +2281,17 @@
    "created": "2026-12-30",
    "departs": "2027-07-30",
    "fromPrice": 6682
+  },
+  {
+   "slug": "sandraduffy",
+   "url": "https://quotes.travelagentjake.co.uk/sandraduffy",
+   "customer": "Sandra Duffy",
+   "enquiryId": "myb7qvxkgjnz",
+   "quoteRequestId": "req_mybc539y",
+   "title": "Petra, Lesvos, 14 nights self catering for 2 adults from Manchester, Sun 9 May 2027 (Nikis Seafront, Calm & Nature, Lassia, Nikis Michael, Little Bird)",
+   "created": "2026-12-31",
+   "departs": "2027-05-09",
+   "fromPrice": 1281
   }
  ]
 }
