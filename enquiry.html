@@ -388,7 +388,7 @@
         btn.disabled=false; btn.textContent='Send my enquiry';
         if(!res.j||!res.j.ok){ return showErr((res.j&&res.j.error)||'Something went wrong, please try again or WhatsApp me.'); }
         document.getElementById('enqName').textContent=data.firstName;
-        form.hidden=true; var s=document.getElementById('enqSuccess'); s.hidden=false; s.scrollIntoView({behavior:'smooth',block:'start'});
+        form.hidden=true; var s=document.getElementById('enqSuccess'); s.hidden=false; if(window.tajAway){ window.tajAway(s); } s.scrollIntoView({behavior:'smooth',block:'start'});
         if(window.gtag){ gtag('event','holiday_enquiry_submit',{holiday_type:data.holidayType,children:data.children}); }
       })
       .catch(function(){ btn.disabled=false; btn.textContent='Send my enquiry'; showErr('Something went wrong, please try again or WhatsApp me.'); });
@@ -409,6 +409,34 @@
 .taj-hol-opt:hover,.taj-hol-opt:focus-visible{transform:translate(-1px,-1px); outline:3px solid #004AAD; outline-offset:2px;}
 .taj-hol-small{font-size:13px; opacity:0.75; margin:4px 0 0;}
 </style>
+<script>
+/* New Year break. After an enquiry has been sent, a pop up says Jake is off until 2 January.
+   Turns itself off at midnight going into 2 January 2027 (UK time is GMT). Safe to delete after that. */
+window.tajAway = function(success){
+  if (Date.now() >= Date.parse("2027-01-02T00:00:00Z")) return;
+  try {
+    var ps = success.querySelectorAll("p"), row = success.querySelector(".btn-row");
+    if (ps[0]) ps[0].textContent = "Your enquiry is with me and I've sent a confirmation to your email. I'm off work for New Year, so I'll be in touch personally once I'm back on 2nd January.";
+    if (ps[1]) ps[1].hidden = true;
+    if (row) row.style.display = "none";
+    var o = document.createElement("div");
+    o.className = "taj-hol";
+    o.innerHTML = `<div class="taj-hol-card" role="dialog" aria-modal="true" aria-labelledby="tajAwayTitle" aria-describedby="tajAwayText">` +
+      `<h3 id="tajAwayTitle">Thanks, I've got your enquiry!</h3>` +
+      `<p id="tajAwayText">I'm having a couple of days off work for New Year. I'll be back on <strong>2nd January</strong> and will be in touch with you then.</p>` +
+      `<p>Happy New Year!</p>` +
+      `<button type="button" class="btn btn-primary">OK, thanks</button></div>`;
+    var b = o.querySelector("button");
+    var close = function(){ document.removeEventListener("keydown", key, true); if (o.parentNode) o.parentNode.removeChild(o); };
+    var key = function(e){ if (e.key === "Escape") close(); else if (e.key === "Tab") { e.preventDefault(); b.focus(); } };
+    b.addEventListener("click", close);
+    o.addEventListener("click", function(e){ if (e.target === o) close(); });
+    document.addEventListener("keydown", key, true);
+    document.body.appendChild(o);
+    b.focus({preventScroll:true});
+  } catch(e){}
+};
+</script>
 <script>
 /* Holiday cover. Active only from 15 November to the end of 19 November 2026 (UK time is GMT
    then). After that this does nothing, and enquiry-submit.mjs checks the same dates. */
