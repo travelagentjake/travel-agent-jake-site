@@ -487,6 +487,8 @@ SEO_META = {
   "Pantai Cenang, Datai Bay or a private island? Flights from the UK, weather by month, the Langkawi hotels I book, the Sky Bridge, adding Singapore, and costs."),
  "koh-samui.html": ("Koh Samui holidays: where to stay" + S,
   "Chaweng, Lamai, Bophut or Choeng Mon? Flights from the UK, weather by month, the Koh Samui hotels I book, Ang Thong, adding Bangkok or Singapore, and costs."),
+ "sardinia.html": ("Sardinia holidays: where to stay" + S,
+  "Costa Smeralda, San Teodoro, Alghero or Cagliari? Direct flights from the UK, weather by month, the Sardinia hotels I book, beaches to reserve, and costs."),
  "krakow.html": ("Krakow city break guide: where to stay" + S,
   "Old Town, Wawel or Kazimierz? Flights from the UK, weather by month, the hotels I book, the salt mine, Auschwitz-Birkenau, adding Zakopane or Prague, and costs."),
 "lake-garda.html": ("Lake Garda holidays: where to stay" + S,
@@ -2934,6 +2936,13 @@ DESTINATION_POSTS = [
         "title": "Koh Samui, Thailand",
         "excerpt": "Chaweng, Lamai, Bophut and Choeng Mon: how to get there from the UK, why it works for the summer holidays, weather by month, which beach to pick, the hotels I can price up for you, three ways to add Bangkok, Koh Phangan or Singapore and what it costs.",
         "image": "https://images.unsplash.com/photo-1733470252664-ce515758631d?auto=format&fit=crop&w=1200&q=80",
+    },
+    {
+        "slug": "sardinia.html",
+        "meta": "Italy",
+        "title": "Sardinia, Italy",
+        "excerpt": "The Costa Smeralda, San Teodoro, Alghero, Cagliari and the east coast: direct flights from the UK, weather by month, which coast to pick, the hotels I can price up for you, the beaches you need to book, three ways to add Rome or Corsica and what it costs.",
+        "image": "https://images.unsplash.com/photo-1753114089234-3d57fdf57a7a?auto=format&fit=crop&w=1200&q=80",
     },
 ]
 
@@ -38049,6 +38058,326 @@ with open(os.path.join(SITE, "koh-samui.html"), "w", encoding="utf-8") as f:
     ))
 print("koh-samui.html written")
 
+sardinia_guide_body = f"""
+<section class="theme-dark" style="padding-bottom:36px;">
+  <div class="wrap">
+    <div class="eyebrow"><a href="destinations.html" style="color:inherit;">&larr; Destinations</a></div>
+    <h1>SARDINIA</h1>
+    <p class="lead" style="margin-top:18px; margin-bottom:0;">Sardinia has some of the clearest water in the Mediterranean, and it's around two and a half hours from London. It's also a big island with three airports, so the coast you pick makes a real difference. This is how I put a Sardinia trip together, where to stay, the hotels I can price up for you, which beaches need booking, three ways to make it a two centre trip, and what it all costs.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>What Jake says about Sardinia</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1753114089234-3d57fdf57a7a?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Turquoise sea meeting the coastline under a bright blue sky" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p style="margin-top:14px;">People hear Sardinia and think of superyachts in Porto Cervo. That's one small corner of the island. Head to Alghero, Cagliari or the east coast and you'll find old towns, family beaches and dinner at sensible prices.</p>
+    <p style="margin-top:14px;">I compare prices across the flights, hotels and transfers I have access to across the suppliers I work with, to find the best fit for your dates and budget, whether that's a smart hotel on the Costa Smeralda, a family week by the beach, or a fly drive around the island.</p>
+    <p style="margin-top:14px;">This guide is all about the one island. If you're still choosing between the two big ones, have a look at my <a href="sicily.html">Sicily guide</a> as well. Sicily wins for cities and ancient sites, and Sardinia wins for beaches.</p>
+    {jake_tip("Choose your coast first and your airport second. Olbia is for the north east, Alghero is for the north west and Cagliari is for the south. Landing at the wrong end can mean around three hours in the car.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Trip length &amp; who it suits</h2>
+    <p style="margin-top:14px;">A week is plenty for one coast. If you'd like to see two sides of the island, give it 10 to 14 nights, because the roads are slower than they look on the map.</p>
+    <p style="margin-top:14px;">It suits couples, families and anyone who likes a road trip. It's less suited to people who want big nightlife or a very cheap all inclusive, and it's quiet out of season, when many beach hotels close.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Getting there</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1603277103691-756354934c2d?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="A view of an aeroplane wing from a window seat above the clouds" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p style="margin-top:14px;">You can fly direct from the UK in around two and a half to two and three quarter hours. Most routes are seasonal, running from spring to October.</p>
+    <p style="margin-top:14px;"><strong>Olbia</strong> has the most choice. For summer 2027, easyJet is listed from Gatwick, Luton, Bristol and Manchester among others, British Airways from Heathrow, and Jet2 from Manchester, Birmingham and Stansted. <strong>Cagliari</strong> has Ryanair from Stansted, with British Airways and easyJet from Gatwick in the summer. <strong>Alghero</strong> has Ryanair from Stansted, listed from late March 2027.</p>
+    <p style="margin-top:14px;">Cagliari is the easiest airport without a car, as a train reaches the city in under 10 minutes. Alghero's airport is around 10km from town, with a bus that takes about 20 minutes. From Olbia, Porto Cervo is roughly 35 to 40 minutes by road. I can add a private transfer or a hire car to your booking.</p>
+    {jake_tip("Look at flying into one airport and home from another. Landing in Cagliari and leaving from Olbia saves you driving the length of the island twice. Hire car companies often charge extra for a one way rental, so I check that before you commit.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    {ad_slot()}
+    <h2>Weather by month</h2>
+    <p style="margin-top:14px;">Summers are hot and very dry, and most of the rain falls between autumn and spring. The sea is at its warmest in August and holds on to a lot of that heat through September.</p>
+    <div class="weather-table-wrap">
+      <table class="weather-table">
+        <thead><tr><th>Month</th><th>Average high</th><th>Sea temperature</th><th>What to expect</th></tr></thead>
+        <tbody>
+          <tr><td>January</td><td>14&deg;C</td><td>14&deg;C</td><td>Mild and quiet, many resorts closed</td></tr>
+          <tr><td>February</td><td>15&deg;C</td><td>13&deg;C</td><td>Cool, with the coldest sea of the year</td></tr>
+          <tr><td>March</td><td>16&deg;C</td><td>14&deg;C</td><td>Spring starting, still some rain</td></tr>
+          <tr><td>April</td><td>18&deg;C</td><td>14&deg;C</td><td>Good for walking, cold for swimming</td></tr>
+          <tr><td>May</td><td>22&deg;C</td><td>17&deg;C</td><td>Warm and green, the sea still fresh</td></tr>
+          <tr><td>June</td><td>26&deg;C</td><td>20&deg;C</td><td>Sunny and dry, one of the best months</td></tr>
+          <tr><td>July</td><td>29&deg;C</td><td>23&deg;C</td><td>Hot and very dry, getting busy</td></tr>
+          <tr><td>August</td><td>29&deg;C</td><td>25&deg;C</td><td>Hot, busy and the priciest month</td></tr>
+          <tr><td>September</td><td>26&deg;C</td><td>23&deg;C</td><td>Warm sea and fewer people, one of the best months</td></tr>
+          <tr><td>October</td><td>22&deg;C</td><td>21&deg;C</td><td>Still pleasant, with more chance of rain</td></tr>
+          <tr><td>November</td><td>17&deg;C</td><td>18&deg;C</td><td>Wetter, most beach hotels closed</td></tr>
+          <tr><td>December</td><td>15&deg;C</td><td>15&deg;C</td><td>Mild but unsettled</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">Approximate long term averages for Olbia in the north east. Figures vary between weather stations, some put July and August a couple of degrees higher, and hot spells can go well above the average.</p>
+    {jake_tip("Sardinia is windy, and the mistral from the north west is the one to know about. If it's blowing on your side of the island, a beach facing the other way is often much calmer. It's another good reason to have a car.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Best time to visit</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1601836743857-4d1e6da20a32?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="A golden sand beach and clear water" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p style="margin-top:14px;">June and September are my pick. You get beach weather without the August crowds, and September has the warmer sea of the two. May and early October suit walkers, road trips and anyone more interested in towns than sunbathing.</p>
+    <p style="margin-top:14px;">August is when much of Italy goes on holiday, so prices jump and the best known beaches fill up. If you need the school holidays, late July or the last few days of August can be a little easier. Book early either way.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Where to stay</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1604601600542-c751186db4a3?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="A white edged swimming pool looking out over the sea" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p style="margin-top:14px;"><strong>Costa Smeralda</strong>, in the north east, is the glamorous bit, with Porto Cervo, designer shops and beautiful small bays. It's the most expensive part of the island. <strong>San Teodoro</strong>, south of Olbia, is more relaxed and has La Cinta, a long white sand beach you can walk to from town.</p>
+    <p style="margin-top:14px;"><strong>Alghero</strong>, in the north west, has a walled old town with Catalan roots and lovely sunsets from the sea walls. It's my choice if you don't want to drive every day. <strong>Cagliari</strong>, the capital, gives you a proper city with a huge beach at Poetto.</p>
+    <p style="margin-top:14px;"><strong>Pula and Chia</strong>, in the south west, have sandy beaches and big resorts within easy reach of Cagliari. <strong>Arbatax and the east coast</strong> are best for the cliffs and coves of the Gulf of Orosei, and feel much further from the crowds.</p>
+    <p style="margin-top:14px;">Six real, bookable picks around the island.</p>
+    <div class="grid-2-eq equal-cards" style="margin-top:22px;">
+      <div class="jake-card">
+        <div class="accom-category">Best for a big treat, Costa Smeralda</div>
+        <h3 style="font-size:18px;">Hotel Cala di Volpe</h3>
+        <p>The famous one, designed by Jacques Cou&euml;lle in the 1960s to look like an old fishing village, and now part of Marriott's Luxury Collection. It's seasonal, usually opening from spring to October. My pick for a very special occasion. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best for families, Santa Margherita di Pula</div>
+        <h3 style="font-size:18px;">Forte Village Resort</h3>
+        <p>A huge beachfront resort in the south with 8 hotels, villas, around 21 restaurants in high season and a children's area called Wonderland. It's roughly 45 minutes from Cagliari airport. My pick for families who want everything in one place. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best for a beach week, San Teodoro</div>
+        <h3 style="font-size:18px;">Amasea Resort</h3>
+        <p>A four star resort with 127 rooms, an outdoor pool, a children's pool and a private beach area. San Teodoro's own beach is a few minutes' walk away. My pick for an easy week by the sea in the north east. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best for couples, Alghero</div>
+        <h3 style="font-size:18px;">Villa Las Tronas Hotel &amp; Spa</h3>
+        <p>An elegant old villa on its own little headland, with period furniture, a pool looking over the bay and a spa. The centre of Alghero is around 10 minutes' walk. Room styles vary, so I'd talk you through which one to book. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best for a city stay, Cagliari</div>
+        <h3 style="font-size:18px;">Palazzo Doglio</h3>
+        <p>A smart hotel with 72 rooms in the middle of Cagliari, with a spa and places to eat on site. You can walk to the old town and the Bastione di Saint Remy. My pick for a long weekend, or a first stop before the beach. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best for the east coast, Arbatax</div>
+        <h3 style="font-size:18px;">Hotel La Bitta</h3>
+        <p>A villa style hotel on the bay of Porto Frailis, with a private beach area, a large pool close to the sea, two restaurants and a spa. My pick for couples who want to explore the coves of the Gulf of Orosei. I can price this one up for you.</p>
+      </div>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">Facilities and room details as published at the time of writing. Facilities can change or close for refurbishment, and I always check current pricing, any extra charges, opening dates and availability before booking.</p>
+  </div>
+</section>
+
+{SUPPLIER_SECTION}
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Getting around</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1521136095380-08fbd7be93c8?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="A car driving along a road at golden hour" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p style="margin-top:14px;">A hire car is the best way to see Sardinia. Cagliari to Olbia takes around three hours, and Cagliari to Alghero around two and a half to three. Mountain and coast roads are much slower, so I wouldn't plan more than about 150 to 200km in a day.</p>
+    <p style="margin-top:14px;">You can manage without one if you stay in Alghero or Cagliari and take boat trips or tours. Trains link Cagliari with Olbia in around three and a half hours or more, but they won't get you to most beaches. Summer shuttle buses run in some resorts.</p>
+    {jake_tip("Book the car as soon as your flights are sorted, especially for August. Check the fuel policy and the excess too, and make sure the main driver has a credit card in their own name for the deposit.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>The beaches you need to book</h2>
+    <p style="margin-top:14px;">Sardinia limits visitor numbers at some of its best known beaches in the warmer months. These were the rules for the 2026 season. They're set by the local councils and can change each year, so check again before you go.</p>
+    <div class="weather-table-wrap">
+      <table class="weather-table">
+        <thead><tr><th>Beach</th><th>How it works</th></tr></thead>
+        <tbody>
+          <tr><td>La Pelosa, Stintino</td><td>1,500 people a day from 15 May to 15 October, at &euro;3.50 each, about &pound;2.90, and free for children aged 12 and under. Half the places go on sale in advance and the rest 48 hours before. You need a mat under your towel</td></tr>
+          <tr><td>Cala Goloritz&eacute;, Baunei</td><td>Around 250 people a day, at about &euro;7 each, about &pound;5.85, booked through the Heart of Sardinia app from 72 hours ahead. You walk in, as boats can't land here</td></tr>
+          <tr><td>Tuerredda, near Chia</td><td>A limit of around 1,100 people a day in summer, with online booking through the beach's own website</td></tr>
+          <tr><td>Cala Mariolu and Cala Luna</td><td>Part of the same Baunei booking system as Cala Goloritz&eacute; since May 2026. If you're going by boat, ask the operator whether it's included</td></tr>
+        </tbody>
+      </table>
+    </div>
+    {jake_tip("La Pelosa sells out in minutes and fake booking sites have been charging up to 30 euros for a 3.50 euro ticket. Only use the official site, spiaggialapelosa.it.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Multi centre: three ways to put Sardinia together</h2>
+    <p style="margin-top:14px;">Sardinia works well on its own, but it's also easy to pair with somewhere else. Here are three ways I'd do it.</p>
+    <div class="grid-2-eq equal-cards" style="margin-top:22px;">
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1643817126291-75abf36aac82?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="A coastal road winding along the mountains" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">Two coasts: Cagliari &amp; the north east</h3>
+        <p>Around 10 to 12 nights: 3 nights in Cagliari for the old town, the food and Poetto beach, then around three hours by car to San Teodoro or the Costa Smeralda for a week by the sea. You could stop at Barumini on the way. Fly home from Olbia.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1552832230-c0197dd311b5?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="The Colosseum in Rome in the early morning" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">City &amp; beach: Rome &amp; Sardinia</h3>
+        <p>Around 9 to 11 nights: 3 or 4 nights in Rome for the Colosseum, the Vatican and the food, then a flight of around an hour to Olbia or Cagliari for a week on the beach. My pick for a first trip to Italy. More in my <a href="rome.html">Rome guide</a>.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1602028501878-f6695ba4894e?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="A white sailing boat on a calm sea" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">Two islands: Sardinia &amp; Corsica</h3>
+        <p>Around 12 to 14 nights: a week in northern Sardinia, then the ferry from Santa Teresa Gallura to Bonifacio, which takes around 50 minutes, for 5 or more nights in southern Corsica. You need the hire company's permission to take a car across, so I check that first.</p>
+      </div>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">These are built as separate flights, hotel bookings and transfers combined into one trip, not a single packaged product. Message Jake and he'll put the whole itinerary together for you. Ferries can be cancelled in strong winds, so I always leave a sensible gap before your flight home.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Things to do</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1559064879-9c50eb483ae8?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Boats moored on clear blue water in the Mediterranean" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p style="margin-top:14px;">A few of the bookable tours worth having on your radar, from a full day boat trip around the La Maddalena islands and a dinghy cruise in the Gulf of Orosei with swim stops, to a small boat trip from Alghero with snorkelling and food, and a walking tour of underground Cagliari. Some boat trips have a small local tax to pay on the day, so check what's included.</p>
+    <div style="margin-top:22px;">
+      <div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-GB" data-gyg-widget="activities" data-gyg-number-of-items="4" data-gyg-partner-id="EFDILG1" data-gyg-tour-ids="46596,631835,766094,213225"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/sardinia-l249/">GetYourGuide</a></span></div>
+      <div class="btn-row" style="margin-top:18px;">
+        <a class="btn btn-secondary" href="https://www.getyourguide.com/sardinia-l249/?partner_id=EFDILG1&amp;utm_medium=online_publisher" target="_blank" rel="sponsored noopener">See more things to do in Sardinia &rarr;</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Places to visit</h2>
+    <div class="grid-2-eq equal-cards" style="margin-top:22px;">
+      <div class="jake-card">
+        <h3 style="font-size:17px;">La Maddalena islands</h3>
+        <p>A protected group of islands off the north coast, with pale granite rocks and very clear water. The ferry from Palau takes around 15 to 20 minutes, or you can see several islands on a day boat. Budelli's famous pink beach is protected, so you can only look from a distance.</p>
+      </div>
+      <div class="jake-card">
+        <h3 style="font-size:17px;">The Gulf of Orosei</h3>
+        <p>Tall limestone cliffs on the east coast with small white coves underneath, such as Cala Luna and Cala Mariolu. Boats go from Cala Gonone. If you're a keen walker, the path down to Cala Goloritz&eacute; is well known, but it's a steep climb back up.</p>
+      </div>
+      <div class="jake-card">
+        <h3 style="font-size:17px;">Alghero old town</h3>
+        <p>Narrow lanes, a walk along the old sea walls and street signs in both Italian and Catalan. The town was under Catalan rule from the 1350s and you can still feel it. Time your walk on the walls for sunset.</p>
+      </div>
+      <div class="jake-card">
+        <h3 style="font-size:17px;">Neptune's Grotto</h3>
+        <p>A huge sea cave below the cliffs of Capo Caccia, near Alghero. You go by boat, or down a staircase of around 650 steps, which you then climb back up. Entry was &euro;18 for adults in 2025, about &pound;15, with boats extra. It closes when the sea is rough.</p>
+      </div>
+      <div class="jake-card">
+        <h3 style="font-size:17px;">Su Nuraxi, Barumini</h3>
+        <p>A Bronze Age stone fortress around an hour north of Cagliari, and a UNESCO World Heritage Site. You can only go in with a guide, and that's included in the ticket. Wear proper shoes, as some of the passages are narrow and steep.</p>
+      </div>
+      <div class="jake-card">
+        <h3 style="font-size:17px;">Cagliari</h3>
+        <p>Climb up to the Castello district for the cathedral and the view from the Bastione di Saint Remy, then take the bus to Poetto for a swim. Look out for the pink flamingos in the Molentargius park, just behind the beach.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Cost of living: what things cost</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1621280336935-ed7cae618aac?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Euro banknotes in various denominations" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p style="margin-top:14px;">Away from the Costa Smeralda, Sardinia costs about what you'd expect from Italy. In and around Porto Cervo in August, food, drinks and sunbeds can be several times the price. Prices below are shown in pounds, converted at a rate of around 1.20 euros to the pound, correct at the time of writing.</p>
+    <div class="weather-table-wrap">
+      <table class="weather-table">
+        <thead><tr><th>Item</th><th>Typical price</th></tr></thead>
+        <tbody>
+          <tr><td>Espresso at the bar</td><td>about &pound;1 to &pound;1.35 (&euro;1.20 to &euro;1.60)</td></tr>
+          <tr><td>Cappuccino</td><td>about &pound;1.50 to &pound;2.10 (&euro;1.80 to &euro;2.50)</td></tr>
+          <tr><td>Slice of pizza to take away</td><td>about &pound;1.65 to &pound;3.35 (&euro;2 to &euro;4)</td></tr>
+          <tr><td>Pizza in a restaurant</td><td>about &pound;6.65 to &pound;10 (&euro;8 to &euro;12)</td></tr>
+          <tr><td>Bottle of Ichnusa beer in a bar</td><td>about &pound;3.35 to &pound;5 (&euro;4 to &euro;6)</td></tr>
+          <tr><td>Dinner for two with wine, Alghero or Cagliari</td><td>about &pound;42 to &pound;58 (&euro;50 to &euro;70)</td></tr>
+          <tr><td>Train, Cagliari airport to the city</td><td>about &pound;1.10 (&euro;1.30)</td></tr>
+          <tr><td>Ferry, Palau to La Maddalena, foot passenger one way</td><td>from about &pound;6 (&euro;7.20)</td></tr>
+          <tr><td>Su Nuraxi entry with a guide, adult</td><td>about &pound;12.50 to &pound;13.35 (&euro;15 to &euro;16)</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">Source: published fares and current price guides, checked at time of writing. Prices vary a lot by area and season. Pound conversion is approximate and will move around.</p>
+    {jake_tip("Stand at the bar for your coffee like the locals do. Sitting at a table, especially on a main square, can cost quite a bit more. Most restaurants also add a cover charge per person, called coperto, and that's normal.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Quick practical info</h2>
+    <p style="margin-top:14px;">The essentials, at a glance.</p>
+    <div class="weather-table-wrap" style="margin-top:22px;">
+      <table class="weather-table">
+        <tbody>
+          <tr><td>Currency</td><td>Euro (EUR). Cards are widely accepted, but carry some cash for small cafes, markets and boat trip taxes</td></tr>
+          <tr><td>Plug type</td><td>Type C, Type F and Type L, at 230V. You will need a travel adapter, as UK plugs do not fit</td></tr>
+          <tr><td>Language</td><td>Italian, along with Sardinian, and Catalan in Alghero. English is spoken in most hotels and resorts, though less so inland</td></tr>
+          <tr><td>Flight time from the UK</td><td>Around two and a half to two and three quarter hours direct from London</td></tr>
+          <tr><td>Time difference</td><td>Italy is 1 hour ahead of the UK all year</td></tr>
+          <tr><td>Entry requirements</td><td>Italy is part of the Schengen area, so UK passport holders do not need a visa for stays of up to 90 days in any 180 day period. Your passport should be less than 10 years old on the day you enter and valid for at least 3 months beyond the day you plan to leave. Border checks now include fingerprint and photo registration under the EU's Entry/Exit System. The EU's ETIAS travel authorisation is planned for the second quarter of 2027, with no exact date at the time of writing. Check GOV.UK before you travel</td></tr>
+          <tr><td>Tourist tax</td><td>Many towns charge a tourist tax per person, per night, usually paid at the hotel. The amount depends on the town, the season and the hotel's star rating</td></tr>
+          <tr><td>Beach rules</td><td>Never take sand, shells or pebbles home. It's illegal and fines can reach around &euro;3,000, about &pound;2,500, or more</td></tr>
+          <tr><td>Driving</td><td>UK photocard licences are accepted for holiday driving. Watch for ZTL signs in old towns, which mark areas where visitors' cars aren't allowed and cameras issue fines</td></tr>
+          <tr><td>Health</td><td>Your UK GHIC covers state healthcare in Italy, but you still need proper travel insurance. Check it covers any boat trips, diving or hiking you have planned, and see TravelHealthPro before you go</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">Requirements and travel advice change from time to time, I always check the current rules and the latest Foreign Office advice with clients before they travel.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <p style="font-size:12px; opacity:0.6;">Photos via Unsplash. These are general travel and coastal images and weren't all taken in Sardinia.</p>
+  </div>
+</section>
+
+<section class="theme-dark">
+  <div class="wrap" style="text-align:center;">
+    {ad_slot()}
+    <h2>Fancy Sardinia for yourself?</h2>
+    <p class="lead" style="max-width:56ch; margin:16px auto 28px;">I can build a trip around a smart hotel on the Costa Smeralda, a family week by the beach, a fly drive around the island, or Sardinia paired with Rome or Corsica, with flights, hotels and transfers all linked up around what you're after.</p>
+    <div class="btn-row" style="justify-content:center;">
+      <a class="btn btn-primary" href="book.html">How to Book with Jake</a>
+      <a class="btn btn-secondary" href="destinations.html">More destination guides</a>
+    </div>
+  </div>
+</section>
+
+::NEWSLETTER::
+"""
+sardinia_guide_body = sardinia_guide_body.replace("::NEWSLETTER::", newsletter_section())
+
+SARDINIA_GUIDE_SCHEMA = article_and_faq_schema(
+    "Sardinia",
+    "My guide to Sardinia: direct flights from the UK, weather by month, which coast to pick, the hotels I can price up for you in Porto Cervo, San Teodoro, Alghero, Cagliari, Pula and Arbatax, booking the famous beaches, three ways to add Rome or Corsica, real tours and what it costs.",
+    "sardinia.html",
+    "https://images.unsplash.com/photo-1753114089234-3d57fdf57a7a?auto=format&fit=crop&w=1200&q=80",
+    faqs=[
+        ("Can you book a holiday to Sardinia for me?", "Yes. I compare prices across the flights, hotels and transfers I have access to across the suppliers I work with, to find the best fit for your dates and budget, whether that is a beach week, a fly drive, or Sardinia paired with Rome or Corsica."),
+        ("Are there direct flights from the UK to Sardinia?", "Yes. Olbia, Cagliari and Alghero all have direct flights from the UK, taking around two and a half to two and three quarter hours from London. Most are seasonal, from spring to October, and Olbia has the widest choice of UK airports."),
+        ("When is the best time to visit Sardinia?", "June and September, for warm, dry weather without the August crowds. September has the warmer sea. August is the busiest and most expensive month."),
+        ("Which part of Sardinia is best to stay in?", "The Costa Smeralda for luxury, San Teodoro for a relaxed beach week, Alghero for an old town and sunsets, Cagliari for a city with a beach, Pula and Chia for big resorts, and Arbatax for the coves of the east coast."),
+        ("Do you need to book beaches in Sardinia?", "Only some of the best known ones, in the warmer months. In 2026 these included La Pelosa, Cala Goloritzé and Tuerredda, which all limit how many people can visit each day. The rules can change each year, so check before you go."),
+        ("Do you need a car in Sardinia?", "It is the best way to see the island and reach the quieter beaches. You can manage without one if you stay in Alghero or Cagliari and take boat trips or tours."),
+    ]
+)
+with open(os.path.join(SITE, "sardinia.html"), "w", encoding="utf-8") as f:
+    f.write(page(
+        "Sardinia | Travel Agent Jake",
+        "My guide to Sardinia: direct flights from the UK, weather by month, which coast to pick, the hotels I can price up for you in Porto Cervo, San Teodoro, Alghero, Cagliari, Pula and Arbatax, booking the famous beaches, three ways to add Rome or Corsica, real tours and what it costs.",
+        "destinations.html",
+        sardinia_guide_body,
+        extra_schema=SARDINIA_GUIDE_SCHEMA,
+        canonical_path="sardinia.html"
+    ))
+print("sardinia.html written")
+
 
 
 
@@ -40939,6 +41268,7 @@ SITEMAP_PAGES = [
     ("phuket.html", "0.6"),
     ("langkawi.html", "0.6"),
     ("koh-samui.html", "0.6"),
+    ("sardinia.html", "0.6"),
     ("travel-tips.html", "0.7"),
     ("breeze-vs-airalo-esim.html", "0.6"),
     ("christmas-markets-budapest-vienna-prague.html", "0.6"),
