@@ -397,6 +397,8 @@ SEO_META = {
  "Canal Ring, Jordaan or the Museum Quarter? Flights and the Eurostar, weather by month, the hotels I book, adding Bruges, Brussels or Paris, and real costs."),
 "agadir.html": ("Agadir holidays: where to stay" + S,
  "Agadir holds its sunshine right through winter. Weather by month, where to stay, things to do, trips to Marrakech or the Sahara, and what it costs."),
+"solar-eclipse-august-2027-spain-egypt-holidays.html": ("August 2027 eclipse: where to stay" + S,
+ "Which Spanish resorts and parts of Egypt go dark on 2 August 2027, for how long, what hotels are charging and what to check before you book."),
 "airport-bag-drop-closing-times-uk-airlines.html": ("Bag drop closing times by airline" + S,
  "Ryanair's bag drop closes 60 minutes before departure, up from 40. The cut-offs for easyJet, Jet2, TUI, British Airways and Wizz Air, and what to do if you're late."),
 "albania.html": ("Albanian Riviera holiday guide" + S,
@@ -14354,6 +14356,14 @@ TIPS_POSTS = [
         "excerpt": "Ryanair's bag drop closes 60 minutes before departure, up from 40. The cut-offs for easyJet, Jet2, TUI, British Airways and Wizz Air, and what to do if you're late.",
         "image": "https://images.unsplash.com/photo-1762818106013-74323d5fcc80?auto=format&fit=crop&w=800&h=500&q=80",
         "image_alt": "Airport check-in counters with self-service screens",
+    },
+    {
+        "slug": "solar-eclipse-august-2027-spain-egypt-holidays.html",
+        "meta": "Summer 2027",
+        "title": "The August 2027 solar eclipse: where to stay in Spain or Egypt to see it",
+        "excerpt": "A total solar eclipse crosses southern Spain and Egypt on 2 August 2027. Which resorts go dark, for how long, what hotels are doing and what to check before you book.",
+        "image": "https://images.unsplash.com/photo-1641667710644-fb8a6abf2a06?auto=format&fit=crop&w=800&h=500&q=80",
+        "image_alt": "A view over the city of Malaga, Spain",
     },
 ]
 
@@ -41164,6 +41174,179 @@ with open(os.path.join(SITE, "airport-bag-drop-closing-times-uk-airlines.html"),
     ))
 print("airport-bag-drop-closing-times-uk-airlines.html written")
 
+# ---------------- August 2027 solar eclipse ----------------
+eclipse_body = f"""
+<section class="theme-dark" style="padding-bottom:36px;">
+  <div class="wrap">
+    <div class="eyebrow"><a href="travel-tips.html" style="color:inherit;">&larr; Travel tips</a></div>
+    <h1>THE AUGUST 2027 ECLIPSE: WHERE TO STAY IN SPAIN OR EGYPT</h1>
+    <p class="lead" style="margin-top:18px; margin-bottom:0;">On Monday 2 August 2027 it'll go dark in the middle of the morning on the Costa del Sol, and just after lunch in Luxor. It's in the school summer holidays too. Pick the wrong resort and you'll miss the best bit, so here's where to be and what to check before you pay.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>The short version</h2>
+    <img src="https://images.unsplash.com/photo-1641667710644-fb8a6abf2a06?auto=format&fit=crop&w=1600&h=700&q=80" alt="A view over the city of Malaga, Spain" loading="lazy" style="border-radius:6px; margin-top:18px; margin-bottom:18px; width:100%; aspect-ratio:16/7; object-fit:cover;">
+    <div class="jake-card">
+      <p style="margin:0;"><b>Stay west of Malaga if you want a longer eclipse.</b> Marbella gets about 3 minutes 16 seconds of darkness. Malaga city gets about 1 minute 48.</p>
+      <p style="margin-top:14px;">Luxor in Egypt gets more than 6 minutes, but rooms are scarce, very expensive, and it's usually about 41&deg;C there in August.</p>
+      <p style="margin-top:14px; margin-bottom:0;">Most of Spain, including Seville, Benidorm and Majorca, only gets a partial eclipse. It won't go properly dark there.</p>
+    </div>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Why being in the right place matters</h2>
+    <p style="margin-top:14px;">A total eclipse is when the Moon covers the whole Sun. You only see that from a narrow strip of the Earth, called the path of totality. Outside it you get a partial eclipse, and even a tiny sliver of Sun is enough to keep it daylight.</p>
+    <p style="margin-top:14px;">Seville is a good example. About 98% of the Sun will be covered there, and it still isn't total. Granada city just misses out as well, at about 99%. Drive to the coast and you're in the path.</p>
+    <p style="margin-top:14px;">This one is the second longest total eclipse of the century. The path comes in over the Strait of Gibraltar, clips the bottom of Spain, then crosses North Africa to Egypt and on to Saudi Arabia.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    {ad_slot()}
+    <h2>How long it goes dark in each resort</h2>
+    <img src="https://images.unsplash.com/photo-1722600522742-0213cba5e3e4?auto=format&fit=crop&w=1600&h=700&q=80" alt="The seafront at Fuengirola on Spain's Costa del Sol" loading="lazy" style="border-radius:6px; margin-top:18px; margin-bottom:18px; width:100%; aspect-ratio:16/7; object-fit:cover;">
+    <p style="margin-top:14px;">These are the lengths of totality for the Spanish resorts, based on figures from Spain's National Geographic Institute:</p>
+    <div class="jake-card" style="margin-top:18px;">
+      <p style="margin:0 0 10px;"><b>Tarifa:</b> about 4 minutes 38 seconds</p>
+      <p style="margin:0 0 10px;"><b>Algeciras:</b> about 4 minutes 26 seconds</p>
+      <p style="margin:0 0 10px;"><b>Estepona:</b> about 3 minutes 36 seconds</p>
+      <p style="margin:0 0 10px;"><b>Marbella:</b> about 3 minutes 16 seconds</p>
+      <p style="margin:0 0 10px;"><b>Fuengirola:</b> about 3 minutes 10 seconds</p>
+      <p style="margin:0 0 10px;"><b>Cadiz:</b> about 2 minutes 54 seconds</p>
+      <p style="margin:0 0 10px;"><b>Benalmadena:</b> about 2 minutes 51 seconds</p>
+      <p style="margin:0 0 10px;"><b>Torremolinos:</b> about 2 minutes 40 seconds</p>
+      <p style="margin:0 0 10px;"><b>Malaga city:</b> about 1 minute 48 seconds</p>
+      <p style="margin:0 0 10px;"><b>Nerja:</b> about 1 minute 39 seconds</p>
+      <p style="margin:0;"><b>Ronda:</b> about 1 minute 18 seconds</p>
+    </div>
+    <p style="margin-top:14px;">Gibraltar gets nearly four and a half minutes. If you're thinking of staying on one side of the border and watching from the other, read my guide to the <a href="gibraltar-spain-border-deal-2026.html">Gibraltar border changes</a> first.</p>
+    <p style="margin-top:14px;">On the Costa del Sol the Moon starts to move across the Sun at about 9.40am. Totality is at about 10.45am to 10.50am and the whole thing finishes at about midday.</p>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">Checked on 1 January 2027. Times change by a few seconds depending on exactly where you stand, and different calculators vary slightly.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Which Costa del Sol resort I'd pick</h2>
+    <img src="https://images.unsplash.com/photo-1722452848310-cc5607a3851c?auto=format&fit=crop&w=1600&h=700&q=80" alt="A narrow street in Marbella, Spain" loading="lazy" style="border-radius:6px; margin-top:18px; margin-bottom:18px; width:100%; aspect-ratio:16/7; object-fit:cover;">
+    <p style="margin-top:14px;">I'd go for Fuengirola or Marbella. You get more than three minutes, and they're both proper holiday resorts with plenty to do for the rest of the week. Estepona is a bit longer again and quieter.</p>
+    <p style="margin-top:14px;">Tarifa has the longest eclipse on the Spanish mainland, but it's a small town and prices there have shot up. The coast around the Strait also has a higher chance of cloud. Timeanddate's past averages for the date are 13% cloud cover in Tarifa and 9% in Malaga. That's a good sign for both, but nobody can tell you what the sky will do on one morning in August.</p>
+    <p style="margin-top:14px;">The Sun will be in the east and a bit under halfway up the sky. If you're hoping to watch from your balcony, a room facing west won't work. A beach or an open terrace with a clear view to the east will. My <a href="costa-del-sol.html">Costa del Sol guide</a> covers what each resort is like.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>What about Luxor?</h2>
+    <img src="https://images.unsplash.com/photo-1761351108766-8ddf19b835ac?auto=format&fit=crop&w=1600&h=700&q=80" alt="Traditional sailboat on the Nile with the Luxor skyline at dusk" loading="lazy" style="border-radius:6px; margin-top:18px; margin-bottom:18px; width:100%; aspect-ratio:16/7; object-fit:cover;">
+    <p style="margin-top:14px;">Luxor is the one eclipse chasers want. Totality lasts about 6 minutes 20 seconds, it starts just after 1pm, and the Sun will be almost directly overhead. The chance of a clear sky is excellent.</p>
+    <p style="margin-top:14px;">Getting a room is the hard part. CNN reported last summer that more than 90% of the Luxor places on Booking.com were already unavailable for the eclipse, and many of those left were over &pound;2,000 a night. Some hotels are only selling four night packages.</p>
+    <p style="margin-top:14px;">Then there's the heat. August days in Luxor are usually about 41&deg;C, and you'd be outside in the hottest part of the day. I wouldn't choose it with small children or for anyone who struggles in the heat.</p>
+    <p style="margin-top:14px;">The direct flights from the UK to Luxor have mostly been a winter thing, so check how you'd get there before you pay for a hotel. You'll need a visa as well. The free stamp you get at Sharm El Sheikh doesn't cover Luxor. There's more in my <a href="luxor-valley-of-the-kings.html">Luxor guide</a>.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    {ad_slot()}
+    <h2>What's happening to hotel prices in Spain</h2>
+    <img src="https://images.unsplash.com/photo-1439130490301-25e322d88054?auto=format&fit=crop&w=1600&h=700&q=80" alt="A hotel swimming pool on the Costa del Sol" loading="lazy" style="border-radius:6px; margin-top:18px; margin-bottom:18px; width:100%; aspect-ratio:16/7; object-fit:cover;">
+    <p style="margin-top:14px;">The Costa del Sol isn't full. Last August the local hotel association said some hotels had about 12% of their rooms booked for the start of August 2027, when 7% would be normal a year ahead. British customers were the biggest group, at 27%.</p>
+    <p style="margin-top:14px;">Prices are all over the place. There have been reports of silly money for the night of 1 August, and some hotels will only sell it as part of a five night stay. So look at a full week before you try to book two or three nights. A normal seven or ten night package that happens to include the 2nd could work out better value, and you get a holiday out of it even if it's cloudy.</p>
+    {jake_tip("Price the same hotel for the week before and the week after. If the eclipse week is hundreds of pounds more, you'll know exactly what you're paying for a few minutes of darkness, and you can decide if it's worth it to you.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Five things to check before you book</h2>
+    <ul class="numbered-list" style="margin-top:28px;">
+      <li><span class="num">1</span><span><b>Look up the exact resort.</b> "Andalucia" or "near Malaga" isn't enough. Put the town into the eclipse map on Spain's National Geographic Institute website or timeanddate.com.</span></li>
+      <li><span class="num">2</span><span><b>Arrive by Saturday 31 July if you can.</b> A delayed flight on the Sunday night could ruin it. Flying home on the Monday isn't a good idea either.</span></li>
+      <li><span class="num">3</span><span><b>Read the cancellation terms.</b> Ask what you'd lose if you changed your mind, especially on a special eclipse rate. My guide to <a href="low-deposit-holidays-what-you-owe-if-you-cancel.html">low deposit holidays</a> explains how the charges work.</span></li>
+      <li><span class="num">4</span><span><b>Don't expect money back for cloud.</b> If the hotel and flights are as booked, you've had what you paid for. If you're paying extra for an organised eclipse event, ask what happens if it's cancelled.</span></li>
+      <li><span class="num">5</span><span><b>Keep your confirmation.</b> If a small hotel or apartment owner tries to cancel or put the price up later, you'll want the original price and dates in writing.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>On the day</h2>
+    <img src="https://images.unsplash.com/photo-1741899239732-984428a2e653?auto=format&fit=crop&w=1600&h=700&q=80" alt="A quiet beach on the Costa del Sol, Spain" loading="lazy" style="border-radius:6px; margin-top:18px; margin-bottom:18px; width:100%; aspect-ratio:16/7; object-fit:cover;">
+    <p style="margin-top:14px;">Stay within walking distance of where you're watching. Spain had another total eclipse on 12 August 2026 and there were long queues on the roads out of Madrid and Barcelona. The Spanish traffic authority's advice then was to watch from where you already were if you could, and to wait a while before driving off afterwards. You can't stop on the hard shoulder to look at it.</p>
+    <p style="margin-top:14px;">You need proper eclipse glasses for all of the partial part, which is more than an hour either side. The UK Health Security Agency says they should meet the ISO 12312-2 standard, and that ordinary sunglasses don't protect you however dark they are. Buy them from somewhere you trust before you travel.</p>
+    <p style="margin-top:14px;">You can only take them off while the Sun is completely covered. The moment any bright edge comes back, put them on again. Don't look through binoculars or a camera with your eclipse glasses on either, because those need their own filter on the front. If you're with children, have them next to you so you can tell them when.</p>
+    {jake_tip("I'd book Fuengirola or Marbella for a week, treat the eclipse as a bonus and get on with the holiday. I wouldn't pay thousands extra for it, because one cloud could spoil it and there's nothing anyone can do about that.", label="My view")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Quick answers</h2>
+    <div class="jake-card" style="margin-top:18px;">
+      <h3 style="font-size:16px;">What time is the solar eclipse in Spain on 2 August 2027?</h3>
+      <p>On the Costa del Sol the Moon starts to cover the Sun at about 9.40am local time. The total part is at about 10.45am to 10.50am, and it's all over by about midday.</p>
+    </div>
+    <div class="jake-card" style="margin-top:14px;">
+      <h3 style="font-size:16px;">Will the 2027 eclipse be total in Malaga?</h3>
+      <p>Yes, but only for about 1 minute 48 seconds, because the city is close to the edge of the path. Marbella gets about 3 minutes 16 seconds and Tarifa about 4 minutes 38 seconds.</p>
+    </div>
+    <div class="jake-card" style="margin-top:14px;">
+      <h3 style="font-size:16px;">Will I be able to see it from the UK?</h3>
+      <p>You'll see a partial eclipse if the sky is clear. In London about 42% of the Sun will be covered at 10am. Royal Museums Greenwich says the next total eclipse in the UK isn't until 2090.</p>
+    </div>
+    <div class="jake-card" style="margin-top:14px;">
+      <h3 style="font-size:16px;">Can I watch the eclipse in sunglasses?</h3>
+      <p>No. The UK Health Security Agency says ordinary sunglasses don't protect your eyes, however dark they are. You need eclipse glasses that meet the ISO 12312-2 standard.</p>
+    </div>
+  </div>
+</section>
+
+<section class="theme-dark">
+  <div class="wrap" style="text-align:center;">
+    <h2>Want to be there for the eclipse?</h2>
+    <p class="lead" style="max-width:56ch; margin:16px auto 28px;">Tell me who's going, your airport and your budget. I'll look for a resort in the path, and I'll tell you if I think the price is too high.</p>
+    <div class="btn-row" style="justify-content:center;">
+      <a class="btn btn-primary" href="book.html">How to Book with Jake</a>
+      <a class="btn btn-secondary" href="travel-tips.html">More travel tips</a>
+    </div>
+  </div>
+</section>
+
+::NEWSLETTER::
+"""
+eclipse_body = eclipse_body.replace("::NEWSLETTER::", newsletter_section())
+
+ECLIPSE_SCHEMA = article_and_faq_schema(
+    'The August 2027 solar eclipse: where to stay in Spain or Egypt to see it',
+    'A total solar eclipse crosses southern Spain and Egypt on 2 August 2027. Which resorts go dark, for how long, what hotels are doing and what to check before you book.',
+    "solar-eclipse-august-2027-spain-egypt-holidays.html",
+    "https://images.unsplash.com/photo-1641667710644-fb8a6abf2a06?auto=format&fit=crop&w=800&h=500&q=80",
+    faqs=[
+        ('What time is the solar eclipse in Spain on 2 August 2027?', "On the Costa del Sol the Moon starts to cover the Sun at about 9.40am local time. The total part is at about 10.45am to 10.50am, and it's all over by about midday."),
+        ('Will the 2027 eclipse be total in Malaga?', 'Yes, but only for about 1 minute 48 seconds, because the city is close to the edge of the path. Marbella gets about 3 minutes 16 seconds and Tarifa about 4 minutes 38 seconds.'),
+        ('Will I be able to see it from the UK?', "You'll see a partial eclipse if the sky is clear. In London about 42% of the Sun will be covered at 10am. Royal Museums Greenwich says the next total eclipse in the UK isn't until 2090."),
+        ('Can I watch the eclipse in sunglasses?', "No. The UK Health Security Agency says ordinary sunglasses don't protect your eyes, however dark they are. You need eclipse glasses that meet the ISO 12312-2 standard."),
+    ]
+)
+
+with open(os.path.join(SITE, "solar-eclipse-august-2027-spain-egypt-holidays.html"), "w", encoding="utf-8") as f:
+    f.write(page(
+        "August 2027 eclipse: where to stay | Travel Agent Jake",
+        'A total solar eclipse crosses southern Spain and Egypt on 2 August 2027. Which resorts go dark, for how long, what hotels are doing and what to check before you book.',
+        "travel-tips.html",
+        eclipse_body,
+        extra_schema=ECLIPSE_SCHEMA,
+        canonical_path="solar-eclipse-august-2027-spain-egypt-holidays.html"
+    ))
+print("solar-eclipse-august-2027-spain-egypt-holidays.html written")
+
 # ---------------- sitemap.xml ----------------
 SITEMAP_PAGES = [
     ("", "1.0"),
@@ -41325,6 +41508,7 @@ SITEMAP_PAGES = [
     ("holiday-prices-hidden-fees-resort-fees-total-price-rules.html", "0.7"),
     ("low-deposit-holidays-what-you-owe-if-you-cancel.html", "0.7"),
     ("airport-bag-drop-closing-times-uk-airlines.html", "0.7"),
+    ("solar-eclipse-august-2027-spain-egypt-holidays.html", "0.7"),
     ("privacy-policy.html", "0.3"),
     ("booking-conditions.html", "0.3"),
     ("club-voyages-privacy-notice.html", "0.3"),
