@@ -40,6 +40,8 @@
      balance payment: every quote shows paying the balance by its due date and spreading it by monthly direct debit as two equal choices, with neither ticked on the booking form.
        The one exception is a zero deposit (zeroDeposit below), which always needs the monthly direct debit. payChoice: false turns the choice off.
      balanceDue (YYYY-MM-DD, also hotels[].balanceDue): the exact balance date when the supplier sets one, instead of balanceWeeks before travel
+     families (true when each card is a different family or group travelling together, so nothing is an either or): every hotel then carries its own optionLabel ("Aditi's family"), partyLabel ("five of them") and partyCount.
+       The cards, glance list, cost box, calculator and booking form use that family's label and numbers, and the sort buttons and Remove this option are left off
      keepPaymentTerms (true leaves the deposit wording as written once travel is inside the full payment window, for customers who have already booked or have their own agreed balance date)
    }
 */
@@ -145,6 +147,11 @@
   function dots(r) { var s = ''; for (var i = 1; i <= 5; i++) s += '<i class="' + (r >= i ? '' : (r >= i - 0.5 ? 'h' : 'e')) + '"></i>'; return '<span class="dots" aria-hidden="true">' + s + '</span>'; }
   var who = Q.whatsappName || Q.customer;
   var party = Q.partyLabel || 'everyone';
+  /* families: each card is its own family travelling together, with its own party size */
+  var FAM = Q.families === true;
+  function partyOf(x) { return (FAM && x && x.partyLabel) || party; }
+  function peopleOf(x) { return Number((FAM && x && x.partyCount) || Q.partyCount || 0); }
+  function pickName(x) { return FAM && x.optionLabel ? x.optionLabel : x.name; }
   var hotels = Q.hotels || [];
   function hotelName(id) { var f = hotels.filter(function (x) { return x.id === id; })[0]; return f ? f.name : ''; }
   var multi = hotels.length > 1;
@@ -311,7 +318,7 @@
   if (multi) {
     h += '<section id="compare"><div class="wrap"><h2 class="h2">' + (Q.compareTitle ? esc(Q.compareTitle) : 'Your ' + (hotels.length === 2 ? 'two' : hotels.length === 3 ? 'three' : hotels.length === 4 ? 'four' : hotels.length === 5 ? 'five' : hotels.length === 6 ? 'six' : hotels.length) + (hotels.some(function (a, i) { return hotels.some(function (b, j) { return j !== i && a.name === b.name; }); }) ? ' options' : ' hotels') + ' at a glance') + '</h2>'
       + (Q.compareIntro ? '<p class="intro">' + esc(Q.compareIntro) + '</p>' : '')
-      + '<div class="ctrl" role="group" aria-label="Sort hotels"><span>Sort by</span>'
+      + '<div class="ctrl"' + (FAM ? ' hidden style="display:none"' : '') + ' role="group" aria-label="Sort hotels"><span>Sort by</span>'
       + '<select id="sortSel" class="sortsel" aria-label="Sort hotels"><option value="match">Sort: Best match</option><option value="price">Sort: Lowest price</option>' + (hideRating ? '' : '<option value="rating">Sort: Top rated</option>') + (hideTransfer ? '' : '<option value="transfer">Sort: Shortest transfer</option>') + '</select>'
       + '<button class="chipbtn" type="button" data-sort="match" aria-pressed="true">Best match</button>'
       + '<button class="chipbtn" type="button" data-sort="price" aria-pressed="false">Lowest price</button>'
@@ -446,7 +453,7 @@
     + '<p style="margin:22px 0 0;display:flex;gap:10px;flex-wrap:wrap"><a class="btn btn-y" href="#feedback" data-pick="book">I want to book</a><a class="btn btn-o" href="#feedback" data-pick="question">I have a question</a></p>'
     + (hotels.length ? '<div class="full" id="fullCost"></div>' : '')
     + (ddOK && hotels.length ? '<div class="calc" id="calc">' + zdBox('c') + (PC ? '<div id="pcTwo"><h3>Two ways to pay the balance</h3><p class="pcp">It costs the same either way, so pick whichever suits you.</p><div class="pcg"><div class="pcc"><h4>Pay it by the due date</h4><b id="pcBal"></b><p>Due by <span id="pcDue"></span>. Pay it all in one go, or pay bits off whenever you like before then.</p></div><div class="pcc"><h4>Spread it monthly</h4><b id="pcDD"></b><p>Set amounts by direct debit on a day you choose.</p></div></div><h3 class="pch">If you would like to spread it</h3></div><div id="pcZero" hidden><h3>Paying with a \u00a30 deposit</h3><p class="pcp">The \u00a30 deposit is only available with a monthly direct debit, so the balance is spread like this.' + (zeroOK ? ' If you would rather pay the balance another way, choose the deposit above.' : '') + '</p></div>' : '<h3>Your monthly payments</h3>') + '<p class="intro" style="margin:4px 0 16px">Pick a hotel and the day of the month that suits you, and see how the balance could be spread by direct debit.</p>'
-      + '<div class="calcgrid">' + (multi ? '<div><label class="fbl" for="cHotel">Hotel</label><select id="cHotel">' + hotels.map(function (x, i) { return '<option value="' + i + '">' + esc(x.name) + ' (' + gbp(x.total) + ')</option>'; }).join('') + '</select></div>' : '')
+      + '<div class="calcgrid">' + (multi ? '<div><label class="fbl" for="cHotel">' + (FAM ? 'Family' : 'Hotel') + '</label><select id="cHotel">' + hotels.map(function (x, i) { return '<option value="' + i + '">' + esc(pickName(x)) + ' (' + gbp(x.total) + ')</option>'; }).join('') + '</select></div>' : '')
       + '<div><label class="fbl" for="cDay">Payment day each month</label><select id="cDay">' + Array.apply(null, Array(28)).map(function (_, i) { var d = i + 1; return '<option value="' + d + '"' + (d === 1 ? ' selected' : '') + '>' + d + ordinal(d) + '</option>'; }).join('') + '</select></div></div>'
       + '<div id="cOut"></div></div>' : '')
     + (TRIP && TRIP.fees ? '<div class="tinc tfees"><h3>Local taxes and fees</h3><p><b>Estimates only, and subject to change.</b> ' + esc(TRIP.feesNote || '') + '</p>' + TRIP.fees.map(function (f) { return '<h4>' + esc(f[0]) + '</h4><ul>' + f[1].map(function (l) { return '<li>' + esc(l) + '</li>'; }).join('') + '</ul>'; }).join('') + '</div>' : '')
@@ -456,7 +463,7 @@
     + '</div>'
     + (hotels.length ? bookForm() : '')
     + '<div id="fbWrap" hidden>'
-    + (hotels.length ? '<label class="fbl" for="fbHotel">' + (TRIP ? 'Which part is it about?' : multi ? 'Your favourite hotel' : 'Hotel') + '</label><select id="fbHotel"><option value="">' + (TRIP ? 'The whole trip' : multi ? 'Not decided yet' : esc(hotels[0].name)) + '</option>' + (TRIP ? hotels.map(function (x) { return '<option>' + esc((x.place || x.area) + ', ' + x.name) + '</option>'; }).join('') : multi ? hotels.map(function (x) { return '<option>' + esc(x.name) + '</option>'; }).join('') : '') + '</select>' : '')
+    + (hotels.length ? '<label class="fbl" for="fbHotel">' + (TRIP ? 'Which part is it about?' : FAM ? 'Which family is it about?' : multi ? 'Your favourite hotel' : 'Hotel') + '</label><select id="fbHotel"><option value="">' + (TRIP ? 'The whole trip' : FAM ? 'All of us' : multi ? 'Not decided yet' : esc(hotels[0].name)) + '</option>' + (TRIP ? hotels.map(function (x) { return '<option>' + esc((x.place || x.area) + ', ' + x.name) + '</option>'; }).join('') : multi ? hotels.map(function (x) { return '<option>' + esc(pickName(x)) + '</option>'; }).join('') : '') + '</select>' : '')
     + '<label class="fbl" for="fbMsg">Your message</label><textarea id="fbMsg" rows="4" placeholder="e.g. We love Tour Khalef, could we add sea view rooms?"></textarea>'
     + '<button class="btn btn-wa" type="button" id="fbSend" style="margin-top:14px">Send to Jake on WhatsApp</button></div></div>'
 
@@ -479,14 +486,14 @@
   function inBooking(x) { return xFor(x).reduce(function (a, e) { var t = xTotal(e, x); return a + (t != null && !e.separate ? t : 0); }, 0); }
   function full() {
     var el = document.getElementById('fullCost'); if (!el || !hotels.length) return;
-    var x = curHotel(), list = xFor(x), tax = taxOf(x), sum = x.total, pending = 0, deposit = depOf(x);
-    var rows = '<tr><td>' + esc(bName(x)) + ', ' + esc(party) + '</td><td class="n">' + gbp(x.total) + '</td></tr>';
+    var x = curHotel(), people = peopleOf(x), list = xFor(x), tax = taxOf(x), sum = x.total, pending = 0, deposit = depOf(x);
+    var rows = '<tr><td>' + esc(bName(x)) + ', ' + esc(partyOf(x)) + '</td><td class="n">' + gbp(x.total) + '</td></tr>';
     list.forEach(function (e) { var t = xTotal(e, x); if (t == null) return; sum += t; rows += '<tr><td>' + esc(xTitle(e)) + '</td><td class="n">' + fmt(t) + '</td></tr>'; });
     if (tax != null) sum += tax;
     if (tax != null) rows += '<tr><td>' + esc(taxLabel(x).charAt(0).toUpperCase() + taxLabel(x).slice(1)) + ', ' + esc(x.taxWhere || 'paid locally at the hotel') + '</td><td class="n">about ' + gbp(tax) + '</td></tr>';
     var today = paidToday(x);
     el.innerHTML = '<h3>Your full holiday cost</h3>'
-      + (multi ? '<label class="fbl" for="fHotel">Hotel</label><select id="fHotel" class="fsel">' + hotels.map(function (h, i) { return '<option value="' + i + '"' + (i === hIdx ? ' selected' : '') + (pkgAll && typeof removed === 'object' && removed && removed[h.id] ? ' hidden disabled' : '') + '>' + esc(h.name) + ' (' + gbp(h.total) + ')</option>'; }).join('') + '</select>' : '')
+      + (multi ? '<label class="fbl" for="fHotel">' + (FAM ? 'Family' : 'Hotel') + '</label><select id="fHotel" class="fsel">' + hotels.map(function (h, i) { return '<option value="' + i + '"' + (i === hIdx ? ' selected' : '') + (pkgAll && typeof removed === 'object' && removed && removed[h.id] ? ' hidden disabled' : '') + '>' + esc(pickName(h)) + ' (' + gbp(h.total) + ')</option>'; }).join('') + '</select>' : '')
       + '<table><tbody>' + rows + '</tbody><tfoot><tr><td>Total</td><td class="n">' + fmt(Math.round(sum * 100) / 100) + '</td></tr>'
       + (people > 1 ? '<tr class="pp"><td>' + (x.free ? 'About per paying person (' + x.free + (Number(x.free) === 1 ? ' child goes' : ' children go') + ' free)' : 'About per person') + '</td><td class="n">' + (Q.wholePounds ? gbp(Math.ceil(sum / Math.max(1, people - Number(x.free || 0)))) : money(sum / Math.max(1, people - Number(x.free || 0)))) + '</td></tr>' : '') + '</tfoot></table>'
       + (deposit || today ? '<div class="today"><b>To pay today: ' + fmt(Math.round((payFull ? x.total + inBooking(x) + today : deposit + today) * 100) / 100) + '</b><span>' + (fullOnly ? 'This holiday is paid in full when you book' + (today ? ', including ' + fmt(Math.round(today * 100) / 100) + ' for your airport extras' : '') + '.' : (deposit ? gbp(deposit) + ' deposit' : '') + (today ? (deposit ? ' plus ' : '') + fmt(Math.round(today * 100) / 100) + ' for your airport extras, which are paid in full when you book' : '') + '. ' + (Q.departDate ? (ddOK && PC ? 'You can then pay the balance by ' + payDue(x) + ' or spread it monthly, whichever suits you.' : ddOK ? 'The rest of the holiday is the balance, spread in the calculator below.' : 'The rest of the holiday is the balance, paid before you travel.') : '')) + '</span></div>' : '')
@@ -505,12 +512,12 @@
     full();
     try { document.dispatchEvent(new CustomEvent('taj-calc')); } catch (e) {}
     var out = document.getElementById('cOut'); if (!out || !Q.departDate) return;
-    var x = curHotel(), extra = inBooking(x), deposit = depOf(x);
+    var x = curHotel(), people = peopleOf(x), extra = inBooking(x), deposit = depOf(x);
     zShow('c', x);
     var day = Number(document.getElementById('cDay').value), bal = Math.max(0, x.total + extra - deposit);
     var p = ddPlan(bal, dOf(x), day);
     if (!p.ok) { out.innerHTML = '<p class="intro">Your holiday is too close for monthly payments, but I can send you a secure payment link instead.</p>'; return; }
-    var pl = document.getElementById('planLine'); if (pl) pl.textContent = (multi ? 'for ' + x.name + ', ' : '') + p.n + ' monthly payments of ' + money(p.each) + ' with the final payment on ' + dmy(p.end);
+    var pl = document.getElementById('planLine'); if (pl) pl.textContent = (multi ? 'for ' + pickName(x) + ', ' : '') + p.n + ' monthly payments of ' + money(p.each) + ' with the final payment on ' + dmy(p.end);
     var pcb = document.getElementById('pcBal'), pcz = ddReq(x);
     if (pcb) { pcb.textContent = money(bal); document.getElementById('pcDD').textContent = 'about ' + money(p.each) + ' a month'; document.getElementById('pcDue').textContent = payDue(x); document.getElementById('pcTwo').hidden = pcz; document.getElementById('pcZero').hidden = !pcz; }
     out.innerHTML = '<div class="tiles">'
@@ -520,7 +527,7 @@
       + '<details class="sched"><summary>See every payment date</summary><table><tbody>'
       + p.rows.map(function (d, i) { return '<tr><td>Payment ' + (i + 1) + '</td><td>' + dmy(d) + '</td><td class="n">' + money(i === p.n - 1 ? p.last : p.each) + '</td></tr>'; }).join('')
       + '</tbody></table></details>'
-      + '<p class="small" style="margin:12px 0 0">Based on ' + esc(bName(x)) + ' at ' + gbp(x.total) + ' for ' + esc(party) + (extra ? ' plus ' + fmt(Math.round(extra * 100) / 100) + ' of extras added to the booking' : '') + (deposit ? ', with a ' + gbp(deposit) + ' deposit' : ', with no deposit') + ' and the balance cleared 6 weeks before you fly. This is an estimate to help you budget, and I confirm the exact plan when you book. Payments falling on a weekend move to the next working day.</p>';
+      + '<p class="small" style="margin:12px 0 0">Based on ' + esc(bName(x)) + ' at ' + gbp(x.total) + ' for ' + esc(partyOf(x)) + (extra ? ' plus ' + fmt(Math.round(extra * 100) / 100) + ' of extras added to the booking' : '') + (deposit ? ', with a ' + gbp(deposit) + ' deposit' : ', with no deposit') + ' and the balance cleared 6 weeks before you fly. This is an estimate to help you budget, and I confirm the exact plan when you book. Payments falling on a weekend move to the next working day.</p>';
   }
   /* carousel arrows: things to do, extras and other dates */
   Array.prototype.forEach.call(document.querySelectorAll('[data-adir],[data-xdir],[data-ddir]'), function (b) {
@@ -570,10 +577,10 @@
   });
 
   /* booking form: passengers, contact, how they want to pay, optional direct debit, T&Cs. Posts to /api/quote-book which emails Jake. */
+  /* shared by the form and its Add a passenger button */
+  function titleSel() { var TITLES = ['Mr', 'Mrs', 'Miss', 'Ms', 'Mx', 'Dr', 'Master']; return '<label>Title<select name="title" autocomplete="honorific-prefix" required><option value="">Select</option>' + TITLES.map(function (t) { return '<option>' + t + '</option>'; }).join('') + '</select></label>'; }
   function bookForm() {
-    var n = Math.max(1, Number(Q.partyCount || 1));
-    var TITLES = ['Mr', 'Mrs', 'Miss', 'Ms', 'Mx', 'Dr', 'Master'];
-    function titleSel() { return '<label>Title<select name="title" autocomplete="honorific-prefix" required><option value="">Select</option>' + TITLES.map(function (t) { return '<option>' + t + '</option>'; }).join('') + '</select></label>'; }
+    var n = Math.max(1, FAM && hotels[hIdx] ? peopleOf(hotels[hIdx]) : Number(Q.partyCount || 1));
     function paxRow(i) {
       return '<div class="paxrow"><div class="paxn"><span class="paxroom"></span>Passenger ' + (i + 1) + (i === 0 ? ' (lead passenger)' : '') + '</div><div class="paxg">'
         + titleSel()
@@ -587,7 +594,7 @@
       + '<div class="bknote"><p><b>No payment is taken on this page.</b> Fill this in and it comes straight to me, then I text you a secure payment link for ' + (fullOnly ? 'the full amount' : 'the amount you choose') + '.</p><p><b>Your holiday is not confirmed</b> until your payment has been received and I have booked everything with the tour operator. I then send your confirmation, receipt and ATOL certificate.</p></div>'
       + '<form id="bookForm" novalidate>'
       + '<h4>' + esc(Q.pickTitle || 'Which hotel') + '</h4>'
-      + (multi ? '<select id="bkHotel" class="fsel">' + hotels.map(function (h, i) { return '<option value="' + i + '"' + (i === hIdx ? ' selected' : '') + '>' + esc(h.name) + ' (' + gbp(h.total) + ')</option>'; }).join('') + '</select>' : '<p class="bkh"><b>' + esc(bName(hotels[0])) + '</b>, ' + gbp(hotels[0].total) + '</p>')
+      + (multi ? '<select id="bkHotel" class="fsel">' + hotels.map(function (h, i) { return '<option value="' + i + '"' + (i === hIdx ? ' selected' : '') + '>' + esc(pickName(h)) + ' (' + gbp(h.total) + ')</option>'; }).join('') + '</select>' : '<p class="bkh"><b>' + esc(bName(hotels[0])) + '</b>, ' + gbp(hotels[0].total) + '</p>')
       + '<div id="bkSum" class="bksum"></div>'
       + (extras.length ? '<div id="bkXtras" class="bkx" hidden></div>' : '')
       + '<h4>Who is travelling</h4><p class="small bkpp" style="margin:-2px 0 8px"><b>Names must be as they appear on your passport.</b></p><div id="bkPax">' + rows + '</div>'
@@ -629,7 +636,7 @@
     var hs = document.getElementById('bkHotel');
     function bkHotel() { return hs ? hotels[Number(hs.value)] || hotels[0] : hotels[0]; }
     function sum() {
-      syncRooms();
+      syncFamily(); syncRooms();
       var zd = PC && ddOK ? ddReq(bkHotel()) : zeroDep && zFits(bkHotel()); zShow('b', bkHotel());
       var x = bkHotel(), list = xFor(x), ex = list.reduce(function (a, e) { var t = xTotal(e, x); return a + (t || 0); }, 0);
       var total = x.total + ex, today = paidToday(x), deposit = depOf(x), dep = deposit + today;
@@ -705,6 +712,15 @@
       if (party.length === nr && !(x && x.roomCount)) sizes = party.map(function (r) { return Math.max(1, (Number(r.adults) || 0) + (Number(r.children) || 0)); });
       else { var base = Math.floor(people / nr), extra = people % nr; for (var k = 0; k < nr; k++) sizes.push(Math.max(1, base + (k < extra ? 1 : 0))); }
       return sizes;
+    }
+    /* families: the form asks for the number of travellers in the family being booked */
+    var famFor = FAM && bkHotel() ? bkHotel().id : '';
+    function syncFamily() {
+      if (!FAM || !bkHotel() || bkHotel().id === famFor) return;
+      famFor = bkHotel().id;
+      var box = document.getElementById('bkPax'), want = Math.max(1, peopleOf(bkHotel()));
+      for (var k = box.children.length; k > want; k--) box.removeChild(box.lastChild);
+      for (; k < want; k++) document.getElementById('bkAdd').click();
     }
     function syncRooms() {
       var rows = document.querySelectorAll('#bkPax .paxrow'), sizes = roomSizes(bkHotel(), rows.length), many = sizes.length > 1, room = 1, left = sizes[0];
@@ -844,17 +860,17 @@
     });
     return slidesOnly ? list.filter(function (x) { return x.slides; }) : list;
   }
-  function optName(x) { return 'Option ' + (x.match || '') + (x.package && !x.package.auto ? ': ' + (x.package.short || x.package.dates || '') : ''); }
+  function optName(x) { if (FAM && x.optionLabel) return x.optionLabel + (x.package && x.package.short ? ': ' + x.package.short : ''); return 'Option ' + (x.match || '') + (x.package && !x.package.auto ? ': ' + (x.package.short || x.package.dates || '') : ''); }
   function optLine(x) { return x.package && !x.package.auto ? '<small class="optsm">' + esc(optName(x)) + '</small>' : ''; }
   function renderTable() {
     var t = document.getElementById('ctable'); if (!t) return;
     t.innerHTML = ordered().map(function (x) {
-      return '<tr><td><a href="#h-' + esc(x.id) + '">' + esc(x.name) + '</a>' + optLine(x) + '</td><td>' + esc(x.area) + '</td>' + (hideRating ? '' : '<td><span class="stars">' + (x.rating ? x.rating.toFixed(1) : '') + '</span>' + (x.rating ? ' / 5' : '') + '</td>') + (hideTransfer ? '' : '<td>' + mins(x.transfer) + '</td>')
+      return '<tr><td><a href="#h-' + esc(x.id) + '">' + esc(FAM ? optName(x) : x.name) + '</a>' + (FAM ? '<small class="optsm">' + esc(x.name) + '</small>' : optLine(x)) + '</td><td>' + esc(x.area) + '</td>' + (hideRating ? '' : '<td><span class="stars">' + (x.rating ? x.rating.toFixed(1) : '') + '</span>' + (x.rating ? ' / 5' : '') + '</td>') + (hideTransfer ? '' : '<td>' + mins(x.transfer) + '</td>')
         + (anySlides ? '<td>' + (x.slides ? '<span class="yes">Yes</span>' : '<span class="no">No</span>') + '</td>' : '') + '<td class="n"><b>' + gbp(x.total) + '</b></td><td class="n">' + gbp(x.pp) + (x.free ? '<br><small>' + x.free + ' kids free</small>' : '') + '</td></tr>';
     }).join('');
     /* phones get a stacked list instead of the wide table */
     var m = document.getElementById('cmob'); if (m) m.innerHTML = ordered().map(function (x) {
-      return '<a class="crow" href="#h-' + esc(x.id) + '"><span class="cn"><b>' + esc(x.name) + '</b>' + (x.package && !x.package.auto ? '<span class="cpk">' + esc(optName(x)) + '</span>' : '') + '<span>' + esc(x.area)
+      return '<a class="crow" href="#h-' + esc(x.id) + '"><span class="cn"><b>' + esc(FAM ? optName(x) : x.name) + '</b>' + (FAM ? '<span class="cpk">' + esc(x.name) + '</span>' : x.package && !x.package.auto ? '<span class="cpk">' + esc(optName(x)) + '</span>' : '') + '<span>' + esc(x.area)
         + (x.rating ? ' &#183; ' + x.rating.toFixed(1) + '/5' : '') + (x.transfer && !hideTransfer ? ' &#183; ' + mins(x.transfer) + ' transfer' : '') + (anySlides && x.slides ? ' &#183; Slides' : '') + '</span></span>'
         + '<span class="cp"><b>' + gbp(x.total) + '</b>' + (x.pp ? '<span>' + gbp(x.pp) + 'pp' + (x.free ? ', ' + x.free + ' kids free' : '') + '</span>' : '') + '</span></a>';
     }).join('');
@@ -907,7 +923,7 @@
         + '<p class="why">' + esc(x.why) + '</p>' + ((x.story || (base && base.story)) ? '<p class="story">' + esc(x.story || base.story) + '</p>' : '') + (x.package && !Q.flightsOnly ? '<button class="mbtn" type="button" data-tog="more" aria-expanded="false"><span class="m1">About the resort</span><span class="m2">About the resort</span></button>' : '')
         + '<div class="feat">' + (x.feats || []).map(function (f) { return '<span>' + esc(f) + '</span>'; }).join('') + (x.transfer ? '<span>Transfer ' + mins(x.transfer) + '</span>' : '') + '</div>'
         + (x.rooms ? '<p class="rooms"><b>Your rooms:</b> ' + esc(x.rooms) + (x.board ? ', ' + esc(x.board) : '') + '</p>' : '')
-        + '<div class="price"><div><small>TOTAL FOR ' + esc(party.toUpperCase()) + '</small><div class="big">' + gbp(x.total) + '</div></div><div class="r">' + (x.pp ? gbp(x.pp) + (x.free ? ' per paying person<br><span class="freec">' + x.free + ' free child place' + (Number(x.free) === 1 ? '' : 's') + ' included</span><br>' : ' per person<br>') : '') + (zFits(x) ? (PC ? '\u00a30 deposit if you pay by monthly direct debit' : '\u00a30 deposit with a monthly direct debit, or ' + gbp(Number(x.depositAmt != null ? x.depositAmt : Q.depositTotal || 0)) + ' deposit') : esc(x.deposit || '')) + (function () { if (!Q.departDate) return ''; if (PC && zFits(x)) { var z0 = ddPlan(x.total, dOf(x), 1), zd = Number(x.depositAmt != null ? x.depositAmt : Q.depositTotal || 0); return (z0.ok ? ', <a href="#calc" class="monthly">about ' + money(z0.each) + ' a month</a>' : '') + (zd ? '<br>Or ' + gbp(zd) + ' deposit, then the balance by ' + payDue(x) + ' or monthly' : ''); } var mp = ddPlan(Math.max(0, x.total - depOf(x)), dOf(x), 1); return (ddOK && mp.ok) ? '<br>' + (PC ? payLine(x, mp.each) : '<a href="#calc" class="monthly">then about ' + money(mp.each) + ' a month</a>') : ''; })() + '</div>' + (taxText(x) ? '<p class="tax">' + esc(taxText(x)) + '</p>' : '') + '</div>'
+        + '<div class="price"><div><small>TOTAL FOR ' + esc(partyOf(x).toUpperCase()) + '</small><div class="big">' + gbp(x.total) + '</div></div><div class="r">' + (x.pp ? gbp(x.pp) + (x.free ? ' per paying person<br><span class="freec">' + x.free + ' free child place' + (Number(x.free) === 1 ? '' : 's') + ' included</span><br>' : ' per person<br>') : '') + (zFits(x) ? (PC ? '\u00a30 deposit if you pay by monthly direct debit' : '\u00a30 deposit with a monthly direct debit, or ' + gbp(Number(x.depositAmt != null ? x.depositAmt : Q.depositTotal || 0)) + ' deposit') : esc(x.deposit || '')) + (function () { if (!Q.departDate) return ''; if (PC && zFits(x)) { var z0 = ddPlan(x.total, dOf(x), 1), zd = Number(x.depositAmt != null ? x.depositAmt : Q.depositTotal || 0); return (z0.ok ? ', <a href="#calc" class="monthly">about ' + money(z0.each) + ' a month</a>' : '') + (zd ? '<br>Or ' + gbp(zd) + ' deposit, then the balance by ' + payDue(x) + ' or monthly' : ''); } var mp = ddPlan(Math.max(0, x.total - depOf(x)), dOf(x), 1); return (ddOK && mp.ok) ? '<br>' + (PC ? payLine(x, mp.each) : '<a href="#calc" class="monthly">then about ' + money(mp.each) + ' a month</a>') : ''; })() + '</div>' + (taxText(x) ? '<p class="tax">' + esc(taxText(x)) + '</p>' : '') + '</div>'
         /* optional in-card upgrade, e.g. a resort's deluxe collection: { title, text, perks: [], options: [{ name, price }], note } */
         /* upgrade.button (optional): the upgrade box stays closed behind a button on the card. option.extra links an option to an extras id so it can be added straight from the card */
         + (x.upgrade && x.upgrade.options && x.upgrade.options.length && x.upgrade.button ? '<button class="btn btn-upg" type="button" data-upg="' + esc(x.id) + '" aria-expanded="false">' + esc(x.upgrade.button) + ' <span class="upgc" aria-hidden="true">&#9662;</span></button>' : '')
@@ -915,7 +931,7 @@
           + (x.upgrade.perks && x.upgrade.perks.length ? '<ul>' + x.upgrade.perks.map(function (k) { return '<li>' + esc(k) + '</li>'; }).join('') + '</ul>' : '')
           + x.upgrade.options.map(function (o) { return '<div class="upo"><span class="un">' + esc(o.name) + (o.extra ? '<button class="upadd' + (sel[o.extra] ? ' on' : '') + '" type="button" data-upgadd="' + esc(o.extra) + '" data-hid="' + esc(x.id) + '">' + (sel[o.extra] ? 'Added, tap to remove' : 'Add to my holiday') + '</button>' : '') + '</span><span class="up"><b>+' + gbp(o.price) + '</b><small>total ' + gbp(Math.round((Number(x.total) + Number(o.price)) * 100) / 100) + ' for ' + esc(party) + '</small></span></div>'; }).join('')
           + (x.upgrade.note ? '<p class="upn">' + esc(x.upgrade.note) + '</p>' : '') + '</div>' : '')
-        + '<div class="links"><a class="btn btn-y bk" href="#feedback" data-pick="book" data-hotel="' + esc(x.id) + '">' + (x.package ? 'Book this one' : 'I like this one') + '</a>' + (x.package && multi ? '<button type="button" class="rmopt" data-rm="' + esc(x.id) + '">Remove this option</button>' : '')
+        + '<div class="links"><a class="btn btn-y bk" href="#feedback" data-pick="book" data-hotel="' + esc(x.id) + '">' + (x.package ? (FAM ? 'Book for this family' : 'Book this one') : 'I like this one') + '</a>' + (x.package && multi && !FAM ? '<button type="button" class="rmopt" data-rm="' + esc(x.id) + '">Remove this option</button>' : '')
         + (x.site ? '<a class="btn btn-o" target="_blank" rel="noopener" href="' + esc(x.site) + '">Hotel website</a>' : '') + '</div></div></div>' + pkgHtml(x) + '</article>';
     }).join('');
     Array.prototype.forEach.call(el.querySelectorAll('.slider'), function (s) {
@@ -1531,6 +1547,12 @@
       back.innerHTML = '&#8249; ' + (view === 1 ? 'Welcome' : view === 2 ? 'All options' : view === LAST ? 'Options' : view === 0 ? '' : 'Option ' + (view - 2));
       next.innerHTML = (view === 0 ? (N === 1 ? 'See your holiday' : 'See your options') : view === 1 ? 'Option 1' : view === N + 1 ? 'Decide' : 'Option ' + (view - 0)) + ' &#8250;';
       mid.textContent = view === 0 ? '' : view === 1 ? 'At a glance' : view === LAST ? '' : (N === 1 ? 'Your holiday' : 'Option ' + (view - 1) + ' of ' + N);
+      if (FAM) {
+        var fl = function (i) { return esc(A()[i] && hotels[hIndex(A()[i])] ? hotels[hIndex(A()[i])].optionLabel : ''); };
+        back.innerHTML = '&#8249; ' + (view <= 1 ? 'Welcome' : view === 2 ? 'Everyone' : 'Back');
+        next.innerHTML = (view === 0 ? 'See your trip' : view <= N ? fl(view - 1) : 'Next steps') + ' &#8250;';
+        mid.textContent = view === 0 || view === LAST ? '' : view === 1 ? 'At a glance' : 'Family ' + (view - 1) + ' of ' + N;
+      }
       if (TRIP) {
         var pl = function (i) { return esc(hotels[i].place || hotels[i].area); };
         back.innerHTML = '&#8249; ' + (view <= 1 ? 'Welcome' : view === 2 ? 'Your trip' : view === LAST ? 'Price' : pl(view - 3));

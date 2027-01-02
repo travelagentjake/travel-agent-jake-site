@@ -2347,6 +2347,17 @@
    "created": "2027-01-02",
    "departs": "2027-07-23",
    "fromPrice": 7812
+  },
+  {
+   "slug": "pratibhasurelia",
+   "url": "https://quotes.travelagentjake.co.uk/pratibhasurelia",
+   "customer": "Pratibha Surelia",
+   "enquiryId": "y6mj8dhbb6ai",
+   "quoteRequestId": "req_mye9b6uh",
+   "title": "Riviera Maya, Mexico, 7 nights all inclusive for three families (13 people) from Birmingham, London Gatwick and Milan, Fri 20 August 2027 (Family Selection at Grand Palladium Kantenah)",
+   "created": "2027-01-02",
+   "departs": "2027-08-20",
+   "fromPrice": 9003
   }
  ]
 }
