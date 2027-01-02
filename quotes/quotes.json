@@ -2358,6 +2358,17 @@
    "created": "2027-01-02",
    "departs": "2027-08-20",
    "fromPrice": 9003
+  },
+  {
+   "slug": "evienuttall",
+   "url": "https://quotes.travelagentjake.co.uk/evienuttall",
+   "customer": "Evie Nuttall",
+   "enquiryId": "myeal4kc2eev",
+   "quoteRequestId": "req_myeawv2s",
+   "title": "Paphos, Cyprus, 11 nights all inclusive for 2 adults from East Midlands, 29 or 30 June 2027 (Atlantica Golden Beach, Kefalos Beach Village, Akti Beach)",
+   "created": "2027-01-02",
+   "departs": "2027-06-29",
+   "fromPrice": 2420
   }
  ]
 }
