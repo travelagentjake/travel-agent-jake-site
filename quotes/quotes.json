@@ -2325,6 +2325,17 @@
    "created": "2027-01-01",
    "departs": "2027-01-09",
    "fromPrice": 636
+  },
+  {
+   "slug": "kareneaton",
+   "url": "https://quotes.travelagentjake.co.uk/kareneaton",
+   "customer": "Karen Eaton",
+   "enquiryId": "mye0raxox5ed",
+   "quoteRequestId": "req_mye74o58",
+   "title": "Lanzarote villas with heated private pools, 4 adults from Glasgow with car hire, January 2027 (The View Villa 4 or 5 nights, Villa Gara 8 4 nights)",
+   "created": "2027-01-02",
+   "departs": "2027-01-25",
+   "fromPrice": 1952
   }
  ]
 }
