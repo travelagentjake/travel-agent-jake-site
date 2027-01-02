@@ -491,6 +491,8 @@ SEO_META = {
   "Chaweng, Lamai, Bophut or Choeng Mon? Flights from the UK, weather by month, the Koh Samui hotels I book, Ang Thong, adding Bangkok or Singapore, and costs."),
  "sardinia.html": ("Sardinia holidays: where to stay" + S,
   "Costa Smeralda, San Teodoro, Alghero or Cagliari? Direct flights from the UK, weather by month, the Sardinia hotels I book, beaches to reserve, and costs."),
+ "mykonos.html": ("Mykonos holidays: where to stay" + S,
+  "Mykonos Town, Ornos, Psarou or Platis Gialos? Direct flights from the UK, weather by month, the Mykonos hotels I book, Delos, adding Santorini, and costs."),
  "krakow.html": ("Krakow city break guide: where to stay" + S,
   "Old Town, Wawel or Kazimierz? Flights from the UK, weather by month, the hotels I book, the salt mine, Auschwitz-Birkenau, adding Zakopane or Prague, and costs."),
 "lake-garda.html": ("Lake Garda holidays: where to stay" + S,
@@ -2945,6 +2947,13 @@ DESTINATION_POSTS = [
         "title": "Sardinia, Italy",
         "excerpt": "The Costa Smeralda, San Teodoro, Alghero, Cagliari and the east coast: direct flights from the UK, weather by month, which coast to pick, the hotels I can price up for you, the beaches you need to book, three ways to add Rome or Corsica and what it costs.",
         "image": "https://images.unsplash.com/photo-1753114089234-3d57fdf57a7a?auto=format&fit=crop&w=1200&q=80",
+    },
+    {
+        "slug": "mykonos.html",
+        "meta": "Greece",
+        "title": "Mykonos, Greece",
+        "excerpt": "Mykonos Town, Ornos, Psarou, Platis Gialos and Agios Ioannis: direct flights from the UK, weather by month, which beach to pick, the hotels I can price up for you, how to visit Delos, three ways to add Santorini, Naxos or Athens and what it costs.",
+        "image": "https://images.unsplash.com/photo-1657141462746-13f0468d5e65?auto=format&fit=crop&w=1200&q=80",
     },
 ]
 
@@ -38388,6 +38397,318 @@ with open(os.path.join(SITE, "sardinia.html"), "w", encoding="utf-8") as f:
     ))
 print("sardinia.html written")
 
+mykonos_guide_body = f"""
+<section class="theme-dark" style="padding-bottom:36px;">
+  <div class="wrap">
+    <div class="eyebrow"><a href="destinations.html" style="color:inherit;">&larr; Destinations</a></div>
+    <h1>MYKONOS</h1>
+    <p class="lead" style="margin-top:18px; margin-bottom:0;">Mykonos is famous for its parties and its prices, and both are real. It also has a beautiful old town, calm sandy bays and one of the most important ancient sites in Greece a short boat ride away. This is how I put a Mykonos trip together, where to stay, the hotels I can price up for you, three ways to add another Greek stop, and what it all costs.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>What Jake says about Mykonos</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1657141462746-13f0468d5e65?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="The windmills of Mykonos, Greece" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p style="margin-top:14px;">You don't have to be a party person to enjoy Mykonos. Stay near Ornos or Agios Ioannis and you can have a calm beach week, with the town close by for dinner. Stay near Paradise and you'll hear the music.</p>
+    <p style="margin-top:14px;">I compare prices across the flights, hotels and transfers I have access to across the suppliers I work with, to find the best fit for your dates and budget, whether that's a smart hotel above the town, a family week by the beach, or a few nights as part of an island hopping trip.</p>
+    <p style="margin-top:14px;">If you're choosing between the two famous ones, have a look at my <a href="santorini.html">Santorini guide</a> as well. Santorini wins for views, and Mykonos wins for sandy beaches and nightlife.</p>
+    {jake_tip("Decide how much you want to go out before you pick a hotel. The island is small, but taxis are limited and add up quickly, so being close to the things you'll do most can save you a lot.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Trip length &amp; who it suits</h2>
+    <p style="margin-top:14px;">Four or five nights is enough for the town, Delos and a few beaches. A week works well if you want a proper beach holiday, or you can pair a shorter stay with another island.</p>
+    <p style="margin-top:14px;">It suits couples, groups of friends, LGBTQ+ travellers and anyone who likes good food and a late night. Families do well on the calmer southern bays. It's less suited to tight budgets in July and August, and I'd look at Naxos or Kos first if price matters most.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Getting there</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1593182440709-4b7b56482c55?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="An aeroplane wing above the clouds" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p style="margin-top:14px;">You can fly direct from the UK in just under four hours from London, or around four and a quarter hours from Manchester. Direct flights are seasonal, so in winter you'd normally change in Athens.</p>
+    <p style="margin-top:14px;">easyJet lists direct flights from <strong>Gatwick</strong>, <strong>Luton</strong> and <strong>Manchester</strong>. British Airways flies from <strong>Heathrow</strong>, with its summer 2027 flights listed from late April, and Wizz Air has been flying from Luton. Dates and days change each season, so I check what's running for your week.</p>
+    <p style="margin-top:14px;">The airport is only a few kilometres from Mykonos Town, so most transfers are short. You can also arrive by ferry from Athens. Fast boats from Rafina take from a little over two hours, and slower ones from Piraeus can take five hours or more. I can add a private transfer to your booking.</p>
+    {jake_tip("Book your airport transfer before you go. The island doesn't have many taxis, and the queue at the airport can be long when a few flights land together in high season.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    {ad_slot()}
+    <h2>Weather by month</h2>
+    <p style="margin-top:14px;">Summers are warm, sunny and almost completely dry. Mykonos rarely gets as hot as Athens, because a strong northerly wind called the meltemi keeps it cooler. Most of the rain falls between November and March.</p>
+    <div class="weather-table-wrap">
+      <table class="weather-table">
+        <thead><tr><th>Month</th><th>Average high</th><th>Sea temperature</th><th>What to expect</th></tr></thead>
+        <tbody>
+          <tr><td>January</td><td>13&deg;C</td><td>16&deg;C</td><td>Cool, wet and very quiet</td></tr>
+          <tr><td>February</td><td>13&deg;C</td><td>16&deg;C</td><td>Cool, with most hotels closed</td></tr>
+          <tr><td>March</td><td>15&deg;C</td><td>16&deg;C</td><td>Brighter days, still out of season</td></tr>
+          <tr><td>April</td><td>18&deg;C</td><td>16&deg;C</td><td>Mild, places starting to open</td></tr>
+          <tr><td>May</td><td>22&deg;C</td><td>18&deg;C</td><td>Sunny and calm, the sea still fresh</td></tr>
+          <tr><td>June</td><td>26&deg;C</td><td>21&deg;C</td><td>Warm and dry, one of the best months</td></tr>
+          <tr><td>July</td><td>28&deg;C</td><td>23&deg;C</td><td>Hot, busy and often windy</td></tr>
+          <tr><td>August</td><td>28&deg;C</td><td>24&deg;C</td><td>The busiest month, and often windy</td></tr>
+          <tr><td>September</td><td>25&deg;C</td><td>24&deg;C</td><td>Warm sea and smaller crowds, one of the best months</td></tr>
+          <tr><td>October</td><td>21&deg;C</td><td>21&deg;C</td><td>Pleasant early on, closing down by the end</td></tr>
+          <tr><td>November</td><td>18&deg;C</td><td>18&deg;C</td><td>Wetter, most beach places closed</td></tr>
+          <tr><td>December</td><td>14&deg;C</td><td>17&deg;C</td><td>Mild but unsettled</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">Approximate long term averages for Mykonos. Figures vary by a degree or two between weather sources.</p>
+    {jake_tip("The wind matters more than the temperature here. In July and August, pick a hotel on the south coast, where the bays are more sheltered. The north coast beaches take the full force of it.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Best time to visit</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1659559814036-8c22a5a799bb?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Sun loungers and umbrellas on a Greek beach" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p style="margin-top:14px;">June and September are my pick. You get beach weather and everything's open, without the very highest prices. September has the warmer sea of the two.</p>
+    <p style="margin-top:14px;">July and August are when the big parties happen, and when rooms cost the most. If that's what you're going for, book early. Late May and early October can be much better value, although some beach clubs may not be open. Many hotels only open from around late April or May until October.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Where to stay</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1606819422797-74627f4dac0b?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="A whitewashed hotel beside a swimming pool" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p style="margin-top:14px;"><strong>Mykonos Town</strong>, also called Chora, is best for restaurants, shops and nightlife on foot. It can be noisy in the middle, so the streets just above it are a good compromise. <strong>Ornos</strong> has a calm, shallow bay with tavernas along the sand, and it's my first choice for families.</p>
+    <p style="margin-top:14px;"><strong>Platis Gialos</strong> is a good all round beach, with boats to other bays in summer. <strong>Psarou</strong>, next door, is small, smart and expensive. <strong>Agios Ioannis</strong>, on the south west coast, is quieter and looks across to Delos.</p>
+    <p style="margin-top:14px;"><strong>Paradise and Super Paradise</strong> are the party beaches. <strong>Elia</strong>, further east, is long, sandy and sheltered, but you'll need transport to get into town.</p>
+    <p style="margin-top:14px;">Six real, bookable picks around the island.</p>
+    <div class="grid-2-eq equal-cards" style="margin-top:22px;">
+      <div class="jake-card">
+        <div class="accom-category">Best for style, Mykonos Town</div>
+        <h3 style="font-size:18px;">Belvedere Hotel</h3>
+        <p>A smart hotel in the School of Fine Arts district, around five minutes' walk from the centre, with a spa, a gym and a Matsuhisa restaurant beside the pool. Some rooms are in separate buildings nearby, so I'd talk you through which to book. My pick for couples who want the town on the doorstep. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best for a family treat, Ornos</div>
+        <h3 style="font-size:18px;">Santa Marina, a Luxury Collection Resort</h3>
+        <p>A Marriott resort on its own headland with around 100 rooms and suites, 13 villas and a private beach. There's an infinity pool that suits children, a playground for ages three and up, and a separate adults only pool. My pick for families with a bigger budget. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best for couples by the beach, Psarou</div>
+        <h3 style="font-size:18px;">Mykonos Blu, a Grecotel Resort</h3>
+        <p>Bungalows, suites and villas above Psarou beach, with a main pool looking over the sea and some private pools. It's seasonal, usually open from around the end of April to mid October. My pick for a special few nights before or after Santorini. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best for an easy beach week, Platis Gialos</div>
+        <h3 style="font-size:18px;">Petinos Beach Hotel</h3>
+        <p>A Cycladic style hotel by Platis Gialos beach, with a seasonal pool, a restaurant, a bar, a gym and a hammam and sauna. Some suites have an outdoor jacuzzi. My pick if you want the sand, the tavernas and the beach boats all within a short walk. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best for peace and quiet, Agios Ioannis</div>
+        <h3 style="font-size:18px;">Mykonos Grand Hotel &amp; Resort</h3>
+        <p>A five star resort facing Delos, with around 95 rooms, a private beach area and a spa. It has a large saltwater pool, and a heated infinity pool for guests aged 16 and over. My pick for a calmer stay with sea views. I can price this one up for you.</p>
+      </div>
+      <div class="jake-card">
+        <div class="accom-category">Best for a smaller hotel, Mykonos Town</div>
+        <h3 style="font-size:18px;">Ilio Maris</h3>
+        <p>A four star hotel on the edge of Mykonos Town, close to the windmills and Little Venice, with its own seasonal pool. My pick for a short stay when you'd rather spend your money on dinner and days out than on a big resort. I can price this one up for you.</p>
+      </div>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">Facilities and room details as published at the time of writing. Facilities can change or close for refurbishment, and I always check current pricing, any extra charges, opening dates and availability before booking.</p>
+  </div>
+</section>
+
+{SUPPLIER_SECTION}
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Getting around</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1521136095380-08fbd7be93c8?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="A car driving along a road at golden hour" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p style="margin-top:14px;">Buses are the cheapest way to get about. Most southern beaches are served from the Fabrika stop in Mykonos Town, and a ride costs roughly &pound;1.50 to &pound;2.50. They run far more often in summer, and there isn't a direct bus from the airport to beaches such as Platis Gialos, so you change in town.</p>
+    <p style="margin-top:14px;">In summer, small boats link the south coast beaches, and they're a lovely way to see a few in one day. A hire car is useful for the north of the island and Ano Mera, but parking near the town is difficult. The middle of Mykonos Town is for walking only.</p>
+    {jake_tip("Think twice before hiring a quad bike. The roads are narrow, steep and busy, and many travel insurance policies don't cover quads at all. Check your policy and your licence before you pay for one.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Visiting Delos</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1603566541830-972ff1b4b2cd?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Ancient Greek temple ruins under a clear blue sky" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p style="margin-top:14px;">Delos is a small uninhabited island that the ancient Greeks believed was the birthplace of Apollo and Artemis. The whole place is an archaeological site and a UNESCO World Heritage Site, with temples, mosaics, a theatre and the famous row of stone lions.</p>
+    <p style="margin-top:14px;">Boats go from the Old Port in Mykonos Town. A return ticket is around &euro;25, about &pound;21, and entry is another &euro;20, about &pound;16.70, paid separately. In 2026 it was listed as closed from December to March. You can't stay overnight, so check the time of your last boat back.</p>
+    {jake_tip("Take the first boat you can. There's almost no shade on Delos, so bring water, a hat and proper shoes. I'd also pay for a guide, because the ruins make much more sense when someone explains them.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Multi centre: three ways to put Mykonos together</h2>
+    <p style="margin-top:14px;">Mykonos is well connected by ferry from spring to autumn, so it's one of the easiest Greek islands to pair up. Here are three ways I'd do it.</p>
+    <div class="grid-2-eq equal-cards" style="margin-top:22px;">
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1563789031959-4c02bcb41319?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Blue domed church overlooking the caldera in Oia, Santorini" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">The famous two: Mykonos &amp; Santorini</h3>
+        <p>Around 8 to 10 nights: 4 or 5 nights in Mykonos for the beaches and the town, then a high speed ferry of around two to three hours to Santorini for 4 or 5 nights of caldera views. Fly into one and home from the other. My pick for a honeymoon. More in my <a href="santorini.html">Santorini guide</a>.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1587121831591-051d8897d19a?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="The Portara, the ancient temple doorway on the island of Naxos" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">Lively &amp; laid back: Mykonos &amp; Naxos</h3>
+        <p>Around 9 to 11 nights: 3 or 4 nights in Mykonos, then a ferry that can take under an hour on the fastest boats to Naxos for a week. Naxos has long sandy beaches, mountain villages and lower prices, so it balances out the cost nicely. My pick for families and anyone watching the budget.</p>
+      </div>
+      <div class="jake-card">
+        <img src="https://images.unsplash.com/photo-1603565816030-6b389eeb23cb?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="The Acropolis of Athens at golden hour" style="border-radius:6px; margin-bottom:14px; aspect-ratio:4/3; object-fit:cover;">
+        <h3 style="font-size:17px;">City &amp; beach: Athens &amp; Mykonos</h3>
+        <p>Around 7 to 9 nights: 2 or 3 nights in Athens for the Acropolis and the food, then a short flight or a ferry to Mykonos for 5 or 6 nights. It also gives you more choice of UK airports. My pick for a first trip to Greece. More in my <a href="athens.html">Athens guide</a>.</p>
+      </div>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">These are built as separate flights, ferries, hotel bookings and transfers combined into one trip, not a single packaged product. Message Jake and he'll put the whole itinerary together for you. Ferries can be cancelled in strong winds, so I always leave a sensible gap before your flight home.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Things to do</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1738068991917-56b839b2c352?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="A catamaran sailing near the Santorini coastline" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p style="margin-top:14px;">A few of the bookable tours worth having on your radar, from a cruise to Rhenia with a guided visit to Delos, and a sailing trip to Rhenia with a meal and a swim stop, to a winery visit with food and wine, and a wine tasting on a Mykonian farm. Check whether the Delos entry ticket is included before you book, as it's often extra.</p>
+    <div style="margin-top:22px;">
+      <div data-gyg-href="https://widget.getyourguide.com/default/activities.frame" data-gyg-locale-code="en-GB" data-gyg-widget="activities" data-gyg-number-of-items="4" data-gyg-partner-id="EFDILG1" data-gyg-tour-ids="58746,401474,414745,407217"><span>Powered by <a target="_blank" rel="sponsored" href="https://www.getyourguide.com/mykonos-l472/">GetYourGuide</a></span></div>
+      <div class="btn-row" style="margin-top:18px;">
+        <a class="btn btn-secondary" href="https://www.getyourguide.com/mykonos-l472/?partner_id=EFDILG1&amp;utm_medium=online_publisher" target="_blank" rel="sponsored noopener">See more things to do in Mykonos &rarr;</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Places to visit</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1601581875309-fafbf2d3ed3a?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Seafront tables in Mykonos, Greece" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <div class="grid-2-eq equal-cards" style="margin-top:22px;">
+      <div class="jake-card">
+        <h3 style="font-size:17px;">The windmills</h3>
+        <p>The row of white windmills above the town is the picture everyone knows, and they're called Kato Mili locally. They're free to walk up to. It gets packed at sunset, so go early in the morning if you want photos without the crowd.</p>
+      </div>
+      <div class="jake-card">
+        <h3 style="font-size:17px;">Little Venice</h3>
+        <p>A line of old houses built right on the edge of the sea, now mostly bars and restaurants. It's a great spot for a sunset drink, but you pay for the view. Have one drink here and eat a few streets back.</p>
+      </div>
+      <div class="jake-card">
+        <h3 style="font-size:17px;">Panagia Paraportiani</h3>
+        <p>A bright white church near the Old Port that's really five small churches built together over several centuries. It's one of the most photographed buildings in Greece, and it only takes a few minutes to see.</p>
+      </div>
+      <div class="jake-card">
+        <h3 style="font-size:17px;">Ano Mera</h3>
+        <p>The island's other main village, around 8km from Mykonos Town, with tavernas around a square and the monastery of Panagia Tourliani, founded in 1542. It's a good choice for a slower lunch. Cover your shoulders and knees for the monastery.</p>
+      </div>
+      <div class="jake-card">
+        <h3 style="font-size:17px;">Armenistis lighthouse</h3>
+        <p>A lighthouse from 1891 in the far north west, with wide views over the sea and a lovely sunset. There's no beach club and very little shelter, so take a layer with you, because it's often windy.</p>
+      </div>
+      <div class="jake-card">
+        <h3 style="font-size:17px;">The northern beaches</h3>
+        <p>Ftelia is open and breezy, and popular with windsurfers. Agios Sostis is a natural beach without sunbeds or toilets, so bring your own shade and water. They're a nice change from the busy south when the wind drops.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Cost of living: what things cost</h2>
+    <p style="margin-top:14px;"><img src="https://images.unsplash.com/photo-1621280336935-ed7cae618aac?auto=format&amp;fit=crop&amp;w=1200&amp;q=80" alt="Euro banknotes in various denominations" style="border-radius:6px; margin-bottom:14px; width:100%; aspect-ratio:16/9; object-fit:cover;"></p>
+    <p style="margin-top:14px;">Mykonos is one of the most expensive islands in Greece. You can keep costs down with bakeries, gyros and the bus, but beach clubs are another world. Prices below are shown in pounds, converted at a rate of around 1.20 euros to the pound, correct at the time of writing.</p>
+    <div class="weather-table-wrap">
+      <table class="weather-table">
+        <thead><tr><th>Item</th><th>Typical price</th></tr></thead>
+        <tbody>
+          <tr><td>Coffee</td><td>about &pound;3 to &pound;5.85 (&euro;3.60 to &euro;7)</td></tr>
+          <tr><td>Gyros</td><td>about &pound;3.35 to &pound;6.65 (&euro;4 to &euro;8)</td></tr>
+          <tr><td>Beer in a bar or taverna</td><td>about &pound;3.35 to &pound;7.50 (&euro;4 to &euro;9)</td></tr>
+          <tr><td>Taverna dinner for two</td><td>about &pound;29 to &pound;50 (&euro;35 to &euro;60)</td></tr>
+          <tr><td>Seafood dinner for two, Little Venice</td><td>about &pound;67 to &pound;125 (&euro;80 to &euro;150)</td></tr>
+          <tr><td>Two sunbeds and an umbrella, regular beach</td><td>about &pound;33 to &pound;58 (&euro;40 to &euro;70)</td></tr>
+          <tr><td>Two sunbeds at a top beach club in Psarou</td><td>from about &pound;150 (&euro;180), often with a minimum spend</td></tr>
+          <tr><td>Local bus ride</td><td>about &pound;1.50 to &pound;2.50 (&euro;1.80 to &euro;3)</td></tr>
+          <tr><td>Taxi, airport to Mykonos Town</td><td>about &pound;14 to &pound;24 (&euro;17 to &euro;29)</td></tr>
+          <tr><td>Delos return boat and entry, adult</td><td>about &pound;37.50 (&euro;45)</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">Source: published fares and current price guides, checked at time of writing. Prices vary a lot by area and season. Pound conversion is approximate and will move around.</p>
+    {jake_tip("Ask for the price before you sit down on a sunbed or order fish by weight. Front row beds at the famous beach clubs can run to hundreds of euros a day, and nobody wants to find that out when the bill arrives.")}
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <h2>Quick practical info</h2>
+    <p style="margin-top:14px;">The essentials, at a glance.</p>
+    <div class="weather-table-wrap" style="margin-top:22px;">
+      <table class="weather-table">
+        <tbody>
+          <tr><td>Currency</td><td>Euro (EUR). Cards are widely accepted, but carry some cash for buses, small tavernas and taxis</td></tr>
+          <tr><td>Plug type</td><td>Type C and Type F, at 230V. You will need a travel adapter, as UK plugs do not fit</td></tr>
+          <tr><td>Language</td><td>Greek. English is widely spoken in hotels, restaurants and shops</td></tr>
+          <tr><td>Flight time from the UK</td><td>Just under four hours direct from London, and around four and a quarter hours from Manchester</td></tr>
+          <tr><td>Time difference</td><td>Greece is 2 hours ahead of the UK all year</td></tr>
+          <tr><td>Entry requirements</td><td>Greece is part of the Schengen area, so UK passport holders do not need a visa for stays of up to 90 days in any 180 day period. Your passport should be less than 10 years old on the day you enter and valid for at least 3 months beyond the day you plan to leave. The EU's Entry/Exit System is in place, which can include fingerprints and a photo, so allow extra time at the border. The EU's ETIAS travel authorisation is planned for 2027, with no exact date at the time of writing. Check GOV.UK before you travel</td></tr>
+          <tr><td>Tourist tax</td><td>Greece charges a climate resilience fee per room, per night, paid at the hotel. From April to October it is &euro;2 for 1 and 2 star hotels, &euro;5 for 3 star, &euro;10 for 4 star and &euro;15 for 5 star, with lower rates from November to March</td></tr>
+          <tr><td>Ports</td><td>There are two. Most ferries use the New Port at Tourlos, just north of town, and Delos boats use the Old Port in Mykonos Town. Check your ticket before you set off</td></tr>
+          <tr><td>Health</td><td>Your UK GHIC covers state healthcare in Greece, but you still need proper travel insurance. Check it covers any boat trips, water sports or vehicle hire you have planned, and see TravelHealthPro before you go</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-top:14px; font-size:13px; opacity:0.7;">Requirements and travel advice change from time to time, I always check the current rules and the latest Foreign Office advice with clients before they travel.</p>
+  </div>
+</section>
+
+<section class="theme-light" style="padding-top:0;">
+  <div class="wrap">
+    <p style="font-size:12px; opacity:0.6;">Photos via Unsplash. These are general travel and Greek island images and weren't all taken in Mykonos.</p>
+  </div>
+</section>
+
+<section class="theme-dark">
+  <div class="wrap" style="text-align:center;">
+    {ad_slot()}
+    <h2>Fancy Mykonos for yourself?</h2>
+    <p class="lead" style="max-width:56ch; margin:16px auto 28px;">I can build a trip around a smart hotel in Mykonos Town, a family week by the beach in Ornos, a quiet stay in Agios Ioannis, or Mykonos paired with Santorini, Naxos or Athens, with flights, ferries, hotels and transfers all linked up around what you're after.</p>
+    <div class="btn-row" style="justify-content:center;">
+      <a class="btn btn-primary" href="book.html">How to Book with Jake</a>
+      <a class="btn btn-secondary" href="destinations.html">More destination guides</a>
+    </div>
+  </div>
+</section>
+
+::NEWSLETTER::
+"""
+mykonos_guide_body = mykonos_guide_body.replace("::NEWSLETTER::", newsletter_section())
+
+MYKONOS_GUIDE_SCHEMA = article_and_faq_schema(
+    "Mykonos",
+    "My guide to Mykonos: direct flights from the UK, weather by month, which beach to stay near, the hotels I can price up for you in Mykonos Town, Ornos, Psarou, Platis Gialos and Agios Ioannis, visiting Delos, three ways to add Santorini, Naxos or Athens, real tours and what it costs.",
+    "mykonos.html",
+    "https://images.unsplash.com/photo-1657141462746-13f0468d5e65?auto=format&fit=crop&w=1200&q=80",
+    faqs=[
+        ("Can you book a holiday to Mykonos for me?", "Yes. I compare prices across the flights, hotels and transfers I have access to across the suppliers I work with, to find the best fit for your dates and budget, whether that is a beach week, a short stay in town, or Mykonos paired with Santorini, Naxos or Athens."),
+        ("Are there direct flights from the UK to Mykonos?", "Yes, in season. easyJet lists Gatwick, Luton and Manchester, and British Airways flies from Heathrow. It takes just under four hours from London. In winter you would normally change in Athens."),
+        ("When is the best time to visit Mykonos?", "June and September, for warm, dry weather without the very highest prices. September has the warmer sea. July and August are the busiest, the most expensive and often the windiest."),
+        ("Where is the best place to stay in Mykonos?", "Mykonos Town for restaurants and nightlife, Ornos for families, Platis Gialos for an easy beach week, Psarou for luxury, Agios Ioannis for peace and quiet, and Paradise for parties."),
+        ("Is Mykonos expensive?", "Yes, it is one of the most expensive Greek islands, especially in July and August. Gyros, local tavernas and buses help keep costs down, but beach clubs can cost hundreds of euros a day."),
+        ("Can you visit Delos from Mykonos?", "Yes. Boats go from the Old Port in Mykonos Town when the site is open. The return boat is around 25 euros and entry is another 20 euros, paid separately. In 2026 the site was listed as closed from December to March."),
+    ]
+)
+with open(os.path.join(SITE, "mykonos.html"), "w", encoding="utf-8") as f:
+    f.write(page(
+        "Mykonos | Travel Agent Jake",
+        "My guide to Mykonos: direct flights from the UK, weather by month, which beach to stay near, the hotels I can price up for you in Mykonos Town, Ornos, Psarou, Platis Gialos and Agios Ioannis, visiting Delos, three ways to add Santorini, Naxos or Athens, real tours and what it costs.",
+        "destinations.html",
+        mykonos_guide_body,
+        extra_schema=MYKONOS_GUIDE_SCHEMA,
+        canonical_path="mykonos.html"
+    ))
+print("mykonos.html written")
+
 
 
 
@@ -41452,6 +41773,7 @@ SITEMAP_PAGES = [
     ("langkawi.html", "0.6"),
     ("koh-samui.html", "0.6"),
     ("sardinia.html", "0.6"),
+    ("mykonos.html", "0.6"),
     ("travel-tips.html", "0.7"),
     ("breeze-vs-airalo-esim.html", "0.6"),
     ("christmas-markets-budapest-vienna-prague.html", "0.6"),
