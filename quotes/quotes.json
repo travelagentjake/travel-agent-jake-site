@@ -2336,6 +2336,17 @@
    "created": "2027-01-02",
    "departs": "2027-01-25",
    "fromPrice": 1952
+  },
+  {
+   "slug": "harjthumber",
+   "url": "https://quotes.travelagentjake.co.uk/harjthumber",
+   "customer": "Harj Thumber",
+   "enquiryId": "mycp9qlxqvv7",
+   "quoteRequestId": "req_mye73iex",
+   "title": "Corfu or Crete villa with private pool, 7 nights self catering with car hire for 7 adults from London Stansted, Fri 23 July 2027 (Villa Cleo Beach, Villa Melina, Villa Anemona)",
+   "created": "2027-01-02",
+   "departs": "2027-07-23",
+   "fromPrice": 9324
   }
  ]
 }
